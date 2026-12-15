@@ -108,7 +108,10 @@ class StructuredTwin:
         theta[0] = b
         w = theta[1:1 + self.p]
         w = np.clip(w, -self.spec.weight_bound, self.spec.weight_bound)
-        sign = np.asarray(self.spec.base_sign, float)
+        # Sign constraints are signs (+1 / -1 / 0), NOT magnitudes.  The spec stores ordinal
+        # prior magnitudes in base_sign, so we must take np.sign() here: multiplying by the
+        # raw value would shrink weights by sign^2 (fixed in round 2; all baselines regenerated after the fix).
+        sign = np.sign(np.asarray(self.spec.base_sign, float))
         w = np.where(sign != 0, sign * np.maximum(0.0, sign * w), w)
         theta[1:1 + self.p] = w
         v = theta[1 + self.p:]

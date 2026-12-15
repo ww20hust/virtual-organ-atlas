@@ -1,28 +1,28 @@
 {
  "baseline": {
-  "score": 0.37747494191793296,
-  "r2": 0.37747494191793296,
-  "rmse": 0.45563324411844347,
-  "mae": 0.3057825543203162,
+  "score": 0.676653094385525,
+  "r2": 0.676653094385525,
+  "rmse": 0.3283759480136034,
+  "mae": 0.22497069914195664,
   "n_calibration": 1320,
   "n_dev": 360,
   "n_test": 720
  },
  "evolved": {
-  "score": 0.8910488424927915,
-  "r2": 0.8910488424927915,
-  "rmse": 0.19061317234432146,
-  "mae": 0.11390335081394005,
-  "n_genes": 4,
-  "origin": "gen83:jitter_main"
+  "score": 0.9338574788530422,
+  "r2": 0.9338574788530422,
+  "rmse": 0.14851740674800676,
+  "mae": 0.09425407690984085,
+  "n_genes": 5,
+  "origin": "gen4:verifier_sweep:ROS load x square[E]"
  },
  "gate": {
-  "delta_mean": 0.17126827167473116,
-  "delta_median": 0.05278996622616122,
-  "ci_low": 0.12188931100733243,
-  "ci_high": 0.23334792756228923,
+  "delta_mean": 0.08577334312667989,
+  "delta_median": 0.02562376519949739,
+  "ci_low": 0.06192845466110457,
+  "ci_high": 0.11640985818311506,
   "p_one_sided": 0.0,
-  "frac_improved": 0.85,
+  "frac_improved": 0.8,
   "significant": true,
   "n": 720
  },
@@ -30,17 +30,18 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": 0.03237493141975378,
+  "leakage_delta": -0.6004353004540656,
   "leakage_flag": false
  },
  "active_interactions": [
-  "cytotoxicity x rbase",
-  "cytotoxic load (E^2 x cytotoxicity)",
-  "mitigated exposure E / (1 + 0.15 E^2)",
+  "log_conc x cytotoxicity",
+  "log_conc^2",
+  "conc x ros x mlck",
+  "ROS load x cytotoxic load",
   "ROS load x square[E]"
  ],
- "spearman_all": 0.9501208706807067,
- "spearman_test": 0.9498769287749398,
+ "spearman_all": 0.9531347679053417,
+ "spearman_test": 0.9552093400385931,
  "top100_recall": 0.15015015015015015,
  "training": {
   "train": 1320,

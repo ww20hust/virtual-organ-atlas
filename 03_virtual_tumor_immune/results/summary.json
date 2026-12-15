@@ -1,28 +1,28 @@
 {
  "baseline": {
-  "score": 0.3100701589831899,
-  "r2": 0.3100701589831899,
-  "rmse": 0.9767415414006827,
-  "mae": 0.7271253297834324,
+  "score": 0.637490294516339,
+  "r2": 0.637490294516339,
+  "rmse": 0.7080061226230298,
+  "mae": 0.5304825615311997,
   "n_calibration": 1650,
   "n_dev": 450,
   "n_test": 900
  },
  "evolved": {
-  "score": 0.6979485564959557,
-  "r2": 0.6979485564959557,
-  "rmse": 0.6462754398492682,
-  "mae": 0.4929667523053426,
-  "n_genes": 6,
-  "origin": "gen71:jitter_all"
+  "score": 0.7535999277433878,
+  "r2": 0.7535999277433878,
+  "rmse": 0.5837106396821155,
+  "mae": 0.4377924825520635,
+  "n_genes": 8,
+  "origin": "gen7:verifier_sweep:pdl1_base x frac_agdown"
  },
  "gate": {
-  "delta_mean": 0.5363520945454164,
-  "delta_median": 0.1888709874126774,
-  "ci_low": 0.431070008228567,
-  "ci_high": 0.6436631404754121,
+  "delta_mean": 0.16055455879359234,
+  "delta_median": 0.04038892559462752,
+  "ci_low": 0.12820568066919777,
+  "ci_high": 0.1961817656206947,
   "p_one_sided": 0.0,
-  "frac_improved": 0.6811111111111111,
+  "frac_improved": 0.6077777777777778,
   "significant": true,
   "n": 900
  },
@@ -30,16 +30,18 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.10612417976335686,
+  "leakage_delta": -0.6149894437347587,
   "leakage_flag": false
  },
  "active_interactions": [
+  "t_cell_n x pdl1_base",
   "t_cell_n x frac_agdown",
-  "pd1_block x ag_present",
-  "checkpoint brake (pdl1_base x (1 - pd1_block))",
-  "tumour burden x kill rate (antigen load)",
-  "peak killing hinge: T x avidity x ag x mhc",
-  "kill rate x (1 - imm fraction)"
+  "avidity x exhaustion_rate",
+  "pd1_block x pdl1_base",
+  "pd1_block x frac_agdown",
+  "pdl1_base x frac_agdown",
+  "brake : recognition ratio",
+  "peak killing hinge: T x avidity x ag x mhc"
  ],
  "niche_spearman": 0.9511599511599511,
  "training": {

@@ -3036,2029 +3036,1940 @@
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.41339368810824995,
-   "best_dev_score": 0.41339368810824995,
-   "n_genes": 0,
-   "accepted": 0,
+   "best_dev_fitness": 0.8315780175328454,
+   "best_dev_score": 0.8375780175328454,
+   "best_dev_split_score": 0.8497956484173806,
+   "n_genes": 2,
+   "accepted": 2,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "prior",
-   "active_interactions": []
+   "origin": "gen1:residual_scan:low_IKr x M-cell",
+   "active_interactions": [
+    "low_IKr x M-cell",
+    "M-cell x severe hERG loss hinge[gkr < -2.5 log2]"
+   ]
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.41339368810824995,
-   "best_dev_score": 0.41339368810824995,
-   "n_genes": 0,
-   "accepted": 0,
+   "best_dev_fitness": 0.8485553776473461,
+   "best_dev_score": 0.8545553776473461,
+   "best_dev_split_score": 0.866262635434276,
+   "n_genes": 2,
+   "accepted": 1,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "prior",
-   "active_interactions": []
+   "origin": "gen2:prune:M-cell x severe hERG loss hinge[gkr < -2.5 log2]",
+   "active_interactions": [
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]"
+   ]
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.4185584904166606,
-   "best_dev_score": 0.4215584904166606,
-   "n_genes": 1,
-   "accepted": 2,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 1,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen3:refit+add_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.41868801220085294,
-   "best_dev_score": 0.42468801220085295,
-   "n_genes": 2,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen4:residual_scan:1/reserve x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "1/reserve x M-cell",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.4287862316530554,
-   "best_dev_score": 0.4347862316530554,
-   "n_genes": 2,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen5:refit+swap_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "hinge[gkr < -1.5 log2]",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.43566383136822906,
-   "best_dev_score": 0.44166383136822907,
-   "n_genes": 2,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen6:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "hinge[gkr < -1.5 log2]",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.4519103844886484,
-   "best_dev_score": 0.4609103844886484,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
    "n_genes": 3,
-   "accepted": 1,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen7:residual_scan:M-cell x I_Kr share",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.4519103844886484,
-   "best_dev_score": 0.4609103844886484,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
    "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen7:residual_scan:M-cell x I_Kr share",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.4637679744965785,
-   "best_dev_score": 0.4757679744965785,
-   "n_genes": 4,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen9:residual_scan:gkr x bradycardia",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.4637679744965785,
-   "best_dev_score": 0.4757679744965785,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen9:residual_scan:gkr x bradycardia",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.4637679744965785,
-   "best_dev_score": 0.4757679744965785,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen9:residual_scan:gkr x bradycardia",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.4637679744965785,
-   "best_dev_score": 0.4757679744965785,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen9:residual_scan:gkr x bradycardia",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.47237883338756037,
-   "best_dev_score": 0.4843788333875604,
-   "n_genes": 4,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen13:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.4760864497670363,
-   "best_dev_score": 0.4880864497670363,
-   "n_genes": 4,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen14:jitter_main",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.4760864497670363,
-   "best_dev_score": 0.4880864497670363,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen14:jitter_main",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.4760864497670363,
-   "best_dev_score": 0.4880864497670363,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen14:jitter_main",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.4863074930805805,
-   "best_dev_score": 0.49830749308058053,
-   "n_genes": 4,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen17:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.4863074930805805,
-   "best_dev_score": 0.49830749308058053,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen17:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.4863074930805805,
-   "best_dev_score": 0.49830749308058053,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen17:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.4863074930805805,
-   "best_dev_score": 0.49830749308058053,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen17:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.4863074930805805,
-   "best_dev_score": 0.49830749308058053,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen17:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.48888009709289404,
-   "best_dev_score": 0.500880097092894,
-   "n_genes": 4,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen22:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.48888009709289404,
-   "best_dev_score": 0.500880097092894,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen22:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.48888009709289404,
-   "best_dev_score": 0.500880097092894,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen22:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.48888009709289404,
-   "best_dev_score": 0.500880097092894,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen22:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.48888009709289404,
-   "best_dev_score": 0.500880097092894,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen22:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.48888009709289404,
-   "best_dev_score": 0.500880097092894,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen22:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.4898156597573927,
-   "best_dev_score": 0.5018156597573927,
-   "n_genes": 4,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen28:jitter_main",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.4898156597573927,
-   "best_dev_score": 0.5018156597573927,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen28:jitter_main",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.4898156597573927,
-   "best_dev_score": 0.5018156597573927,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen28:jitter_main",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.4898156597573927,
-   "best_dev_score": 0.5018156597573927,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen28:jitter_main",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.49065503309407443,
-   "best_dev_score": 0.5026550330940744,
-   "n_genes": 4,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen32:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.4919393212209815,
-   "best_dev_score": 0.5039393212209815,
-   "n_genes": 4,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen33:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.4919393212209815,
-   "best_dev_score": 0.5039393212209815,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen33:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.4919393212209815,
-   "best_dev_score": 0.5039393212209815,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen33:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.4919393212209815,
-   "best_dev_score": 0.5039393212209815,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen33:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.4919393212209815,
-   "best_dev_score": 0.5039393212209815,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen33:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.4919393212209815,
-   "best_dev_score": 0.5039393212209815,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen33:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.4919393212209815,
-   "best_dev_score": 0.5039393212209815,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen33:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.4919393212209815,
-   "best_dev_score": 0.5039393212209815,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen33:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.4919393212209815,
-   "best_dev_score": 0.5039393212209815,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen33:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.4919393212209815,
-   "best_dev_score": 0.5039393212209815,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen33:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.4919393212209815,
-   "best_dev_score": 0.5039393212209815,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen33:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.4981472805749687,
-   "best_dev_score": 0.5101472805749687,
-   "n_genes": 4,
-   "accepted": 2,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen44:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.4981472805749687,
-   "best_dev_score": 0.5101472805749687,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen44:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 46,
-   "best_dev_fitness": 0.4998203073201206,
-   "best_dev_score": 0.5118203073201206,
-   "n_genes": 4,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen46:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 47,
-   "best_dev_fitness": 0.4998203073201206,
-   "best_dev_score": 0.5118203073201206,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen46:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 48,
-   "best_dev_fitness": 0.4998203073201206,
-   "best_dev_score": 0.5118203073201206,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen46:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 49,
-   "best_dev_fitness": 0.4998203073201206,
-   "best_dev_score": 0.5118203073201206,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen46:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 50,
-   "best_dev_fitness": 0.4998203073201206,
-   "best_dev_score": 0.5118203073201206,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen46:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 51,
-   "best_dev_fitness": 0.4998203073201206,
-   "best_dev_score": 0.5118203073201206,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen46:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "low_IKr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 52,
-   "best_dev_fitness": 0.5125283947097435,
-   "best_dev_score": 0.5305283947097436,
-   "n_genes": 6,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen52:toggle_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 53,
-   "best_dev_fitness": 0.5125283947097435,
-   "best_dev_score": 0.5305283947097436,
-   "n_genes": 6,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen52:toggle_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 54,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 55,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 56,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 57,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 58,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 59,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 60,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 61,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 62,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 63,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 64,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 65,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 66,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 67,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 68,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 69,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 70,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 71,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 72,
-   "best_dev_fitness": 0.5205163145239408,
-   "best_dev_score": 0.5415163145239408,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen54:residual_scan:1/I_Kr x M-cell",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 73,
-   "best_dev_fitness": 0.533308533289166,
-   "best_dev_score": 0.5513085332891661,
-   "n_genes": 6,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen73:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 74,
-   "best_dev_fitness": 0.533308533289166,
-   "best_dev_score": 0.5513085332891661,
-   "n_genes": 6,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen73:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 75,
-   "best_dev_fitness": 0.533308533289166,
-   "best_dev_score": 0.5513085332891661,
-   "n_genes": 6,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen73:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 76,
-   "best_dev_fitness": 0.5338492542875048,
-   "best_dev_score": 0.5518492542875049,
-   "n_genes": 6,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen76:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 77,
-   "best_dev_fitness": 0.5338492542875048,
-   "best_dev_score": 0.5518492542875049,
-   "n_genes": 6,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen76:jitter_interaction",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
-    "square[gkr]",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 78,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
-   "accepted": 1,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 79,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 80,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 81,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 82,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 83,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 84,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 85,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 86,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 87,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 88,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 89,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 90,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 91,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 92,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 93,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 94,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 95,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 96,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 97,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 98,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 99,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8493272314267509,
+   "best_dev_score": 0.8583272314267509,
+   "best_dev_split_score": 0.8717213462746383,
+   "n_genes": 3,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen3:verifier_sweep:M-cell x square[gkr]",
    "active_interactions": [
-    "gkr x bradycardia",
     "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 100,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
-   "accepted": 0,
+   "best_dev_fitness": 0.8507475295640338,
+   "best_dev_score": 0.8597475295640338,
+   "best_dev_split_score": 0.8738168350138633,
+   "n_genes": 3,
+   "accepted": 1,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen100:refit+swap_gene",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
-    "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "gkr x M-cell",
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 101,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
-   "accepted": 0,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
+   "accepted": 1,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 102,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 103,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 104,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 105,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 106,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 107,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 108,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 109,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 110,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 111,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 112,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 113,
-   "best_dev_fitness": 0.5395139681312864,
-   "best_dev_score": 0.5545139681312864,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen78:refit+drop_gene",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 114,
-   "best_dev_fitness": 0.5432943903550117,
-   "best_dev_score": 0.5642943903550117,
-   "n_genes": 7,
-   "accepted": 1,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen114:jitter_interaction",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 115,
-   "best_dev_fitness": 0.5432943903550117,
-   "best_dev_score": 0.5642943903550117,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen114:jitter_interaction",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 116,
-   "best_dev_fitness": 0.5432943903550117,
-   "best_dev_score": 0.5642943903550117,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen114:jitter_interaction",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 117,
-   "best_dev_fitness": 0.5510046133742942,
-   "best_dev_score": 0.5720046133742942,
-   "n_genes": 7,
-   "accepted": 1,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen117:jitter_interaction",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 118,
-   "best_dev_fitness": 0.5510046133742942,
-   "best_dev_score": 0.5720046133742942,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen117:jitter_interaction",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 119,
-   "best_dev_fitness": 0.5510046133742942,
-   "best_dev_score": 0.5720046133742942,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen117:jitter_interaction",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   },
   {
    "gen": 120,
-   "best_dev_fitness": 0.5510046133742942,
-   "best_dev_score": 0.5720046133742942,
-   "n_genes": 7,
+   "best_dev_fitness": 0.8522372474291621,
+   "best_dev_score": 0.8642372474291621,
+   "best_dev_split_score": 0.8738530087259266,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen117:jitter_interaction",
+   "origin": "gen101:verifier_sweep:M-cell x I_Kr share",
    "active_interactions": [
-    "gkr x bradycardia",
-    "hinge[gkr < -1.5 log2]",
-    "square[gkr]",
-    "low_IKr x M-cell",
+    "gkr x M-cell",
     "M-cell x I_Kr share",
-    "1/weighted reserve x endocardial",
-    "1/I_Kr x M-cell"
+    "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+    "M-cell x square[gkr]"
    ]
   }
  ]

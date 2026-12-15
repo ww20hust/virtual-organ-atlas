@@ -45,10 +45,16 @@ class RSIConfig:
     init_genome: Optional[tuple] = None
     # --- exploration / "open-minded" search knobs (added for >=100-generation runs) ---
     swap_prob: float = 0.06          # drop one active gene and add one inactive gene, then refit
-    residual_scan_prob: float = 0.12 # residual-guided hypothesis proposal (OMP-style forward step)
+    residual_scan_prob: float = 0.35 # residual-guided hypothesis proposal (OMP-style forward step; beam over elites)
     crossover_prob: float = 0.06     # recombine two elite gene sets, then refit
     reheat_every: int = 40           # restart the sigma schedule every N generations (0 = off)
-    milestone_gain: float = 0.01     # dev-score gain that is recorded as a major improvement milestone
+    milestone_gain: float = 0.01     # verification-score gain that is recorded as a major improvement milestone
+    cv_folds: int = 5                # >1: the verifier is k-fold CV on train+dev (structure-level selection);
+                                     #     0/1: classic single dev-split fitness (kept for comparison)
+    beam_width: int = 3              # round 2: structure beams explored in parallel (each with its own residual scan)
+    verify_scan_every: int = 1       # round 2: every K generations run a verifier-guided sweep over ALL inactive genes
+                                     #          (accept the single best CV-improving addition) and a pruning pass
+    ridge_grid: tuple = (1e-3, 1e-2, 1e-1)   # ridge chosen per structure by inner CV (verifier-tuned regularisation)
 
 
 def _bucket_metric(task, y, p):
@@ -166,9 +172,59 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
     P = twin.p
     Q = twin.q
 
-    def fitness(theta, genes, X, y):
-        s = twin.score(theta, genes, X, y)["score"]
-        return s - cfg.complexity_penalty * twin.complexity(genes)
+    use_cv = bool(cfg.cv_folds and cfg.cv_folds > 1)
+    if use_cv:
+        # Verifier = k-fold cross-validation on calibration data (train + dev).  Weights are
+        # always closed-form ridge/logistic refits inside each fold, so selection is at the
+        # level of architecture genes and cannot exploit noise in a single 15 % dev split.
+        X_cal = np.vstack([X_tr, X_dev]); y_cal = np.concatenate([y_tr, y_dev])
+        sw_cal = np.concatenate([sw, sw]) if sw is not None else None
+        _fold_id = np.arange(len(X_cal)) % cfg.cv_folds
+        np.random.default_rng(cfg.seed + 17).shuffle(_fold_id)
+        _folds = [(np.where(_fold_id != f)[0], np.where(_fold_id == f)[0]) for f in range(cfg.cv_folds)]
+        _cv_cache = {}
+
+        _ridge_log = {}
+
+        def cv_score(genes, return_ridge=False):
+            key = tuple(np.where(np.asarray(genes) > 0.5)[0].tolist())
+            if key in _cv_cache:
+                return (_cv_cache[key], _ridge_log[key]) if return_ridge else _cv_cache[key]
+            best_v, best_r = -1e9, cfg.ridge
+            for alpha in cfg.ridge_grid:
+                ss = []
+                for tr_i, va_i in _folds:
+                    try:
+                        th_f = twin.fit_closed_form(genes, X_cal[tr_i], y_cal[tr_i], ridge=alpha,
+                                                    weights=(sw_cal[tr_i] if sw_cal is not None else None))
+                    except np.linalg.LinAlgError:
+                        ss.append(-1.0); continue
+                    ss.append(twin.score(th_f, genes, X_cal[va_i], y_cal[va_i])["score"])
+                v = float(np.mean(ss))
+                if v > best_v:
+                    best_v, best_r = v, alpha
+            _cv_cache[key] = best_v; _ridge_log[key] = best_r
+            return (best_v, best_r) if return_ridge else best_v
+
+        def ridge_for(genes):
+            cv_score(genes)
+            return _ridge_log[tuple(np.where(np.asarray(genes) > 0.5)[0].tolist())]
+
+        def fitness(theta, genes, X=None, y=None):
+            return cv_score(genes) - cfg.complexity_penalty * twin.complexity(genes)
+
+        def verify_score(theta, genes):
+            return cv_score(genes)
+    else:
+        def fitness(theta, genes, X, y):
+            s = twin.score(theta, genes, X, y)["score"]
+            return s - cfg.complexity_penalty * twin.complexity(genes)
+
+        def verify_score(theta, genes):
+            return twin.score(theta, genes, X_dev, y_dev)["score"]
+
+        def ridge_for(genes):
+            return cfg.ridge
 
     if cfg.init_genome is not None:
         theta0, genes0 = cfg.init_genome[0].copy(), cfg.init_genome[1].copy()
@@ -185,6 +241,10 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         nonlocal best
         f = fitness(th, ge, X_dev, y_dev)
         if f > best["fitness"] + cfg.acceptance_tol:
+            try:
+                th = twin.fit_closed_form(ge, X_tr, y_tr, ridge=ridge_for(ge), weights=sw)
+            except Exception:
+                pass
             cand = {"theta": th, "genes": ge, "fitness": f, "origin": f"gen{gen}:{move}",
                     "gen": gen, "parent_fitness": (best["fitness"] if parent_fit is None else parent_fit)}
             archive.append(cand)
@@ -195,29 +255,78 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         return False
 
     def residual_scan(gen):
-        """Residual-guided hypothesis: score every inactive candidate term by its correlation
-        with the current model's training residual, switch on the strongest one, refit."""
-        t = np.zeros(twin.n_theta); t[:] = best["theta"]
-        g = best["genes"].copy()
-        r = y_tr - twin.predict(t, g, X_tr)                      # training residual
-        r = r - r.mean()
+        """Residual-guided hypothesis (beam): for each of the top-elite genome structures, score
+        every inactive candidate term by its correlation with that structure's training residual,
+        switch on the strongest terms one at a time and refit; any structure that improves the
+        verifier is registered."""
         U = twin.inter(X_tr)                                     # normalised candidate terms (n, q)
-        denom = np.linalg.norm(U, axis=0) * (np.linalg.norm(r) + 1e-12)
-        corr = np.abs(U.T @ r) / np.maximum(denom, 1e-12)
-        corr[g > 0.5] = -1.0
-        order = np.argsort(-corr)[:3]
+        elites = sorted(archive, key=lambda a: -a["fitness"])[:max(1, cfg.beam_width)]
         hit = False
-        for j in order:
-            if corr[j] <= 0:
-                break
+        n_try = 0
+        for parent in elites:
+            t = np.zeros(twin.n_theta); t[:] = parent["theta"]
+            g = parent["genes"].copy()
+            r = y_tr - twin.predict(t, g, X_tr)                  # training residual
+            r = r - r.mean()
+            denom = np.linalg.norm(U, axis=0) * (np.linalg.norm(r) + 1e-12)
+            corr = np.abs(U.T @ r) / np.maximum(denom, 1e-12)
+            corr[g > 0.5] = -1.0
+            order = np.argsort(-corr)[:2]
+            for j in order:
+                if corr[j] <= 0 or n_try >= 5:
+                    break
+                n_try += 1
+                g2 = g.copy(); g2[j] = 1.0
+                try:
+                    t2 = twin.fit_closed_form(g2, X_tr, y_tr, ridge=ridge_for(g2), weights=sw)
+                except np.linalg.LinAlgError:
+                    continue
+                if register(t2, g2, f"residual_scan:{twin.spec.inter_names[j]}", gen, parent_fit=parent["fitness"]):
+                    hit = True
+        return hit
+
+    def verifier_scan(gen):
+        """Verifier-guided hypothesis sweep (best-first forward step + pruning pass).
+        Unlike the residual scan (which ranks by one training-residual correlation), this
+        evaluates every inactive candidate gene with the verifier itself (k-fold CV on
+        calibration data) added to the current best structure, and accepts the single best
+        improving addition. Then tries dropping each active gene; any removal that does not
+        hurt the verifier is accepted as a simplification."""
+        if not use_cv:
+            return False
+        hit = False
+        g = best["genes"].copy()
+        base_f = best["fitness"]
+        inactive = np.where(g < 0.5)[0]
+        best_j, best_f = -1, base_f
+        for j in inactive:
             g2 = g.copy(); g2[j] = 1.0
-            try:
-                t2 = twin.fit_closed_form(g2, X_tr, y_tr, ridge=cfg.ridge, weights=sw)
-            except np.linalg.LinAlgError:
+            if twin.spec.max_active_genes is not None and int(g2.sum()) > twin.spec.max_active_genes:
                 continue
-            if register(t2, g2, f"residual_scan:{twin.spec.inter_names[j]}", gen):
+            f = fitness(None, g2, X_dev, y_dev)
+            if f > best_f + cfg.acceptance_tol:
+                best_f, best_j = f, int(j)
+        if best_j >= 0:
+            g2 = g.copy(); g2[best_j] = 1.0
+            try:
+                t2 = twin.fit_closed_form(g2, X_tr, y_tr, ridge=ridge_for(g2), weights=sw)
+            except np.linalg.LinAlgError:
+                t2 = None
+            if t2 is not None and register(t2, g2, f"verifier_sweep:{twin.spec.inter_names[best_j]}", gen, parent_fit=base_f):
                 hit = True
-                break
+        # pruning pass: simplify if the verifier does not get worse
+        g = best["genes"].copy()
+        for j in np.where(g > 0.5)[0]:
+            g2 = g.copy(); g2[j] = 0.0
+            f = fitness(None, g2, X_dev, y_dev)
+            if f > best["fitness"] + cfg.acceptance_tol:
+                try:
+                    t2 = twin.fit_closed_form(g2, X_tr, y_tr, ridge=ridge_for(g2), weights=sw)
+                except np.linalg.LinAlgError:
+                    continue
+                if register(t2, g2, f"prune:{twin.spec.inter_names[j]}", gen):
+                    hit = True
+                    g = best["genes"].copy()
         return hit
 
     def crossover(gen):
@@ -229,12 +338,12 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         ga, gb = ranked[ia]["genes"], ranked[ib]["genes"]
         g = np.where(np.abs(ga - gb) < 1e-9, ga, (rng.random(twin.q) < 0.5).astype(float))
         try:
-            t = twin.fit_closed_form(g, X_tr, y_tr, ridge=cfg.ridge, weights=sw)
+            t = twin.fit_closed_form(g, X_tr, y_tr, ridge=ridge_for(g), weights=sw)
         except np.linalg.LinAlgError:
             return False
         return register(t, g, "crossover", gen)
 
-    milestones = [{"gen": 0, "gen_label": "prior", "dev_score": float(twin.score(theta0, genes0, X_dev, y_dev)["score"]),
+    milestones = [{"gen": 0, "gen_label": "prior", "dev_score": float(verify_score(theta0, genes0)),
                    "delta": 0.0, "n_genes": int(twin.complexity(genes0)),
                    "active_interactions": [], "origin": "sign-constrained linear prior", "candidates_tried": 0}]
     tried_total = 0
@@ -248,6 +357,9 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         parent_pool = sorted(archive, key=lambda a: -a["fitness"])[:4]
         accepted = 0
         tried = 0
+        if cfg.verify_scan_every and cfg.verify_scan_every > 0 and (gen % cfg.verify_scan_every == 0 or gen == 1):
+            if verifier_scan(gen):
+                accepted += 1
         for ci in range(cfg.candidates_per_gen):
             tried += 1
             # --- open-minded exploration moves interleaved with local mutations ---
@@ -261,7 +373,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
                 continue
             parent = parent_pool[int(rng.integers(0, len(parent_pool)))]
             th, ge, move = _mutate(twin, parent["theta"], parent["genes"], rng, sigma,
-                                   cfg.refit_prob, X_tr, y_tr, cfg.ridge, sw)
+                                   (1.0 if use_cv else cfg.refit_prob), X_tr, y_tr, cfg.ridge, sw)
             f = fitness(th, ge, X_dev, y_dev)
             if f > parent["fitness"] + cfg.acceptance_tol and f > best["fitness"] + 1e-9:
                 accepted += 1
@@ -288,7 +400,8 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         history_best.append(best["fitness"])
         gen_log.append({
             "gen": gen, "best_dev_fitness": float(best["fitness"]),
-            "best_dev_score": float(twin.score(best["theta"], best["genes"], X_dev, y_dev)["score"]),
+            "best_dev_score": float(verify_score(best["theta"], best["genes"])),
+            "best_dev_split_score": float(twin.score(best["theta"], best["genes"], X_dev, y_dev)["score"]),
             "n_genes": twin.complexity(best["genes"]), "accepted": accepted, "tried": tried,
             "sigma": float(sigma),
             "origin": str(best["origin"]),
@@ -431,7 +544,10 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         "slug": twin.spec.slug, "title": twin.spec.title, "task": task,
         "config": {k: v for k, v in cfg.__dict__.items() if k != "init_genome"},
         "baseline": {**base_metrics, "n_calibration": int(len(X_tr)), "n_dev": int(len(X_dev)), "n_test": int(len(X_te))},
-        "baseline_dev": twin.score(theta0, genes0, X_dev, y_dev),
+        "baseline_dev": ({"score": float(verify_score(theta0, genes0)), "r2": float(verify_score(theta0, genes0))}
+                         if use_cv else twin.score(theta0, genes0, X_dev, y_dev)),
+        "verifier": {"type": "kfold_cv" if use_cv else "dev_split", "folds": int(cfg.cv_folds) if use_cv else 1,
+                     "n_calibration": int(len(X_tr) + (len(X_dev) if use_cv else 0))},
         "evolved": {**evo_metrics, "n_genes": twin.complexity(best["genes"]), "origin": best["origin"]},
         "gate": gate, "tier": tier, "improved": improved,
         "probes": {"permutation_pass_rate": float(perm_rate), "permutation_n": cfg.permutation_probe,

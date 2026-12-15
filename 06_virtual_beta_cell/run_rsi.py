@@ -272,8 +272,9 @@ def main(quick=False):
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261220, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
-                    reheat_every=40, residual_scan_prob=0.12, crossover_prob=0.06, swap_prob=0.06,
-                    milestone_gain=0.01)
+                    reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
+                    milestone_gain=0.01, cv_folds=5, beam_width=3,
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== β-cell RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

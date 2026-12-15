@@ -1,50 +1,47 @@
 {
  "baseline": {
-  "score": 0.3041406021521035,
-  "r2": 0.3041406021521035,
-  "rmse": 3.2954488108158677,
-  "mae": 2.8736600615184416,
+  "score": 0.5935623099764094,
+  "r2": 0.5935623099764094,
+  "rmse": 2.518551342772011,
+  "mae": 2.105784710151762,
   "n_calibration": 1760,
   "n_dev": 480,
   "n_test": 960
  },
  "evolved": {
-  "score": 0.5100908148864794,
-  "r2": 0.5100908148864794,
-  "rmse": 2.7651049044377887,
-  "mae": 2.3241306133640744,
-  "n_genes": 8,
-  "origin": "gen49:refit+add_gene"
+  "score": 0.6177463733064827,
+  "r2": 0.6177463733064827,
+  "rmse": 2.4424721971516465,
+  "mae": 2.026583814824166,
+  "n_genes": 5,
+  "origin": "gen5:verifier_sweep:shh x tf_astro"
  },
  "gate": {
-  "delta_mean": 3.2141777321618052,
-  "delta_median": 2.08132954973778,
-  "ci_low": 2.8656486223480178,
-  "ci_high": 3.603643834999454,
+  "delta_mean": 0.3774304323199101,
+  "delta_median": 0.12964319874234892,
+  "ci_low": 0.18263468964690222,
+  "ci_high": 0.5747813508116311,
   "p_one_sided": 0.0,
-  "frac_improved": 0.74375,
+  "frac_improved": 0.5708333333333333,
   "significant": true,
   "n": 960
  },
- "tier": "B",
+ "tier": "A",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.2915532653233931,
+  "leakage_delta": -0.5165807754200402,
   "leakage_flag": false
  },
  "active_interactions": [
-  "shh x th",
+  "shh x tf_astro",
+  "bmp4 x tf_neuro",
   "tf_neuro x tf_astro",
-  "notch vs wnt (balance)",
-  "wnt x tf_neuro",
-  "shh x tf_oligo",
-  "astrocytic priming u_A",
-  "pro-neural switch (Wnt + FGF) hinge[drive > 0.6]",
-  "TF neuro : astro ratio"
+  "tf_astro x tf_oligo",
+  "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)"
  ],
- "brier": 0.08879418338039595,
- "ece": 0.08304540543893256,
+ "brier": 0.054070521634988676,
+ "ece": 0.0669906036145271,
  "screen": [
   {
    "perturbation": "Neurog2 knockdown",

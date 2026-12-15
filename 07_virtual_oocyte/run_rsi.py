@@ -43,7 +43,7 @@ DIM_LABEL = {
 # sign prior for aneuploidy risk
 PRIOR_SIGN = {"ros": +0.6, "nuc": -0.25, "cata": +0.4, "eg5": -0.1, "dynein": -0.1, "aurora": -0.45, "sac": -0.4,
               "cohesin": -0.45, "k_att": -0.25, "k_bi": -0.3, "k_syn": +0.35, "k_mero": +0.35, "k_corr": -0.4,
-              "k_err": +0.2, "tau_sac": +0.1, "p_lag": +0.35, "tension_gain": -0.2, "spindle_l0": +0.1, "mt0": -0.15}
+              "k_err": +0.2, "tau_sac": -0.1, "p_lag": +0.35, "tension_gain": -0.2, "spindle_l0": +0.1, "mt0": -0.15}
 INTERACTION_DIMS = ["ros", "nuc", "cata", "eg5", "aurora", "sac", "cohesin", "k_corr", "k_mero", "k_syn",
                     "p_lag", "tension_gain"]
 LOG_DIMS = ["nuc", "cata", "eg5", "dynein", "aurora", "sac", "cohesin", "k_att", "k_bi", "k_syn", "k_mero",
@@ -251,9 +251,10 @@ def main(quick=False):
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
-                    seed=20261221, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
-                    reheat_every=40, residual_scan_prob=0.12, crossover_prob=0.06, swap_prob=0.06,
-                    milestone_gain=0.01)
+                    seed=20261221, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.001,
+                    reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
+                    milestone_gain=0.01, cv_folds=5, beam_width=3,
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Oocyte RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

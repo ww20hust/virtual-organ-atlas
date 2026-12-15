@@ -129,7 +129,11 @@ def build_features(tasks, results):
         X.append(list(log_mult) + [np.log(1000.0 / cl), float(ct == 0), float(ct == 2)])
     X = np.asarray(X, float)
     y_cls = np.asarray([r["label"] for r in results], float)
-    y_reg = np.asarray([r["hazard"] for r in results], float)
+    # Target = log(1 + hazard).  The raw hazard index is heavy-tailed (a few hazard≈20 "failures"
+    # carry most of the squared error); the underlying biophysics is multiplicative
+    # (APD ∝ Q / G_repol, hazard grows with 1/reserve and with ectopic failure), so a log link
+    # is the natural scale.  Round 2 changed the target from raw hazard to log1p(hazard).
+    y_reg = np.log1p(np.asarray([r["hazard"] for r in results], float))
     return X, y_cls, y_reg
 
 
@@ -209,6 +213,17 @@ def twin_spec():
         "1/reserve x M-cell x I_NaL gain",
         "1/reserve x M-cell x I_CaL gain",
         "1/I_K1 x M-cell x I_NaL gain",
+        # --- added after the round-2 residual diagnosis: the repolarisation-failure (ectopic) tail
+        # is a THRESHOLD event in M-cells (M-cell failure 94% at gkr<-2.5 vs 0% in endocardium).
+        # Terms: steep M-cell x hERG-loss hinges, M-cell x hERG-loss slope, M-cell x hERG-loss x ICaL.
+        "M-cell x severe hERG loss hinge[gkr < -2.5 log2]",
+        "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+        "M-cell x hERG loss slope (M-cell x gkr)",
+        "M-cell x square[gkr]",
+        "M-cell x hERG loss hinge x I_CaL gain",
+        "M-cell x hERG loss hinge x low total reserve",
+        "M-cell x hERG loss hinge x I_CaL gain (pca)",
+        "log(1 + 1/I_Kr) x M-cell",
     ]
 
     def base_fn(X):
@@ -276,6 +291,15 @@ def twin_spec():
             mcell / np.maximum(repol, 1e-3) * (1.0 + np.maximum(0.0, X[:, 1])),
             mcell / np.maximum(repol, 1e-3) * (1.0 + np.maximum(0.0, X[:, 3])),
             mcell / np.maximum(gk1, 1e-3) * (1.0 + np.maximum(0.0, X[:, 1])),
+            # round-2 M-cell threshold terms
+            mcell * np.maximum(0.0, -2.5 - X[:, 4]),
+            mcell * np.maximum(0.0, -1.5 - X[:, 4]),
+            mcell * X[:, 4],
+            mcell * X[:, 4] ** 2,
+            mcell * np.maximum(0.0, -2.5 - X[:, 4]) * (1.0 + np.maximum(0.0, X[:, 3])),
+            mcell * np.maximum(0.0, -1.5 - X[:, 4]) * (repol < 2.0).astype(float),
+            mcell * np.maximum(0.0, -1.5 - X[:, 4]) * (1.0 + np.maximum(0.0, X[:, 3])),
+            np.log1p(1.0 / np.maximum(gkr, 1e-3)) * mcell,
         ]
         return np.stack(cols, axis=1)
 
@@ -325,7 +349,8 @@ def main(quick=False):
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261215, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
-                    milestone_gain=0.01)
+                    milestone_gain=0.01, cv_folds=5, beam_width=3,
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Cardiomyocyte RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4),
@@ -369,9 +394,9 @@ def main(quick=False):
     # 2) RSI history + gate comparison
     hist = res["history"]
     fig, axes = plt.subplots(1, 2, figsize=(11, 3.6), dpi=140)
-    axes[0].plot([0] + [h["gen"] for h in hist], [twin.score(th0, g0, data["X_dev"], data["y_dev"])["score"]] + [h["best_dev_score"] for h in hist],
+    axes[0].plot([0] + [h["gen"] for h in hist], [res.get("baseline_dev", {}).get("r2", twin.score(th0, g0, data["X_dev"], data["y_dev"])["score"])] + [h["best_dev_score"] for h in hist],
                  color="#2563eb", lw=2)
-    axes[0].set(xlabel="RSI generation", ylabel="Dev R² (susceptibility index)", title="Verifier-gated evolution (dev split only)")
+    axes[0].set(xlabel="RSI generation", ylabel="CV R² (log-hazard susceptibility)", title="Verifier-gated evolution (calibration CV)")
     axes[0].spines[["top", "right"]].set_visible(False)
     y_te = np.asarray(data["y_test"])
     pb = np.asarray(res["_pred"]["pred_baseline"]); pe = np.asarray(res["_pred"]["pred_evolved"])
@@ -389,7 +414,7 @@ def main(quick=False):
     sc = ax.scatter(apd, haz, c=pe, cmap="viridis", s=14, alpha=0.8, edgecolors="none")
     ax.set(xlabel="Simulated APD90 (ms)", ylabel="Arrhythmia hazard index", title="Mutation library: phenotype space (colour = evolved risk)")
     ax.spines[["top", "right"]].set_visible(False)
-    fig.colorbar(sc, ax=ax, label="Predicted susceptibility index")
+    fig.colorbar(sc, ax=ax, label="Predicted log(1 + hazard)")
     fig.tight_layout(); fig.savefig(os.path.join(fig_dir, "phenotype_map.png")); plt.close(fig)
 
     # web payload (compact)
@@ -400,10 +425,10 @@ def main(quick=False):
         "mechanism": ["ORd 41-state ODE model (INa, INaL, Ito, ICaL, IKr, IKs, IK1, INaCa, INaK, Ca handling)",
                       "15 channel / calcium-handling parameters perturbed as log2 multipliers",
                       "Phenotype: APD90, triangulation, EAD detection, repolarisation failure",
-                      "Composite hazard index + binary arrhythmogenic label"],
+                      "Target: log(1 + composite hazard index) + binary arrhythmogenic label"],
         "data": {"source": "O'Hara, Virag, Varro & Rudy, PLoS Comput Biol 2011;7:e1002061", "n_scenarios": len(results),
                  "arrhythmogenic_fraction": float(y_cls.mean())},
-        "headline_metrics": {"baseline_auroc": res["baseline"]["r2"], "evolved_auroc": res["evolved"]["r2"],
+        "headline_metrics": {"baseline_r2": res["baseline"]["r2"], "evolved_r2": res["evolved"]["r2"],
                              "evolved_auroc_cls": float(auroc(data["y_test_cls"], res["_pred"]["pred_evolved"])),
                              "baseline_auroc_cls": float(auroc(data["y_test_cls"], res["_pred"]["pred_baseline"])),
                              "delta": res["gate"]["delta_mean"], "ci": [res["gate"]["ci_low"], res["gate"]["ci_high"]],

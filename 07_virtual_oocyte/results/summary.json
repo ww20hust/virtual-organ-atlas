@@ -1,28 +1,28 @@
 {
  "baseline": {
-  "score": 0.39150117228445425,
-  "r2": 0.39150117228445425,
-  "rmse": 1.4561511748996026,
-  "mae": 1.0919349902252447,
+  "score": 0.9377263916975138,
+  "r2": 0.9377263916975138,
+  "rmse": 0.4658312369056097,
+  "mae": 0.3486906142754965,
   "n_calibration": 1320,
   "n_dev": 360,
   "n_test": 720
  },
  "evolved": {
-  "score": 0.8227061879204964,
-  "r2": 0.8227061879204964,
-  "rmse": 0.7860015112499277,
-  "mae": 0.6144329084724642,
-  "n_genes": 8,
-  "origin": "gen120:jitter_all"
+  "score": 0.9528869882089799,
+  "r2": 0.9528869882089799,
+  "rmse": 0.4051790913291779,
+  "mae": 0.3085110775708828,
+  "n_genes": 6,
+  "origin": "gen97:refit+add_gene"
  },
  "gate": {
-  "delta_mean": 1.5025778684743227,
-  "delta_median": 0.3655387394104601,
-  "ci_low": 1.2582458127520635,
-  "ci_high": 1.7593622306287997,
+  "delta_mean": 0.052828645226671946,
+  "delta_median": 0.009719253647401506,
+  "ci_low": 0.03208458770258049,
+  "ci_high": 0.07535527681971801,
   "p_one_sided": 0.0,
-  "frac_improved": 0.6875,
+  "frac_improved": 0.5805555555555556,
   "significant": true,
   "n": 720
  },
@@ -30,21 +30,19 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -1.6688117264208309,
+  "leakage_delta": -0.7583344789979253,
   "leakage_flag": false
  },
  "active_interactions": [
   "ros x nuc",
-  "ros x cata",
-  "ros x k_corr",
-  "sac x k_syn",
-  "k_corr x k_mero",
-  "ROS dose hinge[ros > 1.2]",
-  "error load : correction ratio",
+  "ros x cohesin",
+  "MT destabilisation by ROS (catastrophe load)",
+  "error-correction collapse under ROS (aurora x k_corr x (1 - 0.18·ros))",
+  "syntelic error rate x ROS",
   "biorientation rate x nuc (attachment flux)"
  ],
- "brier": 0.029824218035056464,
- "ece": 0.025942858894033922,
+ "brier": 0.0031029219597616922,
+ "ece": 0.02373480071124469,
  "training": {
   "train": 1320,
   "dev": 360,

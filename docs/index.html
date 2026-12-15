@@ -319,7 +319,7 @@ footer a{color:var(--ink-2)}
     </div>
     <div>
       <h5>Method</h5>
-      <p style="margin:0">Mechanistic ODE / agent-based / gene-regulatory ground truth → structured twin → verifier-gated RSI (dev split) → paired-bootstrap gate, label-permutation and leakage probes (held-out test split).</p>
+      <p style="margin:0">Mechanistic ODE / agent-based / gene-regulatory ground truth → structured twin → verifier-gated RSI (5-fold cross-validation on train+dev) → paired-bootstrap gate, label-permutation and leakage probes (held-out test split, never seen by the loop).</p>
     </div>
     <div>
       <h5>Source</h5>
@@ -434,7 +434,7 @@ function renderHome(app){
     el('div',{class:'wrap'},
       el('div',{class:'eyebrow'}, 'Eight virtual organs · live verifier-gated RSI'),
       el('h1',{style:'font-size:clamp(30px,4vw,48px);max-width:900px', html:'Biology, simulated until it <em>learns its own rules</em>.'}),
-      el('p',{class:'lede', style:'margin-top:14px;max-width:820px'}, 'Each organ is built from first principles — membrane charge balance, metabolic mass balance, receptor–ligand kill flux, paracellular conductance, feedback loop gain, stimulus–secretion coupling, spindle mechanics, gene-regulatory priming — and its phenotype library trains a compact structured twin. Below, all eight RSI loops replay 120 recorded generations in lockstep: propose a mutation, evaluate it on the development split, keep it only if it improves. ★ marks every major improvement (≥ +0.01 dev R²), and at the end every organ faces the held-out statistical gate.'),
+      el('p',{class:'lede', style:'margin-top:14px;max-width:820px'}, 'Each organ is built from first principles — membrane charge balance, metabolic mass balance, receptor–ligand kill flux, paracellular conductance, feedback loop gain, stimulus–secretion coupling, spindle mechanics, gene-regulatory priming — and its phenotype library trains a compact structured twin. Below, all eight RSI loops replay 120 recorded generations in lockstep: propose a mutation, score it by 5-fold cross-validation on the calibration pool (train + dev), keep it only if it improves. ★ marks every major improvement (≥ +0.01 CV R²), and at the end every organ faces the held-out test split — never used during the loop — through the paired-bootstrap gate and two falsification probes.'),
       el('p',{style:'margin-top:10px;font-size:13.5px;color:var(--ink-2)'}, el('a',{href:'#/first-principles'}, 'How first principles work here →'), ' · ', el('a',{href:'#/horizon'}, 'Where this is going: a virtual personalised human brain →'))
     )
   ));
@@ -468,7 +468,7 @@ function renderHome(app){
 
     const badge = el('span',{class:'lcell-badge'}, 'queued');
     const r2v = el('div',{class:'v'}, fmt(baseDev));
-    const r2lab = el('div',{class:'l', style:'margin-top:2px'}, 'dev R²');
+    const r2lab = el('div',{class:'l', style:'margin-top:2px'}, 'CV R²');
     const r2up = el('div',{class:'up'}, '');
     const genEl = el('span',null, el('b',null,'gen 0'), ' / '+N);
     const accEl = el('span',null, el('b',null,'0'), ' accepted');
@@ -479,7 +479,7 @@ function renderHome(app){
     const msEl = el('span',null, el('b',null,'0'), ' ★');
     const fill = el('i'); const genBar = el('div',{class:'lcell-gen'}, fill);
 
-    const s = svg('svg',{viewBox:`0 0 ${SPARK_W} ${SPARK_H}`, preserveAspectRatio:'none', role:'img', 'aria-label':o.title+' dev-split R² during RSI'});
+    const s = svg('svg',{viewBox:`0 0 ${SPARK_W} ${SPARK_H}`, preserveAspectRatio:'none', role:'img', 'aria-label':o.title+' cross-validated R² during RSI'});
     // prior baseline (dashed) + area + traced path + head dot
     s.append(svg('line',{x1:0,x2:SPARK_W,y1:sy(baseDev),y2:sy(baseDev),stroke:'var(--axis)','stroke-width':1.2,'stroke-dasharray':'5 4',opacity:.9}));
     let full=''; for(let k=1;k<=N;k++){ full += (k===1?'M':'L')+sx(k).toFixed(1)+' '+sy(hist[k-1].best_dev_score).toFixed(1)+' '; }
@@ -519,7 +519,7 @@ function renderHome(app){
       c.lastGen=-1; c.lastChip=''; c.intD=''; c.done=false;
       c.logEl.innerHTML=''; c.chip.textContent='prior: sign-constrained linear model'; c.chip.classList.remove('bump');
       c.badge.textContent='queued'; c.badge.className='lcell-badge'; c.cell.classList.remove('running');
-      c.r2v.textContent=fmt(c.baseDev); c.r2lab.textContent='dev R²'; c.r2lab.style.color=''; c.r2up.textContent=''; c.r2up.style.color='';
+      c.r2v.textContent=fmt(c.baseDev); c.r2lab.textContent='CV R²'; c.r2lab.style.color=''; c.r2up.textContent=''; c.r2up.style.color='';
       c.genEl.firstChild.textContent='gen 0'; c.accEl.firstChild.textContent='0'; c.geneEl.firstChild.textContent='0'; c.msEl.firstChild.textContent='0';
       c.fill.style.width='0%'; c.trace.setAttribute('d',''); c.area.setAttribute('d',''); c.head.setAttribute('opacity',0);
     });
@@ -551,7 +551,7 @@ function renderHome(app){
     if(rec){
       c.r2v.textContent = fmt(rec.best_dev_score);
       const gainDev = rec.best_dev_score - c.baseDev;
-      c.r2up.textContent = (gainDev>=0?'+':'')+gainDev.toFixed(3)+' dev';
+      c.r2up.textContent = (gainDev>=0?'+':'')+gainDev.toFixed(3)+' CV';
     }
     c.genEl.firstChild.textContent = 'gen '+g;
     c.fill.style.width = (100*g/c.N).toFixed(1)+'%';
@@ -600,14 +600,14 @@ function renderHome(app){
     const acc = c.hist.slice(0,g+1).reduce((a,h)=>a+h.accepted,0);
     c.accEl.firstChild.textContent = acc;
     c.geneEl.firstChild.textContent = rec.active.length;
-    // ★ milestone: a major improvement (>= +0.01 dev R^2 over the last milestone)
+    // ★ milestone: a major improvement (>= +0.01 CV R^2 over the last milestone)
     const genNo = g+1;
     let msCount = 0; for(const k of c.msByGen.keys()) if(k>0 && k<=genNo) msCount++;
     c.msEl.firstChild.textContent = msCount;
     if(c.msByGen.has(genNo) && rec.accepted>0){
       const m = c.msByGen.get(genNo);
-      const mv = (m.origin||'').split(':')[1] || 'mutation';
-      pushLog(c, `★ gen ${String(genNo).padStart(3,'0')} +${m.delta.toFixed(3)} dev · ${m.n_genes} genes · ${mv.slice(0,26)}`, 'ms');
+      const mv = (m.origin||'').replace(/^gen\d+:/,'') || 'mutation';
+      pushLog(c, `★ gen ${String(genNo).padStart(3,'0')} +${m.delta.toFixed(3)} CV · ${m.n_genes} genes · ${mv.split(':')[0].slice(0,26)}`, 'ms');
       c.cell.classList.remove('milestone'); void c.cell.offsetWidth; c.cell.classList.add('milestone');
     }
     // archive chip: update when the active interaction set changes
@@ -619,10 +619,10 @@ function renderHome(app){
       c.chip.classList.remove('bump'); void c.chip.offsetWidth; c.chip.classList.add('bump');
     }
     if(rec.accepted>0){
-      const move = (rec.origin||'').split(':')[1] || 'mutation';
-      pushLog(c, `gen ${String(g+1).padStart(2,'0')} ✓ ${rec.accepted}/${rec.tried} kept · ${move} · dev ${rec.best_dev_score.toFixed(3)}`, 'ok');
+      const move = (rec.origin||'').replace(/^gen\d+:/,'') || 'mutation';
+      pushLog(c, `gen ${String(g+1).padStart(2,'0')} ✓ ${rec.accepted}/${rec.tried} kept · ${move.slice(0,34)} · CV ${rec.best_dev_score.toFixed(3)}`, 'ok');
     } else if((g+1)%10===0){
-      pushLog(c, `gen ${String(g+1).padStart(2,'0')} · 0/${rec.tried} kept · dev ${rec.best_dev_score.toFixed(3)}`, 'no');
+      pushLog(c, `gen ${String(g+1).padStart(2,'0')} · 0/${rec.tried} kept · CV ${rec.best_dev_score.toFixed(3)}`, 'no');
     }
   }
 
@@ -748,14 +748,14 @@ function renderHome(app){
     grid2.append(card);
   });
   app.append(el('section',null, el('div',{class:'wrap'},
-    el('div',{class:'sec-head'}, el('h2',null,'The eight organs'), el('div',{class:'sub'}, 'Every tile is a self-contained biophysical simulation. The sparkline is the development-split R² during RSI evolution; the dashed line is the sign-constrained linear prior.')),
+    el('div',{class:'sec-head'}, el('h2',null,'The eight organs'), el('div',{class:'sub'}, 'Every tile is a self-contained biophysical simulation. The sparkline is the cross-validated R² (5-fold CV on train+dev) during RSI evolution; the dashed line is the sign-constrained linear prior.')),
     grid2)));
 
   // pipeline
   const steps = [
     ['01','Mechanistic ground truth','Published-biophysics ODEs, rule-based agents or gene-regulatory networks generate a library of virtual perturbations and phenotypes.'],
     ['02','Structured twin','A compact model: sign-constrained main effects + a library of candidate interaction / nonlinearity genes that can be switched on or off.'],
-    ['03','Verifier-gated RSI','Close a loop on the development split: propose mutations (weights, genes, refits), keep only improvements, archive elites, repeat.'],
+    ['03','Verifier-gated RSI','Close a loop on the calibration pool (train + dev) with 5-fold cross-validation: propose mutations (weights, gene swaps, refits, residual-guided additions, verifier-guided sweeps), keep only improvements, archive elites, repeat.'],
     ['04','Held-out gate & probes','Paired-bootstrap gate on untouched scenarios, plus label-permutation and shuffled-label leakage probes decide the evidence tier.'],
   ];
   app.append(el('section',null, el('div',{class:'wrap'},
@@ -774,7 +774,7 @@ function renderHome(app){
       const lo = Math.min(...all), hi = Math.max(...all), span=(hi-lo)||1;
       const W=300, H=34, P=3;
       const sx = g => P + (W-2*P) * g/N, sy = v => H-P - (H-2*P)*(v-lo)/span;
-      const sv = svg('svg',{viewBox:`0 0 ${W} ${H}`, preserveAspectRatio:'none', role:'img', 'aria-label':o.title+' milestones on the dev R² trajectory'});
+      const sv = svg('svg',{viewBox:`0 0 ${W} ${H}`, preserveAspectRatio:'none', role:'img', 'aria-label':o.title+' milestones on the CV R² trajectory'});
       let d=''; hist.forEach((h,k)=>{ d += (k===0?'M':'L')+sx(h.gen).toFixed(1)+' '+sy(h.best_dev_score).toFixed(1)+' '; });
       sv.append(svg('line',{x1:0,x2:W,y1:sy(baseDev),y2:sy(baseDev),stroke:'var(--axis)','stroke-width':1,'stroke-dasharray':'4 3'}));
       sv.append(svg('path',{d, fill:'none', stroke:color, 'stroke-width':2, 'stroke-linejoin':'round', 'stroke-linecap':'round'}));
@@ -785,14 +785,14 @@ function renderHome(app){
         g.append(svg('circle',{cx:cx-1.2, cy:cy-1.2, r:1.2, fill:'var(--surface)'}));
         g.style.cursor='default';
         const tip = $('#tip');
-        g.addEventListener('pointerenter', ev=>{ tip.innerHTML=''; tip.append(el('div',{class:'tl', style:'margin-bottom:3px'}, o.title+' · milestone gen '+m.gen)); const r1=el('div',{class:'tip-row'}); r1.append(el('span',null,'dev R²')); r1.append(el('span',{class:'tv'}, m.dev_score.toFixed(4)+'  (+'+m.delta.toFixed(3)+')')); tip.append(r1); const r2=el('div',{class:'tip-row'}); r2.append(el('span',null,'genes / move')); r2.append(el('span',{class:'tv'}, m.n_genes+' · '+((m.origin||'').split(':')[1]||'').slice(0,30))); tip.append(r2); tip.style.opacity=1; tip.style.left=Math.min(window.innerWidth-280,ev.clientX+14)+'px'; tip.style.top=(ev.clientY-12)+'px'; });
+        g.addEventListener('pointerenter', ev=>{ tip.innerHTML=''; tip.append(el('div',{class:'tl', style:'margin-bottom:3px'}, o.title+' · milestone gen '+m.gen)); const r1=el('div',{class:'tip-row'}); r1.append(el('span',null,'CV R²')); r1.append(el('span',{class:'tv'}, m.dev_score.toFixed(4)+'  (+'+m.delta.toFixed(3)+')')); tip.append(r1); const r2=el('div',{class:'tip-row'}); r2.append(el('span',null,'genes / move')); r2.append(el('span',{class:'tv'}, m.n_genes+' · '+((m.origin||'').replace(/^gen\d+:/,'')).slice(0,34))); tip.append(r2); tip.style.opacity=1; tip.style.left=Math.min(window.innerWidth-280,ev.clientX+14)+'px'; tip.style.top=(ev.clientY-12)+'px'; });
         g.addEventListener('pointerleave', ()=>{ $('#tip').style.opacity=0; });
         sv.append(g);
       });
       const last = ms[ms.length-1];
-      const lastTxt = last ? ('★ gen '+last.gen+' · +'+last.delta.toFixed(3)+' dev · '+((last.origin||'').split(':')[1]||'').slice(0,34)) : '';
+      const lastTxt = last ? ('★ gen '+last.gen+' · +'+last.delta.toFixed(3)+' CV · '+((last.origin||'').replace(/^gen\d+:/,'')).slice(0,38)) : '';
       board.append(el('div',{class:'ms-card'},
-        el('div',{class:'h'}, el('span',{style:`display:inline-block;width:8px;height:8px;border-radius:50%;background:${color}`}), el('b',null, o.title.replace(/^Virtual /,'')), el('span',{class:'n'}, ms.length+' ★ · final dev '+fmt(hist[N-1].best_dev_score))),
+        el('div',{class:'h'}, el('span',{style:`display:inline-block;width:8px;height:8px;border-radius:50%;background:${color}`}), el('b',null, o.title.replace(/^Virtual /,'')), el('span',{class:'n'}, ms.length+' ★ · final CV '+fmt(hist[N-1].best_dev_score))),
         sv,
         el('div',{class:'last', title:lastTxt}, lastTxt)
       ));
@@ -800,7 +800,7 @@ function renderHome(app){
     const totMs = organs.reduce((a,o)=>a+((o.milestones||[]).filter(m=>m.gen>0).length),0);
     app.append(el('section',null, el('div',{class:'wrap'},
       el('div',{class:'sec-head'}, el('h2',null,'Major RSI improvements, logged as milestones'),
-        el('div',{class:'sub'}, 'Every point where the best dev-split R² rose by at least +0.01 over the previous milestone — '+totMs+' milestones across the eight 120-generation runs. Hover a ★ for the generation, gain, gene count and the move that produced it. The site is rebuilt from the same records, so each new milestone appears here when a run lands.')),
+        el('div',{class:'sub'}, 'Every point where the best cross-validated R² rose by at least +0.01 over the previous milestone — '+totMs+' milestones across the eight 120-generation runs. Hover a ★ for the generation, gain, gene count and the move that produced it. The site is rebuilt from the same records, so each new milestone appears here when a run lands.')),
       board))
     );
   }
@@ -844,7 +844,7 @@ function renderHome(app){
     );
   });
   app.append(el('section',null, el('div',{class:'wrap'},
-    el('div',{class:'sec-head'}, el('h2',null,'Evidence ledger'), el('div',{class:'sub'}, 'All numbers are from the untouched test split. “Probes” = label-permutation false-pass rate / leakage-probe verdict. ' + tierA + ' organs reach Tier A, ' + tierB + ' reach Tier B. Every organ ran ' + Math.min(...organs.map(o=>o.history.length)) + ' verifier-gated generations.')),
+    el('div',{class:'sec-head'}, el('h2',null,'Evidence ledger'), el('div',{class:'sub'}, 'All numbers are from the untouched test split. “Probes” = label-permutation false-pass rate / leakage-probe verdict. ' + tierA + ' organs reach Tier A' + (tierB? ', ' + tierB + ' reach Tier B' : '') + '. Every organ ran ' + Math.min(...organs.map(o=>o.history.length)) + ' verifier-gated generations; verifier inside the loop: '+((organs[0].rsi_ops||{}).verifier==='kfold_cv' ? ((organs[0].rsi_ops.cv_folds||5)+'-fold cross-validation on the train + dev calibration pool, test split untouched') : 'dev split, test split untouched')+'.')),
     el('div',{class:'table-wrap'}, el('table',null,
       el('thead',null, el('tr',null, ['Organ','Scenarios','Gen','Prior R²','Evolved R²','','Δ R²','Genes kept','Probes (perm / leak)','Tier'].map((t,j)=>el('th',{class: j>=1&&j<=7?'num':''}, t)))),
       el('tbody',null, rows)))
@@ -989,7 +989,7 @@ function renderFirstPrinciples(app){
     el('div',{class:'vision', style:'grid-template-columns:1fr'},
       el('div',null,
         el('p',{class:'lead', style:'font-size:16px;color:var(--ink)'}, 'First principles do not replace the verifier — they tell it where to look.'),
-        el('p',null, 'A first-principles derivation narrows an infinite space of possible interactions to a few dozen physically meaningful ones. The RSI loop then searches that space with a dev-split verifier, and the paired-bootstrap gate on untouched scenarios decides what is real. In the 120-generation runs the residual scan kept proposing first-principles quantities — the K_ATP closure coupling g_CaV × (1 − k_open), the TGF production : clearance ratio, the error load : correction ratio, the ATP_inf > IC50 threshold — and the gate kept them because they improved held-out predictions, not because they were elegant.'),
+        el('p',null, 'A first-principles derivation narrows an infinite space of possible interactions to a few dozen physically meaningful ones. The RSI loop then searches that space with a 5-fold cross-validated verifier on train+dev, and the paired-bootstrap gate on untouched test scenarios decides what is real. In the 120-generation runs the verifier-guided sweep and residual scan kept proposing first-principles quantities — the K_ATP open fraction at stimulatory glucose, the MT destabilisation by ROS (catastrophe load), error-correction collapse under ROS, the alveolar loop gain / damping ratio, the HFHS triple load — and the gate kept them because they improved held-out predictions, not because they were elegant.'),
         el('p',null, 'This is the method that the ', el('a',{href:'#/horizon'}, 'long-horizon goal'), ' — a virtual personalised human brain — will require at every scale: derive what is physically possible, let a self-correcting loop search it, and gate every claim on data the loop has never seen.')
       )))
   ));
@@ -1016,12 +1016,19 @@ function renderMethod(app){
       ),
       el('div',null,
         box('Genome', el('p',null,'Continuous weights θ (bias, main-effect weights, interaction weights) plus binary architecture genes g.')),
-        box('Mutations (open-minded search)', el('p',null,'Weight jitter (bias / main / interaction), gene toggle, closed-form ridge/logistic refit of the structure, structure+refit add/drop/swap moves. Interleaved with three exploration operators: a residual-guided hypothesis scan (OMP-style: switch on the inactive term most correlated with the training residual), elite crossover, and σ-reheating every 40 generations.')),
-        box('Archive & milestones', el('p',null,'Elite solutions ranked by dev fitness (score − 0.003·genes); parents sampled from the top 4. Every rise of ≥ +0.01 in best dev score over the last milestone is recorded as a ★ milestone (generation, gain, genes, move). Runs last 120 generations × 24–28 candidates.'))
+        box('Mutations (open-minded search)', el('p',null,'Weight jitter, gene toggle, closed-form ridge refit of the structure with per-structure regularisation chosen by inner CV, structure+refit add/drop/swap moves. Interleaved with exploration operators: a residual-guided hypothesis scan (beam over the top 3 elites, switch on the inactive term most correlated with the residual), elite crossover, σ-reheating every 40 generations, and a verifier-guided sweep that scores every inactive candidate by cross-validated fitness each generation, accepts the single best addition, and prunes active genes that do not earn their complexity penalty.')),
+        box('Archive & milestones', el('p',null,'Elite solutions ranked by cross-validated fitness (CV R² − penalty·genes; penalty 0.003, or 0.001 for the oocyte where gains sit near the noise ceiling); parents sampled from the top 4. Every rise of ≥ +0.01 in best CV R² over the last milestone is recorded as a ★ milestone (generation, gain, genes, move). Runs last 120 generations × 28 candidates = 3,360 per organ (26,880 in total).'))
       ))));
+  app.append(sec('Round-2 correction and upgrade','What changed after the first full run — stated plainly.',
+    el('div',{class:'grid'},
+      el('div',{class:'step'}, el('h4',null,'A sign-projection bug was found and fixed'), el('p',null,'The twin’s sign constraint multiplied main-effect weights by the raw magnitude of the prior instead of its sign, shrinking the prior baseline (hepatocyte prior R² 0.16 → 0.81, oocyte 0.39 → 0.94, tumour–immune 0.31 → 0.64 after the fix). Every round-1 baseline and evolution curve was superseded; all numbers on this site are from the corrected prior.')),
+      el('div',{class:'step'}, el('h4',null,'The verifier moved inside the loop'), el('p',null,'With the corrected prior a single 15 % dev split was too noisy to pick structure, so the loop now scores every candidate by 5-fold cross-validation on the train + dev pool (70 % of the library). The test split is still never touched until the gate.')),
+      el('div',{class:'step'}, el('h4',null,'Verifier-guided sweep + pruning'), el('p',null,'Each generation the engine evaluates every inactive candidate gene by cross-validated fitness against the best structure, adds the single best improvement, and prunes genes that do not pay their complexity penalty. It produced 32 of the 50 accepted moves across the eight runs.')),
+      el('div',{class:'step'}, el('h4',null,'Two organ re-parameterisations'), el('p',null,'Cardiomyocyte: the target is log(1 + hazard) because the raw hazard index is heavy-tailed while the physics is multiplicative. Oocyte: complexity penalty 0.001 (others 0.003) because cross-validated gains sit near the noise ceiling. Both were decided on train/dev data without looking at the test split.'))
+    )));
   app.append(sec('The gate and its falsification probes','A tier is only awarded when the improvement survives held-out statistics and two adversarial probes.',
     el('div',{class:'pipeline', style:'grid-template-columns:repeat(3,1fr)'},
-      box('Paired-bootstrap gate', el('p',null,'Per-scenario squared-error differences between the prior and evolved twin on untouched test scenarios; 2,000 resamples; the 95% CI of the mean improvement must exclude zero.')),
+      box('Paired-bootstrap gate', el('p',null,'Per-scenario loss differences between the prior and evolved twin on untouched test scenarios; 2,000 resamples; the 95% CI of the mean improvement must exclude zero and the R² gain must exceed 0.01.')),
       box('Label-permutation probe', el('p',null,'Re-run the gate with shuffled test labels 120 times. The gate must almost never fire (pass rate ≤ 0.10); the observed rate is '+Math.round(100*Math.max(...DATA.organs.map(o=>o.probes.permutation_pass_rate)))+'% for all eight organs.')),
       box('Leakage probe', el('p',null,'Refit the evolved structure on shuffled training labels. If it still beats the prior on real labels, the “improvement” was structural leakage and the tier is denied.'))
     ),
@@ -1042,15 +1049,15 @@ function renderMethod(app){
         el('a',{href:'#/first-principles'}, 'Read all eight derivations →')
       ),
       el('div',null,
-        el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'Why it works better than blind products'), el('p',null,'A pairwise product table misses ratios, reciprocals and thresholds. The first-principles library adds them, which is what turned seven Tier-B organs into Tier-A organs and let the cardiomyocyte pass the gate at all.')),
-        el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'And why it is still falsifiable'), el('p',null,'Being physically motivated buys a term no immunity from the gate. Every candidate — elegant or not — is accepted only if it lifts dev fitness and survives the paired-bootstrap gate and both probes on untouched scenarios.')),
+        el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'Why it works better than blind products'), el('p',null,'A pairwise product table misses ratios, reciprocals and thresholds — and, as the cardiomyocyte showed, it also misses the transmural threshold at which repolarisation fails. The first-principles library adds them. Combined with a cross-validated verifier and the verifier-guided sweep, it is what takes all eight organs to Tier A on the held-out gate.')),
+        el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'And why it is still falsifiable'), el('p',null,'Being physically motivated buys a term no immunity from the gate. Every candidate — elegant or not — is accepted only if it lifts cross-validated fitness and survives the paired-bootstrap gate and both probes on untouched scenarios.')),
         el('div',{class:'step'}, el('h4',null,'At what scale does this aim?'), el('p',null,'From eight cell- and tissue-scale organs to a virtual personalised human brain — the long-horizon goal, with each rung labelled honestly. ', el('a',{href:'#/horizon'}, 'The horizon →')))
       ))));
   app.append(sec('Honest limitations','What this atlas is, and is not.',
     el('div',{class:'grid'},
       el('div',{class:'step'}, el('h4',null,'Simulation-grounded, not patient-grounded'), el('p',null,'Ground truth is each organ’s mechanistic simulator. The twin learns the simulator’s input→phenotype map (a surrogate with interpretable interaction terms), and RSI improves that surrogate. Validation against wet-lab or clinical cohorts is future work.')),
       el('div',{class:'step'}, el('h4',null,'Parameter provenance varies by organ'), el('p',null,'The cardiomyocyte is a direct re-implementation of the published ORd model (O’Hara et al. 2011). Other organs are mechanistic models calibrated to qualitative phenotypes from the literature; rate constants are not fitted to a single dataset and should be read as a hypothesis space.')),
-      el('div',{class:'step'}, el('h4',null,'Evidence tiers, not headlines'), el('p',null, DATA.organs.filter(o=>o.tier==='A').length+' organs reach Tier A (held-out R² ≥ 0.60 after the 120-generation run) and '+DATA.organs.filter(o=>o.tier==='B').length+' reach Tier B. A tier means “the interaction structure is statistically real on held-out scenarios”, not “the model is complete”. The cardiomyocyte (R² '+fmt(DATA.organs.find(o=>o.slug==='cardiomyocyte').headline_metrics.evolved_r2)+') and neural stem cell ('+fmt(DATA.organs.find(o=>o.slug==='neural_stem_cell').headline_metrics.evolved_r2)+') remain the hardest phenotypes; the cardiomyocyte only cleared the gate after a residual diagnosis added inverse-repolarisation-reserve × cell-type physics to its hypothesis space.')),
+      el('div',{class:'step'}, el('h4',null,'Evidence tiers, not headlines'), el('p',null, DATA.organs.filter(o=>o.tier==='A').length+' organs reach Tier A (gate significant: 95% CI excludes zero and R² gain > 0.01, probes clear, held-out R² ≥ 0.60; classification organs qualify by AUROC ≥ 0.80). A tier means “the interaction structure is statistically real on held-out scenarios”, not “the model is complete”. The two hardest phenotypes remain the cardiomyocyte (R² '+fmt(DATA.organs.find(o=>o.slug==='cardiomyocyte').headline_metrics.evolved_r2)+' on log(1 + hazard)) and the neural stem cell ('+fmt(DATA.organs.find(o=>o.slug==='neural_stem_cell').headline_metrics.evolved_r2)+' on the logit of neuron probability, which is nearly bimodal). Round 2 also corrected a sign-projection bug in the twin, which had been shrinking the prior’s main-effect weights by their prior magnitude squared; all prior baselines were therefore re-estimated from the corrected prior, and the round-2 numbers supersede the round-1 table.')),
       el('div',{class:'step'}, el('h4',null,'Reproducibility'), el('p',null,'Every number on this site is regenerated by running each organ’s run_rsi.py; seeds are fixed; the full RSI history, theta vectors and bootstrap ensembles are in each organ’s results/rsi_result.json.'))
     )));
 }
@@ -1086,15 +1093,16 @@ function renderOrgan(app, o){
             el('div',null, el('div',{style:'font-weight:600'}, 'Evidence tier '+o.tier), el('div',{class:'tiny'}, 'verifier-gated RSI · held-out scenarios'))
           ),
           el('div',{class:'gate-grid'},
-            el('div',{class:'gate-cell'}, el('div',{class:'v'}, fmt(hm.baseline_r2)), el('div',{class:'l'}, 'prior R² (held-out)')),
+            el('div',{class:'gate-cell'}, el('div',{class:'v'}, fmt(hm.baseline_r2)), el('div',{class:'l'}, 'prior R² (held-out'+(o.slug==='cardiomyocyte'?', log-hazard':(o.slug==='neural_stem_cell'?', logit-prob':''))+')')),
             el('div',{class:'gate-cell'}, el('div',{class:'v'}, fmt(hm.evolved_r2)), el('div',{class:'l'}, 'evolved R² (held-out)')),
-            el('div',{class:'gate-cell'}, el('div',{class:'v'}, fmt(o.gate.delta_mean, 2)), el('div',{class:'l'}, 'mean paired-loss Δ')),
-            el('div',{class:'gate-cell'}, el('div',{class:'v'}, '['+fmt(o.gate.ci_low,2)+', '+fmt(o.gate.ci_high,2)+']'), el('div',{class:'l'}, '95% bootstrap CI')),
+            el('div',{class:'gate-cell'}, el('div',{class:'v'}, fmt(o.gate.delta_mean, 3)), el('div',{class:'l'}, 'mean paired-loss Δ (R²-equivalent)')),
+            el('div',{class:'gate-cell'}, el('div',{class:'v'}, '['+fmt(o.gate.ci_low,3)+', '+fmt(o.gate.ci_high,3)+']'), el('div',{class:'l'}, '95% bootstrap CI')),
           ),
           el('div',{style:'margin-top:12px'},
             el('div',{class:'probe'}, el('span',null,'Label-permutation probe'), el('span',{class: o.probes.permutation_pass_rate<=0.10?'ok':'no'}, pct(o.probes.permutation_pass_rate,0)+' false pass · '+(o.probes.permutation_pass_rate<=0.10?'clear':'FAILED'))),
             el('div',{class:'probe'}, el('span',null,'Leakage probe (shuffled-train refit)'), el('span',{class: o.probes.leakage_flag?'no':'ok'}, o.probes.leakage_flag?'FLAGGED':'clear (Δ '+fmt(o.probes.leakage_delta,3)+')')),
             el('div',{class:'probe'}, el('span',null,'Scenarios (train / dev / test)'), el('span',{class:'mono'}, [Math.round(o.data.n_scenarios*0.55), Math.round(o.data.n_scenarios*0.15), Math.round(o.data.n_scenarios*0.30)].join(' / '))),
+            el('div',{class:'probe'}, el('span',null,'Verifier inside the loop'), el('span',{class:'mono'}, ((o.rsi_ops||{}).verifier==='kfold_cv'? ((o.rsi_ops.cv_folds||5)+'-fold CV on '+Math.round(o.data.n_scenarios*0.7).toLocaleString()+' train+dev scenarios · test untouched') : 'dev split · test untouched'))),
             el('div',{class:'probe'}, el('span',null,'Architecture genes kept'), el('span',{class:'mono'}, o.evolved.n_genes+' of '+o.n_inter_candidates+' candidates')),
             el('div',{class:'probe'}, el('span',null,'RSI run (open-minded search)'), el('span',{class:'mono'}, ((o.rsi_ops||{}).generations||o.history.length)+' gens · '+((o.rsi_ops||{}).candidates_tried||0).toLocaleString()+' tried · '+(((o.milestones||[]).filter(m=>m.gen>0)).length)+' ★')),
           ),
@@ -1129,11 +1137,11 @@ function renderOrgan(app, o){
     const ops = o.rsi_ops||{};
     const card = el('div',{class:'fp-detail'},
       el('h4',null,'RSI milestone log — every major improvement'),
-      el('p',{null:null, class:'cap', style:'font-size:13px;color:var(--ink-2);margin:0 0 10px'}, (ops.generations||o.history.length)+' verifier-gated generations · '+(ops.candidates_tried||0).toLocaleString()+' candidates tried · '+(ops.accepted||0)+' accepted moves · '+ms.length+' milestones (each a rise of ≥ '+((ops.milestone_gain||0.01))+' in best dev R²). The held-out test split is never seen during the loop.'),
+      el('p',{null:null, class:'cap', style:'font-size:13px;color:var(--ink-2);margin:0 0 10px'}, (ops.generations||o.history.length)+' verifier-gated generations · '+(ops.candidates_tried||0).toLocaleString()+' candidates tried · '+(ops.accepted||0)+' accepted moves · '+ms.length+' milestones (each a rise of ≥ '+((ops.milestone_gain||0.01))+' in best cross-validated R²). Moves used: '+(Object.entries(ops.operators||{}).map(([k,v])=>k.replace(/_/g,' ')+' ×'+v).join(', ')||'—')+'. The held-out test split is never seen during the loop.'),
       el('div',{class:'ms-list'},
         ms.map((m,k)=>el('div',{class:'ms-row'},
           el('span',{class:'g'}, '★ gen '+String(m.gen).padStart(3,'0')),
-          el('span',{class:'o', title:(m.origin||'')}, ((m.origin||'').split(':')[1]||m.origin||'').replace(/_/g,' ')),
+          el('span',{class:'o', title:(m.origin||'')}, ((m.origin||'').replace(/^gen\d+:/,'')).replace(/_/g,' ').replace(/:/g,' · ')),
           el('span',{class:'d'}, '+'+m.delta.toFixed(3)+' → '+m.dev_score.toFixed(4)),
           el('span',{class:'k hide-s'}, m.n_genes+' genes'),
           el('span',{class:'k'}, (m.candidates_tried||0).toLocaleString()+' tried')
@@ -1150,7 +1158,7 @@ function extraMetrics(o){
   const add=(t)=>{ if(t) wrap.append(el('span',{class:'chip'}, t)); };
   if(hm.auroc_cls!=null) add(el('span',null, el('b',null, 'AUROC '+fmt(hm.auroc_cls)), ' arrhythmogenic-vs-not classification'));
   if(hm.niche_spearman!=null) add(el('span',null, el('b',null, 'ρ '+fmt(hm.niche_spearman,2)), ' niche ranking vs ABM re-test'));
-  if(hm.spearman_all!=null) add(el('span',null, el('b',null, 'ρ '+fmt(hm.spearman_all,2)), ' chemical risk ranking (n='+hm.spearman_all.toFixed(0)+'–)'));
+  if(hm.spearman_all!=null) add(el('span',null, el('b',null, 'ρ '+fmt(hm.spearman_all,2)), ' chemical risk ranking vs ABM (n=2,400)'));
   if(hm.self_sustaining_auroc!=null) add(el('span',null, el('b',null, fmt(hm.self_sustaining_auroc)), ' AUROC self-sustaining fibrosis'));
   if(hm.responder_auroc!=null) add(el('span',null, el('b',null, fmt(hm.responder_auroc)), ' AUROC glucose responder'));
   if(hm.brier!=null) add(el('span',null, el('b',null, fmt(hm.brier)), ' Brier score'));
@@ -1462,9 +1470,9 @@ function chartsSection(o, c){
   const gx=[0, ...hist.map(h=>h.gen)], gy=[o.history_base_dev, ...hist.map(h=>h.best_dev_score)];
   {
     const ms = (o.milestones||[]).filter(m=>m.gen>0);
-    const card = addLine('Verifier-gated evolution on the development split', 'Best dev-split R² after each generation (the test split is never seen during the loop). Dashed line: sign-constrained linear prior. Filled ★ markers: milestones — each rise of ≥ +0.01 in best dev R² over the previous milestone ('+ms.length+' in this run). Final held-out R²: prior '+fmt(o.headline_metrics.baseline_r2)+' → evolved '+fmt(o.headline_metrics.evolved_r2)+'.', {
-      series: [{name:'Evolved twin (dev R²)', x:gx, y:gy, color:c}, {name:'Prior (dev R²)', x:[0, Math.max(...gx)], y:[o.history_base_dev, o.history_base_dev], color: isDark()?'#a3aab6':'#5f6672', dash:'6 4'}],
-      xLabel:'RSI generation', yLabel:'Dev-split R²', xFmt:v=>'gen '+Math.round(v), yFmt:v=>v.toFixed(3), yTickFmt:v=>v.toFixed(2), height:280
+    const card = addLine('Verifier-gated evolution (5-fold CV on train + dev)', 'Best cross-validated R² after each generation (the test split is never seen during the loop). Dashed line: sign-constrained linear prior. Filled ★ markers: milestones — each rise of ≥ +0.01 in best CV R² over the previous milestone ('+ms.length+' in this run). Final held-out R²: prior '+fmt(o.headline_metrics.baseline_r2)+' → evolved '+fmt(o.headline_metrics.evolved_r2)+'.', {
+      series: [{name:'Evolved twin (CV R²)', x:gx, y:gy, color:c}, {name:'Prior (CV R²)', x:[0, Math.max(...gx)], y:[o.history_base_dev, o.history_base_dev], color: isDark()?'#a3aab6':'#5f6672', dash:'6 4'}],
+      xLabel:'RSI generation', yLabel:'Cross-validated R²', xFmt:v=>'gen '+Math.round(v), yFmt:v=>v.toFixed(3), yTickFmt:v=>v.toFixed(2), height:280
     });
     // overlay milestone markers on the chart's SVG (same geometry as lineChart's defaults)
     const sv = card.querySelector('svg');
@@ -1482,7 +1490,7 @@ function chartsSection(o, c){
         // diamond marker to read as a 'star' at small size
         g.append(svg('path',{d:`M${cx} ${cy-5.5} L${cx+5.5} ${cy} L${cx} ${cy+5.5} L${cx-5.5} ${cy} Z`, fill:'var(--accent)', stroke:'var(--surface)', 'stroke-width':1.4}));
         g.style.cursor='default';
-        g.addEventListener('pointerenter', ev=>{ tip.innerHTML=''; tip.append(el('div',{class:'tl', style:'margin-bottom:3px'}, '★ MILESTONE · gen '+mm.gen)); [['dev R²', mm.dev_score.toFixed(4)+' (+'+mm.delta.toFixed(3)+')'],['genes', String(mm.n_genes)],['move', ((mm.origin||'').split(':')[1]||'').replace(/_/g,' ')],['candidates tried so far',(mm.candidates_tried||0).toLocaleString()]].forEach(([nm,vv])=>{ const r=el('div',{class:'tip-row'}); r.append(el('span',null,nm)); r.append(el('span',{class:'tv'},vv)); tip.append(r); }); tip.style.opacity=1; tip.style.left=Math.min(window.innerWidth-300,ev.clientX+14)+'px'; tip.style.top=(ev.clientY-12)+'px'; });
+        g.addEventListener('pointerenter', ev=>{ tip.innerHTML=''; tip.append(el('div',{class:'tl', style:'margin-bottom:3px'}, '★ MILESTONE · gen '+mm.gen)); [['CV R²', mm.dev_score.toFixed(4)+' (+'+mm.delta.toFixed(3)+')'],['genes', String(mm.n_genes)],['move', ((mm.origin||'').replace(/^gen\d+:/,'')).replace(/_/g,' ').replace(/:/g,' · ')],['candidates tried so far',(mm.candidates_tried||0).toLocaleString()]].forEach(([nm,vv])=>{ const r=el('div',{class:'tip-row'}); r.append(el('span',null,nm)); r.append(el('span',{class:'tv'},vv)); tip.append(r); }); tip.style.opacity=1; tip.style.left=Math.min(window.innerWidth-300,ev.clientX+14)+'px'; tip.style.top=(ev.clientY-12)+'px'; });
         g.addEventListener('pointerleave', ()=>{ tip.style.opacity=0; });
         og.append(g);
       });
@@ -1525,7 +1533,7 @@ function chartsSection(o, c){
     ['Permutation probe', pct(o.probes.permutation_pass_rate,1)+' false pass ('+o.probes.permutation_n+' permutations)'], ['Leakage probe', (o.probes.leakage_flag?'FLAGGED':'clear')+' (Δ '+fmt(o.probes.leakage_delta,3)+')'],
     ['Active interactions', o.active_interactions.join('; ')||'—'], ['Evidence tier', o.tier],
     ['RSI generations', String((o.rsi_ops||{}).generations||o.history.length)],
-    ['Milestones (★, ≥ +0.01 dev R²)', String(((o.milestones||[]).filter(m=>m.gen>0)).length)],
+    ['Milestones (★, ≥ +0.01 CV R²)', String(((o.milestones||[]).filter(m=>m.gen>0)).length)],
     ['Candidates tried', ((o.rsi_ops||{}).candidates_tried||0).toLocaleString()],
   ];
   const tbTv = el('tbody');

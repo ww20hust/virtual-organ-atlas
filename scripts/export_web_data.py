@@ -34,9 +34,9 @@ def rsi_op_stats(res):
         if h.get("accepted", 0) > 0:
             o = str(h.get("origin", ""))
             mv = o.split(":", 1)[1] if ":" in o else o
-            for key in ("residual_scan", "crossover", "refit+swap_gene", "refit+add_gene", "refit+drop_gene",
-                        "refit_structure", "toggle_gene", "jitter_interaction", "jitter_main", "jitter_all",
-                        "jitter_bias", "closed_form_refit"):
+            for key in ("verifier_sweep", "prune", "residual_scan", "crossover", "refit+swap_gene", "refit+add_gene",
+                        "refit+drop_gene", "refit_structure", "toggle_gene", "jitter_interaction", "jitter_main",
+                        "jitter_all", "jitter_bias", "closed_form_refit"):
                 if mv.startswith(key):
                     moves[key] += 1
                     break
@@ -52,6 +52,10 @@ def rsi_op_stats(res):
         "crossover_prob": cfg.get("crossover_prob", 0), "swap_prob": cfg.get("swap_prob", 0),
         "milestone_gain": cfg.get("milestone_gain", 0.01),
         "n_candidates": len(res["architecture"]["genes"]),
+        "cv_folds": cfg.get("cv_folds", 0), "beam_width": cfg.get("beam_width", 1),
+        "verify_scan_every": cfg.get("verify_scan_every", 0),
+        "verifier": res.get("verifier", {}).get("type", "dev_split"),
+        "baseline_cv_score": (res.get("baseline_dev") or {}).get("score"),
     }
 
 
@@ -129,6 +133,8 @@ for d in ORGANS:
     # milestones: thin active interaction lists to keep the payload light
     for ms in entry["milestones"]:
         ms["n_active"] = len(ms.get("active_interactions", []))
+        if "score" not in ms:
+            ms["score"] = ms.get("dev_score")
     # keep curves small: thin long point lists
     def thin(obj, max_len=140):
         if isinstance(obj, list) and len(obj) > max_len and all(isinstance(x, (int, float)) for x in obj):

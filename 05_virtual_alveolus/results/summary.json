@@ -1,28 +1,28 @@
 {
  "baseline": {
-  "score": 0.24786688769533383,
-  "r2": 0.24786688769533383,
-  "rmse": 1.3186609022664635,
-  "mae": 1.1977631544321075,
+  "score": 0.6967377372632422,
+  "r2": 0.6967377372632422,
+  "rmse": 0.837326740578025,
+  "mae": 0.6858765385031111,
   "n_calibration": 1980,
   "n_dev": 540,
   "n_test": 1080
  },
  "evolved": {
-  "score": 0.6965236997265034,
-  "r2": 0.6965236997265034,
-  "rmse": 0.8376221742070156,
-  "mae": 0.6757798622951658,
-  "n_genes": 7,
-  "origin": "gen56:jitter_all"
+  "score": 0.7306562968281405,
+  "r2": 0.7306562968281405,
+  "rmse": 0.7891129831548883,
+  "mae": 0.6425457254460235,
+  "n_genes": 3,
+  "origin": "gen2:verifier_sweep:ECM turnover ratio (deposit / degrad)"
  },
  "gate": {
-  "delta_mean": 1.0372556684429157,
-  "delta_median": 0.967230588454129,
-  "ci_low": 0.9558218177278468,
-  "ci_high": 1.112259503908879,
+  "delta_mean": 0.07841677030341224,
+  "delta_median": 0.03836064528939925,
+  "ci_low": 0.050359478279193806,
+  "ci_high": 0.10678077423509214,
   "p_one_sided": 0.0,
-  "frac_improved": 0.7916666666666666,
+  "frac_improved": 0.5916666666666667,
   "significant": true,
   "n": 1080
  },
@@ -30,19 +30,15 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.3740400565591264,
+  "leakage_delta": -0.5779721168464447,
   "leakage_flag": false
  },
  "active_interactions": [
-  "injury x ecm_degrad",
-  "injury x mmp_inhibit",
   "log(duration)",
-  "TGF production : clearance ratio",
   "ECM turnover ratio (deposit / degrad)",
-  "triple loop: latent_act x k_stiff_myo x ecm_deposit",
   "loop gain / damping ratio"
  ],
- "self_sustaining_auroc": 0.9277546581400375,
+ "self_sustaining_auroc": 0.9574926495562287,
  "breakpoints": [
   {
    "target": "Block autocrine latent-TGF-β activation",

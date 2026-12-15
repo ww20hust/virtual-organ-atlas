@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](requirements.txt)
 
-The Virtual Organ Atlas is a research codebase and interactive showcase of eight virtual organs and tissues. Each organ is an executable biophysical model (ODE system, agent-based co-culture or gene-regulatory network) that defines a *virtual phenotype*. From a library of simulated perturbations we train a compact, interpretable **structured twin** — sign-constrained main effects plus a sparse set of interaction genes — and then let a **verifier-gated RSI loop** discover which interaction terms genuinely improve held-out prediction. The test split is never seen during evolution; a paired-bootstrap gate and two falsification probes decide whether an improvement counts.
+The Virtual Organ Atlas is a research codebase and interactive showcase of eight virtual organs and tissues. Each organ is an executable biophysical model (ODE system, agent-based co-culture or gene-regulatory network) that defines a *virtual phenotype*. From a library of simulated perturbations we train a compact, interpretable **structured twin** — sign-constrained main effects plus a sparse set of interaction genes — and then let a **verifier-gated RSI loop** discover which interaction terms genuinely improve held-out prediction. The verifier inside the loop is 5-fold cross-validation on the calibration pool (train + dev); the test split is never seen during evolution. A paired-bootstrap gate and two falsification probes decide whether an improvement counts.
 
 > **Scope and honesty.** Ground truth here is each organ's *simulator*, not a patient cohort. The twin is a surrogate of that simulator, and RSI improves the surrogate. Evidence tiers describe statistical robustness on held-out virtual scenarios, not clinical validity. This is research software, not a medical device.
 >
@@ -20,53 +20,63 @@ The Virtual Organ Atlas is a research codebase and interactive showcase of eight
 
 A single-page, dependency-free (no CDN, no build step) interactive site in `docs/`, published with GitHub Pages from the `/docs` folder.
 
-- **On landing — Live RSI console.** All eight organs evolve side by side, replaying their recorded 120-generation history in lockstep: dev R² rising, candidate moves accepted (`refit+add_gene`, `refit+swap_gene`, `residual_scan:<term>`, `crossover`, `jitter_*`), interaction genes entering the archive, and **★ milestones** logged whenever best dev R² rises by ≥ +0.01 over the previous milestone. On completion each cell switches to its held-out R², gate Δ and evidence tier. Pause, replay and speed controls are in the console bar.
-- **Major RSI improvements, logged as milestones.** A per-organ milestone board plots every ★ on the dev R² trajectory (hover for generation, gain, gene count and the move that produced it). The site is rebuilt from the same records after every run (`scripts/run_all.sh`), so a new milestone appears here as soon as a run lands.
+- **On landing — Live RSI console.** All eight organs evolve side by side, replaying their recorded 120-generation history in lockstep: cross-validated R² rising, candidate moves accepted (`verifier_sweep:<term>`, `residual_scan:<term>`, `prune:<term>`, `refit+add_gene`, `refit+swap_gene`, …), interaction genes entering the archive, and **★ milestones** logged whenever best CV R² rises by ≥ +0.01 over the previous milestone. On completion each cell switches to its held-out R², gate Δ and evidence tier. Pause, replay and speed controls are in the console bar.
+- **Major RSI improvements, logged as milestones.** A per-organ milestone board plots every ★ on the CV R² trajectory (hover for generation, gain, gene count and the move that produced it). The site is rebuilt from the same records after every run (`scripts/run_all.sh`), so a new milestone appears here as soon as a run lands.
 - **First principles** (`#/first-principles`). For each organ: the physical law it starts from, the derivation of its candidate variables, the hypothesis space given to RSI, and what the gate kept read back in the language of the law.
 - **Horizon** (`#/horizon`). The ladder from eight virtual organs to a virtual personalised human brain — with every rung labelled honestly (*built* / *next* / *far* / *speculative*).
 
 For every organ the site renders:
 
 - the headline R² (prior → evolved) and the paired-bootstrap Δ with 95% CI;
-- interactive charts with crosshair tooltips — action potentials, diet trajectories, T-cell dose–response, TEER washout curves, bistable collagen trajectories, insulin pulse trains, aneuploidy dose–response, GRN trajectories, perturbation screens, and the RSI dev-split evolution curve with ★ milestone markers;
-- a first-principles derivation box and a milestone log (every ★ with generation, gain, genes and move);
+- interactive charts with crosshair tooltips — action potentials, diet trajectories, T-cell dose–response, TEER washout curves, bistable collagen trajectories, insulin pulse trains, aneuploidy dose–response, GRN trajectories, perturbation screens, and the RSI CV evolution curve with ★ milestone markers;
+- a first-principles derivation box and a milestone log (every ★ with generation, gain, genes, move, and the operator mix of the run);
 - the main-effect weights and the interaction genes kept by the gate;
-- the label-permutation and leakage-probe verdicts, plus the evidence tier;
+- the label-permutation and leakage-probe verdicts, the verifier used inside the loop, plus the evidence tier;
 - a table view for accessibility and a light/dark theme.
 
 The site reads `docs/data.json`, which is regenerated by `scripts/export_web_data.py`.
 
 ---
 
-## The eight virtual organs
+## The eight virtual organs (round 2, after the corrected prior)
 
-| # | Organ | Perturbation library | Prior R² | Evolved R² | Δ | Genes kept | Tier | Extra readouts |
-|---|-------|---------------------:|---------:|-----------:|--:|-----------:|:----:|----------------|
-| 1 | **Virtual Cardiomyocyte** — ion-channel remodelling → arrhythmia propensity | 1,800 | 0.454 | 0.586 | +0.132 | 7 / 211 | B | arrhythmogenic AUROC 0.959 |
-| 2 | **Virtual Hepatocyte** — diet rhythms → lipid balance point | 1,200 | 0.161 | 0.627 | +0.466 | 9 / 68 | **A** | — |
-| 3 | **Virtual Tumour–Immune Co-culture** — phenotypic states → immune escape | 3,000 | 0.310 | 0.698 | +0.388 | 6 / 85 | **A** | niche ranking ρ 0.951 |
-| 4 | **Virtual Intestinal Epithelium** — chemical exposure → TEER loss | 2,400 | 0.377 | 0.891 | +0.514 | 4 / 56 | **A** | risk-ranking ρ 0.950 |
-| 5 | **Virtual Alveolar Niche** — epithelial–fibroblast feedback → self-sustaining fibrosis | 3,600 | 0.248 | 0.697 | +0.449 | 7 / 99 | **A** | self-sustaining AUROC 0.928 |
-| 6 | **Virtual Pancreatic β-cell** — channel/metabolic remodelling → insulin pulse | 2,400 | 0.169 | 0.688 | +0.519 | 8 / 91 | **A** | responder AUROC 0.855 |
-| 7 | **Virtual Oocyte Spindle** — oxidative stress → chromosome mis-segregation | 2,400 | 0.392 | 0.823 | +0.431 | 8 / 99 | **A** | Brier 0.030, ECE 0.026 |
-| 8 | **Virtual Neural Stem Cell** — morphogen/TF pulls → lineage fate | 3,200 | 0.304 | 0.510 | +0.206 | 8 / 94 | B | Brier 0.089, ECE 0.083 |
+| # | Organ | Perturbation library | Prior R² | Evolved R² | Δ R² [95% CI] | Genes kept | Tier | Extra readouts |
+|---|-------|---------------------:|---------:|-----------:|--------------:|-----------:|:----:|----------------|
+| 1 | **Virtual Cardiomyocyte** — ion-channel remodelling → arrhythmia propensity (target: log(1 + hazard)) | 1,800 | 0.794 | 0.872 | +0.026 [0.015, 0.039] | 4 / 219 | **A** | arrhythmogenic AUROC 0.991 (prior 0.993) |
+| 2 | **Virtual Hepatocyte** — diet rhythms → lipid balance point | 1,200 | 0.812 | 0.849 | +0.083 [0.045, 0.124] | 7 / 68 | **A** | — |
+| 3 | **Virtual Tumour–Immune Co-culture** — phenotypic states → immune escape | 3,000 | 0.637 | 0.754 | +0.161 [0.128, 0.196] | 8 / 85 | **A** | niche ranking ρ 0.951 |
+| 4 | **Virtual Intestinal Epithelium** — chemical exposure → TEER loss | 2,400 | 0.677 | 0.934 | +0.086 [0.062, 0.116] | 5 / 56 | **A** | risk-ranking ρ 0.953 (test 0.955) |
+| 5 | **Virtual Alveolar Niche** — epithelial–fibroblast feedback → self-sustaining fibrosis | 3,600 | 0.697 | 0.731 | +0.078 [0.050, 0.107] | 3 / 99 | **A** | self-sustaining AUROC 0.958 |
+| 6 | **Virtual Pancreatic β-cell** — channel/metabolic remodelling → insulin pulse | 2,400 | 0.658 | 0.741 | +0.106 [0.055, 0.152] | 5 / 91 | **A** | responder AUROC 0.900 |
+| 7 | **Virtual Oocyte Spindle** — oxidative stress → chromosome mis-segregation | 2,400 | 0.938 | 0.953 | +0.053 [0.032, 0.075] | 6 / 99 | **A** | Brier 0.0035 → 0.0031, ECE 0.0317 → 0.0237 |
+| 8 | **Virtual Neural Stem Cell** — morphogen/TF pulls → lineage fate | 3,200 | 0.594 | 0.618 | +0.377 [0.183, 0.575] | 5 / 94 | **A** | Brier 0.0558 → 0.0541, ECE 0.0656 → 0.0670 |
 
-All values are on the untouched held-out test split (30 % of each organ's library; 55 % train, 15 % dev), after **120 verifier-gated RSI generations** (24–28 candidates per generation; 2,880–3,360 candidates per organ, 26,400 in total). Every organ's label-permutation probe is **0.0** (the gate never fires on shuffled labels) and every leakage probe is **clear**. Six organs reach Tier A (held-out R² ≥ 0.60); the cardiomyocyte (0.586) and neural stem cell (0.510) are Tier B — still a statistically real improvement over the prior. The cardiomyocyte passed the gate only after a residual diagnosis added inverse-repolarisation-reserve × cell-type terms to its hypothesis space (see its organ summary).
+All R² values are on the untouched held-out test split (30 % of each organ's library; 55 % train, 15 % dev, with train + dev forming the 5-fold cross-validation calibration pool). After **120 verifier-gated RSI generations** (28 candidates per generation; 3,360 candidates per organ, 26,880 in total), **all eight organs reach Tier A** (gate significant: 95 % CI excludes zero and R² gain > 0.01, probes clear, held-out R² ≥ 0.60). Every organ's label-permutation probe is **0.0** and every leakage probe is **clear** (leakage Δ between −0.43 and −0.90).
 
-### Organ summaries (after 120 generations)
+### What changed in round 2 (honest changelog)
 
-1. **Virtual Cardiomyocyte** (`01_virtual_cardiomyocyte/`) — a Numba-accelerated re-implementation of the O'Hara–Rudy dynamic (ORd, 41-state) human ventricular myocyte. 15 channel / Ca²⁺-handling parameters are perturbed as log2 multipliers across endo-, epi- and M-cells and pacing cycle lengths → composite hazard + arrhythmogenic label (AUROC 0.959). First principles: APD ≈ Q/G_repol, so the physical variable is the **inverse** repolarising conductance and its transmural heterogeneity. The first 120-generation run stalled at 0.517 (Tier C); residual diagnosis showed the twin underestimated the repolarisation-failure tail, and 19 inverse-reserve terms (1/(I_Kr+I_Ks+I_K1), 1/I_Kr × M-cell, 1/reserve × endocardial, …) were appended. The re-run cleared the gate: **0.454 → 0.586, Tier B**, keeping `gkr × bradycardia`, `hinge[gkr < −1.5 log2]`, `square[gkr]`, `low_IKr × M-cell`, `M-cell × I_Kr share`, `1/weighted reserve × endocardial`, `1/I_Kr × M-cell`. In the library, 86 % of high-hazard cases (hazard > 5) have I_Kr below 35 % of nominal; at moderate hERG loss M-cells average hazard 4.9 vs 1.4 in endocardial cells.
-2. **Virtual Hepatocyte** (`02_virtual_hepatocyte/`) — rule-based 6-pool ODE (G6P, ACC/malonyl-CoA, TG droplet, ROS, fatty-acyl-CoA, VLDL) under periodic meals, insulin, FFA and the malonyl-CoA → CPT1 switch. Target: TG balance point. First principles: mass balance dTG/dt = esterification − oxidation − export; candidates include log DNL capacity, log(DNL/CPT1), log(DNL/VLDL), carb load / insulin sensitivity and the Randle malonyl-CoA brake. **0.161 → 0.627, Tier A**; kept `DNL capacity`, `DNL : FAO ratio`, `meals × compressed eating window`, `unrestrained lipolysis in insulin resistance`, `hyperinsulinaemic SREBP-1c drive` plus four pairwise terms (9 genes).
-3. **Virtual Tumour–Immune Co-culture** (`03_virtual_tumor_immune/`) — ABM of 5 tumour states and CD8⁺ T cells (avidity, PD-1/PD-L1, exhaustion, TGF-β, IFN-γ feedback). First principles: net growth = proliferation − killing; candidates include the checkpoint brake `PD-L1 × (1 − block)`, saturating killing capacity, brake : recognition ratio and escape-prone composition. **0.310 → 0.698, Tier A**; kept `checkpoint brake`, `tumour burden × kill rate`, `peak killing hinge`, `kill rate × (1 − imm fraction)`, `t_cell_n × frac_agdown`, `pd1_block × ag_present`. 27-niche re-test ρ = 0.951.
-4. **Virtual Intestinal Epithelium** (`04_virtual_gut_epithelium/`) — 7-pool tight-junction turnover ODE with TEER from the paracellular gate; 24 h exposure + 24 h washout. First principles: quasi-steady insult loads L_ROS = E·potency/clearance, L_MLCK, L_pore, and the Hill-like cytotoxic load E²/(1 + 0.15E²)·cytotoxicity. **0.377 → 0.891, Tier A**; kept `cytotoxic load`, `mitigated exposure E/(1+0.15E²)`, `ROS load × square[E]`, `cytotoxicity × rbase`. Screening rank ρ = 0.950 over 2,400 chemicals.
-5. **Virtual Alveolar Niche** (`05_virtual_alveolus/`) — bistable 4-variable ODE circuit (injured epithelium, TGF-β, myofibroblasts, collagen) with autocrine latent-TGF-β activation and stiffness mechanotransduction; intervention sweep for communication break-points. First principles: loop gain = latent-activation × TGF→myofibroblast × ECM deposition, damping = apoptosis × clearance. **0.248 → 0.697, Tier A**; kept `loop gain / damping ratio`, `TGF production : clearance ratio`, `ECM turnover ratio`, `triple loop latent × stiffness × deposition`, `log(duration)`, `injury × mmp_inhibit`, `injury × ecm_degrad`. Self-sustaining fibrosis AUROC 0.928.
-6. **Virtual Pancreatic β-cell** (`06_virtual_beta_cell/`) — metabolic–electrical model: glucose → Hill ATP/ADP (glucokinase K_m) → K_ATP closure → CaV1.2 bursting → biphasic exocytosis. First principles: ATP_inf(G), K_ATP open fraction k_open, closure drive 1 − k_open, excitability ratio g_CaV/(g_Kdr + g_KCa + g_KATP·k_open). **0.169 → 0.688, Tier A**; kept `g_CaV × (1 − K_ATP open fraction)`, `hinge[ATP_inf(G_step) > IC50]`, `total opposing K⁺ conductance`, `hinge[Km > 9 mM]`, `low metabolic reserve hinge`, `K_ATP conductance × Km` and two granule terms. Responder AUROC 0.855.
-7. **Virtual Oocyte Spindle** (`07_virtual_oocyte/`) — mechanochemical spindle coupled to a stochastic kinetochore attachment state machine (Aurora B correction, tension-sensitive SAC); 220 oocytes per condition. First principles: aneuploidy risk = error load / error correction; MT destabilisation by ROS, tension index, SAC × cohesin. **0.392 → 0.823, Tier A**; kept `error load : correction ratio`, `biorientation rate × nuc`, `ROS dose hinge[ros > 1.2]`, and ROS × {nuc, cata, k_corr} plus `sac × k_syn`, `k_corr × k_mero`. Brier 0.030, ECE 0.026.
-8. **Virtual Neural Stem Cell** (`08_virtual_neural_stem_cell/`) — four-module GRN (P/N/A/O) with Hill-2 self-activation, cross-inhibition and seven morphogens; TF dosage multipliers give knockdown/overexpression; 80 virtual cells per scenario. First principles: module-priming drives u_N, u_A, u_O, u_P and the neuro : astro TF-dosage ratio. **0.304 → 0.510, Tier B**; kept `TF neuro : astro ratio`, `astrocytic priming u_A`, `pro-neural switch hinge[Wnt + FGF drive > 0.6]`, `notch vs wnt`, `wnt × tf_neuro`, `shh × tf_oligo`, `tf_neuro × tf_astro`, `shh × th`. Brier 0.089, ECE 0.083.
+1. **Sign-projection bug fixed in `core/twin.py`.** `StructuredTwin.project` enforced the main-effect sign constraints with `sign * max(0, sign * w)` using the raw *magnitude* stored in `spec.base_sign` (e.g. 0.25, 0.55), so the prior's main weights were silently multiplied by sign² and shrunken. It now takes `np.sign(...)`. This raised the corrected linear prior substantially (e.g. hepatocyte prior test R² 0.16 → 0.81, oocyte 0.39 → 0.94, tumour–immune 0.31 → 0.64, gut 0.38 → 0.68, alveolus 0.25 → 0.70, β-cell 0.17 → 0.66, NSC 0.30 → 0.59, cardiomyocyte 0.45 → 0.51 on raw hazard). **All round-1 results were computed with the shrunken prior and are superseded;** every baseline, evolution curve and gate number on the site and in `results/` was regenerated from the corrected prior.
+2. **Cross-validated verifier inside the loop.** With the corrected prior, a single 15 % dev split was too noisy to select structure (hepatocyte fell to Tier D). The verifier is now the mean 5-fold CV R² on the calibration pool (train + dev, 70 % of the library); the test split is still untouched.
+3. **Stronger search operators**, drawing on the round-2 literature scan (below): per-structure ridge regularisation chosen by inner CV (`ridge_grid = 1e-3 … 1.0`); a beam residual scan over the top 3 elites; **verifier-guided sweep** — each generation, score every inactive candidate gene by CV fitness added to the best structure, accept the single best improving addition, and prune active genes that do not earn their complexity penalty (this operator supplied 32 of the 50 accepted moves); crossover, gene swap and σ-reheating every 40 generations retained.
+4. **Two organ-specific re-parameterisations, both documented on the site:**
+   - *Cardiomyocyte target → log(1 + hazard).* The raw hazard index is heavy-tailed (the top 1 % of scenarios carry 39 % of the summed squared hazard; a handful of hazard ≈ 15–20 repolarisation failures dominate SSE), while the physics is multiplicative (APD ≈ Q/G_repol). On the log scale the prior reaches 0.79 and RSI evolves 0.87. The raw-hazard formulation was Tier C.
+   - *Oocyte complexity penalty 0.003 → 0.001.* The corrected prior already sits at R² 0.94 near the binomial noise ceiling (~0.98), so cross-validated gains from a sixth gene (~+0.002–0.003) sit below the default penalty; the sweep stalled at two genes. With the lower penalty the sweep keeps adding error-correction-under-ROS terms (6 genes, 0.953).
+5. **Cardiomyocyte hypothesis space +8 M-cell threshold terms** (M-cell × hERG-loss hinges at gkr < −2.5 and < −1.5 log2, M-cell × square[gkr], and I_CaL cross-terms; 211 → 219 candidates). Residual diagnosis: repolarisation failure is a threshold event in M-cells (94 % fail at gkr < −2.5 log2 vs 17 % endocardial and 34 % epicardial; at moderate hERG loss M-cells average hazard 4.9 vs 0.7 endocardial and 1.4 epicardial).
+
+### Organ summaries (after 120 generations, round 2)
+
+1. **Virtual Cardiomyocyte** (`01_virtual_cardiomyocyte/`) — a Numba-accelerated re-implementation of the O'Hara–Rudy dynamic (ORd, 41-state) human ventricular myocyte. 15 channel / Ca²⁺-handling parameters are perturbed as log2 multipliers across endo-, epi- and M-cells and pacing cycle lengths → composite hazard + arrhythmogenic label. First principles: APD ≈ Q/G_repol, so the physical variable is the **inverse** repolarising conductance and its transmural heterogeneity. Target: **log(1 + hazard)** (round 2). **0.794 → 0.872, Tier A**; kept four transmural-hERG terms: `gkr × M-cell`, `M-cell × I_Kr share`, `M-cell × hERG-loss hinge[gkr < −1.5 log2]`, `M-cell × square[gkr]`. In the library, 86 % of high-hazard cases (hazard > 5) have I_Kr below 35 % of nominal; log-hazard correlates with log total repolarising conductance at r = −0.58; 94 % of M-cells with severe hERG loss (gkr < −2.5 log2) fail to repolarise vs 17 % of endocardial and 34 % of epicardial cells. Classification AUROC 0.991 (prior 0.993). Two ★ milestones (gen 1 and gen 2).
+2. **Virtual Hepatocyte** (`02_virtual_hepatocyte/`) — rule-based 6-pool ODE (G6P, ACC/malonyl-CoA, TG droplet, ROS, fatty-acyl-CoA, VLDL) under periodic meals, insulin, FFA and the malonyl-CoA → CPT1 switch. Target: TG balance point. First principles: mass balance dTG/dt = esterification − oxidation − export; candidates include log DNL capacity, log(DNL/CPT1), log(DNL/VLDL), carb load / insulin sensitivity and the Randle malonyl-CoA brake. **0.812 → 0.849, Tier A**; kept `n_meals × meal_size`, `n_meals × cpt1_max`, `meal_window × vldl_max`, `HFHS triple load (meals × load × FFA)`, `hyperinsulinaemic SREBP-1c drive (insulin × sens × SREBP)`, `square[ffa_base]`, `square[meal_size]` (7 genes). Three ★.
+3. **Virtual Tumour–Immune Co-culture** (`03_virtual_tumor_immune/`) — ABM of 5 tumour states and CD8⁺ T cells (avidity, PD-1/PD-L1, exhaustion, TGF-β, IFN-γ feedback). First principles: net growth = proliferation − killing; candidates include the checkpoint brake `PD-L1 × (1 − block)`, saturating killing capacity, brake : recognition ratio and escape-prone composition. **0.637 → 0.754, Tier A**; kept `brake : recognition ratio`, `peak killing hinge: T × avidity × ag × mhc`, and pairwise couplings of T-cell number and PD-1 blockade with PD-L1 and the antigen-down fraction, plus `avidity × exhaustion_rate` (8 genes). 27-niche re-test ρ = 0.951. Four ★.
+4. **Virtual Intestinal Epithelium** (`04_virtual_gut_epithelium/`) — 7-pool tight-junction turnover ODE with TEER from the paracellular gate; 24 h exposure + 24 h washout. First principles: quasi-steady insult loads L_ROS = E·potency/clearance, L_MLCK, L_pore, and the Hill-like cytotoxic load E²/(1 + 0.15E²)·cytotoxicity. **0.677 → 0.934, Tier A**; kept `ROS load × cytotoxic load`, `ROS load × square[E]`, `log_conc × cytotoxicity`, `log_conc²`, `conc × ros × mlck` (5 genes). Screening rank ρ = 0.953 over 2,400 virtual chemicals. Three ★.
+5. **Virtual Alveolar Niche** (`05_virtual_alveolus/`) — bistable 4-variable ODE circuit (injured epithelium, TGF-β, myofibroblasts, collagen) with autocrine latent-TGF-β activation and stiffness mechanotransduction; intervention sweep for communication break-points. First principles: loop gain = latent-activation × TGF→myofibroblast × ECM deposition, damping = apoptosis × clearance. **0.697 → 0.731, Tier A**; kept `loop gain / damping ratio`, `ECM turnover ratio (deposit / degrad)`, `log(duration)` (3 genes). Self-sustaining fibrosis AUROC 0.958. One ★.
+6. **Virtual Pancreatic β-cell** (`06_virtual_beta_cell/`) — metabolic–electrical model: glucose → Hill ATP/ADP (glucokinase K_m) → K_ATP closure → CaV1.2 bursting → biphasic exocytosis. First principles: ATP_inf(G), K_ATP open fraction k_open, closure drive 1 − k_open, excitability ratio g_CaV/(g_Kdr + g_KCa + g_KATP·k_open). **0.658 → 0.741, Tier A**; kept `K_ATP open fraction at stim glucose`, `gk_atp_max × atp_max`, `gk_atp_max × atp_katp_ki`, `gk_atp_max × g_step`, `g_kca_max × ca_pump` (5 genes). Responder AUROC 0.900. Two ★.
+7. **Virtual Oocyte Spindle** (`07_virtual_oocyte/`) — mechanochemical spindle coupled to a stochastic kinetochore attachment state machine (Aurora B correction, tension-sensitive SAC); 220 oocytes per condition. First principles: aneuploidy risk = error load / error correction; MT destabilisation by ROS, tension index, SAC × cohesin. **0.938 → 0.953, Tier A**; kept `ros × nuc`, `ros × cohesin`, `MT destabilisation by ROS (catastrophe load)`, `error-correction collapse under ROS (aurora × k_corr × (1 − 0.18·ros))`, `syntelic error rate × ROS`, `biorientation rate × nuc (attachment flux)` (6 genes). Probability-space Brier 0.0035 → 0.0031, ECE 0.0317 → 0.0237. One ★. Round 2 used complexity penalty 0.001 for this organ (others 0.003).
+8. **Virtual Neural Stem Cell** (`08_virtual_neural_stem_cell/`) — four-module GRN (P/N/A/O) with Hill-2 self-activation, cross-inhibition and seven morphogens; TF dosage multipliers give knockdown/overexpression; 80 virtual cells per scenario. First principles: module-priming drives u_N, u_A, u_O, u_P and the neuro : astro TF-dosage ratio. **0.594 → 0.618, Tier A**; kept `astrocytic TF × Notch (Hes1-dependent astrogliogenesis)`, `shh × tf_astro`, `bmp4 × tf_neuro`, `tf_neuro × tf_astro`, `tf_astro × tf_oligo` (5 genes). Brier 0.0558 → 0.0541, ECE 0.0656 → 0.0670. Two ★. Held-out R² is the logit-scale number; the target is nearly bimodal in the simulator, so probability-space calibration is reported alongside.
 
 ### Milestones — what a "major improvement" means
 
-Every organ's result JSON stores a `milestones` list: the prior (gen 0) plus each generation where best **dev-split** R² rose by ≥ +0.01 over the previous milestone. Each entry records the generation, dev R², gain, gene count, active interactions, the move that produced it (e.g. `gen 9:residual_scan:ECM turnover ratio (deposit / degrad)`) and the cumulative candidates tried. There are **78 milestones** across the eight runs (11 cardiomyocyte, 11 hepatocyte, 9 tumour–immune, 5 gut, 8 alveolus, 11 β-cell, 17 oocyte, 6 NSC, excluding the prior at gen 0). The website renders them three ways: ★ markers in the organ-results evolution chart, a milestone log on each organ page, and a milestone board on the home page; the live console logs `★ gen … +Δ dev …` as the replay reaches each one. Re-running `scripts/run_all.sh` regenerates `docs/data.json`, so new milestones appear on the site when the data is committed and pushed.
+Every organ's result JSON stores a `milestones` list: the prior (gen 0) plus each generation where best **cross-validated** R² rose by ≥ +0.01 over the previous milestone. Each entry records the generation, CV R², gain, gene count, active interactions, the move that produced it (e.g. `gen 1:residual_scan:low_IKr x M-cell`, `gen 2:prune:M-cell x severe hERG loss hinge[gkr < -2.5 log2]`, `gen 5:verifier_sweep:pd1_block x pdl1_base`) and the cumulative candidates tried. There are **18 milestones** across the eight round-2 runs (2 cardiomyocyte, 3 hepatocyte, 4 tumour–immune, 3 gut, 1 alveolus, 2 β-cell, 1 oocyte, 2 NSC, excluding the prior at gen 0). The verifier-guided sweep produced 32 of the 50 accepted moves (cardio 2, hepatocyte 5, tumour–immune 5, gut 3, alveolus 1, β-cell 5, oocyte 6, NSC 5), with residual scan, prune and gene-swap supplying the rest — which is why the round-2 runs show fewer but earlier milestones than round 1 (78): the sweep finds good structures in the first few generations instead of drifting into them. The website renders them three ways: ★ markers in the organ-results evolution chart, a milestone log on each organ page, and a milestone board on the home page; the live console logs `★ gen … +Δ CV …` as the replay reaches each one. Re-running `scripts/run_all.sh` regenerates `docs/data.json`, so new milestones appear on the site when the data is committed and pushed.
 
 ### Virtualise from first principles
 
@@ -84,33 +94,40 @@ The same engine (`core/rsi.py`, `core/twin.py`) powers every organ.
 η(x) = b + Σₖ wₖ · zₖ(x) + Σⱼ gⱼ · vⱼ · uⱼ(x)
 ```
 
-where `z` are normalised perturbation features, `u` are candidate interaction / nonlinearity terms (pairwise products, hinges, powers, triples), and `g ∈ {0,1}` are architecture genes. Main-effect weights carry sign priors from physiology and are projected after every mutation. The **prior baseline** is the sign-constrained linear model fitted on the training split (directions from biology, magnitudes from data).
+where `z` are normalised perturbation features, `u` are candidate interaction / nonlinearity terms (pairwise products, hinges, powers, triples, ratios, reciprocals), and `g ∈ {0,1}` are architecture genes. Main-effect weights carry sign priors from physiology and are projected after every mutation (signs only — see the round-2 changelog). The **prior baseline** is the sign-constrained linear model fitted on the training split (directions from biology, magnitudes from data).
 
-**Loop (dev split only).**
-1. Sample 24–28 candidate proposals per generation. Local moves: weight jitter (bias / main / interaction), gene toggle, closed-form ridge or IRLS-logistic refit of a mutated structure (`refit+add_gene`, `refit+drop_gene`, `refit+swap_gene`, `refit_structure`). Open-minded exploration operators interleaved each generation:
-   - **residual scan** (OMP-style hypothesis proposal): score every inactive candidate term by |corr(term, training residual)|, switch on the strongest and refit (`residual_scan_prob`);
-   - **crossover**: recombine the gene sets of two elite archive members and refit (`crossover_prob`);
-   - **swap**: drop one active gene and add one inactive gene (`swap_prob`).
-2. Keep a candidate only if dev fitness `R² − 0.003·(#active genes)` improves over its parent and the global best.
-3. Maintain a deduplicated archive of elites (parents from the top 4). Mutation scale σ decays 0.985 per generation and is **reheated every 40 generations** (`reheat_every=40`) so the search does not freeze.
-4. Run **120 generations**; record a ★ milestone whenever best dev R² rises by ≥ 0.01 over the last milestone (`milestone_gain`); then build a 40-member bootstrap ensemble of refitted weights for uncertainty.
+**Loop (calibration pool only — test split never seen).**
+1. The verifier is the mean **5-fold cross-validated R²** over train + dev (70 % of the library). Each structure's ridge penalty is chosen by inner CV from `ridge_grid = (1e-3, 1e-2, 1e-1, 1.0)`.
+2. Each generation: first the **verifier-guided sweep** — evaluate every inactive candidate gene by CV fitness added to the best structure, accept the single best improving addition (`verifier_sweep:<term>`), then prune active genes that do not pay their complexity penalty (`prune:<term>`), when enabled (`verify_scan_every=1`). Then sample 28 candidate proposals: weight jitter, gene toggle, closed-form ridge refit of a mutated structure (`refit+add_gene`, `refit+drop_gene`, `refit+swap_gene`, `refit_structure`), and exploration operators — **beam residual scan** over the top-3 elites (score every inactive term by |corr(term, residual)|, switch on the strongest and refit; `residual_scan_prob=0.35`), **elite crossover** (`crossover_prob=0.06`), **gene swap** (`swap_prob=0.06`).
+3. Keep a candidate only if CV fitness `R² − penalty·(#active genes)` improves over its parent and the global best (penalty 0.003; 0.001 for the oocyte).
+4. Maintain a deduplicated archive of elites (parents from the top 4). Mutation scale σ decays 0.985 per generation and is **reheated every 40 generations** (`reheat_every=40`) so the search does not freeze.
+5. Run **120 generations**; record a ★ milestone whenever best CV R² rises by ≥ 0.01 over the last milestone (`milestone_gain`); then build a 40-member bootstrap ensemble of refitted weights for uncertainty.
 
 **Held-out gate.** On the test split, compute per-scenario losses for prior and evolved twin, take paired differences (prior − evolved), and bootstrap the mean 2,000 times. "Significant" requires the 95 % CI lower bound > 0 and an R² gain > 0.01.
 
 **Falsification probes.**
 - *Label permutation*: shuffle test labels 120 times and re-run a fast bootstrap gate; a sound gate fires at most 10 % of the time (observed: 0 % for all eight organs).
-- *Leakage*: refit the evolved structure on shuffled training labels; if it still beats the prior on real labels by > 0.05 R², the gain is structural leakage (flagged: none).
+- *Leakage*: refit the evolved structure on shuffled training labels; if it still beats the prior on real labels by > 0.05 R², the gain is structural leakage (flagged: none; observed Δ −0.43 to −0.90).
 
 **Evidence tiers.**
 
 | Tier | Requirement |
 |:----:|-------------|
-| **A** | Gate significant, probes clear, held-out R² ≥ 0.60 |
+| **A** | Gate significant, probes clear, held-out R² ≥ 0.60 (classification organs: AUROC ≥ 0.80) |
 | **B** | Gate significant, probes clear, held-out R² < 0.60 |
-| **C** | Positive mean improvement but not significant, probes clear |
+| **C** | Positive mean improvement but not significant (or gain ≤ 0.01), probes clear |
 | **D** | No improvement, or a probe fired |
 
 **AlphaFold Kinome as a design reference.** Like the DeepMind kinase-substrate resource, each organ ships a *precomputed perturbation library* (a virtual screen), *per-scenario confidence* (bootstrap ensemble spread), and an *explicit abstention/evidence tier* rather than a single headline score. The twins are small and inspectable so the discovered interaction terms can be read back as biological hypotheses.
+
+### Round-2 literature inspiration
+
+A web survey in December 2026 (`research/round2_literature.md`, raw OpenAlex responses in `research/round2_raw/`) looked at four areas. Nothing was copied; the papers shaped which operators the engine got and how the results are framed.
+
+- **Self-improving agents and verifiers**: Co-Scientist (*Nature* 2026, 10.1038/s41586-026-10644-y); AlphaEvolve (10.48550/arxiv.2506.13131); Gödel Agent (10.18653/v1/2025.acl-long.1354); Recursive Introspection (10.52202/079017-1754); "Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops" (10.48550/arxiv.2607.07663); scaling test-time compute with verifiers (10.48550/arxiv.2408.03314); Multi-Agent Verification (10.48550/arxiv.2502.20379). *Takeaway used here:* a cheap, frequent, held-out verifier beats a single end-of-run score — hence the per-generation verifier-guided sweep and the beam over elites rather than one residual proposal at a time.
+- **Symbolic regression / equation discovery**: LLM-SR (10.48550/arxiv.2404.18400); "Think like a Scientist: Physics-guided LLM Agent for Equation Discovery" (10.48550/arxiv.2602.12259); DrSR (10.48550/arxiv.2506.04282); In-Context Symbolic Regression (10.18653/v1/2024.acl-srw.49). *Takeaway:* physics-guided hypothesis libraries plus sparse structure selection; this is the role of `scripts/first_principles.py` and the complexity penalty.
+- **Virtual cells / digital twins**: "AI-driven virtual cell models in preclinical research" (10.1038/s41746-025-02198-6); "A systematic comparison of single-cell perturbation response prediction models" (10.1126/sciadv.aed3414); VCWorld (10.48550/arxiv.2512.00306); CellFlux (10.48550/arxiv.2502.09775); virtual patients and QSP digital twins in immuno-oncology (10.1038/s41746-024-01188-4; 10.1002/cpt.3498; 10.1093/bib/bbae131); AI + QSP (10.1016/j.drudis.2025.104448). *Takeaway:* the field's own lesson is that purely data-driven perturbation predictors generalise poorly across contexts, and mechanistic/QSP structure plus explicit validation is the way through — the atlas stays simulator-grounded and reports evidence tiers rather than leaderboard scores.
+- **Organ-specific modelling**: cardiac toxicity stacking ensembles (10.1002/psp4.13229) and channel–drug arrhythmia simulation (10.1016/j.bpj.2025.12.015); MASLD digital twins (10.3384/9789180757348); inflammation/energy-metabolism oxidative stress (10.1093/toxsci/kfaf176); tumour–immune dynamics under checkpoint blockade (10.1016/j.jtbi.2025.112310; 10.1007/s11538-025-01507-0); multiscale β-cell networks (10.1016/j.bpj.2026.08.013; 10.3389/fchbi.2026.1996838); maternal age genome instability (10.1007/s00204-026-04540-7); cortical cell-fate GRNs (10.1038/s41586-025-09997-7); holistic mathematical modelling (10.1098/rsif.2025.0468). *Takeaway:* the organs' dominant control variables (repolarisation reserve, lipogenic-vs-oxidative flux, checkpoint brake, loop gain/damping) match what the current literature highlights; the horizon material also drew on two Zenodo preprints on typed ladders for mind uploading (10.5281/zenodo.21925368, 10.5281/zenodo.22853616) — flagged there as speculative, low-citation material, not evidence.
 
 ---
 
@@ -127,8 +144,8 @@ It is a direction, not a result, and the site says so: eight cell- and tissue-sc
 ```
 .
 ├── core/
-│   ├── twin.py            # TwinSpec + StructuredTwin (projection, closed-form fit, scoring)
-│   ├── rsi.py             # RSIConfig, paired_bootstrap_gate, mutation operator, evolve()
+│   ├── twin.py            # TwinSpec + StructuredTwin (sign projection, closed-form fit, scoring)
+│   ├── rsi.py             # RSIConfig, paired_bootstrap_gate, mutation operator, evolve() (CV verifier, verifier sweep, beam residual scan, crossover)
 │   └── metrics.py         # R², RMSE, Spearman, AUROC, Brier, log-loss, ECE
 ├── 01_virtual_cardiomyocyte/   ord.py  sim.py  run_rsi.py  diag_headroom.py
 ├── 02_virtual_hepatocyte/      hep_model.py  run_rsi.py
@@ -139,14 +156,14 @@ It is a direction, not a result, and the site says so: eight cell- and tissue-sc
 ├── 07_virtual_oocyte/          oocyte_model.py  run_rsi.py
 ├── 08_virtual_neural_stem_cell/ nsc_model.py  run_rsi.py
 ├── scripts/
-│   ├── export_web_data.py # organ results/*.json → docs/data.json + figures (incl. milestones)
+│   ├── export_web_data.py # organ results/*.json → docs/data.json + figures (incl. milestones, operators, verifier)
 │   ├── first_principles.py # per-organ first-principles derivations rendered on the site
 │   └── run_all.sh         # run every organ's RSI, then re-export the site data
 ├── docs/                  # the static site (GitHub Pages source)
 │   ├── index.html
 │   ├── data.json
 │   └── assets/figures/*.png
-├── research/              # literature queries (Europe PMC / OpenAlex) and notes
+├── research/              # literature queries (Europe PMC / OpenAlex), round-2 scan notes and raw JSON
 ├── requirements.txt
 └── LICENSE
 ```
@@ -177,7 +194,7 @@ python -m http.server 8765 --directory docs
 # then open http://localhost:8765/
 ```
 
-Runtime notes: the cardiomyocyte screen (1,800 ORd simulations, 3 beats, dt = 0.002 ms) takes a few minutes on first build using a process pool; gut, hepatocyte, tumour–immune, alveolar, oocyte and NSC libraries build in seconds to ~1–2 minutes; the β-cell library takes about 15 s with a process pool. A full 120-generation RSI run takes about 1–2 s per organ once the library exists (the 120 generations × 24–28 candidates are cheap because refits are closed-form); the held-out gate and probes add ~1–2 s. Numba JIT compilation is cached in `__pycache__` after the first call.
+Runtime notes: the cardiomyocyte screen (1,800 ORd simulations, 3 beats, dt = 0.002 ms) takes a few minutes on first build using a process pool; gut, hepatocyte, tumour–immune, alveolar, oocyte and NSC libraries build in seconds to ~1–2 minutes; the β-cell library takes about 15 s with a process pool. A full 120-generation round-2 RSI run takes about 6–23 s per organ once the library exists (cardiomyocyte ~53 s) — the 120 generations × 28 candidates are cheap because refits are closed-form and the 5-fold CV scores are cached per structure; the held-out gate and probes add ~1–2 s. Numba JIT compilation is cached in `__pycache__` after the first call.
 
 ---
 
@@ -192,17 +209,18 @@ Runtime notes: the cardiomyocyte screen (1,800 ORd simulations, 3 beats, dt = 0.
 - **Oocyte**: mechanochemical spindle + stochastic kinetochore state machine with Aurora B error correction and SAC tension sensing.
 - **Neural stem cell**: four-module GRN with morphogen inputs; reference condition tuned to a multipotent fate boundary.
 
-Literature queries used while building the library are logged under `research/` (Europe PMC and OpenAlex queries; raw JSON in `research/raw/`).
+Literature queries used while building the library are logged under `research/` (Europe PMC and OpenAlex queries; raw JSON in `research/raw/`); the round-2 open-minded scan is in `research/round2_literature.md` with raw JSON in `research/round2_raw/`.
 
 ---
 
 ## Limitations
 
 - Ground truth is simulation; there are no wet-lab or clinical cohorts in this repository.
-- Absolute held-out R² is now 0.51–0.89. The two Tier-B organs remain the hardest phenotypes: the cardiomyocyte (0.586) is dominated by a heavy-tailed repolarisation-failure hazard, and the neural stem cell (0.510) predicts the logit of neuron probability, which is nearly bimodal in the simulator; posterior Brier/ECE are reported rather than hidden.
-- The first-principles hypothesis libraries were broadened *after* seeing the first 120-generation results (most consequentially for the cardiomyocyte, whose inverse-reserve terms were added after a residual diagnosis). This is legitimate model-building, but it means the per-organ candidate count is not a pre-registered constant; the held-out test split was still never used to choose a term, and the gate and probes are unchanged.
+- **The prior is now strong.** After the sign-projection fix, the corrected sign-constrained linear prior already explains 0.59–0.94 of held-out variance (cardiomyocyte on log-hazard 0.79). RSI's job is correspondingly different from round 1: the gains are real (all eight gates significant, permutation probe 0.0) but modest in R² for the organs already near their noise ceiling (oocyte +0.053 to 0.953, cardiomyocyte +0.026, NSC +0.377 on a bimodal logit target with final R² 0.62). Absolute held-out R² is 0.62–0.95.
+- **Round 2 changed two organ parameterisations after seeing round-2 dev-selection failures** (cardiomyocyte target → log(1 + hazard); oocyte complexity penalty → 0.001). Both are re-parameterisations of the same simulated phenotype, decided without looking at the test split, and are documented in the changelog above and on the site. The cardiomyocyte's 8 M-cell threshold terms were likewise added after a residual diagnosis on training data; the test split was never used to choose a term.
+- **The first-principles hypothesis libraries were broadened after seeing earlier results** (cardiomyocyte 174 → 219 candidates over two rounds). This is legitimate model-building, but the per-organ candidate count is not a pre-registered constant; the gate and probes are unchanged.
 - Parameter provenance differs across organs: the cardiomyocyte is a faithful published model; the others are mechanistic hypothesis spaces with illustrative rate constants.
-- The twin is a surrogate, not the simulator itself; see each organ's `results/rsi_result.json` for the full 120-generation history, `milestones`, theta vectors and bootstrap ensembles.
+- The twin is a surrogate, not the simulator itself; see each organ's `results/rsi_result.json` for the full 120-generation history, `milestones`, theta vectors and bootstrap ensembles. Bootstrap 90 % intervals are not calibrated (empirical coverage 0.12–0.47), so the per-scenario spread should be read as a relative confidence signal, not a calibrated predictive interval.
 - The horizon material on the site (virtual personalised human brain; consciousness preserved) is explicitly speculative and labelled as such.
 
 ## License

@@ -1,46 +1,43 @@
 {
  "baseline": {
-  "score": 0.4538162809737367,
-  "r2": 0.4538162809737367,
-  "rmse": 1.3449700823621855,
-  "mae": 0.7094046296394614,
+  "score": 0.7934886719961805,
+  "r2": 0.7934886719961805,
+  "rmse": 0.2604090003976428,
+  "mae": 0.16296009536883235,
   "n_calibration": 990,
   "n_dev": 270,
   "n_test": 540
  },
  "evolved": {
-  "score": 0.5859584055690736,
-  "r2": 0.5859584055690736,
-  "rmse": 1.1710224873537984,
-  "mae": 0.6227503820241888,
-  "n_genes": 7,
-  "origin": "gen117:jitter_interaction"
+  "score": 0.8720701375887259,
+  "r2": 0.8720701375887259,
+  "rmse": 0.20496042697576577,
+  "mae": 0.12043997134197873,
+  "n_genes": 4,
+  "origin": "gen101:verifier_sweep:M-cell x I_Kr share"
  },
  "gate": {
-  "delta_mean": 0.43765085656106784,
-  "delta_median": 0.11112476838311383,
-  "ci_low": 0.035672263450980735,
-  "ci_high": 0.9461928864485536,
-  "p_one_sided": 0.016,
-  "frac_improved": 0.6814814814814815,
+  "delta_mean": 0.025804070862011315,
+  "delta_median": 0.0025483198028912993,
+  "ci_low": 0.014980765983745203,
+  "ci_high": 0.038904903984006534,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.6722222222222223,
   "significant": true,
   "n": 540
  },
- "tier": "B",
+ "tier": "A",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.7610267301600513,
+  "leakage_delta": -0.7477469165487916,
   "leakage_flag": false
  },
  "active_interactions": [
-  "gkr x bradycardia",
-  "hinge[gkr < -1.5 log2]",
-  "square[gkr]",
-  "low_IKr x M-cell",
+  "gkr x M-cell",
   "M-cell x I_Kr share",
-  "1/weighted reserve x endocardial",
-  "1/I_Kr x M-cell"
+  "M-cell x hERG loss hinge[gkr < -1.5 log2]",
+  "M-cell x square[gkr]"
  ],
  "training": {
   "train": 990,

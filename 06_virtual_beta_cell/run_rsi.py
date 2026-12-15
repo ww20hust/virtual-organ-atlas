@@ -146,7 +146,41 @@ def twin_spec():
     inter_names += ["K_ATP x G_step", "CaV1.2 x KCa", "K_ATP x ATP_max", "RRP x potentiation",
                     "hinge[G_step - 10]", "hinge[K_ATP > median]", "pump x KCa",
                     "G_step / Km (glucokinase threshold)", "log(G_step / Km)", "hinge[G_step > Km]", "hinge[Km > 9 mM]"]
-    special = ["katp_g", "cal_kca", "katp_atp", "rrp_pot", "hingeG", "katpH", "pump_kca", "g_over_km", "log_g_over_km", "hinge_g_gt_km", "hinge_km"]
+    # ---- first-principles candidates (appended; indices 66..91) ----
+    # Stimulus–secretion coupling in four steps:
+    #   (1) metabolism:   ATP_inf(G) = 0.55 + ATP_max * G^3 / (G^3 + Km^3)   (glucokinase threshold)
+    #   (2) K_ATP closure: k_open = 1 / (1 + (ATP / IC50)^3)
+    #   (3) electrical:   Ca influx ~ g_CaV / (g_CaV + g_Kdr + g_KCa + g_KATP*k_open)
+    #   (4) exocytosis:   RRP_max x potentiation x reserve recruitment
+    # The appended genes compute these latent biophysical quantities at basal and stimulatory
+    # glucose, so the verifier can test whole-pathway hypotheses instead of loose products.
+    inter_names += [
+        "ATP fold at stim glucose: ATP(G_step) - ATP(G_base)",
+        "ATP_inf at stim glucose (metabolic output)",
+        "K_ATP open fraction at stim glucose",
+        "K_ATP closure drive (1 - k_open)",
+        "electrical excitability g_CaV / (g_Kdr + g_KCa)",
+        "total opposing K+ conductance (Kv + KCa + K_ATP)",
+        "g_CaV gap hinge[g_CaV < 0.2] (CaV1.2 loss)",
+        "K_ATP surge hinge[K_ATP > 0.16] (channel gain-of-function)",
+        "K_ATP ATP-sensitivity shift (IC50)",
+        "secretory gain: RRP x potentiation x recruitment",
+        "second-phase amplification (RRP x recruitment x ATP_inf)",
+        "Ca2+ extrusion load (pump / g_CaV)",
+        "glucokinase Km hinge[Km < 6.5 mM] (left-shifted threshold)",
+        "hinge[ATP_inf(G_step) > IC50]",
+        "stimulus : threshold margin (G_step/Km - 1)",
+        "K_ATP IC50 : ATP_max ratio",
+        "g_CaV x (1 - K_ATP open fraction)",
+        "square[g_CaV loss] (log gap below nominal)",
+        "g_Kdr x g_KCa (redundant repolarisation)",
+        "triple: g_CaV x RRP x potentiation",
+        "metabolic reserve (ATP_max - IC50)",
+        "low metabolic reserve hinge[ATP_max - IC50 < 1.8]",
+        "glucose step x K_ATP closure drive",
+        "KCa gain x CaV1.2 (burst termination)",
+        "pump hinge[pump > 0.8]",
+    ]
 
     def base_fn(X):
         return X
@@ -165,16 +199,51 @@ def twin_spec():
                  X[:, idx_map["g_step"]] * 0.0 + np.log(X[:, idx_map["g_step"]]) - X[:, idx_map["gck_km"]],
                  np.maximum(0.0, X[:, idx_map["g_step"]] * np.exp(-X[:, idx_map["gck_km"]]) - 1.0),
                  np.maximum(0.0, X[:, idx_map["gck_km"]] - np.log(9.0))]
+        # latent biophysics (multiplicative parameters recovered from their logs)
+        gk = np.exp(X[:, 0]); gcal = np.exp(X[:, 1]); gkdr = np.exp(X[:, 2]); gkca = np.exp(X[:, 3])
+        pump = np.exp(X[:, 4]); atpmax = np.exp(X[:, 5]); ki = np.exp(X[:, 6]); rrp = np.exp(X[:, 8])
+        rec = X[:, 9]; pot = X[:, 10]; gbase = np.exp(X[:, 11]); gstep = X[:, 12]; km = np.exp(X[:, 13])
+        atp_inf = 0.55 + atpmax * (gstep ** 3) / (gstep ** 3 + km ** 3)          # at G = G_step
+        atp_base = 0.55 + atpmax * (gbase ** 3) / (gbase ** 3 + km ** 3)        # at G = G_base
+        k_open = 1.0 / (1.0 + (atp_inf / ki) ** 3.0)
+        k_tot = gkdr + gkca + gk * k_open
+        cols += [
+            atp_inf - atp_base,
+            atp_inf,
+            k_open,
+            1.0 - k_open,
+            gcal / (gkdr + gkca + 1e-6),
+            k_tot,
+            np.maximum(0.0, 0.2 - gcal),
+            np.maximum(0.0, gk - 0.16),
+            ki,
+            rrp * pot * rec,
+            rrp * rec * atp_inf,
+            pump / gcal,
+            np.maximum(0.0, 6.5 - km),
+            (atp_inf > ki).astype(float) * (atp_inf - ki),
+            gstep / km - 1.0,
+            ki / atpmax,
+            gcal * (1.0 - k_open),
+            np.maximum(0.0, np.log(0.30) - X[:, 1]) ** 2,
+            gkdr * gkca,
+            gcal * rrp * pot,
+            atpmax - ki,
+            np.maximum(0.0, 1.8 - (atpmax - ki)),
+            gstep * (1.0 - k_open),
+            gkca * gcal,
+            np.maximum(0.0, pump - 0.8),
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
         slug="beta_cell", title="Virtual Pancreatic β-cell", slug_zh="虚拟胰岛β细胞",
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
-        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=6,
+        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
-        notes="Metabolic–electrical β-cell model: glucose→ATP→K_ATP closure→CaV1.2 bursting→Ca²⁺-triggered insulin granule exocytosis.",
+        notes="Metabolic–electrical β-cell model: glucose→ATP→K_ATP closure→CaV1.2 bursting→Ca²⁺-triggered insulin granule exocytosis. "
+              "Hypothesis space v2 adds latent stimulus–secretion quantities (ATP fold, K_ATP open fraction, excitability ratio).",
     )
-
 
 def main(quick=False):
     out_dir = os.path.join(HERE, "results")
@@ -201,8 +270,10 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
-    cfg = RSIConfig(generations=45, candidates_per_gen=20, bootstrap_ensemble=40, permutation_probe=120,
-                    seed=20261220, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003)
+    cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
+                    seed=20261220, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
+                    reheat_every=40, residual_scan_prob=0.12, crossover_prob=0.06, swap_prob=0.06,
+                    milestone_gain=0.01)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== β-cell RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

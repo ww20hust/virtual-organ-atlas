@@ -9,20 +9,20 @@
   "n_test": 960
  },
  "evolved": {
-  "score": 0.3232830599947879,
-  "r2": 0.3232830599947879,
-  "rmse": 3.24980532242583,
-  "mae": 2.8287308353567138,
-  "n_genes": 4,
-  "origin": "gen30:refit+add_gene"
+  "score": 0.5100908148864794,
+  "r2": 0.5100908148864794,
+  "rmse": 2.7651049044377887,
+  "mae": 2.3241306133640744,
+  "n_genes": 8,
+  "origin": "gen49:refit+add_gene"
  },
  "gate": {
-  "delta_mean": 0.29874823104046416,
-  "delta_median": 0.0907431931918756,
-  "ci_low": 0.15288293021507582,
-  "ci_high": 0.43853797748062495,
+  "delta_mean": 3.2141777321618052,
+  "delta_median": 2.08132954973778,
+  "ci_low": 2.8656486223480178,
+  "ci_high": 3.603643834999454,
   "p_one_sided": 0.0,
-  "frac_improved": 0.54375,
+  "frac_improved": 0.74375,
   "significant": true,
   "n": 960
  },
@@ -30,17 +30,21 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.34839455615885917,
+  "leakage_delta": -0.2915532653233931,
   "leakage_flag": false
  },
  "active_interactions": [
   "shh x th",
-  "bmp4 x notch",
-  "notch x th",
-  "shh x tf_oligo"
+  "tf_neuro x tf_astro",
+  "notch vs wnt (balance)",
+  "wnt x tf_neuro",
+  "shh x tf_oligo",
+  "astrocytic priming u_A",
+  "pro-neural switch (Wnt + FGF) hinge[drive > 0.6]",
+  "TF neuro : astro ratio"
  ],
- "brier": 0.13499745541515226,
- "ece": 0.09018844015674292,
+ "brier": 0.08879418338039595,
+ "ece": 0.08304540543893256,
  "screen": [
   {
    "perturbation": "Neurog2 knockdown",

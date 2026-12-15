@@ -404,704 +404,1853 @@
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.431391327221307,
-   "best_dev_score": 0.431391327221307,
-   "n_genes": 0,
+   "best_dev_fitness": 0.6519898345731764,
+   "best_dev_score": 0.6549898345731764,
+   "n_genes": 1,
    "accepted": 2,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen1:jitter_main",
-   "active_interactions": []
+   "origin": "gen1:refit+add_gene",
+   "active_interactions": [
+    "ROS load x square[E]"
+   ]
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.431391327221307,
-   "best_dev_score": 0.431391327221307,
-   "n_genes": 0,
+   "best_dev_fitness": 0.6519898345731764,
+   "best_dev_score": 0.6549898345731764,
+   "n_genes": 1,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen1:jitter_main",
-   "active_interactions": []
+   "origin": "gen1:refit+add_gene",
+   "active_interactions": [
+    "ROS load x square[E]"
+   ]
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.4347303860985329,
-   "best_dev_score": 0.4347303860985329,
-   "n_genes": 0,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.6519898345731764,
+   "best_dev_score": 0.6549898345731764,
+   "n_genes": 1,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen3:jitter_all",
-   "active_interactions": []
+   "origin": "gen1:refit+add_gene",
+   "active_interactions": [
+    "ROS load x square[E]"
+   ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.45426910082051375,
-   "best_dev_score": 0.46026910082051375,
-   "n_genes": 2,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.6519898345731764,
+   "best_dev_score": 0.6549898345731764,
+   "n_genes": 1,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen4:refit+add_gene",
+   "origin": "gen1:refit+add_gene",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "conc x ros x mlck"
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.48457547225423403,
-   "best_dev_score": 0.49357547225423404,
-   "n_genes": 3,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.8659412131898059,
+   "best_dev_score": 0.8719412131898059,
+   "n_genes": 2,
+   "accepted": 2,
+   "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen5:refit+add_gene",
+   "origin": "gen5:toggle_gene",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.48457547225423403,
-   "best_dev_score": 0.49357547225423404,
-   "n_genes": 3,
+   "best_dev_fitness": 0.8659412131898059,
+   "best_dev_score": 0.8719412131898059,
+   "n_genes": 2,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen5:refit+add_gene",
+   "origin": "gen5:toggle_gene",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.5041576055232262,
-   "best_dev_score": 0.5101576055232262,
+   "best_dev_fitness": 0.8659412131898059,
+   "best_dev_score": 0.8719412131898059,
    "n_genes": 2,
-   "accepted": 1,
-   "tried": 20,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen7:jitter_main",
+   "origin": "gen5:toggle_gene",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.5182055050662261,
-   "best_dev_score": 0.5272055050662261,
-   "n_genes": 3,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.8659412131898059,
+   "best_dev_score": 0.8719412131898059,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen8:jitter_main",
+   "origin": "gen5:toggle_gene",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.5262238456538146,
-   "best_dev_score": 0.5322238456538146,
+   "best_dev_fitness": 0.8659412131898059,
+   "best_dev_score": 0.8719412131898059,
    "n_genes": 2,
-   "accepted": 1,
-   "tried": 20,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen9:refit+add_gene",
+   "origin": "gen5:toggle_gene",
    "active_interactions": [
-    "log_conc x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
-   "n_genes": 3,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.8659412131898059,
+   "best_dev_score": 0.8719412131898059,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen10:jitter_all",
+   "origin": "gen5:toggle_gene",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.866282385222243,
+   "best_dev_score": 0.875282385222243,
    "n_genes": 3,
-   "accepted": 0,
-   "tried": 20,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen10:jitter_all",
+   "origin": "gen11:toggle_gene",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8760115241845041,
+   "best_dev_score": 0.8850115241845041,
    "n_genes": 3,
-   "accepted": 0,
-   "tried": 20,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen10:jitter_all",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8825141526595626,
+   "best_dev_score": 0.8915141526595626,
    "n_genes": 3,
-   "accepted": 0,
-   "tried": 20,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen10:jitter_all",
+   "origin": "gen13:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8825141526595626,
+   "best_dev_score": 0.8915141526595626,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen10:jitter_all",
+   "origin": "gen13:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8825141526595626,
+   "best_dev_score": 0.8915141526595626,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen10:jitter_all",
+   "origin": "gen13:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8825141526595626,
+   "best_dev_score": 0.8915141526595626,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen10:jitter_all",
+   "origin": "gen13:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8825141526595626,
+   "best_dev_score": 0.8915141526595626,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen10:jitter_all",
+   "origin": "gen13:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8825141526595626,
+   "best_dev_score": 0.8915141526595626,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen10:jitter_all",
+   "origin": "gen13:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8825141526595626,
+   "best_dev_score": 0.8915141526595626,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen10:jitter_all",
+   "origin": "gen13:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8825141526595626,
+   "best_dev_score": 0.8915141526595626,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen10:jitter_all",
+   "origin": "gen13:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
-   "accepted": 0,
-   "tried": 20,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen10:jitter_all",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.12019098676223633,
-   "origin": "gen10:jitter_all",
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.1183881219608028,
-   "origin": "gen10:jitter_all",
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.11661230013139075,
-   "origin": "gen10:jitter_all",
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.11486311562941989,
-   "origin": "gen10:jitter_all",
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.1131401688949786,
-   "origin": "gen10:jitter_all",
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
-    "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.5899377881231559,
-   "best_dev_score": 0.5989377881231559,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
    "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.11144306636155392,
-   "origin": "gen10:jitter_all",
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "ros_potency x cytotoxicity",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 46,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 47,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 48,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 49,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 50,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 51,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 52,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 53,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 54,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 55,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 56,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 57,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 58,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 59,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 60,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 61,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 62,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 63,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 64,
+   "best_dev_fitness": 0.8835623526966562,
+   "best_dev_score": 0.8925623526966562,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen21:jitter_main",
+   "active_interactions": [
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 65,
+   "best_dev_fitness": 0.8838302693596862,
+   "best_dev_score": 0.8958302693596862,
+   "n_genes": 4,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen65:toggle_gene",
+   "active_interactions": [
     "cytotoxicity x rbase",
-    "conc x ros x mlck"
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 66,
+   "best_dev_fitness": 0.8838302693596862,
+   "best_dev_score": 0.8958302693596862,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen65:toggle_gene",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 67,
+   "best_dev_fitness": 0.8844814747114265,
+   "best_dev_score": 0.8964814747114265,
+   "n_genes": 4,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen67:jitter_all",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 68,
+   "best_dev_fitness": 0.8849768084371925,
+   "best_dev_score": 0.8969768084371925,
+   "n_genes": 4,
+   "accepted": 2,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen68:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 69,
+   "best_dev_fitness": 0.8849768084371925,
+   "best_dev_score": 0.8969768084371925,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen68:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 70,
+   "best_dev_fitness": 0.8849768084371925,
+   "best_dev_score": 0.8969768084371925,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen68:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 71,
+   "best_dev_fitness": 0.8849768084371925,
+   "best_dev_score": 0.8969768084371925,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen68:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 72,
+   "best_dev_fitness": 0.8849768084371925,
+   "best_dev_score": 0.8969768084371925,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen68:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 73,
+   "best_dev_fitness": 0.8849768084371925,
+   "best_dev_score": 0.8969768084371925,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen68:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 74,
+   "best_dev_fitness": 0.8883242744534006,
+   "best_dev_score": 0.9003242744534006,
+   "n_genes": 4,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen74:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 75,
+   "best_dev_fitness": 0.8887130675687556,
+   "best_dev_score": 0.9007130675687556,
+   "n_genes": 4,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen75:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 76,
+   "best_dev_fitness": 0.8887130675687556,
+   "best_dev_score": 0.9007130675687556,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen75:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 77,
+   "best_dev_fitness": 0.8887130675687556,
+   "best_dev_score": 0.9007130675687556,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen75:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 78,
+   "best_dev_fitness": 0.8887130675687556,
+   "best_dev_score": 0.9007130675687556,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen75:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 79,
+   "best_dev_fitness": 0.8887130675687556,
+   "best_dev_score": 0.9007130675687556,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen75:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 80,
+   "best_dev_fitness": 0.8954393990649219,
+   "best_dev_score": 0.9074393990649219,
+   "n_genes": 4,
+   "accepted": 2,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen80:jitter_all",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 81,
+   "best_dev_fitness": 0.8954393990649219,
+   "best_dev_score": 0.9074393990649219,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen80:jitter_all",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 82,
+   "best_dev_fitness": 0.8954393990649219,
+   "best_dev_score": 0.9074393990649219,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen80:jitter_all",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 83,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 84,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 85,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 86,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 87,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 88,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 89,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 90,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 91,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 92,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 93,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 94,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 95,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 96,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 97,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 98,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 99,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 100,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 101,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 102,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 103,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 104,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 105,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 106,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 107,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 108,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 109,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 110,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 111,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 112,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 113,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 114,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 115,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 116,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 117,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 118,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 119,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
+   ]
+  },
+  {
+   "gen": 120,
+   "best_dev_fitness": 0.897945727962674,
+   "best_dev_score": 0.909945727962674,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen83:jitter_main",
+   "active_interactions": [
+    "cytotoxicity x rbase",
+    "cytotoxic load (E^2 x cytotoxicity)",
+    "mitigated exposure E / (1 + 0.15 E^2)",
+    "ROS load x square[E]"
    ]
   }
  ],
  "top_list": [
   {
    "rank": 1,
-   "scenario": 1624,
-   "pred_nadir_pct": 14.432010895741964,
-   "pred_sd": 1.0306374820905664,
-   "true_nadir_pct": 54.66881864027066,
-   "log_conc": -0.45073779642091133,
-   "ros_potency": 3.8497172372676025,
-   "mlck_potency": 0.8339158617447753,
-   "cytotoxicity": 4.366322610523354
-  },
-  {
-   "rank": 2,
-   "scenario": 836,
-   "pred_nadir_pct": 15.444532243001294,
-   "pred_sd": 0.8045386639356406,
-   "true_nadir_pct": 69.80944004595843,
-   "log_conc": -0.4530377983194361,
-   "ros_potency": 2.4977793975799365,
-   "mlck_potency": 0.6560583008565473,
-   "cytotoxicity": 5.69688393604338
-  },
-  {
-   "rank": 3,
-   "scenario": 575,
-   "pred_nadir_pct": 16.684484344621083,
-   "pred_sd": 0.374507837155488,
-   "true_nadir_pct": 2.5100655692138774,
-   "log_conc": 0.046478763215300194,
-   "ros_potency": 1.5845828941902516,
-   "mlck_potency": 3.58779179397747,
-   "cytotoxicity": 4.975021624763848
-  },
-  {
-   "rank": 4,
    "scenario": 79,
-   "pred_nadir_pct": 20.12045710084821,
-   "pred_sd": 0.24373838923648516,
+   "pred_nadir_pct": 0.17259614206351676,
+   "pred_sd": 0.19876533395625876,
    "true_nadir_pct": 1.957539626010305,
    "log_conc": 0.15001563437706028,
    "ros_potency": 1.0450831930626578,
@@ -1109,21 +2258,10 @@
    "cytotoxicity": 6.266227986546211
   },
   {
-   "rank": 5,
-   "scenario": 715,
-   "pred_nadir_pct": 20.19938925285442,
-   "pred_sd": 0.1856542716742872,
-   "true_nadir_pct": 4.687522347204948,
-   "log_conc": 0.04971873851645883,
-   "ros_potency": 0.8372279077109642,
-   "mlck_potency": 1.3048682321830256,
-   "cytotoxicity": 7.1392221765061
-  },
-  {
-   "rank": 6,
+   "rank": 2,
    "scenario": 919,
-   "pred_nadir_pct": 20.90408266562965,
-   "pred_sd": 0.3735772932087188,
+   "pred_nadir_pct": 0.192734796682845,
+   "pred_sd": 0.16894033285470983,
    "true_nadir_pct": 0.5129217667959036,
    "log_conc": 0.2536174001032772,
    "ros_potency": 3.243568536903281,
@@ -1131,208 +2269,10 @@
    "cytotoxicity": 2.037488939723783
   },
   {
-   "rank": 7,
-   "scenario": 1389,
-   "pred_nadir_pct": 22.2253250713532,
-   "pred_sd": 0.2926140886312442,
-   "true_nadir_pct": 2.529886581087631,
-   "log_conc": 0.220619329931168,
-   "ros_potency": 2.5272756049380085,
-   "mlck_potency": 1.261550407479706,
-   "cytotoxicity": 2.173314023978541
-  },
-  {
-   "rank": 8,
-   "scenario": 734,
-   "pred_nadir_pct": 22.32043115962517,
-   "pred_sd": 0.266827618555651,
-   "true_nadir_pct": 4.766167508089118,
-   "log_conc": 0.041412571765862084,
-   "ros_potency": 1.296614347660747,
-   "mlck_potency": 0.8872725261000788,
-   "cytotoxicity": 4.863936856997663
-  },
-  {
-   "rank": 9,
-   "scenario": 1013,
-   "pred_nadir_pct": 23.42218867469639,
-   "pred_sd": 0.25512294539924574,
-   "true_nadir_pct": 2.803620256536916,
-   "log_conc": 0.24778366623739134,
-   "ros_potency": 1.842563979763576,
-   "mlck_potency": 1.0735718822634355,
-   "cytotoxicity": 2.8507731047089946
-  },
-  {
-   "rank": 10,
-   "scenario": 1691,
-   "pred_nadir_pct": 23.59261497862489,
-   "pred_sd": 0.07686361099108246,
-   "true_nadir_pct": 3.672211457722358,
-   "log_conc": 0.2326425209945835,
-   "ros_potency": 3.738952642685543,
-   "mlck_potency": 2.3912848959692994,
-   "cytotoxicity": 0.39922986716467895
-  },
-  {
-   "rank": 11,
-   "scenario": 995,
-   "pred_nadir_pct": 24.38430827697917,
-   "pred_sd": 0.17012678844354065,
-   "true_nadir_pct": 4.28981852175472,
-   "log_conc": 0.14993223194892974,
-   "ros_potency": 0.9566895856649648,
-   "mlck_potency": 0.51250537995241,
-   "cytotoxicity": 5.276307145830344
-  },
-  {
-   "rank": 12,
-   "scenario": 970,
-   "pred_nadir_pct": 24.69671746685688,
-   "pred_sd": 0.07504143379933297,
-   "true_nadir_pct": 8.982574072824631,
-   "log_conc": 0.24407014626897608,
-   "ros_potency": 3.205493512829598,
-   "mlck_potency": 2.5597353285312865,
-   "cytotoxicity": 0.4595309028683641
-  },
-  {
-   "rank": 13,
-   "scenario": 506,
-   "pred_nadir_pct": 24.89877885263563,
-   "pred_sd": 0.0561558048862996,
-   "true_nadir_pct": 4.702890983069862,
-   "log_conc": 0.2979552920331378,
-   "ros_potency": 1.5451496504099385,
-   "mlck_potency": 4.300231068777412,
-   "cytotoxicity": 0.6110525364434314
-  },
-  {
-   "rank": 14,
-   "scenario": 748,
-   "pred_nadir_pct": 25.46316294544134,
-   "pred_sd": 0.08017178983915493,
-   "true_nadir_pct": 4.069616561254302,
-   "log_conc": 0.21194304692094137,
-   "ros_potency": 2.615084342174678,
-   "mlck_potency": 2.9945125966768678,
-   "cytotoxicity": 0.6332368576430567
-  },
-  {
-   "rank": 15,
-   "scenario": 1146,
-   "pred_nadir_pct": 25.924962091947357,
-   "pred_sd": 0.0781044337494721,
-   "true_nadir_pct": 5.4923087997830855,
-   "log_conc": 0.2795854043945096,
-   "ros_potency": 3.184407583712282,
-   "mlck_potency": 1.8722285981062963,
-   "cytotoxicity": 0.5125442225854592
-  },
-  {
-   "rank": 16,
-   "scenario": 368,
-   "pred_nadir_pct": 26.007566356019417,
-   "pred_sd": 0.3065847447036592,
-   "true_nadir_pct": 14.536670383784868,
-   "log_conc": 0.0007517111441960664,
-   "ros_potency": 1.984071447007587,
-   "mlck_potency": 0.5064460656711651,
-   "cytotoxicity": 3.080942609420315
-  },
-  {
-   "rank": 17,
-   "scenario": 1208,
-   "pred_nadir_pct": 26.098290210591646,
-   "pred_sd": 0.19198825697490077,
-   "true_nadir_pct": 3.288330554949531,
-   "log_conc": 0.20254514921586314,
-   "ros_potency": 1.398153964719657,
-   "mlck_potency": 1.0339073895989286,
-   "cytotoxicity": 3.2438949192834774
-  },
-  {
-   "rank": 18,
-   "scenario": 554,
-   "pred_nadir_pct": 26.59557927544026,
-   "pred_sd": 0.13448121289306617,
-   "true_nadir_pct": 1.4862583789323012,
-   "log_conc": 0.25724837209635404,
-   "ros_potency": 1.2382886961474624,
-   "mlck_potency": 1.5432248378765077,
-   "cytotoxicity": 2.8193952512006244
-  },
-  {
-   "rank": 19,
-   "scenario": 940,
-   "pred_nadir_pct": 26.778822976954245,
-   "pred_sd": 0.2005085878542036,
-   "true_nadir_pct": 1.0872008598823282,
-   "log_conc": 0.2609056577063487,
-   "ros_potency": 1.9355229275367674,
-   "mlck_potency": 0.7403431451395236,
-   "cytotoxicity": 2.1652550820512215
-  },
-  {
-   "rank": 20,
-   "scenario": 236,
-   "pred_nadir_pct": 27.026716431180112,
-   "pred_sd": 0.15091622842583508,
-   "true_nadir_pct": 2.3403580504675885,
-   "log_conc": 0.25012398846354894,
-   "ros_potency": 1.1169066030241614,
-   "mlck_potency": 0.5657765840637249,
-   "cytotoxicity": 3.6889386346854836
-  },
-  {
-   "rank": 21,
-   "scenario": 1882,
-   "pred_nadir_pct": 27.29913040582716,
-   "pred_sd": 0.13971608299842858,
-   "true_nadir_pct": 4.77421640135469,
-   "log_conc": 0.1315232456012453,
-   "ros_potency": 1.4762021641800955,
-   "mlck_potency": 2.960286317783129,
-   "cytotoxicity": 2.2740730318252314
-  },
-  {
-   "rank": 22,
-   "scenario": 1927,
-   "pred_nadir_pct": 28.06894788601694,
-   "pred_sd": 0.13114045945668587,
-   "true_nadir_pct": 1.8209336531870701,
-   "log_conc": 0.22549126324282592,
-   "ros_potency": 1.324401950417491,
-   "mlck_potency": 1.4179692982167977,
-   "cytotoxicity": 2.5014803314782865
-  },
-  {
-   "rank": 23,
-   "scenario": 1111,
-   "pred_nadir_pct": 28.188544925114886,
-   "pred_sd": 0.2610177087858633,
-   "true_nadir_pct": 20.400197519139866,
-   "log_conc": -0.07053314860676484,
-   "ros_potency": 1.9582872503022353,
-   "mlck_potency": 4.093373749841433,
-   "cytotoxicity": 2.7640912114039398
-  },
-  {
-   "rank": 24,
-   "scenario": 1553,
-   "pred_nadir_pct": 28.46995458501139,
-   "pred_sd": 0.17330023102059114,
-   "true_nadir_pct": 12.836898152755575,
-   "log_conc": 0.023534025902859402,
-   "ros_potency": 7.155731438726118,
-   "mlck_potency": 0.8731966341024849,
-   "cytotoxicity": 0.5021047521820464
-  },
-  {
-   "rank": 25,
+   "rank": 3,
    "scenario": 2150,
-   "pred_nadir_pct": 28.87930054302343,
-   "pred_sd": 0.11477061572652845,
+   "pred_nadir_pct": 0.32459539798896875,
+   "pred_sd": 0.15971954127525204,
    "true_nadir_pct": 1.2617686367737126,
    "log_conc": 0.29203535800069,
    "ros_potency": 1.0071490930781166,
@@ -1340,43 +2280,43 @@
    "cytotoxicity": 3.4425461791940415
   },
   {
-   "rank": 26,
-   "scenario": 2370,
-   "pred_nadir_pct": 28.94480833829409,
-   "pred_sd": 0.3495228816531429,
-   "true_nadir_pct": 65.15721559021424,
-   "log_conc": -0.3591061110468815,
-   "ros_potency": 1.9489178573320542,
-   "mlck_potency": 0.5693000401139521,
-   "cytotoxicity": 3.569045822044714
+   "rank": 4,
+   "scenario": 715,
+   "pred_nadir_pct": 0.5109753304681272,
+   "pred_sd": 0.1759639645655321,
+   "true_nadir_pct": 4.687522347204948,
+   "log_conc": 0.04971873851645883,
+   "ros_potency": 0.8372279077109642,
+   "mlck_potency": 1.3048682321830256,
+   "cytotoxicity": 7.1392221765061
   },
   {
-   "rank": 27,
-   "scenario": 303,
-   "pred_nadir_pct": 29.04130295689455,
-   "pred_sd": 0.11672613333046603,
-   "true_nadir_pct": 16.931562237164197,
-   "log_conc": 0.11575603911221488,
-   "ros_potency": 3.014037935219555,
-   "mlck_potency": 2.4873157299596027,
-   "cytotoxicity": 0.82054842475931
+   "rank": 5,
+   "scenario": 995,
+   "pred_nadir_pct": 0.5507784601359538,
+   "pred_sd": 0.1674561902825698,
+   "true_nadir_pct": 4.28981852175472,
+   "log_conc": 0.14993223194892974,
+   "ros_potency": 0.9566895856649648,
+   "mlck_potency": 0.51250537995241,
+   "cytotoxicity": 5.276307145830344
   },
   {
-   "rank": 28,
-   "scenario": 1266,
-   "pred_nadir_pct": 29.1654377243271,
-   "pred_sd": 0.2540407892004884,
-   "true_nadir_pct": 28.245983500365398,
-   "log_conc": -0.11156150772726973,
-   "ros_potency": 1.7493568652080398,
-   "mlck_potency": 0.6527372859226094,
-   "cytotoxicity": 3.071827299213205
+   "rank": 6,
+   "scenario": 236,
+   "pred_nadir_pct": 0.5583829674934169,
+   "pred_sd": 0.152756434414512,
+   "true_nadir_pct": 2.3403580504675885,
+   "log_conc": 0.25012398846354894,
+   "ros_potency": 1.1169066030241614,
+   "mlck_potency": 0.5657765840637249,
+   "cytotoxicity": 3.6889386346854836
   },
   {
-   "rank": 29,
+   "rank": 7,
    "scenario": 2105,
-   "pred_nadir_pct": 29.21794207571065,
-   "pred_sd": 0.09828454324317003,
+   "pred_nadir_pct": 0.5694976948339124,
+   "pred_sd": 0.1334061899112403,
    "true_nadir_pct": 0.7737677965380019,
    "log_conc": 0.27382976774419493,
    "ros_potency": 1.0460971218400705,
@@ -1384,15 +2324,257 @@
    "cytotoxicity": 2.8179251590751875
   },
   {
+   "rank": 8,
+   "scenario": 554,
+   "pred_nadir_pct": 0.7392817133893478,
+   "pred_sd": 0.12724868789496271,
+   "true_nadir_pct": 1.4862583789323012,
+   "log_conc": 0.25724837209635404,
+   "ros_potency": 1.2382886961474624,
+   "mlck_potency": 1.5432248378765077,
+   "cytotoxicity": 2.8193952512006244
+  },
+  {
+   "rank": 9,
+   "scenario": 940,
+   "pred_nadir_pct": 0.827681997400541,
+   "pred_sd": 0.11590802696467756,
+   "true_nadir_pct": 1.0872008598823282,
+   "log_conc": 0.2609056577063487,
+   "ros_potency": 1.9355229275367674,
+   "mlck_potency": 0.7403431451395236,
+   "cytotoxicity": 2.1652550820512215
+  },
+  {
+   "rank": 10,
+   "scenario": 575,
+   "pred_nadir_pct": 0.9011071831157028,
+   "pred_sd": 0.12695449000907208,
+   "true_nadir_pct": 2.5100655692138774,
+   "log_conc": 0.046478763215300194,
+   "ros_potency": 1.5845828941902516,
+   "mlck_potency": 3.58779179397747,
+   "cytotoxicity": 4.975021624763848
+  },
+  {
+   "rank": 11,
+   "scenario": 1013,
+   "pred_nadir_pct": 0.9865222573658471,
+   "pred_sd": 0.12363625805452137,
+   "true_nadir_pct": 2.803620256536916,
+   "log_conc": 0.24778366623739134,
+   "ros_potency": 1.842563979763576,
+   "mlck_potency": 1.0735718822634355,
+   "cytotoxicity": 2.8507731047089946
+  },
+  {
+   "rank": 12,
+   "scenario": 1927,
+   "pred_nadir_pct": 1.087738553599722,
+   "pred_sd": 0.11143287291299896,
+   "true_nadir_pct": 1.8209336531870701,
+   "log_conc": 0.22549126324282592,
+   "ros_potency": 1.324401950417491,
+   "mlck_potency": 1.4179692982167977,
+   "cytotoxicity": 2.5014803314782865
+  },
+  {
+   "rank": 13,
+   "scenario": 1394,
+   "pred_nadir_pct": 1.1627428705465397,
+   "pred_sd": 0.12710753574087574,
+   "true_nadir_pct": 2.2908243128112713,
+   "log_conc": 0.17113628086246604,
+   "ros_potency": 3.0393363195109067,
+   "mlck_potency": 1.0107786736365676,
+   "cytotoxicity": 1.0528480938958487
+  },
+  {
+   "rank": 14,
+   "scenario": 734,
+   "pred_nadir_pct": 1.2777452635180464,
+   "pred_sd": 0.12037146234425933,
+   "true_nadir_pct": 4.766167508089118,
+   "log_conc": 0.041412571765862084,
+   "ros_potency": 1.296614347660747,
+   "mlck_potency": 0.8872725261000788,
+   "cytotoxicity": 4.863936856997663
+  },
+  {
+   "rank": 15,
+   "scenario": 1389,
+   "pred_nadir_pct": 1.3592647181081021,
+   "pred_sd": 0.10290429630561693,
+   "true_nadir_pct": 2.529886581087631,
+   "log_conc": 0.220619329931168,
+   "ros_potency": 2.5272756049380085,
+   "mlck_potency": 1.261550407479706,
+   "cytotoxicity": 2.173314023978541
+  },
+  {
+   "rank": 16,
+   "scenario": 1208,
+   "pred_nadir_pct": 1.3902174141026196,
+   "pred_sd": 0.12258196183524799,
+   "true_nadir_pct": 3.288330554949531,
+   "log_conc": 0.20254514921586314,
+   "ros_potency": 1.398153964719657,
+   "mlck_potency": 1.0339073895989286,
+   "cytotoxicity": 3.2438949192834774
+  },
+  {
+   "rank": 17,
+   "scenario": 817,
+   "pred_nadir_pct": 1.4371987433797564,
+   "pred_sd": 0.11829652793347842,
+   "true_nadir_pct": 3.0682413947760447,
+   "log_conc": 0.2806626085347396,
+   "ros_potency": 1.0865519797188206,
+   "mlck_potency": 0.940289972705307,
+   "cytotoxicity": 2.4439525192099474
+  },
+  {
+   "rank": 18,
+   "scenario": 239,
+   "pred_nadir_pct": 1.5413283250724945,
+   "pred_sd": 0.1280389003092948,
+   "true_nadir_pct": 5.385706521842491,
+   "log_conc": 0.1698085018651653,
+   "ros_potency": 0.5011947486935855,
+   "mlck_potency": 1.1882797306693522,
+   "cytotoxicity": 3.72536251153315
+  },
+  {
+   "rank": 19,
+   "scenario": 632,
+   "pred_nadir_pct": 1.590304235212274,
+   "pred_sd": 0.12858794609865032,
+   "true_nadir_pct": 5.039886747949938,
+   "log_conc": 0.28352275741489347,
+   "ros_potency": 0.3641574928436057,
+   "mlck_potency": 0.3993944339134482,
+   "cytotoxicity": 2.6736758008691615
+  },
+  {
+   "rank": 20,
+   "scenario": 680,
+   "pred_nadir_pct": 1.7680466519244198,
+   "pred_sd": 0.10108071025398575,
+   "true_nadir_pct": 3.5271367155026168,
+   "log_conc": 0.21898569642929502,
+   "ros_potency": 2.3090418398567247,
+   "mlck_potency": 1.2389678941883322,
+   "cytotoxicity": 1.1269272689476488
+  },
+  {
+   "rank": 21,
+   "scenario": 3,
+   "pred_nadir_pct": 1.9104840848889229,
+   "pred_sd": 0.09601093617639662,
+   "true_nadir_pct": 2.891157066420573,
+   "log_conc": 0.2848374947763539,
+   "ros_potency": 1.8851814930309134,
+   "mlck_potency": 0.5400777434627217,
+   "cytotoxicity": 1.1142074759393896
+  },
+  {
+   "rank": 22,
+   "scenario": 1691,
+   "pred_nadir_pct": 2.106611602715822,
+   "pred_sd": 0.1119219825598829,
+   "true_nadir_pct": 3.672211457722358,
+   "log_conc": 0.2326425209945835,
+   "ros_potency": 3.738952642685543,
+   "mlck_potency": 2.3912848959692994,
+   "cytotoxicity": 0.39922986716467895
+  },
+  {
+   "rank": 23,
+   "scenario": 1223,
+   "pred_nadir_pct": 2.1277107529134374,
+   "pred_sd": 0.10762244886224132,
+   "true_nadir_pct": 3.3334917869076337,
+   "log_conc": 0.23440146208407703,
+   "ros_potency": 0.9719659515280158,
+   "mlck_potency": 1.5254666943151507,
+   "cytotoxicity": 2.4744411462672424
+  },
+  {
+   "rank": 24,
+   "scenario": 2161,
+   "pred_nadir_pct": 2.132398751407458,
+   "pred_sd": 0.1102055923474642,
+   "true_nadir_pct": 4.94305971894425,
+   "log_conc": 0.25136480349490836,
+   "ros_potency": 1.1722698903253808,
+   "mlck_potency": 1.0054855263660858,
+   "cytotoxicity": 2.422877977497789
+  },
+  {
+   "rank": 25,
+   "scenario": 1505,
+   "pred_nadir_pct": 2.3089974832277647,
+   "pred_sd": 0.09103594913267235,
+   "true_nadir_pct": 3.203548653603339,
+   "log_conc": 0.2812922787615993,
+   "ros_potency": 1.3056195949042664,
+   "mlck_potency": 0.492919340794798,
+   "cytotoxicity": 1.132867999623752
+  },
+  {
+   "rank": 26,
+   "scenario": 1164,
+   "pred_nadir_pct": 2.4486137689673617,
+   "pred_sd": 0.10336668310536686,
+   "true_nadir_pct": 3.915757854374821,
+   "log_conc": 0.282482421135418,
+   "ros_potency": 0.5147331328490361,
+   "mlck_potency": 1.5154851999119594,
+   "cytotoxicity": 1.9546613429819026
+  },
+  {
+   "rank": 27,
+   "scenario": 275,
+   "pred_nadir_pct": 2.505492171758667,
+   "pred_sd": 0.09161649185606548,
+   "true_nadir_pct": 4.1289503071623805,
+   "log_conc": 0.2064159884535885,
+   "ros_potency": 1.2338017967961978,
+   "mlck_potency": 0.6407318221645762,
+   "cytotoxicity": 2.1036169451433535
+  },
+  {
+   "rank": 28,
+   "scenario": 2173,
+   "pred_nadir_pct": 2.513066185022123,
+   "pred_sd": 0.08741676407143392,
+   "true_nadir_pct": 3.3277038886965498,
+   "log_conc": 0.2460873255015124,
+   "ros_potency": 2.104737647754241,
+   "mlck_potency": 0.9126441315883006,
+   "cytotoxicity": 1.4144951882332462
+  },
+  {
+   "rank": 29,
+   "scenario": 748,
+   "pred_nadir_pct": 2.58582329084225,
+   "pred_sd": 0.09722158832684538,
+   "true_nadir_pct": 4.069616561254302,
+   "log_conc": 0.21194304692094137,
+   "ros_potency": 2.615084342174678,
+   "mlck_potency": 2.9945125966768678,
+   "cytotoxicity": 0.6332368576430567
+  },
+  {
    "rank": 30,
-   "scenario": 1552,
-   "pred_nadir_pct": 29.24214322672653,
-   "pred_sd": 0.1229388646624291,
-   "true_nadir_pct": 77.69539310068158,
-   "log_conc": -0.5042937771784322,
-   "ros_potency": 0.5280125175316001,
-   "mlck_potency": 0.7322632981626163,
-   "cytotoxicity": 7.98707379703101
+   "scenario": 1829,
+   "pred_nadir_pct": 2.6798052248076147,
+   "pred_sd": 0.11774970809611363,
+   "true_nadir_pct": 9.474943204939203,
+   "log_conc": 0.10760827572241846,
+   "ros_potency": 3.540907035490112,
+   "mlck_potency": 0.970755805604974,
+   "cytotoxicity": 0.3382433055410034
   }
  ]
 }

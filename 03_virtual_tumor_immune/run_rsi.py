@@ -140,6 +140,37 @@ def twin_spec():
     inter_names += ["log_T_cell", "hinge[T_N < 20]", "avidity x (1 - ag_present)",
                     "pd1_block x exhaustion_propensity", "pd1_block x (1 - ag_present)",
                     "tgf_beta x frac_immsup", "pdl1_base x mhc_base"]
+    # ---- first-principles candidates (appended; indices 62..85) ----
+    # Immuno-oncology as a kill/birth balance:  net tumour growth = proliferation - killing.
+    # Killing flux ~ (E:T) x avidity x antigen x MHC-I x (1 - exhaustion) / (1 + PD-L1 brake)
+    #                 / (1 + TGF-beta suppression)
+    # Escape is driven by the composition of state-escape fractions and by the checkpoint
+    # "brake" ratio.  Terms below encode these dimensionless groups and their threshold hinges.
+    inter_names += [
+        "effector : target ratio (T / tumour)",
+        "killing capacity = T x avidity / (1 + T/50)",
+        "antigen presentation (ag_present x mhc_base)",
+        "checkpoint brake (pdl1_base x (1 - pd1_block))",
+        "brake : recognition ratio",
+        "PD-1 blockade hinge[pd1_block > 0.5]",
+        "exhaustion hinge[exhaustion_rate > 0.6]",
+        "avidity hinge[avidity < 0.4] (low-avidity T cells)",
+        "escape-prone composition (imm + agdown + mes)",
+        "stem-like x immunosuppressive niche",
+        "IFN-gamma tone hinge[ifn_gamma > 1] (adaptive PD-L1)",
+        "IFN-gamma x tgfb antagonism",
+        "tumour burden x kill rate (antigen load)",
+        "triple checkpoint: imm x agdown x mes",
+        "T-cell exhaustion x TGF-beta",
+        "MHC loss x IFN-gamma (IFN-resistant antigen loss)",
+        "T-cell density hinge[t_cell_n < 20] x avidity",
+        "peak killing hinge: T x avidity x ag x mhc",
+        "PD-1 blockade x T-cell help (T x block)",
+        "antigen-down fraction x PD-L1",
+        "stem-like fraction x exhaustion",
+        "mesenchymal fraction x TGF-beta",
+        "kill rate x (1 - imm fraction)",
+    ]
     special = ["log_T", "lowT", "avid_noag", "block_exh", "block_noag", "tgfb_imm", "pdl1_mhc"]
 
     def base_fn(X):
@@ -154,16 +185,48 @@ def twin_spec():
                  X[:, idx_map["pd1_block"]] * (1.0 - X[:, idx_map["ag_present"]]),
                  X[:, idx_map["tgfb"]] * X[:, idx_map["frac_immsup"]],
                  X[:, idx_map["pdl1_base"]] * X[:, idx_map["mhc_base"]]]
+        T = X[:, idx_map["t_cell_n"]]; av = X[:, idx_map["avidity"]]; ag = X[:, idx_map["ag_present"]]
+        mhc = X[:, idx_map["mhc_base"]]; pdl1 = X[:, idx_map["pdl1_base"]]; blk = X[:, idx_map["pd1_block"]]
+        exh = X[:, idx_map["exhaustion_rate"]]; tgfb = X[:, idx_map["tgfb"]]; ifn = X[:, idx_map["ifn_gamma"]]
+        fi = X[:, idx_map["frac_immsup"]]; fs = X[:, idx_map["frac_stem"]]; fa = X[:, idx_map["frac_agdown"]]
+        fm = X[:, idx_map["frac_mes"]]; kr = X[:, idx_map["kill_rate"]]
+        brake = pdl1 * (1.0 - blk)
+        recog = ag * mhc
+        cols += [
+            T / X[:, idx_map["tumor_n"]],
+            T * av / (1.0 + T / 50.0),
+            recog,
+            brake,
+            brake / (recog + 0.05),
+            np.maximum(0.0, blk - 0.5),
+            np.maximum(0.0, exh - 0.6),
+            np.maximum(0.0, 0.4 - av),
+            fi + fa + fm,
+            fs * fi,
+            np.maximum(0.0, ifn - 1.0),
+            ifn / (1.0 + tgfb),
+            X[:, idx_map["tumor_n"]] / 100.0 * kr,
+            fi * fa * fm,
+            exh * tgfb,
+            (1.0 - mhc) * ifn,
+            (T < 20).astype(float) * av,
+            np.log1p(T * av * recog),
+            T * blk / 50.0,
+            fa * pdl1,
+            fs * exh,
+            fm * tgfb,
+            kr * (1.0 - fi),
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
         slug="tumor_immune", title="Virtual Tumour–Immune Co-culture", slug_zh="虚拟肿瘤–免疫共培养",
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
-        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=6,
+        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
-        notes="Rule-based agent-based co-culture of tumour cell states and CD8+ T cells (72 h).",
+        notes="Rule-based agent-based co-culture of tumour cell states and CD8+ T cells (72 h). "
+              "Hypothesis space v2 adds kill/birth flux groups, checkpoint-brake ratios and escape-composition terms.",
     )
-
 
 def main(quick=False):
     out_dir = os.path.join(HERE, "results")
@@ -189,8 +252,10 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
-    cfg = RSIConfig(generations=45, candidates_per_gen=20, bootstrap_ensemble=40, permutation_probe=120,
-                    seed=20261217, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003)
+    cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
+                    seed=20261217, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
+                    reheat_every=40, residual_scan_prob=0.12, crossover_prob=0.06, swap_prob=0.06,
+                    milestone_gain=0.01)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Tumour–immune co-culture RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

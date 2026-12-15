@@ -115,7 +115,45 @@ def twin_spec():
     inter_names += ["notch vs wnt (balance)", "notch x tf_neuro", "wnt x tf_neuro", "shh x tf_oligo",
                     "bmp4 x tf_astro", "notch x tf_astro", "tf_neuro x tf_astro", "tf_neuro x tf_oligo",
                     "hinge[notch - wnt]", "notch^2", "tf_neuro^2"]
-    special = ["balance", "notch_tfn", "wnt_tfn", "shh_tfo", "bmp_tfa", "notch_tfa", "tfn_tfa", "tfn_tfo", "hinge_nw", "notch2", "tfn2"]
+    # ---- first-principles candidates (appended; indices 66..93) ----
+    # Four-module GRN (P/N/A/O) with Hill-2 self-activation, morphogen priming u_i, and winner-take-all
+    # cross-inhibition.  Neurogenic bias is set by
+    #   (i)  neurogenic priming   u_N = 0.8*wnt + 0.5*fgf + 0.08 - 0.30*(notch/(0.6+notch))
+    #   (ii) astrocytic priming   u_A = 0.8*notch + 0.55*bmp4 + 0.45*0.8*il6 + 0.2*th + 0.04
+    #   (iii) oligodendroglial    u_O = 0.8*shh + 0.18*fgf + 0.04
+    #   (iv) progenitor priming   u_P = 0.25*notch + 0.10*wnt + 0.05
+    # and by the TF dosage multipliers (tf_neuro, tf_astro, tf_oligo, tf_prog).  The appended
+    # genes are priming differences, lineage-attractor ratios, and TF-dosage switches.
+    inter_names += [
+        "neurogenic priming u_N",
+        "astrocytic priming u_A",
+        "oligodendroglial priming u_O",
+        "progenitor priming u_P",
+        "neurogenic - astrocytic drive",
+        "neurogenic - oligodendroglial drive",
+        "neurogenic - progenitor drive",
+        "Notch inhibition of neurogenesis (saturating)",
+        "pro-neural switch (Wnt + FGF) hinge[drive > 0.6]",
+        "BMP + IL-6 astrocytic surge",
+        "Notch + BMP astrocytic commitment gate",
+        "neurogenic TF hinge[tf_neuro > 0.5 log2]",
+        "astrocytic TF hinge[tf_astro > 0.5 log2] (gliogenic shift)",
+        "TF dominance tf_neuro / (tf_neuro + tf_astro + tf_oligo)",
+        "TF neuro : astro ratio",
+        "Shh + FGF oligodendroglial synergy",
+        "Wnt x FGF x tf_neuro (pro-neural triad)",
+        "Notch x BMP x IL-6 (astrocytic triad)",
+        "progenitor self-renewal drive (Notch + Wnt)",
+        "neurogenic TF x (1 - Notch)",
+        "mitogen hinge: FGF + Wnt + Shh (total morphogen load)",
+        "FGF hinge[drive > 0.8] (caudalising)",
+        "BMP x LIF/IL-6 x th (reactive astrocyte triad)",
+        "neurogenic commitment square[ring drive]",
+        "Shh x (1 - Notch) (ventral neurogenesis disinhibition)",
+        "Wnt x BMP (dorsal-ventral antagonism)",
+        "tf_neuro x tf_prog",
+        "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
+    ]
 
     def base_fn(X):
         return X
@@ -133,16 +171,51 @@ def twin_spec():
                  np.maximum(0.0, X[:, idx_map["notch"]] - X[:, idx_map["wnt"]]),
                  X[:, idx_map["notch"]] ** 2,
                  X[:, idx_map["tf_neuro"]] ** 2]
+        # morphogens raw (linear doses); TF dosages in log units -> recover multipliers
+        wnt = X[:, idx_map["wnt"]]; shh = X[:, idx_map["shh"]]; bmp = X[:, idx_map["bmp4"]]
+        notch = X[:, idx_map["notch"]]; fgf = X[:, idx_map["fgf"]]; th = X[:, idx_map["th"]]; il6 = X[:, idx_map["il6"]]
+        tfn = np.exp(X[:, idx_map["tf_neuro"]]); tfa = np.exp(X[:, idx_map["tf_astro"]])
+        tfo = np.exp(X[:, idx_map["tf_oligo"]]); tfp = np.exp(X[:, idx_map["tf_prog"]])
+        uN = 0.8 * wnt + 0.5 * fgf + 0.08 - 0.30 * (notch / (0.6 + notch))
+        uA = 0.8 * notch + 0.55 * bmp + 0.45 * 0.8 * il6 + 0.2 * th + 0.04
+        uO = 0.8 * shh + 0.18 * fgf + 0.04
+        uP = 0.25 * notch + 0.10 * wnt + 0.05
+        ring = 0.8 * wnt + 0.5 * fgf - 0.30 * (notch / (0.6 + notch))
+        cols += [
+            uN, uA, uO, uP,
+            uN - uA, uN - uO, uN - uP,
+            notch / (0.6 + notch),
+            np.maximum(0.0, ring - 0.6),
+            bmp + il6,
+            (notch > 0.5).astype(float) * (bmp > 0.5).astype(float),
+            np.maximum(0.0, X[:, idx_map["tf_neuro"]] - 0.5),
+            np.maximum(0.0, X[:, idx_map["tf_astro"]] - 0.5),
+            tfn / (tfn + tfa + tfo),
+            X[:, idx_map["tf_neuro"]] - X[:, idx_map["tf_astro"]],
+            shh * fgf,
+            wnt * fgf * tfn,
+            notch * bmp * il6,
+            notch + wnt,
+            tfn * (1.0 - notch),
+            fgf + wnt + shh,
+            np.maximum(0.0, fgf - 0.8),
+            bmp * il6 * th,
+            np.maximum(0.0, ring) ** 2,
+            shh * (1.0 - notch),
+            wnt * bmp,
+            X[:, idx_map["tf_neuro"]] * X[:, idx_map["tf_prog"]],
+            tfa * notch,
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
         slug="neural_stem_cell", title="Virtual Neural Stem Cell", slug_zh="虚拟神经干细胞",
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
-        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=6,
+        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
-        notes="Four-module GRN (progenitor / neuronal / astrocytic / oligodendroglial) with cross-inhibition and morphogen inputs.",
+        notes="Four-module GRN (progenitor / neuronal / astrocytic / oligodendroglial) with cross-inhibition and morphogen inputs. "
+              "Hypothesis space v2 adds module-priming drives, lineage-drive differences and TF-dosage switches.",
     )
-
 
 def main(quick=False):
     out_dir = os.path.join(HERE, "results")
@@ -168,8 +241,10 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
-    cfg = RSIConfig(generations=45, candidates_per_gen=20, bootstrap_ensemble=40, permutation_probe=120,
-                    seed=20261222, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003)
+    cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
+                    seed=20261222, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
+                    reheat_every=40, residual_scan_prob=0.12, crossover_prob=0.06, swap_prob=0.06,
+                    milestone_gain=0.01)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Neural stem cell RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

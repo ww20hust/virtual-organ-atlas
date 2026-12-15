@@ -111,7 +111,41 @@ def twin_spec():
             inter_names.append(f"{da} x {db}")
             pairs.append((idx_map[da], idx_map[db]))
     inter_names += ["log_conc^2", "ros_potency^2", "cystotoxicity_hinge", "conc x ros x mlck"]
-    special = ["log2", "ros2", "toxhinge", "triple"]
+    # ---- first-principles candidates (appended; indices 32..55) ----
+    # TEER is read out from the paracellular gate:  R ~ Via * Cldn*Occ*sqrt(ZO1) / (1 + alpha*Cldn2).
+    # The ODE steady states give, for each stress axis, a dimensionless "insult load":
+    #   ROS   load  ~ exposure x ROS potency / ROS clearance       (antioxidant capacity)
+    #   MLCK  load  ~ exposure x MLCK potency                      (contractile TJ opening)
+    #   pore  load  ~ exposure x pore induction x Cldn2 / kd        (claudin-2 pore pathway)
+    #   death load  ~ exposure^2 x cytotoxicity / (1+0.15 E^2) x Via  (viability loss)
+    # The barrier fails when the SUM of these loads exceeds the junctional reserve; hence the
+    # co-stress sums, ratios and "dominant-axis" terms below.
+    inter_names += [
+        "ROS load (E x ROS potency / clearance)",
+        "MLCK load (E x MLCK potency)",
+        "pore load (E x pore induction)",
+        "cytotoxic load (E^2 x cytotoxicity)",
+        "mitigated exposure E / (1 + 0.15 E^2)",
+        "ROS load x MLCK load (oxidative + contractile co-stress)",
+        "ROS load x cytotoxic load",
+        "MLCK load x pore load",
+        "ROS load : clearance ratio (ROS potency / clearance)",
+        "ROS load hinge[load > 2]",
+        "cytotoxicity hinge[cytotox > 1.5] (lethal regime)",
+        "exposure hinge[E > 1.2]",
+        "triple: ROS x MLCK x cytotoxicity",
+        "ROS clearance hinge[clearance < 0.6] (antioxidant failure)",
+        "pore induction x claudin-2 / kd",
+        "square[E] x ROS potency",
+        "high-concentration x low clearance",
+        "MLCK potency hinge[mlck > 1.5]",
+        "ROS potency x pore induction",
+        "claudin-2 induction by stress (E x (ROS+MLCK) x alpha)",
+        "total insult load sum",
+        "ROS load x square[E]",
+        "pore-induction hinge[pore > 1.5]",
+        "ROS load x ROS clearance",
+    ]
 
     def base_fn(X):
         return X
@@ -121,16 +155,44 @@ def twin_spec():
         cols += [X[:, 0] ** 2, X[:, 1] ** 2,
                  np.maximum(0.0, X[:, 4] - 1.2) ** 2,
                  X[:, 0] * X[:, 1] * X[:, 2]]
+        E = np.exp(X[:, 0] - 0.7)                                  # exposure recovered from log10 conc
+        ros_p = X[:, 1]; mlck_p = X[:, 2]; pore = X[:, 3]; tox = X[:, 4]
+        clr = X[:, idx_map["ros_clearance"]]; c2a = X[:, idx_map["claudin2_alpha"]]; c2kd = X[:, idx_map["cldn2_kd"]]
+        l_ros = E * ros_p / clr
+        l_mlck = E * mlck_p
+        l_pore = E * pore
+        l_death = E ** 2 * tox / (1.0 + 0.15 * E ** 2)
+        e_mit = E / (1.0 + 0.15 * E ** 2)
+        cols += [
+            l_ros, l_mlck, l_pore, l_death, e_mit,
+            l_ros * l_mlck, l_ros * l_death, l_mlck * l_pore,
+            ros_p / clr,
+            np.maximum(0.0, l_ros - 2.0),
+            np.maximum(0.0, tox - 1.5),
+            np.maximum(0.0, E - 1.2),
+            ros_p * mlck_p * tox,
+            np.maximum(0.0, 0.6 - clr),
+            pore * c2a / c2kd,
+            E ** 2 * ros_p,
+            (E > 1.2).astype(float) * np.maximum(0.0, 0.8 - clr),
+            np.maximum(0.0, mlck_p - 1.5),
+            ros_p * pore,
+            E * (ros_p + mlck_p) * c2a,
+            l_ros + l_mlck + l_pore + l_death,
+            l_ros * E,
+            np.maximum(0.0, pore - 1.5),
+            l_ros * clr,
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
         slug="gut_epithelium", title="Virtual Intestinal Epithelium", slug_zh="虚拟肠上皮屏障",
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
-        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=6,
+        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
-        notes="Tight-junction turnover (claudins, occludin, ZO-1, claudin-2, MLCK, ROS, viability) ODE model with TEER readout.",
+        notes="Tight-junction turnover (claudins, occludin, ZO-1, claudin-2, MLCK, ROS, viability) ODE model with TEER readout. "
+              "Hypothesis space v2 adds insult-load fluxes derived from the TJ steady states.",
     )
-
 
 def main(quick=False):
     out_dir = os.path.join(HERE, "results")
@@ -157,8 +219,10 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
-    cfg = RSIConfig(generations=45, candidates_per_gen=20, bootstrap_ensemble=40, permutation_probe=120,
-                    seed=20261218, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003)
+    cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
+                    seed=20261218, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
+                    reheat_every=40, residual_scan_prob=0.12, crossover_prob=0.06, swap_prob=0.06,
+                    milestone_gain=0.01)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Gut epithelium RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

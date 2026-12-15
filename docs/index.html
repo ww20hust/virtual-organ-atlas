@@ -71,6 +71,7 @@ section{padding:44px 0}
 .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:22px;flex-wrap:wrap}
 .sec-head h2{font-size:clamp(26px,3vw,36px)}
 .sec-head .sub{font-size:14px;color:var(--ink-2);max-width:560px}
+.sec-head .sub.wide{max-width:760px}
 
 /* ---------- organ grid ---------- */
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
@@ -227,7 +228,58 @@ details.tableview td,details.tableview th{padding:7px 8px}
 .lcell-log .ok{color:var(--good)}
 .lcell-log .no{color:var(--ink-3)}
 .lcell-log .dim{opacity:.55}
+.lcell-log .ms{color:var(--accent-ink);font-weight:600}
 @media (prefers-reduced-motion:reduce){.live-dot{animation:none}.lcell-chip.bump{animation:none}}
+
+/* ---------- first principles, milestones, horizon ---------- */
+.fp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media (max-width:1080px){.fp-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.fp-grid{grid-template-columns:1fr}}
+.fp-card{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:14px 15px 13px;position:relative;overflow:hidden}
+.fp-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--c)}
+.fp-card .no{font-family:var(--font-mono);font-size:11px;color:var(--ink-3)}
+.fp-card h4{font-family:var(--font-display);font-size:17px;font-weight:600;margin:4px 0 6px}
+.fp-card p{margin:0;font-size:13px;color:var(--ink-2)}
+.fp-card .law{font-family:var(--font-display);font-style:italic;color:var(--ink);font-size:13.5px;margin-bottom:8px}
+.fp-card .meta{font-size:11.5px;color:var(--ink-3);margin-top:9px;font-variant-numeric:tabular-nums}
+.fp-card .meta b{color:var(--ink-2);font-weight:600}
+.vision{background:linear-gradient(135deg,var(--accent-wash),var(--surface) 70%);border:1px solid var(--rule);border-radius:var(--radius);padding:26px 28px;display:grid;grid-template-columns:1.25fr 1fr;gap:30px}
+@media (max-width:900px){.vision{grid-template-columns:1fr}}
+.vision h3{font-size:clamp(22px,2.6vw,30px);margin:0 0 10px}
+.vision p{margin:0 0 10px;color:var(--ink-2);font-size:14px}
+.vision .caveat{font-size:12.5px;color:var(--ink-2);border-left:3px solid var(--warn);padding:8px 12px;background:var(--surface);border-radius:0 8px 8px 0}
+.ladder{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.ladder li{display:grid;grid-template-columns:26px 1fr auto;gap:8px;align-items:center;font-size:12.5px;padding:5px 8px;border-radius:7px;background:var(--surface);border:1px solid var(--rule)}
+.ladder .r{font-family:var(--font-mono);font-size:11px;color:var(--ink-3)}
+.ladder .st{font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:1px 7px;border-radius:999px}
+.ladder .st.built{background:var(--good-wash);color:var(--good)}
+.ladder .st.next{background:var(--accent-wash);color:var(--accent-ink)}
+.ladder .st.far{background:var(--surface-2);color:var(--ink-3)}
+.ms-board{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (max-width:900px){.ms-board{grid-template-columns:1fr}}
+.ms-card{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:13px 15px 12px;min-width:0}
+.ms-card .h{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}
+.ms-card .h b{font-size:13.5px}
+.ms-card .h .n{margin-left:auto;font-size:11.5px;color:var(--ink-3);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ms-card .h .n b{color:var(--accent-ink);font-size:12px}
+.ms-card svg{display:block;width:100%;height:34px;overflow:visible}
+.ms-card .last{font-size:11.5px;color:var(--ink-2);font-family:var(--font-mono);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ms-card .last .star{color:var(--accent-ink);font-weight:700}
+.ms-list{display:grid;gap:0;font-size:12.5px}
+.ms-row{display:grid;grid-template-columns:78px 1fr 70px 64px 56px;gap:10px;align-items:baseline;padding:7px 2px;border-bottom:1px solid var(--rule)}
+.ms-row:last-child{border-bottom:none}
+.ms-row .g{font-family:var(--font-mono);font-size:11.5px;color:var(--accent-ink);font-weight:600;white-space:nowrap}
+.ms-row .d{font-variant-numeric:tabular-nums;color:var(--good);font-weight:600;white-space:nowrap}
+.ms-row .o{color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ms-row .k{font-size:11px;color:var(--ink-3);white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:620px){.ms-row{grid-template-columns:70px 1fr 58px}.ms-row .k.hide-s{display:none}}
+.fp-detail{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:18px 20px;margin-top:18px}
+.fp-detail h4{font-family:var(--font-display);font-size:18px;font-weight:600;margin:0 0 8px}
+.fp-detail .law{font-family:var(--font-display);font-style:italic;font-size:16px;color:var(--ink);margin:0 0 10px;line-height:1.45}
+.fp-detail ol{margin:0 0 10px;padding-left:20px;color:var(--ink-2);font-size:13.5px}
+.fp-detail ol li{margin-bottom:6px}
+.fp-detail p{font-size:13.5px;color:var(--ink-2);margin:0 0 8px}
+.fp-detail .lab{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);margin:10px 0 3px}
 
 footer{border-top:1px solid var(--rule);margin-top:50px;padding:30px 0 50px;font-size:13px;color:var(--ink-2)}
 footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:28px}
@@ -263,7 +315,7 @@ footer a{color:var(--ink-2)}
   <div class="wrap cols">
     <div>
       <div style="font-family:var(--font-display);font-size:20px;color:var(--ink);margin-bottom:8px">Virtual Organ Atlas</div>
-      <p style="margin:0;max-width:420px">Eight mechanistic virtual tissues. Each is a simulation-grounded structured model whose interaction architecture was discovered by verifier-gated recursive self-improvement (RSI) on held-out virtual perturbations. Research software; not a medical device. Predictions are computational phenotypes, not clinical claims.</p>
+      <p style="margin:0;max-width:420px">Eight mechanistic virtual tissues, each built from first principles and evolved by 120 generations of verifier-gated recursive self-improvement (RSI). Every major improvement is recorded as a milestone. Research software; not a medical device. Predictions are computational phenotypes, not clinical claims. Long-horizon goal: a virtual personalised human brain — see <a href="#/horizon">Horizon</a>.</p>
     </div>
     <div>
       <h5>Method</h5>
@@ -313,6 +365,8 @@ function boot(){
   const finish = (data)=>{ DATA = data; const nav = $('#nav');
     nav.append(el('a',{href:'#/', 'data-r':'home'}, 'Overview'));
     nav.append(el('a',{href:'#/method', 'data-r':'method'}, 'Method'));
+    nav.append(el('a',{href:'#/first-principles', 'data-r':'first-principles'}, 'First principles'));
+    nav.append(el('a',{href:'#/horizon', 'data-r':'horizon'}, 'Horizon'));
     for(const o of DATA.organs) nav.append(el('a',{href:'#/'+o.slug, 'data-r':o.slug, title:o.title}, String(o.index).padStart(2,'0')));
     route();
     const mq = window.matchMedia('(prefers-color-scheme: dark)'); if(mq.addEventListener) mq.addEventListener('change', ()=>{ route(); });
@@ -328,12 +382,16 @@ function route(){
   if(!DATA) return;
   const h = location.hash.replace(/^#\/?/, '');
   const app = $('#app');
-  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active', a.getAttribute('data-r')===h || (h===''&&a.getAttribute('data-r')==='home')));
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active', a.getAttribute('data-r')===h || (h.startsWith('fp-')&&a.getAttribute('data-r')==='first-principles') || (h===''&&a.getAttribute('data-r')==='home')));
   window.scrollTo(0,0);
   $('#tip').style.opacity = 0;
   stopLive();
+  if(!(h.startsWith('fp-'))) { /* fp anchors scroll after render */ }
   if(h==='' || h==='home'){ renderHome(app); }
   else if(h==='method'){ renderMethod(app); }
+  else if(h==='first-principles'){ renderFirstPrinciples(app); }
+  else if(h.startsWith('fp-')){ renderFirstPrinciples(app); const tgt=document.getElementById(h); if(tgt) tgt.scrollIntoView(); }
+  else if(h==='horizon'){ renderHorizon(app); }
   else { const o = DATA.organs.find(x=>x.slug===h); if(o) renderOrgan(app, o); else renderHome(app); }
 }
 
@@ -376,7 +434,8 @@ function renderHome(app){
     el('div',{class:'wrap'},
       el('div',{class:'eyebrow'}, 'Eight virtual organs · live verifier-gated RSI'),
       el('h1',{style:'font-size:clamp(30px,4vw,48px);max-width:900px', html:'Biology, simulated until it <em>learns its own rules</em>.'}),
-      el('p',{class:'lede', style:'margin-top:14px;max-width:820px'}, 'Each organ is a mechanistic simulation whose phenotype library trains a compact structured twin. Below, all eight RSI loops replay their recorded evolution generation by generation: propose a mutation, evaluate it on the development split, keep it only if it improves — and finally face the held-out statistical gate.')
+      el('p',{class:'lede', style:'margin-top:14px;max-width:820px'}, 'Each organ is built from first principles — membrane charge balance, metabolic mass balance, receptor–ligand kill flux, paracellular conductance, feedback loop gain, stimulus–secretion coupling, spindle mechanics, gene-regulatory priming — and its phenotype library trains a compact structured twin. Below, all eight RSI loops replay 120 recorded generations in lockstep: propose a mutation, evaluate it on the development split, keep it only if it improves. ★ marks every major improvement (≥ +0.01 dev R²), and at the end every organ faces the held-out statistical gate.'),
+      el('p',{style:'margin-top:10px;font-size:13.5px;color:var(--ink-2)'}, el('a',{href:'#/first-principles'}, 'How first principles work here →'), ' · ', el('a',{href:'#/horizon'}, 'Where this is going: a virtual personalised human brain →'))
     )
   ));
 
@@ -416,6 +475,8 @@ function renderHome(app){
     const geneEl = el('span',null, el('b',null,'0'), ' genes');
     const chip = el('div',{class:'lcell-chip'}, 'prior: sign-constrained linear model');
     const logEl = el('div',{class:'lcell-log'});
+    const msByGen = new Map((o.milestones||[]).map(m=>[m.gen, m]));
+    const msEl = el('span',null, el('b',null,'0'), ' ★');
     const fill = el('i'); const genBar = el('div',{class:'lcell-gen'}, fill);
 
     const s = svg('svg',{viewBox:`0 0 ${SPARK_W} ${SPARK_H}`, preserveAspectRatio:'none', role:'img', 'aria-label':o.title+' dev-split R² during RSI'});
@@ -434,7 +495,7 @@ function renderHome(app){
         el('div',{class:'lcell-r2'}, r2v, r2lab, r2up),
         spark
       ),
-      el('div',{class:'lcell-meta'}, genEl, accEl, geneEl),
+      el('div',{class:'lcell-meta'}, genEl, accEl, geneEl, msEl),
       genBar,
       chip,
       el('div',{class:'lcell-log'})
@@ -445,7 +506,7 @@ function renderHome(app){
     cell.addEventListener('click', open);
     cell.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(); } });
     grid.append(cell);
-    return {o, idx, color, hist, N, baseDev, sx, sy, badge, r2v, r2lab, r2up, genEl, accEl, geneEl, chip, logEl, fill, genBar, area, trace, head, cell, s, lastGen:-1, lastChip:'', intD:'', done:false};
+    return {o, idx, color, hist, N, baseDev, sx, sy, badge, r2v, r2lab, r2up, genEl, accEl, geneEl, msEl, msByGen, chip, logEl, fill, genBar, area, trace, head, cell, s, lastGen:-1, lastChip:'', intD:'', done:false};
   });
 
   // global counters
@@ -459,12 +520,16 @@ function renderHome(app){
       c.logEl.innerHTML=''; c.chip.textContent='prior: sign-constrained linear model'; c.chip.classList.remove('bump');
       c.badge.textContent='queued'; c.badge.className='lcell-badge'; c.cell.classList.remove('running');
       c.r2v.textContent=fmt(c.baseDev); c.r2lab.textContent='dev R²'; c.r2lab.style.color=''; c.r2up.textContent=''; c.r2up.style.color='';
-      c.genEl.firstChild.textContent='gen 0'; c.accEl.firstChild.textContent='0'; c.geneEl.firstChild.textContent='0';
+      c.genEl.firstChild.textContent='gen 0'; c.accEl.firstChild.textContent='0'; c.geneEl.firstChild.textContent='0'; c.msEl.firstChild.textContent='0';
       c.fill.style.width='0%'; c.trace.setAttribute('d',''); c.area.setAttribute('d',''); c.head.setAttribute('opacity',0);
     });
     liveCount.textContent = 'gen 0 / '+MAXN+' · 0 / '+totTried.toLocaleString()+' candidates tried';
     liveStatus.textContent = 'Live RSI console';
   }
+
+  // replay pacing: keep the 8 x 120-generation replay to roughly 35 s at 1×
+  // (a single global cursor advances one generation per TICK_MS)
+  const TICK_MS = Math.max(90, Math.min(130, 36000 / (120 * 4)));
 
   // draw one organ's integer state at generation g (0..N)
   function paint(c, g){
@@ -535,6 +600,16 @@ function renderHome(app){
     const acc = c.hist.slice(0,g+1).reduce((a,h)=>a+h.accepted,0);
     c.accEl.firstChild.textContent = acc;
     c.geneEl.firstChild.textContent = rec.active.length;
+    // ★ milestone: a major improvement (>= +0.01 dev R^2 over the last milestone)
+    const genNo = g+1;
+    let msCount = 0; for(const k of c.msByGen.keys()) if(k>0 && k<=genNo) msCount++;
+    c.msEl.firstChild.textContent = msCount;
+    if(c.msByGen.has(genNo) && rec.accepted>0){
+      const m = c.msByGen.get(genNo);
+      const mv = (m.origin||'').split(':')[1] || 'mutation';
+      pushLog(c, `★ gen ${String(genNo).padStart(3,'0')} +${m.delta.toFixed(3)} dev · ${m.n_genes} genes · ${mv.slice(0,26)}`, 'ms');
+      c.cell.classList.remove('milestone'); void c.cell.offsetWidth; c.cell.classList.add('milestone');
+    }
     // archive chip: update when the active interaction set changes
     const activeKey = rec.active.join('|');
     if(activeKey !== c.lastChip){
@@ -559,7 +634,6 @@ function renderHome(app){
   let playing = !reduceMotion;
   let speed = 1;
   const SPEEDS = [1, 2, 4];
-  const TICK_MS = 130;                    // real ms per generation at 1×
   let lastTs = null;
 
   function syncedCount(){
@@ -689,12 +763,77 @@ function renderHome(app){
     el('div',{class:'pipeline'}, steps.map(s=>el('div',{class:'step'}, el('div',{class:'k'}, s[0]), el('h4',null,s[1]), el('p',null,s[2]))))
   )));
 
+  // ---------- RSI major-improvement milestones (every organ, from the 120-generation runs) ----------
+  {
+    const board = el('div',{class:'ms-board'});
+    organs.forEach((o,i)=>{
+      const color = ORG_COLORS[i];
+      const hist = o.history, N = hist.length, baseDev = o.history_base_dev;
+      const ms = (o.milestones||[]).filter(m=>m.gen>0);
+      const all = [baseDev, ...hist.map(h=>h.best_dev_score)].filter(v=>v!=null);
+      const lo = Math.min(...all), hi = Math.max(...all), span=(hi-lo)||1;
+      const W=300, H=34, P=3;
+      const sx = g => P + (W-2*P) * g/N, sy = v => H-P - (H-2*P)*(v-lo)/span;
+      const sv = svg('svg',{viewBox:`0 0 ${W} ${H}`, preserveAspectRatio:'none', role:'img', 'aria-label':o.title+' milestones on the dev R² trajectory'});
+      let d=''; hist.forEach((h,k)=>{ d += (k===0?'M':'L')+sx(h.gen).toFixed(1)+' '+sy(h.best_dev_score).toFixed(1)+' '; });
+      sv.append(svg('line',{x1:0,x2:W,y1:sy(baseDev),y2:sy(baseDev),stroke:'var(--axis)','stroke-width':1,'stroke-dasharray':'4 3'}));
+      sv.append(svg('path',{d, fill:'none', stroke:color, 'stroke-width':2, 'stroke-linejoin':'round', 'stroke-linecap':'round'}));
+      ms.forEach(m=>{
+        const cx=sx(m.gen), cy=sy(m.dev_score);
+        const g = svg('g',{});
+        g.append(svg('circle',{cx, cy, r:4.6, fill:'var(--accent-ink)', stroke:'var(--surface)','stroke-width':1.5}));
+        g.append(svg('circle',{cx:cx-1.2, cy:cy-1.2, r:1.2, fill:'var(--surface)'}));
+        g.style.cursor='default';
+        const tip = $('#tip');
+        g.addEventListener('pointerenter', ev=>{ tip.innerHTML=''; tip.append(el('div',{class:'tl', style:'margin-bottom:3px'}, o.title+' · milestone gen '+m.gen)); const r1=el('div',{class:'tip-row'}); r1.append(el('span',null,'dev R²')); r1.append(el('span',{class:'tv'}, m.dev_score.toFixed(4)+'  (+'+m.delta.toFixed(3)+')')); tip.append(r1); const r2=el('div',{class:'tip-row'}); r2.append(el('span',null,'genes / move')); r2.append(el('span',{class:'tv'}, m.n_genes+' · '+((m.origin||'').split(':')[1]||'').slice(0,30))); tip.append(r2); tip.style.opacity=1; tip.style.left=Math.min(window.innerWidth-280,ev.clientX+14)+'px'; tip.style.top=(ev.clientY-12)+'px'; });
+        g.addEventListener('pointerleave', ()=>{ $('#tip').style.opacity=0; });
+        sv.append(g);
+      });
+      const last = ms[ms.length-1];
+      const lastTxt = last ? ('★ gen '+last.gen+' · +'+last.delta.toFixed(3)+' dev · '+((last.origin||'').split(':')[1]||'').slice(0,34)) : '';
+      board.append(el('div',{class:'ms-card'},
+        el('div',{class:'h'}, el('span',{style:`display:inline-block;width:8px;height:8px;border-radius:50%;background:${color}`}), el('b',null, o.title.replace(/^Virtual /,'')), el('span',{class:'n'}, ms.length+' ★ · final dev '+fmt(hist[N-1].best_dev_score))),
+        sv,
+        el('div',{class:'last', title:lastTxt}, lastTxt)
+      ));
+    });
+    const totMs = organs.reduce((a,o)=>a+((o.milestones||[]).filter(m=>m.gen>0).length),0);
+    app.append(el('section',null, el('div',{class:'wrap'},
+      el('div',{class:'sec-head'}, el('h2',null,'Major RSI improvements, logged as milestones'),
+        el('div',{class:'sub'}, 'Every point where the best dev-split R² rose by at least +0.01 over the previous milestone — '+totMs+' milestones across the eight 120-generation runs. Hover a ★ for the generation, gain, gene count and the move that produced it. The site is rebuilt from the same records, so each new milestone appears here when a run lands.')),
+      board))
+    );
+  }
+
+  // ---------- first principles (compact) ----------
+  {
+    const cards = organs.map((o,i)=>{
+      const fp = o.first_principles||{}; const ops=o.rsi_ops||{};
+      const card = el('a',{class:'fp-card', href:'#/first-principles', style:`--c:${ORG_COLORS[i]}`},
+        el('div',{class:'no'}, String(o.index).padStart(2,'0')+' · '+o.slug.replace(/_/g,' ')),
+        el('h4',null, o.title.replace(/^Virtual /,'')),
+        el('p',{style:'color:var(--ink);font-family:var(--font-display);font-style:italic;font-size:14px;line-height:1.35;margin:0 0 8px'}, '“'+o.headline+'”'),
+        el('p',null, (fp.derivation||[]).length+' first-principles derivations → '+(o.n_inter_candidates)+' candidate genes → '+o.active_interactions.length+' kept by the gate.')
+      );
+      return card;
+    });
+    app.append(el('section',null, el('div',{class:'wrap'},
+      el('div',{class:'sec-head'}, el('h2',null,'Virtualise from first principles'),
+        el('div',{class:'sub'}, 'No organ is a black box. Each starts from one physical law — a conservation law, a balance, a loop gain or a rate equation — and RSI may only hypothesise terms that the law allows. ', el('a',{href:'#/first-principles'}, 'Read the derivations →'))),
+      el('div',{class:'fp-grid'}, cards))
+    ));
+  }
+
+  // ---------- horizon / ultimate goal ----------
+  app.append(horizonBand(true));
+
   // leaderboard
   const rows = organs.map((o,i)=>{
     const hm=hmOf(o);
     return el('tr',null,
       el('td',null, el('span',{style:`display:inline-block;width:8px;height:8px;border-radius:50%;background:${ORG_COLORS[i]};margin-right:8px`}), el('a',{class:'namelink', href:'#/'+o.slug}, o.title)),
       el('td',{class:'num'}, String(o.data.n_scenarios).toLocaleString()),
+      el('td',{class:'num'}, (o.rsi_ops? o.rsi_ops.generations : o.history.length)),
       el('td',{class:'num'}, fmt(hm.baseline_r2)),
       el('td',{class:'num'}, el('b',null, fmt(hm.evolved_r2))),
       el('td',null, el('div',{class:'bar', style:'width:120px'}, el('i',{style:`width:${Math.max(0,Math.min(100,hm.evolved_r2*100))}%;background:${ORG_COLORS[i]}`}))),
@@ -705,12 +844,157 @@ function renderHome(app){
     );
   });
   app.append(el('section',null, el('div',{class:'wrap'},
-    el('div',{class:'sec-head'}, el('h2',null,'Evidence ledger'), el('div',{class:'sub'}, 'All numbers are from the untouched test split. “Probes” = label-permutation false-pass rate / leakage-probe verdict. ' + tierA + ' organ reaches Tier A, ' + tierB + ' reach Tier B.')),
+    el('div',{class:'sec-head'}, el('h2',null,'Evidence ledger'), el('div',{class:'sub'}, 'All numbers are from the untouched test split. “Probes” = label-permutation false-pass rate / leakage-probe verdict. ' + tierA + ' organs reach Tier A, ' + tierB + ' reach Tier B. Every organ ran ' + Math.min(...organs.map(o=>o.history.length)) + ' verifier-gated generations.')),
     el('div',{class:'table-wrap'}, el('table',null,
-      el('thead',null, el('tr',null, ['Organ','Scenarios','Prior R²','Evolved R²','','Δ R²','Genes kept','Probes (perm / leak)','Tier'].map((t,j)=>el('th',{class: j>=1&&j<=6?'num':''}, t)))),
+      el('thead',null, el('tr',null, ['Organ','Scenarios','Gen','Prior R²','Evolved R²','','Δ R²','Genes kept','Probes (perm / leak)','Tier'].map((t,j)=>el('th',{class: j>=1&&j<=7?'num':''}, t)))),
       el('tbody',null, rows)))
   )));
 }
+
+
+/* ---------- HORIZON: the long-horizon north star ---------- */
+function horizonBand(compact){
+  const sec = el('section',{id:'horizon-band'}, el('div',{class:'wrap'}));
+  const inner = el('div',{class:'vision'});
+  const left = el('div',null,
+    el('div',{class:'eyebrow', style:'margin-bottom:8px'}, 'Ultimate goal · north star'),
+    el('h3',null, 'A virtual personalised human brain — consciousness preserved.'),
+    el('p',null, 'The end state this atlas points at: a person’s own biology, modelled from their own data from molecule to organ to brain, simulated forward in time, improved by a self-correcting loop like the one on this site. If every organ of a body can be virtualised, personalised and kept learning, then a mind’s physical substrate — its brain — could in principle be modelled with a fidelity that outlasts the tissue. That is what “consciousness preserved” means here: continuity of a human mind through a faithful virtual model of the brain that carries it.'),
+    el('p',null, 'The honest position: we are eight cell- and tissue-scale simulators, two orders of magnitude of scale short of a brain. Nobody has modelled a brain at this fidelity, and nobody knows how consciousness arises from physical structure. It is a direction, not a promise — and every claim on this site is held to the same verifier gate that this north star would demand.')
+  );
+  const right = el('div');
+  if(compact){
+    right.append(el('ol',{class:'ladder'}, [
+      ['01','Eight virtual organs · verifier-gated RSI','built','built'],
+      ['02','Coupled multi-organ physiology (heart–liver–immune–gut–lung–β-cell axes)','next','next'],
+      ['03','A virtual patient avatar from personal omics, imaging and wearable data','far','far'],
+      ['04','A virtual personalised human brain (whole-brain, cell-resolved, dynamic)','far','far'],
+      ['05','Continuity of mind through a faithful brain model — consciousness preserved','far','far'],
+    ].map(r=>el('li',null, el('span',{class:'r'}, r[0]), el('span',{class: r[0]==='05'?'muted':''}, r[1]), el('span',{class:'st '+r[2]}, r[3])))));
+    right.append(el('p',{class:'caveat', style:'margin-top:12px'}, 'Rungs 02–05 are not built. They are the research programme this atlas is a first rung of. ', el('a',{href:'#/horizon'}, 'Read the full horizon →')));
+  }
+  inner.append(left, right);
+  sec.firstChild.append(inner);
+  return sec;
+}
+
+function renderHorizon(app){
+  app.innerHTML=''; app.style.removeProperty('--c');
+  app.append(el('section',{class:'hero', style:'padding-bottom:8px'}, el('div',{class:'wrap'},
+    el('div',{class:'eyebrow'}, 'Horizon'),
+    el('h1',{html:'Ultimate goal: a <em>virtual personalised human brain</em> — consciousness preserved.'}),
+    el('p',{class:'lede'}, 'A north star should be far enough to organise decades of work and honest enough to be stated for what it is. Here is the ladder from this atlas to that goal, what each rung requires, and what is — today — not known.')
+  )));
+  const sec = (title, sub, ...kids)=> el('section',null, el('div',{class:'wrap'}, el('div',{class:'sec-head'}, el('h2',null,title), el('div',{class:'sub'},sub)), ...kids));
+
+  // the ladder, full
+  const rungs = [
+    ['01','Virtual organ atlas','Eight cell- and tissue-scale virtual organs, each built from first principles, each improved by 120 verifier-gated RSI generations, each judged on untouched held-out scenarios with falsification probes.','Built — this site', 'built'],
+    ['02','Coupled multi-organ physiology','The organs of this atlas share no blood, no nerves and no clock. The next rung couples them: hepatocyte lipid export to cardiomyocyte lipotoxicity, gut barrier failure to systemic inflammation to tumour immunity, β-cell pulsatility to hepatic insulin sensitivity, alveolar injury to circulating TGF-β. A coupled simulation is a virtual organism, and it is where emergent multi-organ phenotypes (sepsis, metabolic syndrome, cachexia) would live.','Not built — next', 'next'],
+    ['03','The virtual patient avatar','Replace population-level virtual patients with one person: their genome (channel variants, HLA type, metabolic polymorphisms), their labs, their imaging, their wearables, their diet and sleep. Calibrate the organ twins to that person, keep them updated as new measurements arrive, and let the RSI loop run on the person’s own data — the same verifier-gated loop, now personalised.','Not built', 'far'],
+    ['04','The virtual personalised human brain','The hardest organ, and the one this atlas most wants to reach. A whole-brain model at cell-type resolution, personalised to one individual’s connectome and physiology, simulated in health and disease. Today’s neuroscience can simulate small circuits (a cortical column, a fly brain connectome); a whole human brain, dynamic and personal, is orders of magnitude away — in data, compute and theory. The neural-stem-cell and oocyte organs here are the smallest possible first steps: a GRN that decides a neural fate, a spindle that decides whether a neuron is born euploid.','Not built — far', 'far'],
+    ['05','Consciousness preserved','If rung 04 were achieved — a faithful, dynamic, personalised model of the brain that carries a mind — then the physical substrate of that mind would exist as information that could, in principle, be maintained independently of the original tissue. That is the sense in which this project takes “consciousness preservation” seriously as a long-horizon goal. It is also the rung about which the most must be said honestly: we do not know how consciousness arises from physical structure, whether a simulation of a brain would be a mind, or whether such a model could ever be faithful enough to count as continuity. The claim on this site is a direction of travel, not a prediction.','Speculative — not claimed', 'far'],
+  ];
+  const ladderEl = el('div',{class:'grid', style:'grid-template-columns:1fr'}, rungs.map(r=>el('div',{class:'step', style:'display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:start'},
+    el('div',{class:'k', style:'font-size:13px'}, r[0]),
+    el('div',null, el('h4',null, r[1]), el('p',null, r[2])),
+    el('span',{class:'tag '+(r[4]==='built'?'good':r[4]==='next'?'':'warn'), style: r[4]==='far'?'color:var(--ink-2);background:var(--surface-2)':''}, r[3]))));
+  app.append(sec('The ladder','Five rungs. Only the first is built, and even it is a research prototype.', ladderEl));
+
+  app.append(sec('Why start with eight organs?','Because a brain cannot be modelled before the cells it is made of can be.',
+    el('div',{class:'d-body', style:'grid-template-columns:1.2fr 1fr'},
+      el('div',null,
+        el('p',{class:'lead'}, 'A virtual brain is not a single model; it is the composition of every scale beneath it. The eight organs in this atlas are a deliberate spread of biological organisation — excitable membrane, metabolic network, immune interaction, barrier, tissue circuit, secretory cell, meiotic spindle, and a neural gene-regulatory network that decides cell fate.'),
+        el('p',null, 'Each one is small enough to be derived from first principles, simulated many thousands of times, and checked by a statistical gate that can say “not yet”. That discipline — virtualise from first principles, evolve with a verifier, refuse to call a result a success unless it survives untouched data — is a necessary habit for a project that aims at the brain, where the claims will be far larger and far easier to fool oneself about.'),
+        el('p',null, 'The neural stem cell organ is the direct ancestor of the brain rung: it models how a neural progenitor reads morphogen and transcription-factor gradients to choose a neuronal fate. Scale that principle up through proliferation, migration, synaptogenesis and circuit dynamics, across a whole connectome, personalised to one person, and you are on rung 04.')
+      ),
+      el('div',null,
+        el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'What is real today'), el('p',null,'Eight self-contained mechanistic simulators, a 120-generation verifier-gated RSI engine, held-out statistical gates with falsification probes, and a public, reproducible record of every generation and milestone.')),
+        el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'What is not known'), el('p',null,'How consciousness arises from physical structure; whether a simulation of a brain could be a mind; whether a whole-brain model at cell resolution is physically tractable; how to validate a virtual brain without a ground truth for “is this the same person”.')),
+        el('div',{class:'step'}, el('h4',null,'What would falsify the direction'), el('p',null,'If personalised whole-brain models cannot predict held-out clinical or cognitive outcomes better than simpler surrogates — the same paired-bootstrap test this site uses on its organs, applied at brain scale — then the direction fails. The gate is the point.'))
+      )
+    )));
+
+  app.append(sec('The honest caveat','Read this before repeating anything from this page.',
+    el('div',{class:'vision', style:'grid-template-columns:1fr'},
+      el('div',null,
+        el('p',{class:'lead', style:'font-size:16px;color:var(--ink)'}, 'The Virtual Organ Atlas is cell- and tissue-scale research software. It is not a brain model, not a clinical device, and not a claim about consciousness.'),
+        el('p',null, '“Virtual personalised human brain — consciousness preserved” is the long-horizon goal that gives the work its direction. It is not a deliverable of this repository and nothing in the eight organs here demonstrates it. The organs are simulated phenotypes checked against their own simulators; they have not been validated against wet-lab or patient cohorts.'),
+        el('p',null, 'We state the goal because the user and the builders of this atlas believe it is worth aiming at, and because stating it plainly makes it possible to judge each rung honestly: what was built, what was measured, what the gate said — and what remains speculation.')
+      ))
+  ));
+}
+
+/* ---------- FIRST PRINCIPLES page ---------- */
+function renderFirstPrinciples(app){
+  app.innerHTML=''; app.style.removeProperty('--c');
+  app.append(el('section',{class:'hero', style:'padding-bottom:8px'}, el('div',{class:'wrap'},
+    el('div',{class:'eyebrow'}, 'First principles'),
+    el('h1',{html:'Virtualise from <em>first principles</em>.'}),
+    el('p',{class:'lede'}, 'Every organ begins from one physical law, not from a dataset. The law fixes what a virtual perturbation even means; RSI is then only allowed to hypothesise interaction terms that the law could produce. What survives the held-out gate is read back in the language of the law.')
+  )));
+  const organs = DATA.organs;
+  // overview grid of cards
+  const grid = el('div',{class:'grid'});
+  organs.forEach((o,i)=>{
+    const fp=o.first_principles||{}; const hm=o.headline_metrics; const ops=o.rsi_ops||{};
+    const card = el('a',{class:'card', href:'#/fp-'+o.slug, style:`--c:${ORG_COLORS[i]}`},
+      el('div',{class:'no'}, String(o.index).padStart(2,'0')+' · '+o.slug.replace(/_/g,' ')),
+      el('div',{class:'glyph', html:GLYPHS[o.slug]||''}),
+      el('h3',null, o.title.replace(/^Virtual /,'')),
+      el('p',{class:'law', style:'font-family:var(--font-display);font-style:italic;color:var(--ink);font-size:14px;margin:10px 0 12px;max-width:88%'}, '“'+o.headline+'”'),
+      el('div',{class:'row'},
+        el('div',{class:'metric'}, el('div',{class:'v'}, String((fp.derivation||[]).length)), el('div',{class:'l'}, 'derivations')),
+        el('div',{class:'metric'}, el('div',{class:'v'}, String(o.n_inter_candidates)), el('div',{class:'l'}, 'candidate genes')),
+        el('div',{class:'metric'}, el('div',{class:'v'}, fmt(hm.evolved_r2)), el('div',{class:'l'}, 'evolved R²')),
+        el('span',{class:'arrow'}, 'Derivation →')
+      )
+    );
+    grid.append(card);
+  });
+  app.append(el('section',null, el('div',{class:'wrap'},
+    el('div',{class:'sec-head'}, el('h2',null,'Eight laws, eight hypothesis spaces'), el('div',{class:'sub', style:'max-width:none'}, 'The same principle in every case: write down the balance that governs the phenotype, derive the dimensionless groups and thresholds it implies, and let the verifier decide which of them the data actually need.')),
+    grid)));
+
+  // full derivations per organ, anchored
+  organs.forEach((o,i)=>{
+    const fp=o.first_principles||{}; if(!fp.principle) return;
+    const hm=o.headline_metrics; const ops=o.rsi_ops||{};
+    const box = el('div',{class:'fp-detail', id:'fp-'+o.slug},
+      el('div',{style:`display:flex;align-items:center;gap:10px;margin-bottom:6px`},
+        el('span',{style:`width:10px;height:10px;border-radius:50%;background:${ORG_COLORS[i]}`}),
+        el('span',{class:'mono', style:'color:var(--ink-3)'}, String(o.index).padStart(2,'0')),
+        el('h4',{style:'margin:0'}, o.title),
+        el('a',{href:'#/'+o.slug, style:'margin-left:auto;font-size:12.5px'}, 'Open organ page →')),
+      el('div',{class:'lab'}, 'The principle'),
+      el('p',{class:'law'}, fp.principle),
+      el('div',{class:'lab'}, 'Derivation — from the law to candidate variables'),
+      el('ol',null, (fp.derivation||[]).map(d=>el('li',null, d))),
+      el('div',{class:'lab'}, 'What RSI was allowed to hypothesise'),
+      el('p',null, fp.hypotheses),
+      el('div',{class:'lab'}, 'What the gate kept, read in the language of the law'),
+      el('p',null, fp.reading),
+      el('div',{style:'margin-top:8px'},
+        el('span',{class:'chip'}, el('b',null, ops.generations||o.history.length), ' verifier-gated generations'),
+        el('span',{class:'chip'}, el('b',null, (ops.candidates_tried||0).toLocaleString()), ' candidates tried'),
+        el('span',{class:'chip'}, el('b',null, ((o.milestones||[]).filter(m=>m.gen>0)).length+' ★'), ' milestones'),
+        el('span',{class:'chip'}, el('b',null, fmt(hm.baseline_r2)+' → '+fmt(hm.evolved_r2)), ' held-out R²'),
+        el('span',{class:'chip'}, el('b',null, 'Tier '+o.tier), ' evidence tier')
+      )
+    );
+    app.append(el('section',{style:'padding:14px 0'}, el('div',{class:'wrap'}, box)));
+  });
+
+  app.append(el('section',null, el('div',{class:'wrap'},
+    el('div',{class:'vision', style:'grid-template-columns:1fr'},
+      el('div',null,
+        el('p',{class:'lead', style:'font-size:16px;color:var(--ink)'}, 'First principles do not replace the verifier — they tell it where to look.'),
+        el('p',null, 'A first-principles derivation narrows an infinite space of possible interactions to a few dozen physically meaningful ones. The RSI loop then searches that space with a dev-split verifier, and the paired-bootstrap gate on untouched scenarios decides what is real. In the 120-generation runs the residual scan kept proposing first-principles quantities — the K_ATP closure coupling g_CaV × (1 − k_open), the TGF production : clearance ratio, the error load : correction ratio, the ATP_inf > IC50 threshold — and the gate kept them because they improved held-out predictions, not because they were elegant.'),
+        el('p',null, 'This is the method that the ', el('a',{href:'#/horizon'}, 'long-horizon goal'), ' — a virtual personalised human brain — will require at every scale: derive what is physically possible, let a self-correcting loop search it, and gate every claim on data the loop has never seen.')
+      )))
+  ));
+}
+
 
 /* ---------- METHOD ---------- */
 function renderMethod(app){
@@ -732,13 +1016,13 @@ function renderMethod(app){
       ),
       el('div',null,
         box('Genome', el('p',null,'Continuous weights θ (bias, main-effect weights, interaction weights) plus binary architecture genes g.')),
-        box('Mutations', el('p',null,'Weight jitter (bias / main / interaction), gene toggle, closed-form ridge refit of the structure, and structure+refit moves.')),
-        box('Archive', el('p',null,'Elite solutions ranked by dev fitness (R² − 0.003·genes); parents sampled from the top 4. Sigma decays 0.985 per generation.'))
-      ))))
+        box('Mutations (open-minded search)', el('p',null,'Weight jitter (bias / main / interaction), gene toggle, closed-form ridge/logistic refit of the structure, structure+refit add/drop/swap moves. Interleaved with three exploration operators: a residual-guided hypothesis scan (OMP-style: switch on the inactive term most correlated with the training residual), elite crossover, and σ-reheating every 40 generations.')),
+        box('Archive & milestones', el('p',null,'Elite solutions ranked by dev fitness (score − 0.003·genes); parents sampled from the top 4. Every rise of ≥ +0.01 in best dev score over the last milestone is recorded as a ★ milestone (generation, gain, genes, move). Runs last 120 generations × 24–28 candidates.'))
+      ))));
   app.append(sec('The gate and its falsification probes','A tier is only awarded when the improvement survives held-out statistics and two adversarial probes.',
     el('div',{class:'pipeline', style:'grid-template-columns:repeat(3,1fr)'},
       box('Paired-bootstrap gate', el('p',null,'Per-scenario squared-error differences between the prior and evolved twin on untouched test scenarios; 2,000 resamples; the 95% CI of the mean improvement must exclude zero.')),
-      box('Label-permutation probe', el('p',null,'Re-run the gate with shuffled test labels 120 times. The gate must almost never fire (pass rate ≤ 0.10); observed rate is 0% for all eight organs.')),
+      box('Label-permutation probe', el('p',null,'Re-run the gate with shuffled test labels 120 times. The gate must almost never fire (pass rate ≤ 0.10); the observed rate is '+Math.round(100*Math.max(...DATA.organs.map(o=>o.probes.permutation_pass_rate)))+'% for all eight organs.')),
       box('Leakage probe', el('p',null,'Refit the evolved structure on shuffled training labels. If it still beats the prior on real labels, the “improvement” was structural leakage and the tier is denied.'))
     ),
     el('div',{class:'table-wrap', style:'margin-top:18px'}, el('table',null,
@@ -750,11 +1034,23 @@ function renderMethod(app){
         el('tr',null, el('td',null, el('span',{class:'tag bad'},'Tier D')), el('td',null,'No improvement or a probe fired.'))
       )))
   ));
+  app.append(sec('First-principles virtualisation','Where the hypotheses come from.',
+    el('div',{class:'d-body', style:'grid-template-columns:1.1fr 1fr'},
+      el('div',null,
+        el('p',{class:'lead'}, 'An interaction term is only proposed if a physical law could produce it. For each organ we write down the governing balance, derive the dimensionless groups and thresholds it implies, and hand exactly those to RSI as candidate genes.'),
+        el('p',null, 'Examples: cardiomyocyte repolarisation reserve 1/(I_Kr+I_Ks+I_K1) and its M-cell interaction; hepatocyte DNL : FAO and DNL : VLDL flux ratios; tumour-immune checkpoint brake PD-L1 × (1 − blockade); gut insult loads E·potency/clearance; alveolar loop gain / damping; β-cell K_ATP closure drive g_CaV × (1 − k_open); oocyte error load : correction ratio; NSC module-priming drives.'),
+        el('a',{href:'#/first-principles'}, 'Read all eight derivations →')
+      ),
+      el('div',null,
+        el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'Why it works better than blind products'), el('p',null,'A pairwise product table misses ratios, reciprocals and thresholds. The first-principles library adds them, which is what turned seven Tier-B organs into Tier-A organs and let the cardiomyocyte pass the gate at all.')),
+        el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'And why it is still falsifiable'), el('p',null,'Being physically motivated buys a term no immunity from the gate. Every candidate — elegant or not — is accepted only if it lifts dev fitness and survives the paired-bootstrap gate and both probes on untouched scenarios.')),
+        el('div',{class:'step'}, el('h4',null,'At what scale does this aim?'), el('p',null,'From eight cell- and tissue-scale organs to a virtual personalised human brain — the long-horizon goal, with each rung labelled honestly. ', el('a',{href:'#/horizon'}, 'The horizon →')))
+      ))));
   app.append(sec('Honest limitations','What this atlas is, and is not.',
     el('div',{class:'grid'},
       el('div',{class:'step'}, el('h4',null,'Simulation-grounded, not patient-grounded'), el('p',null,'Ground truth is each organ’s mechanistic simulator. The twin learns the simulator’s input→phenotype map (a surrogate with interpretable interaction terms), and RSI improves that surrogate. Validation against wet-lab or clinical cohorts is future work.')),
       el('div',{class:'step'}, el('h4',null,'Parameter provenance varies by organ'), el('p',null,'The cardiomyocyte is a direct re-implementation of the published ORd model (O’Hara et al. 2011). Other organs are mechanistic models calibrated to qualitative phenotypes from the literature; rate constants are not fitted to a single dataset and should be read as a hypothesis space.')),
-      el('div',{class:'step'}, el('h4',null,'Evidence tiers, not headlines'), el('p',null,'Seven organs reach Tier B and one (the oocyte) reaches Tier A. A Tier B result means “the interaction structure is statistically real on held-out scenarios”, not “the model is complete”. Absolute R² is modest for the alveolar niche (0.35) and the neural stem cell (0.32).')),
+      el('div',{class:'step'}, el('h4',null,'Evidence tiers, not headlines'), el('p',null, DATA.organs.filter(o=>o.tier==='A').length+' organs reach Tier A (held-out R² ≥ 0.60 after the 120-generation run) and '+DATA.organs.filter(o=>o.tier==='B').length+' reach Tier B. A tier means “the interaction structure is statistically real on held-out scenarios”, not “the model is complete”. The cardiomyocyte (R² '+fmt(DATA.organs.find(o=>o.slug==='cardiomyocyte').headline_metrics.evolved_r2)+') and neural stem cell ('+fmt(DATA.organs.find(o=>o.slug==='neural_stem_cell').headline_metrics.evolved_r2)+') remain the hardest phenotypes; the cardiomyocyte only cleared the gate after a residual diagnosis added inverse-repolarisation-reserve × cell-type physics to its hypothesis space.')),
       el('div',{class:'step'}, el('h4',null,'Reproducibility'), el('p',null,'Every number on this site is regenerated by running each organ’s run_rsi.py; seeds are fixed; the full RSI history, theta vectors and bootstrap ensembles are in each organ’s results/rsi_result.json.'))
     )));
 }
@@ -800,6 +1096,7 @@ function renderOrgan(app, o){
             el('div',{class:'probe'}, el('span',null,'Leakage probe (shuffled-train refit)'), el('span',{class: o.probes.leakage_flag?'no':'ok'}, o.probes.leakage_flag?'FLAGGED':'clear (Δ '+fmt(o.probes.leakage_delta,3)+')')),
             el('div',{class:'probe'}, el('span',null,'Scenarios (train / dev / test)'), el('span',{class:'mono'}, [Math.round(o.data.n_scenarios*0.55), Math.round(o.data.n_scenarios*0.15), Math.round(o.data.n_scenarios*0.30)].join(' / '))),
             el('div',{class:'probe'}, el('span',null,'Architecture genes kept'), el('span',{class:'mono'}, o.evolved.n_genes+' of '+o.n_inter_candidates+' candidates')),
+            el('div',{class:'probe'}, el('span',null,'RSI run (open-minded search)'), el('span',{class:'mono'}, ((o.rsi_ops||{}).generations||o.history.length)+' gens · '+((o.rsi_ops||{}).candidates_tried||0).toLocaleString()+' tried · '+(((o.milestones||[]).filter(m=>m.gen>0)).length)+' ★')),
           ),
           extraMetrics(o)
         )
@@ -808,6 +1105,44 @@ function renderOrgan(app, o){
     chartsSection(o, c)
   ));
   app.append(top);
+  // ---- first principles + milestone timeline (below charts) ----
+  const fp = o.first_principles||{};
+  const extra = el('section',{style:'padding-top:8px'}, el('div',{class:'wrap'}));
+  if(fp.principle){
+    const ms = (o.milestones||[]).filter(m=>m.gen>0);
+    const box = el('div',{class:'fp-detail'},
+      el('h4',null,'First-principles derivation'),
+      el('div',{class:'lab'}, 'The principle'),
+      el('p',{class:'law'}, fp.principle),
+      el('div',{class:'lab'}, 'From the law to candidate variables'),
+      el('ol',null, (fp.derivation||[]).map(d=>el('li',null,d))),
+      el('div',{class:'lab'}, 'Hypothesis space given to RSI'),
+      el('p',null, fp.hypotheses),
+      el('div',{class:'lab'}, 'What the gate kept, read in the language of the law'),
+      el('p',null, fp.reading)
+    );
+    extra.firstChild.append(box);
+  }
+  // milestone timeline (major improvements >= +0.01 dev R2)
+  {
+    const ms = (o.milestones||[]).filter(m=>m.gen>0);
+    const ops = o.rsi_ops||{};
+    const card = el('div',{class:'fp-detail'},
+      el('h4',null,'RSI milestone log — every major improvement'),
+      el('p',{null:null, class:'cap', style:'font-size:13px;color:var(--ink-2);margin:0 0 10px'}, (ops.generations||o.history.length)+' verifier-gated generations · '+(ops.candidates_tried||0).toLocaleString()+' candidates tried · '+(ops.accepted||0)+' accepted moves · '+ms.length+' milestones (each a rise of ≥ '+((ops.milestone_gain||0.01))+' in best dev R²). The held-out test split is never seen during the loop.'),
+      el('div',{class:'ms-list'},
+        ms.map((m,k)=>el('div',{class:'ms-row'},
+          el('span',{class:'g'}, '★ gen '+String(m.gen).padStart(3,'0')),
+          el('span',{class:'o', title:(m.origin||'')}, ((m.origin||'').split(':')[1]||m.origin||'').replace(/_/g,' ')),
+          el('span',{class:'d'}, '+'+m.delta.toFixed(3)+' → '+m.dev_score.toFixed(4)),
+          el('span',{class:'k hide-s'}, m.n_genes+' genes'),
+          el('span',{class:'k'}, (m.candidates_tried||0).toLocaleString()+' tried')
+        ))
+      )
+    );
+    extra.firstChild.append(card);
+  }
+  app.append(extra);
 }
 
 function extraMetrics(o){
@@ -1122,13 +1457,38 @@ function chartsSection(o, c){
     }
   }
 
-  // ---- RSI evolution curve (shared by all organs) ----
+  // ---- RSI evolution curve (shared by all organs), with ★ milestone markers ----
   const hist = o.history;
   const gx=[0, ...hist.map(h=>h.gen)], gy=[o.history_base_dev, ...hist.map(h=>h.best_dev_score)];
-  addLine('Verifier-gated evolution on the development split', 'Best dev-split R² after each generation (the test split is never seen during the loop). Dashed line: sign-constrained linear prior. Final held-out R²: prior '+fmt(o.headline_metrics.baseline_r2)+' → evolved '+fmt(o.headline_metrics.evolved_r2)+'.', {
-    series: [{name:'Evolved twin (dev R²)', x:gx, y:gy, color:c}, {name:'Prior (dev R²)', x:[0, Math.max(...gx)], y:[o.history_base_dev, o.history_base_dev], color: isDark()?'#a3aab6':'#5f6672', dash:'6 4'}],
-    xLabel:'RSI generation', yLabel:'Dev-split R²', xFmt:v=>'gen '+Math.round(v), yFmt:v=>v.toFixed(3), yTickFmt:v=>v.toFixed(2), height:280
-  });
+  {
+    const ms = (o.milestones||[]).filter(m=>m.gen>0);
+    const card = addLine('Verifier-gated evolution on the development split', 'Best dev-split R² after each generation (the test split is never seen during the loop). Dashed line: sign-constrained linear prior. Filled ★ markers: milestones — each rise of ≥ +0.01 in best dev R² over the previous milestone ('+ms.length+' in this run). Final held-out R²: prior '+fmt(o.headline_metrics.baseline_r2)+' → evolved '+fmt(o.headline_metrics.evolved_r2)+'.', {
+      series: [{name:'Evolved twin (dev R²)', x:gx, y:gy, color:c}, {name:'Prior (dev R²)', x:[0, Math.max(...gx)], y:[o.history_base_dev, o.history_base_dev], color: isDark()?'#a3aab6':'#5f6672', dash:'6 4'}],
+      xLabel:'RSI generation', yLabel:'Dev-split R²', xFmt:v=>'gen '+Math.round(v), yFmt:v=>v.toFixed(3), yTickFmt:v=>v.toFixed(2), height:280
+    });
+    // overlay milestone markers on the chart's SVG (same geometry as lineChart's defaults)
+    const sv = card.querySelector('svg');
+    if(sv && ms.length){
+      const W=640, H=280, m={l:68,r:22,t:14,b:42}; const pw=W-m.l-m.r, ph=H-m.t-m.b;
+      const allY = gy.filter(v=>v!=null&&isFinite(v));
+      let y0=Math.min(...allY), y1=Math.max(...allY); const pad=(y1-y0)*0.06||0.5; y0-=pad; y1+=pad; if(y0>0 && Math.min(...allY)>=0) y0=Math.max(0, Math.min(y0, Math.min(...allY)));
+      const x0=0, x1=Math.max(...gx);
+      const X=v=>m.l+pw*(v-x0)/((x1-x0)||1), Y=v=>m.t+ph*(1-(v-y0)/((y1-y0)||1));
+      const og = svg('g',{class:'ms-overlay'});
+      const tip = $('#tip');
+      ms.forEach(mm=>{
+        const cx=X(mm.gen), cy=Y(mm.dev_score);
+        const g = svg('g',{});
+        // diamond marker to read as a 'star' at small size
+        g.append(svg('path',{d:`M${cx} ${cy-5.5} L${cx+5.5} ${cy} L${cx} ${cy+5.5} L${cx-5.5} ${cy} Z`, fill:'var(--accent)', stroke:'var(--surface)', 'stroke-width':1.4}));
+        g.style.cursor='default';
+        g.addEventListener('pointerenter', ev=>{ tip.innerHTML=''; tip.append(el('div',{class:'tl', style:'margin-bottom:3px'}, '★ MILESTONE · gen '+mm.gen)); [['dev R²', mm.dev_score.toFixed(4)+' (+'+mm.delta.toFixed(3)+')'],['genes', String(mm.n_genes)],['move', ((mm.origin||'').split(':')[1]||'').replace(/_/g,' ')],['candidates tried so far',(mm.candidates_tried||0).toLocaleString()]].forEach(([nm,vv])=>{ const r=el('div',{class:'tip-row'}); r.append(el('span',null,nm)); r.append(el('span',{class:'tv'},vv)); tip.append(r); }); tip.style.opacity=1; tip.style.left=Math.min(window.innerWidth-300,ev.clientX+14)+'px'; tip.style.top=(ev.clientY-12)+'px'; });
+        g.addEventListener('pointerleave', ()=>{ tip.style.opacity=0; });
+        og.append(g);
+      });
+      sv.append(og);
+    }
+  }
 
   // ---- architecture weights ----
   const wsec = el('div',{class:'weights'});
@@ -1164,6 +1524,9 @@ function chartsSection(o, c){
     ['95% CI', '['+fmt(o.gate.ci_low,3)+', '+fmt(o.gate.ci_high,3)+']'], ['One-sided p (fraction of resamples ≤ 0)', fmt(o.gate.p_one_sided,4)],
     ['Permutation probe', pct(o.probes.permutation_pass_rate,1)+' false pass ('+o.probes.permutation_n+' permutations)'], ['Leakage probe', (o.probes.leakage_flag?'FLAGGED':'clear')+' (Δ '+fmt(o.probes.leakage_delta,3)+')'],
     ['Active interactions', o.active_interactions.join('; ')||'—'], ['Evidence tier', o.tier],
+    ['RSI generations', String((o.rsi_ops||{}).generations||o.history.length)],
+    ['Milestones (★, ≥ +0.01 dev R²)', String(((o.milestones||[]).filter(m=>m.gen>0)).length)],
+    ['Candidates tried', ((o.rsi_ops||{}).candidates_tried||0).toLocaleString()],
   ];
   const tbTv = el('tbody');
   rowsTv.forEach(pair=>{ tbTv.append(el('tr',null, el('td',{style:'width:280px;color:var(--ink-2)'}, pair[0]), el('td',null, pair[1]))); });

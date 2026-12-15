@@ -144,7 +144,39 @@ def twin_spec():
             pairs.append((idx_map[da], idx_map[db]))
     inter_names += ["injury x injury_dur", "log(duration)", "dose = injury x sqrt(dur)", "latent_act x myo_apop",
                     "latent_act x tgf_clear", "sen_rate x k_epi_regen", "ecm_deposit x ecm_degrad", "stiffness x ecm_deposit"]
-    special = ["inj_dur", "logdur", "dose", "lat_apop", "lat_clear", "sen_regen", "dep_deg", "stiff_dep"]
+    # ---- first-principles candidates (appended; indices 74..99) ----
+    # The Alveolar circuit:   injury -> E -> TGF-beta -> M -> ECM -> stiffness -> M   (and M -> TGF-beta autocrine)
+    # is a positive-feedback loop with negative-arm resolution (apoptosis, clearance, MMP degradation, regeneration).
+    # A fibrotic attractor exists when the LOOP GAIN (product of per-step gains) exceeds the damping.
+    # The appended genes are that loop gain, its per-arm contributions, the cumulative injury dose and
+    # dimensionless production/clearance ratios.
+    inter_names += [
+        "amplification loop gain (autocrine x TGF→Myo x ECM)",
+        "stiffness loop gain (k_stiff x ECM deposit)",
+        "epithelial TGF drive (k_epi_tgf x injury)",
+        "senescence TGF drive (k_sen_tgf x sen_rate x injury)",
+        "TGF production : clearance ratio",
+        "damping: myo apoptosis x TGF clearance",
+        "ECM turnover ratio (deposit / degrad)",
+        "injury dose integral (injury x (1 - exp(-dur)))",
+        "sustained injury hinge[dur > 1.5 d]",
+        "senescence hinge[sen_rate > 0.3]",
+        "autocrine hinge[latent_act > 0.4]",
+        "myo apoptosis failure hinge[myo_apop < 0.3]",
+        "TGF clearance failure hinge[tgf_clear < 0.6]",
+        "MMP inhibition hinge[mmp_inhibit > 0.8]",
+        "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+        "injury x (1 - k_epi_regen) (impaired resolution)",
+        "senescence x MMP inhibition (cross-linked ECM)",
+        "square[injury_dur]",
+        "epithelial injury x senescence",
+        "loop gain / damping ratio",
+        "myo apoptosis hinge[myo_apop < 0.15]",
+        "ecm deposit x mmp_inhibit",
+        "k_tgf_myo x ecm_deposit",
+        "injury_dur x ecm_deposit",
+        "k_epi_regen x tgf_clear (resolution synergy)",
+    ]
 
     def base_fn(X):
         return X
@@ -159,16 +191,56 @@ def twin_spec():
                  X[:, idx_map["sen_rate"]] * X[:, idx_map["k_epi_regen"]],
                  X[:, idx_map["ecm_deposit"]] * X[:, idx_map["ecm_degrad"]],
                  X[:, idx_map["k_stiff_myo"]] * X[:, idx_map["ecm_deposit"]]]
+        inj = X[:, idx_map["injury"]]; dur = np.maximum(X[:, idx_map["injury_dur"]], 1e-3)
+        k_epi = X[:, idx_map["k_epi_tgf"]]; k_sen = X[:, idx_map["k_sen_tgf"]]
+        lat = X[:, idx_map["latent_act"]]; clr = X[:, idx_map["tgf_clear"]]; k_myo = X[:, idx_map["k_tgf_myo"]]
+        dep = X[:, idx_map["ecm_deposit"]]; deg = X[:, idx_map["ecm_degrad"]]; k_stiff = X[:, idx_map["k_stiff_myo"]]
+        apop = X[:, idx_map["myo_apop"]]; regen = X[:, idx_map["k_epi_regen"]]; sen = X[:, idx_map["sen_rate"]]
+        mmp = X[:, idx_map["mmp_inhibit"]]
+        loop = lat * k_myo * dep
+        stiff_loop = k_stiff * dep
+        epi_drive = k_epi * inj
+        sen_drive = k_sen * sen * inj
+        prod = epi_drive + sen_drive + lat
+        damping = apop * clr
+        dose = inj * (1.0 - np.exp(-dur))
+        cols += [
+            np.log(loop + 1e-9),
+            np.log(stiff_loop + 1e-9),
+            epi_drive,
+            sen_drive,
+            np.log(prod / clr + 1e-9),
+            np.log(damping + 1e-9),
+            np.log(dep / deg),
+            dose,
+            np.maximum(0.0, dur - 1.5),
+            np.maximum(0.0, sen - 0.3),
+            np.maximum(0.0, lat - 0.4),
+            np.maximum(0.0, 0.3 - apop),
+            np.maximum(0.0, 0.6 - clr),
+            np.maximum(0.0, mmp - 0.8),
+            lat * k_stiff * dep,
+            inj * (1.0 - regen),
+            sen * mmp,
+            dur ** 2,
+            inj * sen,
+            np.log(loop / damping + 1e-9),
+            np.maximum(0.0, 0.15 - apop),
+            dep * mmp,
+            k_myo * dep,
+            dur * dep,
+            regen * clr,
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
         slug="alveolus", title="Virtual Alveolar Niche", slug_zh="虚拟肺泡上皮–成纤维细胞通讯",
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
-        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=6,
+        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
-        notes="Bistable 4-variable ODE circuit (injured epithelium, TGF-β, myofibroblasts, collagen) with stiffness and autocrine feedback.",
+        notes="Bistable 4-variable ODE circuit (injured epithelium, TGF-β, myofibroblasts, collagen) with stiffness and autocrine feedback. "
+              "Hypothesis space v2 adds loop-gain, damping and cumulative-dose terms.",
     )
-
 
 def main(quick=False):
     out_dir = os.path.join(HERE, "results")
@@ -195,8 +267,10 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
-    cfg = RSIConfig(generations=45, candidates_per_gen=20, bootstrap_ensemble=40, permutation_probe=120,
-                    seed=20261219, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003)
+    cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
+                    seed=20261219, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
+                    reheat_every=40, residual_scan_prob=0.12, crossover_prob=0.06, swap_prob=0.06,
+                    milestone_gain=0.01)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Alveolar niche RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

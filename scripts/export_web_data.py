@@ -9,12 +9,51 @@ import glob
 import json
 import os
 import shutil
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, "docs")
 os.makedirs(os.path.join(DOCS, "assets", "figures"), exist_ok=True)
 
 ORGANS = sorted(glob.glob(os.path.join(ROOT, "0[1-8]_*")))
+
+# ---- first-principles derivations (how each virtual organ is built from physics / chemistry) ----
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try:
+    from first_principles import FIRST_PRINCIPLES
+except Exception:
+    FIRST_PRINCIPLES = {}
+
+
+def rsi_op_stats(res):
+    """Summarise which exploration operators the 120-generation run actually used."""
+    hist = res["history"]
+    from collections import Counter
+    moves = Counter()
+    for h in hist:
+        if h.get("accepted", 0) > 0:
+            o = str(h.get("origin", ""))
+            mv = o.split(":", 1)[1] if ":" in o else o
+            for key in ("residual_scan", "crossover", "refit+swap_gene", "refit+add_gene", "refit+drop_gene",
+                        "refit_structure", "toggle_gene", "jitter_interaction", "jitter_main", "jitter_all",
+                        "jitter_bias", "closed_form_refit"):
+                if mv.startswith(key):
+                    moves[key] += 1
+                    break
+            else:
+                moves[mv or "other"] += 1
+    cfg = res["config"]
+    return {
+        "generations": cfg["generations"], "candidates_per_gen": cfg["candidates_per_gen"],
+        "candidates_tried": int(sum(h.get("tried", 0) for h in hist)),
+        "accepted": int(sum(h.get("accepted", 0) for h in hist)),
+        "operators": dict(moves),
+        "reheat_every": cfg.get("reheat_every", 0), "residual_scan_prob": cfg.get("residual_scan_prob", 0),
+        "crossover_prob": cfg.get("crossover_prob", 0), "swap_prob": cfg.get("swap_prob", 0),
+        "milestone_gain": cfg.get("milestone_gain", 0.01),
+        "n_candidates": len(res["architecture"]["genes"]),
+    }
+
 
 out = {"generated": "2026-12-16", "organs": []}
 for d in ORGANS:
@@ -69,6 +108,10 @@ for d in ORGANS:
                      "accepted": h["accepted"], "tried": h["tried"], "sigma": h.get("sigma"),
                      "origin": h.get("origin", ""), "active": h.get("active_interactions", [])} for h in res["history"]],
         "history_base_dev": None,
+        # ---- 120-generation RSI: milestones (major improvements >= +0.01 dev R^2), operators, first principles ----
+        "milestones": res.get("milestones", []),
+        "rsi_ops": rsi_op_stats(res),
+        "first_principles": FIRST_PRINCIPLES.get(payload["slug"], {}),
         "figures": figs,
         "curves": traces.get("curves", payload.get("curves", {})),
         "extras": {k: v for k, v in payload.items() if k in ("traces", "top_list", "breakpoints", "niche_top", "screen",
@@ -83,6 +126,9 @@ for d in ORGANS:
         entry["history_base_dev"] = bd.get("score", hb.get("score"))
     except Exception:
         pass
+    # milestones: thin active interaction lists to keep the payload light
+    for ms in entry["milestones"]:
+        ms["n_active"] = len(ms.get("active_interactions", []))
     # keep curves small: thin long point lists
     def thin(obj, max_len=140):
         if isinstance(obj, list) and len(obj) > max_len and all(isinstance(x, (int, float)) for x in obj):

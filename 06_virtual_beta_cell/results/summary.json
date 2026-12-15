@@ -9,38 +9,41 @@
   "n_test": 720
  },
  "evolved": {
-  "score": 0.42970055233307114,
-  "r2": 0.42970055233307114,
-  "rmse": 0.8560272462064077,
-  "mae": 0.7076910199118417,
-  "n_genes": 5,
-  "origin": "gen39:refit+add_gene"
+  "score": 0.6881472833786327,
+  "r2": 0.6881472833786327,
+  "rmse": 0.633010448041931,
+  "mae": 0.518000802374275,
+  "n_genes": 8,
+  "origin": "gen47:jitter_main"
  },
  "gate": {
-  "delta_mean": 0.334778598890122,
-  "delta_median": 0.18903352042417304,
-  "ci_low": 0.26932836680454125,
-  "ci_high": 0.4004932963567571,
+  "delta_mean": 0.6668590178076014,
+  "delta_median": 0.4810543718731536,
+  "ci_low": 0.5970716288265214,
+  "ci_high": 0.7393061884052202,
   "p_one_sided": 0.0,
-  "frac_improved": 0.6402777777777777,
+  "frac_improved": 0.7208333333333333,
   "significant": true,
   "n": 720
  },
- "tier": "B",
+ "tier": "A",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.18330289204018002,
+  "leakage_delta": -0.018641272565337652,
   "leakage_flag": false
  },
  "active_interactions": [
-  "g_cal_max x atp_max",
-  "g_cal_max x reserve_recruit",
-  "g_cal_max x gck_km",
-  "g_kca_max x atp_max",
-  "atp_katp_ki x gck_km"
+  "gk_atp_max x gck_km",
+  "g_kdr_max x atp_katp_ki",
+  "atp_max x rrp_max",
+  "hinge[Km > 9 mM]",
+  "total opposing K+ conductance (Kv + KCa + K_ATP)",
+  "hinge[ATP_inf(G_step) > IC50]",
+  "g_CaV x (1 - K_ATP open fraction)",
+  "low metabolic reserve hinge[ATP_max - IC50 < 1.8]"
  ],
- "responder_auroc": 0.819204206072673,
+ "responder_auroc": 0.8548173842707815,
  "decline": [
   {
    "name": "Healthy β-cell",

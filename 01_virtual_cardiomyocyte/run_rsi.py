@@ -137,12 +137,16 @@ def twin_spec():
     names = [CHANNEL_LABEL[c] for c in CHANNELS] + ["bradycardia (log 1000/CL)", "endocardial", "M-cell"]
     sign = np.array([PRIOR_SIGN[c] for c in CHANNELS] + [-0.3, 0.0, 0.25])
     prior = np.array([PRIOR_SIGN[c] for c in CHANNELS] + [-0.3, 0.0, 0.25]) * 1.0
-    # candidate interaction / nonlinearity genes:
-    #  - pairwise channel x channel products (e.g. gnal x gkr: late-Na gain is only arrhythmogenic
-    #    when repolarisation reserve is low)
-    #  - channel x rate / cell-type terms (bradycardia, endocardial, M-cell)
-    #  - biophysical hinges: repolarisation-reserve thresholds (gkr, gks, gk1 below -1.5 log2),
-    #    quadratic losses, and low-reserve x depolarising-current gates
+    # ------------------------------------------------------------------ hypothesis space
+    # (v2, first-principles edition)  Each gene is a mechanistic hypothesis about HOW ion-channel
+    # remodelling becomes arrhythmia.  The 174 original columns are kept unchanged; 18 new
+    # first-principles terms are appended:
+    #   * charge balance:  late inward (I_NaL, I_CaL) versus total repolarising conductance
+    #     (I_Kr + I_Ks + I_K1) -- the excitability/reserve ratio of the myocyte
+    #   * reserve composition: the fraction of repolarisation carried by hERG (I_Kr)
+    #   * persistent sodium: I_NaL / (I_Na + I_NaL) and its gain-of-function hinge
+    #   * calcium handling: RyR2 vs SERCA2a balance (SR Ca leak / reuptake)
+    #   * threshold hinges and triple-hit gates (LQT2 + late-Na + ICaL gain)
     inter_names, pairs = [], []
     for i in range(len(CHANNELS)):
         for j in range(i + 1, len(CHANNELS)):
@@ -162,6 +166,50 @@ def twin_spec():
                     "low_IKr x gnal_gain x pca_gain", "low_IKs x gkr_loss"]
     pairs += [("gate", 1, 4), ("gate", 3, 4), ("gate", 0, 4), ("gate", 5, 4), ("gate", 6, 4),
               ("gate_ct", 17, 4), ("gate_ct", 15, 4), ("gate", 7, 4), ("gate3", 0, 0), ("gate", 4, 5)]
+    # ---- first-principles candidates (appended; indices 174..191) ----
+    inter_names += [
+        "log2 repolarisation reserve (I_Kr+I_Ks+I_K1)",
+        "log2 inward–outward balance ((I_NaL+0.5·I_CaL)/(I_Kr+I_Ks+I_K1))",
+        "I_Kr share of repolarisation",
+        "reserve collapse (<50%) x bradycardia",
+        "reserve collapse (<50%) x endocardial",
+        "M-cell x I_Kr share",
+        "severe hERG loss hinge[gkr < -2.5 log2]",
+        "severe hERG loss x bradycardia",
+        "square[gnal] (late-Na quadratic load)",
+        "persistent Na fraction I_NaL/(I_Na+I_NaL)",
+        "INaL gain-of-function hinge[gnal > 1 log2]",
+        "INaL gain x I_Kr share",
+        "triple hit: hERG loss x INaL gain x ICaL gain",
+        "RyR2–SERCA2a Ca balance (log2 RyR − log2 SERCA)",
+        "late-Na gain x I_Kr share (continuous)",
+        "severe LQT2 hinge x bradycardia",
+        "severe IKs loss hinge[gks < -2 log2]",
+        "IKs loss x I_Kr share",
+        # --- added after the first 120-generation run (residual diagnosis): APD ~ C_m / G_repol,
+        # so repolarisation failure scales with the INVERSE of the repolarising conductance, and
+        # transmural cell types differ in I_Ks (M-cells weak, endocardium strong).  These terms
+        # encode inverse-reserve and inverse-reserve x cell-type interactions. ---
+        "inverse repolarisation reserve 1/(I_Kr+I_Ks+I_K1)",
+        "inverse weighted reserve 1/(I_Kr+0.6·I_Ks+I_K1)",
+        "inverse hERG conductance 1/I_Kr",
+        "inverse IKs conductance 1/I_Ks",
+        "inverse IK1 conductance 1/I_K1",
+        "1/reserve x M-cell",
+        "1/reserve x endocardial",
+        "1/reserve x bradycardia",
+        "1/weighted reserve x M-cell",
+        "1/weighted reserve x endocardial",
+        "1/I_Kr x M-cell",
+        "1/I_Ks x M-cell",
+        "1/I_K1 x M-cell",
+        "1/I_Kr x endocardial",
+        "1/I_Ks x endocardial",
+        "1/I_K1 x endocardial",
+        "1/reserve x M-cell x I_NaL gain",
+        "1/reserve x M-cell x I_CaL gain",
+        "1/I_K1 x M-cell x I_NaL gain",
+    ]
 
     def base_fn(X):
         return X
@@ -181,6 +229,54 @@ def twin_spec():
                 cols.append((X[:, b] < -1.0).astype(float) * (X[:, a] > 0.5).astype(float))
             elif kind == "gate3":
                 cols.append((X[:, 4] < -1.0).astype(float) * (X[:, a] > 0.3).astype(float) * (X[:, 3] > 0.3).astype(float))
+        # ---- first-principles columns (conductances recovered from log2 multipliers) ----
+        gna = 2.0 ** X[:, 0]; gnal = 2.0 ** X[:, 1]; gpca = 2.0 ** X[:, 3]
+        gkr = 2.0 ** X[:, 4]; gks = 2.0 ** X[:, 5]; gk1 = 2.0 ** X[:, 6]
+        repol = gkr + gks + gk1
+        share_kr = gkr / repol
+        mcell = X[:, 17]; endo = X[:, 16]
+        severe = np.maximum(0.0, -2.5 - X[:, 4])
+        inal_hinge = np.maximum(0.0, X[:, 1] - 1.0)
+        cols += [
+            np.log2(repol),
+            np.log2((gnal + 0.5 * gpca) / repol),
+            share_kr,
+            (repol < 2.0).astype(float) * X[:, 15],
+            (repol < 2.0).astype(float) * X[:, 16],
+            X[:, 17] * share_kr,
+            severe,
+            severe * X[:, 15],
+            X[:, 1] ** 2,
+            gnal / (gna + gnal),
+            inal_hinge,
+            inal_hinge * share_kr,
+            (X[:, 4] < -1.0).astype(float) * (X[:, 1] > 0.3).astype(float) * (X[:, 3] > 0.3).astype(float),
+            X[:, 13] - X[:, 14],
+            gnal * share_kr,
+            np.maximum(0.0, -1.5 - X[:, 4]) * np.maximum(0.0, X[:, 15]),
+            np.maximum(0.0, -2.0 - X[:, 5]),
+            (X[:, 5] < -1.5).astype(float) * share_kr,
+            # inverse-reserve physics (see hypothesis list)
+            1.0 / np.maximum(repol, 1e-3),
+            1.0 / np.maximum(gkr + 0.6 * gks + gk1, 1e-3),
+            1.0 / np.maximum(gkr, 1e-3),
+            1.0 / np.maximum(gks, 1e-3),
+            1.0 / np.maximum(gk1, 1e-3),
+            mcell / np.maximum(repol, 1e-3),
+            endo / np.maximum(repol, 1e-3),
+            X[:, 15] / np.maximum(repol, 1e-3),
+            mcell / np.maximum(gkr + 0.6 * gks + gk1, 1e-3),
+            endo / np.maximum(gkr + 0.6 * gks + gk1, 1e-3),
+            mcell / np.maximum(gkr, 1e-3),
+            mcell / np.maximum(gks, 1e-3),
+            mcell / np.maximum(gk1, 1e-3),
+            endo / np.maximum(gkr, 1e-3),
+            endo / np.maximum(gks, 1e-3),
+            endo / np.maximum(gk1, 1e-3),
+            mcell / np.maximum(repol, 1e-3) * (1.0 + np.maximum(0.0, X[:, 1])),
+            mcell / np.maximum(repol, 1e-3) * (1.0 + np.maximum(0.0, X[:, 3])),
+            mcell / np.maximum(gk1, 1e-3) * (1.0 + np.maximum(0.0, X[:, 1])),
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -188,11 +284,11 @@ def twin_spec():
         slug_zh="虚拟心肌细胞",
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
         base_sign=sign, task="regression", prior_w=prior, prior_b=0.6,
-        max_active_genes=6,
+        max_active_genes=8,
         raw_feature_names=["log2_mult_" + c for c in CHANNELS] + ["rate_log", "endo", "mcell"],
-        notes="ORd (O'Hara 2011) human ventricular myocyte; mutation library over 15 conductances.",
+        notes="ORd (O'Hara 2011) human ventricular myocyte; mutation library over 15 conductances. "
+              "Hypothesis space v2 adds charge-balance, reserve-composition and Ca-handling terms.",
     )
-
 
 def main(quick=False):
     out_dir = os.path.join(HERE, "results")
@@ -226,8 +322,10 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y_reg[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y_reg[idx_dev]).items()})
-    cfg = RSIConfig(generations=60, candidates_per_gen=20, bootstrap_ensemble=40, permutation_probe=120,
-                    seed=20261215, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003)
+    cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
+                    seed=20261215, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
+                    reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
+                    milestone_gain=0.01)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Cardiomyocyte RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4),

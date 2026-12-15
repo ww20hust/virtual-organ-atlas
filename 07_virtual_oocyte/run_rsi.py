@@ -124,7 +124,42 @@ def twin_spec():
             pairs.append((idx_map[da], idx_map[db]))
     inter_names += ["ros^2", "ros x cohesin", "ros x sac", "ros x aurora", "ros x cata", "ros x nuc",
                     "hinge[ros > 0.8]", "eg5 x dynein"]
-    special = ["ros2", "ros_coh", "ros_sac", "ros_aur", "ros_cata", "ros_nuc", "hinge_ros", "eg5_dyn"]
+    # ---- first-principles candidates (appended; indices 74..98) ----
+    # Mechanochemical model (readable from oocyte_model.py):
+    #   MT mass  M = mt0 * nuc / (1 + cata*(0.35+0.75 ros) + 0.25 ros^2)
+    #   spindle  L = l0 * (0.55 + 0.45 eg5 / (eg5 + 0.35 dynein))
+    #   tension  tau = (M/(M+0.45)) * (L/(L+0.4)) * cohesin * (1 - 0.22 ros) * (1 + tension_gain)
+    #   error correction rate  k_corr * aurora * (1 - 0.18 ros);  error generation k_mero * (0.5 + L) * (0.5 + 0.9 ros)
+    # Aneuploidy risk ~ (error load) / (correction x SAC).  The appended genes are these
+    # latent physical quantities and the ratios between them (ROS appears as its raw physical level
+    # ros in [0, 1.9]; all log parameters are in log units).
+    inter_names += [
+        "ROS-free MT mass index (nuc / cata)",
+        "MT destabilisation by ROS (catastrophe load)",
+        "spindle bipolarity (eg5 / (eg5 + 0.35·dynein))",
+        "motor balance log(eg5/dynein)",
+        "tension index (cohesin x (1 - 0.22·ros))",
+        "ROS dose hinge[ros > 1.2]",
+        "cohesin loss hinge[cohesin < -0.25 log2]",
+        "error-correction capacity (aurora x k_corr)",
+        "error-correction collapse under ROS (aurora x k_corr x (1 - 0.18·ros))",
+        "merotelic error load (k_mero x (0.5 + L-factor) x (0.5 + 0.9·ros))",
+        "error load : correction ratio",
+        "SAC x cohesin (surveillance x protection)",
+        "SAC failure hinge[sac < -0.5 log units]",
+        "syntelic error rate x ROS",
+        "tension gain x cohesin",
+        "ROS x cohesin x sac (triple surveillance hit)",
+        "attachment rate hinge[k_att < -0.4 log units]",
+        "biorientation rate x nuc (attachment flux)",
+        "ROS x tension_gain",
+        "cohesin x aurora",
+        "cata x nuc (turnover balance)",
+        "ROS x p_lag x k_mero (lagging-chromosome risk)",
+        "square[ros] x (1 - cohesin)",
+        "k_err x ROS (bioriented detachment under stress)",
+        "ROS x eg5 (motor oxidative damage)",
+    ]
 
     def base_fn(X):
         return X
@@ -139,16 +174,57 @@ def twin_spec():
                  X[:, idx_map["ros"]] * X[:, idx_map["nuc"]],
                  np.maximum(0.0, X[:, idx_map["ros"]] - 0.8) ** 2,
                  X[:, idx_map["eg5"]] * X[:, idx_map["dynein"]]]
+        ros = X[:, idx_map["ros"]]                     # physical ROS level [0, 1.9]
+        nuc = np.exp(X[:, idx_map["nuc"]]); cata = np.exp(X[:, idx_map["cata"]])
+        eg5 = np.exp(X[:, idx_map["eg5"]]); dyn = np.exp(X[:, idx_map["dynein"]])
+        aur = np.exp(X[:, idx_map["aurora"]]); sac = np.exp(X[:, idx_map["sac"]])
+        coh = np.exp(X[:, idx_map["cohesin"]]); kcorr = np.exp(X[:, idx_map["k_corr"]])
+        kmero = np.exp(X[:, idx_map["k_mero"]]); ksyn = np.exp(X[:, idx_map["k_syn"]])
+        katt = np.exp(X[:, idx_map["k_att"]]); kbi = np.exp(X[:, idx_map["k_bi"]])
+        kerr = np.exp(X[:, idx_map["k_err"]]); plag = X[:, idx_map["p_lag"]]
+        tg = X[:, idx_map["tension_gain"]]
+        M = 1.0 * nuc / (1.0 + cata * (0.35 + 0.75 * ros) + 0.25 * ros * ros)
+        L = 0.55 + 0.45 * eg5 / (eg5 + 0.35 * dyn + 1e-3)
+        lfac = 0.5 + L
+        err_load = kmero * lfac * (0.5 + 0.9 * ros) * 0.35 + ksyn * (0.6 + 0.5 * ros)
+        corr = aur * kcorr * (1.0 - 0.18 * ros)
+        cols += [
+            nuc / cata,
+            cata * (0.35 + 0.75 * ros) + 0.25 * ros * ros,
+            eg5 / (eg5 + 0.35 * dyn + 1e-3),
+            X[:, idx_map["eg5"]] - X[:, idx_map["dynein"]],
+            coh * (1.0 - 0.22 * ros),
+            np.maximum(0.0, ros - 1.2),
+            np.maximum(0.0, -0.25 - X[:, idx_map["cohesin"]]),
+            aur * kcorr,
+            corr,
+            kmero * lfac * (0.5 + 0.9 * ros),
+            np.log(err_load / corr + 1e-9),
+            sac * coh,
+            np.maximum(0.0, -0.5 - X[:, idx_map["sac"]]),
+            ksyn * ros,
+            tg * coh,
+            ros * coh * sac,
+            np.maximum(0.0, -0.4 - X[:, idx_map["k_att"]]),
+            kbi * nuc,
+            ros * tg,
+            coh * aur,
+            cata * nuc,
+            ros * plag * kmero,
+            ros ** 2 * (1.0 - coh),
+            kerr * ros,
+            ros * eg5,
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
         slug="oocyte", title="Virtual Oocyte Spindle", slug_zh="虚拟卵母细胞纺锤体",
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
-        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=6,
+        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
-        notes="Mechanochemical spindle (MT mass, Eg5/dynein balance, tension) + stochastic kinetochore attachment state machine + SAC.",
+        notes="Mechanochemical spindle (MT mass, Eg5/dynein balance, tension) + stochastic kinetochore attachment state machine + SAC. "
+              "Hypothesis space v2 adds latent spindle quantities and the error-load : error-correction ratio.",
     )
-
 
 def main(quick=False):
     out_dir = os.path.join(HERE, "results")
@@ -174,8 +250,10 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
-    cfg = RSIConfig(generations=45, candidates_per_gen=20, bootstrap_ensemble=40, permutation_probe=120,
-                    seed=20261221, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003)
+    cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
+                    seed=20261221, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
+                    reheat_every=40, residual_scan_prob=0.12, crossover_prob=0.06, swap_prob=0.06,
+                    milestone_gain=0.01)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Oocyte RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

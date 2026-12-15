@@ -43,6 +43,12 @@ class RSIConfig:
     refit_prob: float = 0.22
     verbose: bool = True
     init_genome: Optional[tuple] = None
+    # --- exploration / "open-minded" search knobs (added for >=100-generation runs) ---
+    swap_prob: float = 0.06          # drop one active gene and add one inactive gene, then refit
+    residual_scan_prob: float = 0.12 # residual-guided hypothesis proposal (OMP-style forward step)
+    crossover_prob: float = 0.06     # recombine two elite gene sets, then refit
+    reheat_every: int = 40           # restart the sigma schedule every N generations (0 = off)
+    milestone_gain: float = 0.01     # dev-score gain that is recorded as a major improvement milestone
 
 
 def _bucket_metric(task, y, p):
@@ -85,11 +91,17 @@ def _mutate(twin: StructuredTwin, theta, genes, rng, sigma, refit_prob, X, y, ri
     move = "weight_jitter"
 
     if sub < refit_prob:
-        # structure proposal: optionally toggle one gene, then closed-form refit
-        if rng.random() < 0.65 and twin.q > 0:
-            inactive = np.where(genes < 0.5)[0]
-            active = np.where(genes > 0.5)[0]
-            if len(inactive) and (len(active) == 0 or rng.random() < 0.62):
+        # structure proposal: optionally toggle one gene, swap a gene, then closed-form refit
+        r_move = rng.random()
+        inactive = np.where(genes < 0.5)[0]
+        active = np.where(genes > 0.5)[0]
+        if r_move < 0.65 and twin.q > 0:
+            if len(inactive) and len(active) and rng.random() < 0.25:
+                # swap: drop one active gene and add one inactive gene
+                genes[rng.choice(active)] = 0.0
+                genes[rng.choice(inactive)] = 1.0
+                move = "refit+swap_gene"
+            elif len(inactive) and (len(active) == 0 or rng.random() < 0.62):
                 j = rng.choice(inactive)
                 genes[j] = 1.0
                 move = "refit+add_gene"
@@ -168,14 +180,85 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
     best = archive[0]
     history_best = [fit0]
 
+    def register(th, ge, move, gen, parent_fit=None):
+        """Evaluate a proposal on dev; if it improves the global best, add it to the archive."""
+        nonlocal best
+        f = fitness(th, ge, X_dev, y_dev)
+        if f > best["fitness"] + cfg.acceptance_tol:
+            cand = {"theta": th, "genes": ge, "fitness": f, "origin": f"gen{gen}:{move}",
+                    "gen": gen, "parent_fitness": (best["fitness"] if parent_fit is None else parent_fit)}
+            archive.append(cand)
+            archive[:] = _prune_archive(archive, cfg.archive_size)
+            if f > best["fitness"]:
+                best = cand
+            return True
+        return False
+
+    def residual_scan(gen):
+        """Residual-guided hypothesis: score every inactive candidate term by its correlation
+        with the current model's training residual, switch on the strongest one, refit."""
+        t = np.zeros(twin.n_theta); t[:] = best["theta"]
+        g = best["genes"].copy()
+        r = y_tr - twin.predict(t, g, X_tr)                      # training residual
+        r = r - r.mean()
+        U = twin.inter(X_tr)                                     # normalised candidate terms (n, q)
+        denom = np.linalg.norm(U, axis=0) * (np.linalg.norm(r) + 1e-12)
+        corr = np.abs(U.T @ r) / np.maximum(denom, 1e-12)
+        corr[g > 0.5] = -1.0
+        order = np.argsort(-corr)[:3]
+        hit = False
+        for j in order:
+            if corr[j] <= 0:
+                break
+            g2 = g.copy(); g2[j] = 1.0
+            try:
+                t2 = twin.fit_closed_form(g2, X_tr, y_tr, ridge=cfg.ridge, weights=sw)
+            except np.linalg.LinAlgError:
+                continue
+            if register(t2, g2, f"residual_scan:{twin.spec.inter_names[j]}", gen):
+                hit = True
+                break
+        return hit
+
+    def crossover(gen):
+        """Recombine the gene sets of two elite archive members and refit."""
+        if len(archive) < 2:
+            return False
+        ranked = sorted(archive, key=lambda a: -a["fitness"])[:min(6, len(archive))]
+        ia, ib = rng.choice(len(ranked), size=2, replace=False)
+        ga, gb = ranked[ia]["genes"], ranked[ib]["genes"]
+        g = np.where(np.abs(ga - gb) < 1e-9, ga, (rng.random(twin.q) < 0.5).astype(float))
+        try:
+            t = twin.fit_closed_form(g, X_tr, y_tr, ridge=cfg.ridge, weights=sw)
+        except np.linalg.LinAlgError:
+            return False
+        return register(t, g, "crossover", gen)
+
+    milestones = [{"gen": 0, "gen_label": "prior", "dev_score": float(twin.score(theta0, genes0, X_dev, y_dev)["score"]),
+                   "delta": 0.0, "n_genes": int(twin.complexity(genes0)),
+                   "active_interactions": [], "origin": "sign-constrained linear prior", "candidates_tried": 0}]
+    tried_total = 0
+
     t0 = time.time()
     for gen in range(1, cfg.generations + 1):
-        sigma = cfg.sigma * (cfg.sigma_decay ** gen)
+        if cfg.reheat_every and cfg.reheat_every > 0:
+            sigma = cfg.sigma * (cfg.sigma_decay ** (gen % cfg.reheat_every))
+        else:
+            sigma = cfg.sigma * (cfg.sigma_decay ** gen)
         parent_pool = sorted(archive, key=lambda a: -a["fitness"])[:4]
         accepted = 0
         tried = 0
-        for _ in range(cfg.candidates_per_gen):
+        for ci in range(cfg.candidates_per_gen):
             tried += 1
+            # --- open-minded exploration moves interleaved with local mutations ---
+            if ci == 0 and rng.random() < cfg.residual_scan_prob:
+                if residual_scan(gen):
+                    accepted += 1
+                continue
+            if ci == 1 and rng.random() < cfg.crossover_prob:
+                if crossover(gen):
+                    accepted += 1
+                continue
             parent = parent_pool[int(rng.integers(0, len(parent_pool)))]
             th, ge, move = _mutate(twin, parent["theta"], parent["genes"], rng, sigma,
                                    cfg.refit_prob, X_tr, y_tr, cfg.ridge, sw)
@@ -189,6 +272,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
                 archive = _prune_archive(archive, cfg.archive_size)
                 if f > best["fitness"]:
                     best = cand
+        tried_total += tried
         # occasional pure refit of the best structure (exploitation)
         try:
             th_ref = twin.fit_closed_form(best["genes"], X_tr, y_tr, ridge=cfg.ridge, weights=sw)
@@ -210,8 +294,20 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
             "origin": str(best["origin"]),
             "active_interactions": [twin.spec.inter_names[j] for j in np.where(best["genes"] > 0.5)[0]],
         })
-        if cfg.verbose and (gen % 4 == 0 or gen == 1 or gen == cfg.generations):
-            print(f"  gen {gen:02d}  dev_fit={best['fitness']:.4f}  genes={twin.complexity(best['genes'])}  "
+        cur_dev = gen_log[-1]["best_dev_score"]
+        if cur_dev - milestones[-1]["dev_score"] >= cfg.milestone_gain:
+            milestones.append({
+                "gen": gen, "gen_label": f"gen {gen}", "dev_score": float(cur_dev),
+                "delta": float(cur_dev - milestones[-1]["dev_score"]),
+                "n_genes": int(gen_log[-1]["n_genes"]),
+                "active_interactions": list(gen_log[-1]["active_interactions"]),
+                "origin": str(best["origin"]), "candidates_tried": int(tried_total),
+            })
+            if cfg.verbose:
+                print(f"  ★ MILESTONE gen {gen:03d}  dev R2={cur_dev:.4f} (+{cur_dev - milestones[-2]['dev_score']:.4f})  "
+                      f"genes={gen_log[-1]['n_genes']}  origin={best['origin']}  active={gen_log[-1]['active_interactions']}")
+        if cfg.verbose and (gen % 10 == 0 or gen == 1 or gen == cfg.generations):
+            print(f"  gen {gen:03d}  dev_fit={best['fitness']:.4f}  genes={twin.complexity(best['genes'])}  "
                   f"accepted={accepted}/{tried}  origin={best['origin']}")
 
     # ------------------------------------------------------------------ ensemble
@@ -342,6 +438,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
                    "leakage_delta": float(leak_delta), "leakage_flag": leak_flag},
         "calibration": cal, "slices": slices,
         "history": gen_log,
+        "milestones": milestones,
         "architecture": {
             "active_interactions": [twin.spec.inter_names[j] for j in np.where(best["genes"] > 0.5)[0]],
             "theta": best["theta"].tolist(), "genes": best["genes"].tolist(),

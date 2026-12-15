@@ -9,38 +9,40 @@
   "n_test": 1080
  },
  "evolved": {
-  "score": 0.3462295610188385,
-  "r2": 0.3462295610188385,
-  "rmse": 1.2294147382529161,
-  "mae": 1.1036440563241912,
-  "n_genes": 5,
-  "origin": "gen43:refit+add_gene"
+  "score": 0.6965236997265034,
+  "r2": 0.6965236997265034,
+  "rmse": 0.8376221742070156,
+  "mae": 0.6757798622951658,
+  "n_genes": 7,
+  "origin": "gen56:jitter_all"
  },
  "gate": {
-  "delta_mean": 0.2274059765327174,
-  "delta_median": 0.1600511719742801,
-  "ci_low": 0.18397926636413184,
-  "ci_high": 0.2723439999745868,
+  "delta_mean": 1.0372556684429157,
+  "delta_median": 0.967230588454129,
+  "ci_low": 0.9558218177278468,
+  "ci_high": 1.112259503908879,
   "p_one_sided": 0.0,
-  "frac_improved": 0.6287037037037037,
+  "frac_improved": 0.7916666666666666,
   "significant": true,
   "n": 1080
  },
- "tier": "B",
+ "tier": "A",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.2306966758698923,
+  "leakage_delta": -0.3740400565591264,
   "leakage_flag": false
  },
  "active_interactions": [
+  "injury x ecm_degrad",
   "injury x mmp_inhibit",
-  "injury_dur x k_stiff_myo",
-  "injury_dur x mmp_inhibit",
-  "latent_act x sen_rate",
-  "stiffness x ecm_deposit"
+  "log(duration)",
+  "TGF production : clearance ratio",
+  "ECM turnover ratio (deposit / degrad)",
+  "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+  "loop gain / damping ratio"
  ],
- "self_sustaining_auroc": 0.8716785771873788,
+ "self_sustaining_auroc": 0.9277546581400375,
  "breakpoints": [
   {
    "target": "Block autocrine latent-TGF-β activation",

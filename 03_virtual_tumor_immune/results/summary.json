@@ -9,37 +9,37 @@
   "n_test": 900
  },
  "evolved": {
-  "score": 0.4790266953068988,
-  "r2": 0.4790266953068988,
-  "rmse": 0.8487600489520306,
-  "mae": 0.6014569768797552,
+  "score": 0.6979485564959557,
+  "r2": 0.6979485564959557,
+  "rmse": 0.6462754398492682,
+  "mae": 0.4929667523053426,
   "n_genes": 6,
-  "origin": "gen44:refit+add_gene"
+  "origin": "gen71:jitter_all"
  },
  "gate": {
-  "delta_mean": 0.23363041800072804,
-  "delta_median": 0.11886419702392292,
-  "ci_low": 0.1840988266864871,
-  "ci_high": 0.28740726373881187,
+  "delta_mean": 0.5363520945454164,
+  "delta_median": 0.1888709874126774,
+  "ci_low": 0.431070008228567,
+  "ci_high": 0.6436631404754121,
   "p_one_sided": 0.0,
-  "frac_improved": 0.68,
+  "frac_improved": 0.6811111111111111,
   "significant": true,
   "n": 900
  },
- "tier": "B",
+ "tier": "A",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.37277782557935646,
+  "leakage_delta": -0.10612417976335686,
   "leakage_flag": false
  },
  "active_interactions": [
-  "t_cell_n x avidity",
-  "avidity x mhc_base",
-  "pd1_block x mhc_base",
-  "pd1_block x frac_immsup",
-  "tgfb x frac_agdown",
-  "pd1_block x exhaustion_propensity"
+  "t_cell_n x frac_agdown",
+  "pd1_block x ag_present",
+  "checkpoint brake (pdl1_base x (1 - pd1_block))",
+  "tumour burden x kill rate (antigen load)",
+  "peak killing hinge: T x avidity x ag x mhc",
+  "kill rate x (1 - imm fraction)"
  ],
  "niche_spearman": 0.9511599511599511,
  "training": {

@@ -24,732 +24,2065 @@
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.337031106605968,
-   "best_dev_score": 0.340031106605968,
+   "best_dev_fitness": 0.4438937069696124,
+   "best_dev_score": 0.4468937069696124,
    "n_genes": 1,
    "accepted": 1,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen1:refit+add_gene",
+   "origin": "gen1:residual_scan:peak killing hinge: T x avidity x ag x mhc",
    "active_interactions": [
-    "t_cell_n x avidity"
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.3443002147089995,
-   "best_dev_score": 0.3503002147089995,
-   "n_genes": 2,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.4438937069696124,
+   "best_dev_score": 0.4468937069696124,
+   "n_genes": 1,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen2:refit+add_gene",
+   "origin": "gen1:residual_scan:peak killing hinge: T x avidity x ag x mhc",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "tgfb x frac_agdown"
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.34483152111008974,
-   "best_dev_score": 0.35383152111008975,
-   "n_genes": 3,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.4438937069696124,
+   "best_dev_score": 0.4468937069696124,
+   "n_genes": 1,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen3:refit+add_gene",
+   "origin": "gen1:residual_scan:peak killing hinge: T x avidity x ag x mhc",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.38935919897865334,
-   "best_dev_score": 0.40135919897865335,
-   "n_genes": 4,
+   "best_dev_fitness": 0.4763765845659006,
+   "best_dev_score": 0.4823765845659006,
+   "n_genes": 2,
    "accepted": 1,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen4:refit+add_gene",
+   "origin": "gen4:closed_form_refit",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.38935919897865334,
-   "best_dev_score": 0.40135919897865335,
-   "n_genes": 4,
+   "best_dev_fitness": 0.4763765845659006,
+   "best_dev_score": 0.4823765845659006,
+   "n_genes": 2,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen4:refit+add_gene",
+   "origin": "gen4:closed_form_refit",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.40782436035364944,
-   "best_dev_score": 0.42282436035364945,
-   "n_genes": 5,
+   "best_dev_fitness": 0.5719741398636905,
+   "best_dev_score": 0.5809741398636905,
+   "n_genes": 3,
    "accepted": 1,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen6:refit+add_gene",
+   "origin": "gen6:residual_scan:t_cell_n x frac_agdown",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.40782436035364944,
-   "best_dev_score": 0.42282436035364945,
-   "n_genes": 5,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.5874184997005805,
+   "best_dev_score": 0.5964184997005805,
+   "n_genes": 3,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen6:refit+add_gene",
+   "origin": "gen7:jitter_interaction",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.40782436035364944,
-   "best_dev_score": 0.42282436035364945,
-   "n_genes": 5,
+   "best_dev_fitness": 0.5874184997005805,
+   "best_dev_score": 0.5964184997005805,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen6:refit+add_gene",
+   "origin": "gen7:jitter_interaction",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.40782436035364944,
-   "best_dev_score": 0.42282436035364945,
-   "n_genes": 5,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.5931575560768118,
+   "best_dev_score": 0.6021575560768118,
+   "n_genes": 3,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen6:refit+add_gene",
+   "origin": "gen9:jitter_all",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.40782436035364944,
-   "best_dev_score": 0.42282436035364945,
-   "n_genes": 5,
+   "best_dev_fitness": 0.5931575560768118,
+   "best_dev_score": 0.6021575560768118,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen6:refit+add_gene",
+   "origin": "gen9:jitter_all",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.40782436035364944,
-   "best_dev_score": 0.42282436035364945,
-   "n_genes": 5,
+   "best_dev_fitness": 0.5931575560768118,
+   "best_dev_score": 0.6021575560768118,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen6:refit+add_gene",
+   "origin": "gen9:jitter_all",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.40782436035364944,
-   "best_dev_score": 0.42282436035364945,
-   "n_genes": 5,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen6:refit+add_gene",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.40782436035364944,
-   "best_dev_score": 0.42282436035364945,
-   "n_genes": 5,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen6:refit+add_gene",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.40782436035364944,
-   "best_dev_score": 0.42282436035364945,
-   "n_genes": 5,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen6:refit+add_gene",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.40782436035364944,
-   "best_dev_score": 0.42282436035364945,
-   "n_genes": 5,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen6:refit+add_gene",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.40782436035364944,
-   "best_dev_score": 0.42282436035364945,
-   "n_genes": 5,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen6:refit+add_gene",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.40782436035364944,
-   "best_dev_score": 0.42282436035364945,
-   "n_genes": 5,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen6:refit+add_gene",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen18:jitter_all",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen18:jitter_all",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen18:jitter_all",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen18:jitter_all",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen18:jitter_all",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen18:jitter_all",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen18:jitter_all",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen18:jitter_all",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen18:jitter_all",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen18:jitter_all",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.5984964941790863,
+   "best_dev_score": 0.6074964941790864,
+   "n_genes": 3,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen18:jitter_all",
+   "origin": "gen12:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
+   "best_dev_fitness": 0.6114791829124377,
+   "best_dev_score": 0.6234791829124378,
    "n_genes": 4,
-   "accepted": 0,
-   "tried": 20,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen18:jitter_all",
+   "origin": "gen29:closed_form_refit",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
+   "best_dev_fitness": 0.6114791829124377,
+   "best_dev_score": 0.6234791829124378,
    "n_genes": 4,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen18:jitter_all",
+   "origin": "gen29:closed_form_refit",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
+   "best_dev_fitness": 0.6114791829124377,
+   "best_dev_score": 0.6234791829124378,
    "n_genes": 4,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen18:jitter_all",
+   "origin": "gen29:closed_form_refit",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
+   "best_dev_fitness": 0.612041408581211,
+   "best_dev_score": 0.624041408581211,
    "n_genes": 4,
-   "accepted": 0,
-   "tried": 20,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen18:jitter_all",
+   "origin": "gen32:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
+   "best_dev_fitness": 0.612041408581211,
+   "best_dev_score": 0.624041408581211,
    "n_genes": 4,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen18:jitter_all",
+   "origin": "gen32:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
+   "best_dev_fitness": 0.612041408581211,
+   "best_dev_score": 0.624041408581211,
    "n_genes": 4,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen18:jitter_all",
+   "origin": "gen32:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.6214783682832926,
+   "best_dev_score": 0.6364783682832926,
+   "n_genes": 5,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen18:jitter_all",
+   "origin": "gen35:residual_scan:kill rate x (1 - imm fraction)",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.6358706430327099,
+   "best_dev_score": 0.6538706430327099,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen18:jitter_all",
+   "origin": "gen36:residual_scan:tumour burden x kill rate (antigen load)",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.6358706430327099,
+   "best_dev_score": 0.6538706430327099,
+   "n_genes": 6,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen18:jitter_all",
+   "origin": "gen36:residual_scan:tumour burden x kill rate (antigen load)",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.6358706430327099,
+   "best_dev_score": 0.6538706430327099,
+   "n_genes": 6,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen18:jitter_all",
+   "origin": "gen36:residual_scan:tumour burden x kill rate (antigen load)",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.6407393861037675,
+   "best_dev_score": 0.6617393861037675,
+   "n_genes": 7,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen18:jitter_all",
+   "origin": "gen39:toggle_gene",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "PD-1 blockade hinge[pd1_block > 0.5]",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.6407393861037675,
+   "best_dev_score": 0.6617393861037675,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.12019098676223633,
-   "origin": "gen18:jitter_all",
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen39:toggle_gene",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "PD-1 blockade hinge[pd1_block > 0.5]",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.6407393861037675,
+   "best_dev_score": 0.6617393861037675,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.1183881219608028,
-   "origin": "gen18:jitter_all",
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen39:toggle_gene",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "PD-1 blockade hinge[pd1_block > 0.5]",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.6407393861037675,
+   "best_dev_score": 0.6617393861037675,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.11661230013139075,
-   "origin": "gen18:jitter_all",
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen39:toggle_gene",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "PD-1 blockade hinge[pd1_block > 0.5]",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.42406668399619407,
-   "best_dev_score": 0.4360666839961941,
-   "n_genes": 4,
+   "best_dev_fitness": 0.6407393861037675,
+   "best_dev_score": 0.6617393861037675,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.11486311562941989,
-   "origin": "gen18:jitter_all",
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen39:toggle_gene",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "PD-1 blockade hinge[pd1_block > 0.5]",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.43970687855513346,
-   "best_dev_score": 0.4577068785551335,
-   "n_genes": 6,
+   "best_dev_fitness": 0.641967487019592,
+   "best_dev_score": 0.6629674870195921,
+   "n_genes": 7,
    "accepted": 1,
-   "tried": 20,
-   "sigma": 0.1131401688949786,
-   "origin": "gen44:refit+add_gene",
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen44:jitter_all",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown",
-    "pd1_block x exhaustion_propensity"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "PD-1 blockade hinge[pd1_block > 0.5]",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.43970687855513346,
-   "best_dev_score": 0.4577068785551335,
+   "best_dev_fitness": 0.641967487019592,
+   "best_dev_score": 0.6629674870195921,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen44:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "PD-1 blockade hinge[pd1_block > 0.5]",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 46,
+   "best_dev_fitness": 0.641967487019592,
+   "best_dev_score": 0.6629674870195921,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen44:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "PD-1 blockade hinge[pd1_block > 0.5]",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 47,
+   "best_dev_fitness": 0.6487177280083943,
+   "best_dev_score": 0.6667177280083944,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen47:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 48,
+   "best_dev_fitness": 0.6487177280083943,
+   "best_dev_score": 0.6667177280083944,
    "n_genes": 6,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.11144306636155392,
-   "origin": "gen44:refit+add_gene",
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen47:jitter_main",
    "active_interactions": [
-    "t_cell_n x avidity",
-    "avidity x mhc_base",
-    "pd1_block x mhc_base",
-    "pd1_block x frac_immsup",
-    "tgfb x frac_agdown",
-    "pd1_block x exhaustion_propensity"
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 49,
+   "best_dev_fitness": 0.6487177280083943,
+   "best_dev_score": 0.6667177280083944,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen47:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 50,
+   "best_dev_fitness": 0.6487177280083943,
+   "best_dev_score": 0.6667177280083944,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen47:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 51,
+   "best_dev_fitness": 0.6487177280083943,
+   "best_dev_score": 0.6667177280083944,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen47:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 52,
+   "best_dev_fitness": 0.6487177280083943,
+   "best_dev_score": 0.6667177280083944,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen47:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 53,
+   "best_dev_fitness": 0.6487177280083943,
+   "best_dev_score": 0.6667177280083944,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen47:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 54,
+   "best_dev_fitness": 0.6487177280083943,
+   "best_dev_score": 0.6667177280083944,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen47:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 55,
+   "best_dev_fitness": 0.6487177280083943,
+   "best_dev_score": 0.6667177280083944,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen47:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 56,
+   "best_dev_fitness": 0.6487177280083943,
+   "best_dev_score": 0.6667177280083944,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen47:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 57,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 58,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 59,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 60,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 61,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 62,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 63,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 64,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 65,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 66,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 67,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 68,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 69,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 70,
+   "best_dev_fitness": 0.649896159434868,
+   "best_dev_score": 0.667896159434868,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen57:jitter_main",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 71,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 72,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 73,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 74,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 75,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 76,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 77,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 78,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 79,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 80,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 81,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 82,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 83,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 84,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 85,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 86,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 87,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 88,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 89,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 90,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 91,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 92,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 93,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 94,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 95,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 96,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 97,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 98,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 99,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 100,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 101,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 102,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 103,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 104,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 105,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 106,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 107,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 108,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 109,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 110,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 111,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 112,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 113,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 114,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 115,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 116,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 117,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 118,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 119,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
+   ]
+  },
+  {
+   "gen": 120,
+   "best_dev_fitness": 0.6525293412298394,
+   "best_dev_score": 0.6705293412298394,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen71:jitter_all",
+   "active_interactions": [
+    "t_cell_n x frac_agdown",
+    "pd1_block x ag_present",
+    "checkpoint brake (pdl1_base x (1 - pd1_block))",
+    "tumour burden x kill rate (antigen load)",
+    "peak killing hinge: T x avidity x ag x mhc",
+    "kill rate x (1 - imm fraction)"
    ]
   }
  ],
@@ -762,8 +2095,8 @@
     "mesenchymal": 0.0,
     "proliferative": -0.6000000000000001
    },
-   "predicted_escape": 2.0983128856218225,
-   "predicted_sd": 0.09671271205655657,
+   "predicted_escape": 2.0470239962585706,
+   "predicted_sd": 0.23993855812359502,
    "abm_escape": 1.9210108811500428
   },
   {
@@ -774,8 +2107,8 @@
     "mesenchymal": 0.0,
     "proliferative": -0.3999999999999999
    },
-   "predicted_escape": 2.097718017645858,
-   "predicted_sd": 0.09658546773595433,
+   "predicted_escape": 2.046418021599096,
+   "predicted_sd": 0.23994885370518146,
    "abm_escape": 1.963422015104577
   },
   {
@@ -786,8 +2119,8 @@
     "mesenchymal": 0.0,
     "proliferative": -0.19999999999999996
    },
-   "predicted_escape": 2.0971231496698937,
-   "predicted_sd": 0.09646430939272839,
+   "predicted_escape": 2.0458120469396226,
+   "predicted_sd": 0.2399609782543213,
    "abm_escape": 1.9536896161389883
   },
   {
@@ -798,8 +2131,8 @@
     "mesenchymal": 0.1,
     "proliferative": 1.1102230246251565e-16
    },
-   "predicted_escape": 1.994370875709712,
-   "predicted_sd": 0.08939033388249759,
+   "predicted_escape": 1.8446832797977648,
+   "predicted_sd": 0.131414287880641,
    "abm_escape": 1.9996041667288942
   },
   {
@@ -810,8 +2143,8 @@
     "mesenchymal": 0.0,
     "proliferative": -0.2999999999999998
    },
-   "predicted_escape": 1.993734208388019,
-   "predicted_sd": 0.08927321343205402,
+   "predicted_escape": 1.8441872506417383,
+   "predicted_sd": 0.13129986844818378,
    "abm_escape": 2.0316876504785077
   },
   {
@@ -822,8 +2155,8 @@
     "mesenchymal": 0.0,
     "proliferative": -0.10000000000000009
    },
-   "predicted_escape": 1.9931393404120545,
-   "predicted_sd": 0.08917066239726887,
+   "predicted_escape": 1.8435812759822636,
+   "predicted_sd": 0.13135942895182756,
    "abm_escape": 2.01792479370608
   }
  ]

@@ -1948,675 +1948,2238 @@
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.2546566349524194,
-   "best_dev_score": 0.2576566349524194,
+   "best_dev_fitness": 0.2646658913434198,
+   "best_dev_score": 0.2676658913434198,
    "n_genes": 1,
    "accepted": 1,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.2167,
    "origin": "gen1:refit+add_gene",
    "active_interactions": [
-    "k_epi_tgf x ecm_degrad"
+    "injury x mmp_inhibit"
    ]
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.2736662571263403,
-   "best_dev_score": 0.2766662571263403,
+   "best_dev_fitness": 0.2646658913434198,
+   "best_dev_score": 0.2676658913434198,
    "n_genes": 1,
-   "accepted": 1,
-   "tried": 20,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen2:refit+add_gene",
+   "origin": "gen1:refit+add_gene",
    "active_interactions": [
-    "injury_dur x mmp_inhibit"
+    "injury x mmp_inhibit"
    ]
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.2736662571263403,
-   "best_dev_score": 0.2766662571263403,
+   "best_dev_fitness": 0.3168135154210303,
+   "best_dev_score": 0.3198135154210303,
    "n_genes": 1,
-   "accepted": 0,
-   "tried": 20,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen2:refit+add_gene",
+   "origin": "gen3:refit+add_gene",
    "active_interactions": [
-    "injury_dur x mmp_inhibit"
+    "log(duration)"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.2736662571263403,
-   "best_dev_score": 0.2766662571263403,
-   "n_genes": 1,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.5876098285054143,
+   "best_dev_score": 0.5936098285054143,
+   "n_genes": 2,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen2:refit+add_gene",
+   "origin": "gen4:residual_scan:loop gain / damping ratio",
    "active_interactions": [
-    "injury_dur x mmp_inhibit"
+    "log(duration)",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.2736662571263403,
-   "best_dev_score": 0.2766662571263403,
-   "n_genes": 1,
+   "best_dev_fitness": 0.5876098285054143,
+   "best_dev_score": 0.5936098285054143,
+   "n_genes": 2,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen2:refit+add_gene",
+   "origin": "gen4:residual_scan:loop gain / damping ratio",
    "active_interactions": [
-    "injury_dur x mmp_inhibit"
+    "log(duration)",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.2736662571263403,
-   "best_dev_score": 0.2766662571263403,
-   "n_genes": 1,
+   "best_dev_fitness": 0.5876098285054143,
+   "best_dev_score": 0.5936098285054143,
+   "n_genes": 2,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen2:refit+add_gene",
+   "origin": "gen4:residual_scan:loop gain / damping ratio",
    "active_interactions": [
-    "injury_dur x mmp_inhibit"
+    "log(duration)",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.2736662571263403,
-   "best_dev_score": 0.2766662571263403,
-   "n_genes": 1,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.603779275279304,
+   "best_dev_score": 0.612779275279304,
+   "n_genes": 3,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen2:refit+add_gene",
+   "origin": "gen7:refit+add_gene",
    "active_interactions": [
-    "injury_dur x mmp_inhibit"
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.2736662571263403,
-   "best_dev_score": 0.2766662571263403,
-   "n_genes": 1,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.6057692629830355,
+   "best_dev_score": 0.6177692629830355,
+   "n_genes": 4,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen2:refit+add_gene",
+   "origin": "gen8:refit+add_gene",
    "active_interactions": [
-    "injury_dur x mmp_inhibit"
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.2736662571263403,
-   "best_dev_score": 0.2766662571263403,
-   "n_genes": 1,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.6666217275960525,
+   "best_dev_score": 0.6816217275960526,
+   "n_genes": 5,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen2:refit+add_gene",
+   "origin": "gen9:residual_scan:ECM turnover ratio (deposit / degrad)",
    "active_interactions": [
-    "injury_dur x mmp_inhibit"
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.2754146446247555,
-   "best_dev_score": 0.2814146446247555,
-   "n_genes": 2,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.6666217275960525,
+   "best_dev_score": 0.6816217275960526,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen10:refit+add_gene",
+   "origin": "gen9:residual_scan:ECM turnover ratio (deposit / degrad)",
    "active_interactions": [
-    "injury x sen_rate",
-    "injury_dur x mmp_inhibit"
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.2754146446247555,
-   "best_dev_score": 0.2814146446247555,
-   "n_genes": 2,
+   "best_dev_fitness": 0.6666217275960525,
+   "best_dev_score": 0.6816217275960526,
+   "n_genes": 5,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen10:refit+add_gene",
+   "origin": "gen9:residual_scan:ECM turnover ratio (deposit / degrad)",
    "active_interactions": [
-    "injury x sen_rate",
-    "injury_dur x mmp_inhibit"
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.2754146446247555,
-   "best_dev_score": 0.2814146446247555,
-   "n_genes": 2,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.6850157498926286,
+   "best_dev_score": 0.7030157498926286,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen10:refit+add_gene",
+   "origin": "gen12:residual_scan:TGF production : clearance ratio",
    "active_interactions": [
-    "injury x sen_rate",
-    "injury_dur x mmp_inhibit"
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.27810738619187103,
-   "best_dev_score": 0.28410738619187104,
-   "n_genes": 2,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.6850157498926286,
+   "best_dev_score": 0.7030157498926286,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen13:refit+add_gene",
+   "origin": "gen12:residual_scan:TGF production : clearance ratio",
    "active_interactions": [
-    "injury_dur x mmp_inhibit",
-    "k_stiff_myo x ecm_degrad"
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.27810738619187103,
-   "best_dev_score": 0.28410738619187104,
-   "n_genes": 2,
+   "best_dev_fitness": 0.6850157498926286,
+   "best_dev_score": 0.7030157498926286,
+   "n_genes": 6,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen13:refit+add_gene",
+   "origin": "gen12:residual_scan:TGF production : clearance ratio",
    "active_interactions": [
-    "injury_dur x mmp_inhibit",
-    "k_stiff_myo x ecm_degrad"
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.27810738619187103,
-   "best_dev_score": 0.28410738619187104,
-   "n_genes": 2,
+   "best_dev_fitness": 0.6850157498926286,
+   "best_dev_score": 0.7030157498926286,
+   "n_genes": 6,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen13:refit+add_gene",
+   "origin": "gen12:residual_scan:TGF production : clearance ratio",
    "active_interactions": [
-    "injury_dur x mmp_inhibit",
-    "k_stiff_myo x ecm_degrad"
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.28339585551430446,
-   "best_dev_score": 0.28939585551430447,
-   "n_genes": 2,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.6850157498926286,
+   "best_dev_score": 0.7030157498926286,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen16:refit+add_gene",
+   "origin": "gen12:residual_scan:TGF production : clearance ratio",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit"
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.28339585551430446,
-   "best_dev_score": 0.28939585551430447,
-   "n_genes": 2,
+   "best_dev_fitness": 0.6850157498926286,
+   "best_dev_score": 0.7030157498926286,
+   "n_genes": 6,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen16:refit+add_gene",
+   "origin": "gen12:residual_scan:TGF production : clearance ratio",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit"
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.28521699316228566,
-   "best_dev_score": 0.29421699316228567,
-   "n_genes": 3,
+   "best_dev_fitness": 0.6927579582225122,
+   "best_dev_score": 0.7137579582225122,
+   "n_genes": 7,
    "accepted": 1,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.16760031470675602,
    "origin": "gen18:refit+add_gene",
    "active_interactions": [
-    "injury x sen_rate",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.28699626572002235,
-   "best_dev_score": 0.29599626572002236,
-   "n_genes": 3,
+   "best_dev_fitness": 0.6935135725027264,
+   "best_dev_score": 0.7175135725027264,
+   "n_genes": 8,
    "accepted": 1,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen19:refit+add_gene",
+   "origin": "gen19:residual_scan:damping: myo apoptosis x TGF clearance",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "k_stiff_myo x ecm_degrad"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "damping: myo apoptosis x TGF clearance",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.28699626572002235,
-   "best_dev_score": 0.29599626572002236,
-   "n_genes": 3,
+   "best_dev_fitness": 0.6935135725027264,
+   "best_dev_score": 0.7175135725027264,
+   "n_genes": 8,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen19:refit+add_gene",
+   "origin": "gen19:residual_scan:damping: myo apoptosis x TGF clearance",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "k_stiff_myo x ecm_degrad"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "damping: myo apoptosis x TGF clearance",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.28699626572002235,
-   "best_dev_score": 0.29599626572002236,
-   "n_genes": 3,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.6986122432947883,
+   "best_dev_score": 0.7226122432947883,
+   "n_genes": 8,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen19:refit+add_gene",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "k_stiff_myo x ecm_degrad"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "damping: myo apoptosis x TGF clearance",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.28699626572002235,
-   "best_dev_score": 0.29599626572002236,
-   "n_genes": 3,
+   "best_dev_fitness": 0.6986122432947883,
+   "best_dev_score": 0.7226122432947883,
+   "n_genes": 8,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen19:refit+add_gene",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "k_stiff_myo x ecm_degrad"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "damping: myo apoptosis x TGF clearance",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.28699626572002235,
-   "best_dev_score": 0.29599626572002236,
-   "n_genes": 3,
+   "best_dev_fitness": 0.6986122432947883,
+   "best_dev_score": 0.7226122432947883,
+   "n_genes": 8,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen19:refit+add_gene",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "k_stiff_myo x ecm_degrad"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "damping: myo apoptosis x TGF clearance",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.292504810637752,
-   "best_dev_score": 0.30450481063775203,
-   "n_genes": 4,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.6986122432947883,
+   "best_dev_score": 0.7226122432947883,
+   "n_genes": 8,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen24:refit+add_gene",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "injury x sen_rate",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "tgf_clear x mmp_inhibit"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "damping: myo apoptosis x TGF clearance",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.3009604461808272,
-   "best_dev_score": 0.3099604461808272,
-   "n_genes": 3,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.6986122432947883,
+   "best_dev_score": 0.7226122432947883,
+   "n_genes": 8,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen25:refit+add_gene",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "damping: myo apoptosis x TGF clearance",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.3118805081312591,
-   "best_dev_score": 0.3238805081312591,
-   "n_genes": 4,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.6986122432947883,
+   "best_dev_score": 0.7226122432947883,
+   "n_genes": 8,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen26:refit+add_gene",
+   "origin": "gen21:jitter_main",
    "active_interactions": [
+    "injury x ecm_degrad",
     "injury x mmp_inhibit",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate"
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "damping: myo apoptosis x TGF clearance",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.3118805081312591,
-   "best_dev_score": 0.3238805081312591,
-   "n_genes": 4,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.7026060255549563,
+   "best_dev_score": 0.7236060255549563,
+   "n_genes": 7,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen26:refit+add_gene",
+   "origin": "gen27:jitter_interaction",
    "active_interactions": [
+    "injury x ecm_degrad",
     "injury x mmp_inhibit",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate"
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.3118805081312591,
-   "best_dev_score": 0.3238805081312591,
-   "n_genes": 4,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.7068608133895576,
+   "best_dev_score": 0.7278608133895577,
+   "n_genes": 7,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen26:refit+add_gene",
+   "origin": "gen28:jitter_main",
    "active_interactions": [
+    "injury x ecm_degrad",
     "injury x mmp_inhibit",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate"
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.3118805081312591,
-   "best_dev_score": 0.3238805081312591,
-   "n_genes": 4,
+   "best_dev_fitness": 0.7068608133895576,
+   "best_dev_score": 0.7278608133895577,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen26:refit+add_gene",
+   "origin": "gen28:jitter_main",
    "active_interactions": [
+    "injury x ecm_degrad",
     "injury x mmp_inhibit",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate"
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.3118805081312591,
-   "best_dev_score": 0.3238805081312591,
-   "n_genes": 4,
+   "best_dev_fitness": 0.7068608133895576,
+   "best_dev_score": 0.7278608133895577,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen26:refit+add_gene",
+   "origin": "gen28:jitter_main",
    "active_interactions": [
+    "injury x ecm_degrad",
     "injury x mmp_inhibit",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate"
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.3118805081312591,
-   "best_dev_score": 0.3238805081312591,
-   "n_genes": 4,
+   "best_dev_fitness": 0.7068608133895576,
+   "best_dev_score": 0.7278608133895577,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen26:refit+add_gene",
+   "origin": "gen28:jitter_main",
    "active_interactions": [
+    "injury x ecm_degrad",
     "injury x mmp_inhibit",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate"
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.3118805081312591,
-   "best_dev_score": 0.3238805081312591,
-   "n_genes": 4,
-   "accepted": 0,
-   "tried": 20,
+   "best_dev_fitness": 0.7093379873014398,
+   "best_dev_score": 0.7303379873014398,
+   "n_genes": 7,
+   "accepted": 1,
+   "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen26:refit+add_gene",
+   "origin": "gen32:jitter_main",
    "active_interactions": [
+    "injury x ecm_degrad",
     "injury x mmp_inhibit",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate"
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.3118805081312591,
-   "best_dev_score": 0.3238805081312591,
-   "n_genes": 4,
+   "best_dev_fitness": 0.7093379873014398,
+   "best_dev_score": 0.7303379873014398,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen26:refit+add_gene",
+   "origin": "gen32:jitter_main",
    "active_interactions": [
+    "injury x ecm_degrad",
     "injury x mmp_inhibit",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate"
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.32057290503138003,
-   "best_dev_score": 0.33257290503138004,
-   "n_genes": 4,
-   "accepted": 1,
-   "tried": 20,
+   "best_dev_fitness": 0.7093379873014398,
+   "best_dev_score": 0.7303379873014398,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen34:refit+add_gene",
+   "origin": "gen32:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate",
-    "dose = injury x sqrt(dur)"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.32057290503138003,
-   "best_dev_score": 0.33257290503138004,
-   "n_genes": 4,
+   "best_dev_fitness": 0.7093379873014398,
+   "best_dev_score": 0.7303379873014398,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen34:refit+add_gene",
+   "origin": "gen32:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate",
-    "dose = injury x sqrt(dur)"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.32057290503138003,
-   "best_dev_score": 0.33257290503138004,
-   "n_genes": 4,
+   "best_dev_fitness": 0.7093379873014398,
+   "best_dev_score": 0.7303379873014398,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen34:refit+add_gene",
+   "origin": "gen32:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate",
-    "dose = injury x sqrt(dur)"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.32057290503138003,
-   "best_dev_score": 0.33257290503138004,
-   "n_genes": 4,
+   "best_dev_fitness": 0.7093379873014398,
+   "best_dev_score": 0.7303379873014398,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen34:refit+add_gene",
+   "origin": "gen32:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate",
-    "dose = injury x sqrt(dur)"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.32057290503138003,
-   "best_dev_score": 0.33257290503138004,
-   "n_genes": 4,
+   "best_dev_fitness": 0.7093379873014398,
+   "best_dev_score": 0.7303379873014398,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen34:refit+add_gene",
+   "origin": "gen32:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate",
-    "dose = injury x sqrt(dur)"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.32057290503138003,
-   "best_dev_score": 0.33257290503138004,
-   "n_genes": 4,
+   "best_dev_fitness": 0.7093379873014398,
+   "best_dev_score": 0.7303379873014398,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
+   "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen34:refit+add_gene",
+   "origin": "gen32:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate",
-    "dose = injury x sqrt(dur)"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.32057290503138003,
-   "best_dev_score": 0.33257290503138004,
-   "n_genes": 4,
+   "best_dev_fitness": 0.7093379873014398,
+   "best_dev_score": 0.7303379873014398,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.12019098676223633,
-   "origin": "gen34:refit+add_gene",
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen32:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate",
-    "dose = injury x sqrt(dur)"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.32057290503138003,
-   "best_dev_score": 0.33257290503138004,
-   "n_genes": 4,
+   "best_dev_fitness": 0.7093379873014398,
+   "best_dev_score": 0.7303379873014398,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.1183881219608028,
-   "origin": "gen34:refit+add_gene",
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen32:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate",
-    "dose = injury x sqrt(dur)"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.32057290503138003,
-   "best_dev_score": 0.33257290503138004,
-   "n_genes": 4,
-   "accepted": 0,
-   "tried": 20,
-   "sigma": 0.11661230013139075,
-   "origin": "gen34:refit+add_gene",
+   "best_dev_fitness": 0.7127853061783381,
+   "best_dev_score": 0.7337853061783381,
+   "n_genes": 7,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen42:jitter_main",
    "active_interactions": [
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate",
-    "dose = injury x sqrt(dur)"
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.35035011099848645,
-   "best_dev_score": 0.36535011099848647,
-   "n_genes": 5,
-   "accepted": 1,
-   "tried": 20,
-   "sigma": 0.11486311562941989,
-   "origin": "gen43:refit+add_gene",
+   "best_dev_fitness": 0.7127853061783381,
+   "best_dev_score": 0.7337853061783381,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen42:jitter_main",
    "active_interactions": [
+    "injury x ecm_degrad",
     "injury x mmp_inhibit",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate",
-    "stiffness x ecm_deposit"
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.35035011099848645,
-   "best_dev_score": 0.36535011099848647,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7127853061783381,
+   "best_dev_score": 0.7337853061783381,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.1131401688949786,
-   "origin": "gen43:refit+add_gene",
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen42:jitter_main",
    "active_interactions": [
+    "injury x ecm_degrad",
     "injury x mmp_inhibit",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate",
-    "stiffness x ecm_deposit"
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.35035011099848645,
-   "best_dev_score": 0.36535011099848647,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7127853061783381,
+   "best_dev_score": 0.7337853061783381,
+   "n_genes": 7,
    "accepted": 0,
-   "tried": 20,
-   "sigma": 0.11144306636155392,
-   "origin": "gen43:refit+add_gene",
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen42:jitter_main",
    "active_interactions": [
+    "injury x ecm_degrad",
     "injury x mmp_inhibit",
-    "injury_dur x k_stiff_myo",
-    "injury_dur x mmp_inhibit",
-    "latent_act x sen_rate",
-    "stiffness x ecm_deposit"
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 46,
+   "best_dev_fitness": 0.7127853061783381,
+   "best_dev_score": 0.7337853061783381,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen42:jitter_main",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 47,
+   "best_dev_fitness": 0.7127853061783381,
+   "best_dev_score": 0.7337853061783381,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen42:jitter_main",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 48,
+   "best_dev_fitness": 0.7127853061783381,
+   "best_dev_score": 0.7337853061783381,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen42:jitter_main",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 49,
+   "best_dev_fitness": 0.7127853061783381,
+   "best_dev_score": 0.7337853061783381,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen42:jitter_main",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 50,
+   "best_dev_fitness": 0.7127853061783381,
+   "best_dev_score": 0.7337853061783381,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen42:jitter_main",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 51,
+   "best_dev_fitness": 0.7127853061783381,
+   "best_dev_score": 0.7337853061783381,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen42:jitter_main",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 52,
+   "best_dev_fitness": 0.7127853061783381,
+   "best_dev_score": 0.7337853061783381,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen42:jitter_main",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 53,
+   "best_dev_fitness": 0.714026458896829,
+   "best_dev_score": 0.735026458896829,
+   "n_genes": 7,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen53:jitter_main",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 54,
+   "best_dev_fitness": 0.714026458896829,
+   "best_dev_score": 0.735026458896829,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen53:jitter_main",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 55,
+   "best_dev_fitness": 0.714026458896829,
+   "best_dev_score": 0.735026458896829,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen53:jitter_main",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 56,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 57,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 58,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 59,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 60,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 61,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 62,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 63,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 64,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 65,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 66,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 67,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 68,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 69,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 70,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 71,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 72,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 73,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 74,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 75,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 76,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 77,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 78,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 79,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 80,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 81,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 82,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 83,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 84,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 85,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 86,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 87,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 88,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 89,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 90,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 91,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 92,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 93,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 94,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 95,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 96,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 97,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 98,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 99,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 100,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 101,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 102,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 103,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 104,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 105,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 106,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 107,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 108,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 109,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 110,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 111,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 112,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 113,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 114,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 115,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 116,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 117,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 118,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 119,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
+   ]
+  },
+  {
+   "gen": 120,
+   "best_dev_fitness": 0.7161789265972219,
+   "best_dev_score": 0.737178926597222,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen56:jitter_all",
+   "active_interactions": [
+    "injury x ecm_degrad",
+    "injury x mmp_inhibit",
+    "log(duration)",
+    "TGF production : clearance ratio",
+    "ECM turnover ratio (deposit / degrad)",
+    "triple loop: latent_act x k_stiff_myo x ecm_deposit",
+    "loop gain / damping ratio"
    ]
   }
  ],

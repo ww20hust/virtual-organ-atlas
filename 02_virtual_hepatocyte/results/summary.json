@@ -9,34 +9,40 @@
   "n_test": 360
  },
  "evolved": {
-  "score": 0.4963416626211993,
-  "r2": 0.4963416626211993,
-  "rmse": 1.0609881708255053,
-  "mae": 0.8790219915286852,
-  "n_genes": 3,
-  "origin": "gen38:jitter_interaction"
+  "score": 0.626587499157883,
+  "r2": 0.626587499157883,
+  "rmse": 0.9135597449030353,
+  "mae": 0.7315345352838862,
+  "n_genes": 9,
+  "origin": "gen120:refit+add_gene"
  },
  "gate": {
-  "delta_mean": 0.7495810418935539,
-  "delta_median": 0.562331133438644,
-  "ci_low": 0.5855469361524492,
-  "ci_high": 0.9085511151427553,
+  "delta_mean": 1.0406855330179068,
+  "delta_median": 0.5636805701952965,
+  "ci_low": 0.8862626041901294,
+  "ci_high": 1.2059365888507212,
   "p_one_sided": 0.0,
-  "frac_improved": 0.6861111111111111,
+  "frac_improved": 0.7472222222222222,
   "significant": true,
   "n": 360
  },
- "tier": "B",
+ "tier": "A",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.08718538245901764,
+  "leakage_delta": -0.6909537958933302,
   "leakage_flag": false
  },
  "active_interactions": [
-  "n_meals x ffa_base",
-  "n_meals x chrebp_gain",
-  "chrebp_gain x vldl_max"
+  "n_meals x meal_window",
+  "n_meals x cpt1_max",
+  "ins_sens x vldl_max",
+  "cpt1_max x vldl_max",
+  "DNL capacity (SREBP x ChREBP x ACC x FAS)",
+  "DNL : FAO ratio (lipogenic–oxidative balance)",
+  "meals x compressed eating window",
+  "unrestrained lipolysis in insulin resistance",
+  "hyperinsulinaemic SREBP-1c drive (insulin x sens x SREBP)"
  ],
  "training": {
   "train": 660,

@@ -155,29 +155,86 @@ def twin_spec():
     names = [DIM_LABEL[d] for d in DIM]
     sign = np.array([PRIOR_SIGN[d] for d in DIM])
     prior = np.array([PRIOR_SIGN[d] for d in DIM]) * 1.0
-    inter_names, pairs = [], []
     idx_map = {d: i for i, d in enumerate(DIM)}
+    inter_names, pairs = [], []
     for a in range(len(INTERACTION_DIMS)):
         for b in range(a + 1, len(INTERACTION_DIMS)):
             da, db = INTERACTION_DIMS[a], INTERACTION_DIMS[b]
             inter_names.append(f"{da} x {db}")
             pairs.append((idx_map[da], idx_map[db]))
+    # ---- first-principles candidates (appended; indices 45..67) ----
+    # Mass-balance view of hepatic lipid handling:
+    #   TG accumulation = (DNL capacity + FFA uptake + lipolysis) - (beta-oxidation + VLDL export)
+    # Every candidate term is a dimensionless flux, ratio, threshold hinge or load integral built
+    # from that balance and from the diurnal nutrient rhythm (chrononutrition).
+    inter_names += [
+        "DNL capacity (SREBP x ChREBP x ACC x FAS)",
+        "DNL : FAO ratio (lipogenic–oxidative balance)",
+        "carb load / insulin sensitivity (meals x load / ins_sens)",
+        "HFHS triple load (meals x load x FFA)",
+        "late-eating x large meal",
+        "meals x compressed eating window",
+        "FFA exposure integral (basal + meals x surge)",
+        "postprandial FFA surge x meal load",
+        "DNL : VLDL export bottleneck",
+        "lipolysis x FFA (ATGL x FFA)",
+        "unrestrained lipolysis in insulin resistance",
+        "glycolytic clearance of glucose load (meal x PFK)",
+        "hyperinsulinaemic SREBP-1c drive (insulin x sens x SREBP)",
+        "unsuppressed gluconeogenesis in insulin resistance",
+        "late eating x FFA",
+        "square[ffa_base]",
+        "square[meal_size]",
+        "lipotoxicity hinge[ffa_base > 0.55]",
+        "high-carb hinge[meal_size > 12]",
+        "insulin-resistance hinge[ins_sens < 0.6]",
+        "narrow window x late phase",
+        "malonyl-CoA brake on CPT1 (FAO inhibition)",
+        "lipogenic flux vs CPT1 capacity (ACC x FAS / CPT1)",
+    ]
 
     def base_fn(X):
         # centred log-like transform of parameters: use raw X (standardised by twin)
         return X
 
     def inter_fn(X):
-        return np.stack([X[:, i] * X[:, j] for i, j in pairs], axis=1)
+        cols = [X[:, i] * X[:, j] for i, j in pairs]
+        dnl = X[:, 8] * X[:, 9] * X[:, 10] * X[:, 11]          # SREBP x ChREBP x ACC x FAS
+        cols += [
+            np.log(dnl + 1e-6),
+            np.log(dnl / X[:, 12] + 1e-6),
+            X[:, 0] * X[:, 1] / X[:, 7],
+            X[:, 0] * X[:, 1] * X[:, 4],
+            X[:, 3] * X[:, 1],
+            X[:, 0] * (1.0 - X[:, 2]),
+            X[:, 4] + X[:, 0] * X[:, 5],
+            X[:, 5] * X[:, 1],
+            np.log(dnl / X[:, 14] + 1e-6),
+            X[:, 13] * X[:, 4],
+            X[:, 13] * (1.6 - X[:, 7]),
+            X[:, 1] * X[:, 15],
+            X[:, 6] * X[:, 7] * X[:, 8],
+            X[:, 16] * (1.5 - X[:, 7]),
+            X[:, 3] * X[:, 4],
+            X[:, 4] ** 2,
+            X[:, 1] ** 2,
+            np.maximum(0.0, X[:, 4] - 0.55),
+            np.maximum(0.0, X[:, 1] - 12.0),
+            np.maximum(0.0, 0.6 - X[:, 7]),
+            X[:, 2] * X[:, 3],
+            X[:, 12] * (1.3 - X[:, 10] * X[:, 11] / 2.25),
+            X[:, 10] * X[:, 11] / (X[:, 12] + 0.3),
+        ]
+        return np.stack(cols, axis=1)
 
     return TwinSpec(
         slug="hepatocyte", title="Virtual Hepatocyte", slug_zh="虚拟肝细胞",
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
         base_sign=sign, task="regression", prior_w=prior, prior_b=0.0,
-        max_active_genes=8, raw_feature_names=DIM,
-        notes="Rule-based hepatocyte metabolic network (glycolysis, DNL, FAO, VLDL, lipolysis) under periodic nutrient inputs.",
+        max_active_genes=10, raw_feature_names=DIM,
+        notes="Rule-based hepatocyte metabolic network (glycolysis, DNL, FAO, VLDL, lipolysis) under periodic nutrient inputs. "
+              "Hypothesis space v2 adds flux ratios, load integrals and threshold hinges from the lipid mass balance.",
     )
-
 
 def main(quick=False):
     out_dir = os.path.join(HERE, "results")
@@ -206,8 +263,10 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
-    cfg = RSIConfig(generations=40, candidates_per_gen=16, bootstrap_ensemble=40, permutation_probe=120,
-                    seed=20261216, verbose=True, init_genome=(th0, genes0))
+    cfg = RSIConfig(generations=120, candidates_per_gen=24, bootstrap_ensemble=40, permutation_probe=120,
+                    seed=20261216, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
+                    reheat_every=40, residual_scan_prob=0.12, crossover_prob=0.06, swap_prob=0.06,
+                    milestone_gain=0.01)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Hepatocyte RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4),

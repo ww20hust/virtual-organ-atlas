@@ -9,20 +9,20 @@
   "n_test": 540
  },
  "evolved": {
-  "score": 0.4753663542921017,
-  "r2": 0.4753663542921017,
-  "rmse": 1.3181696814650297,
-  "mae": 0.6662083454596781,
-  "n_genes": 4,
-  "origin": "gen57:refit+add_gene"
+  "score": 0.5859584055690736,
+  "r2": 0.5859584055690736,
+  "rmse": 1.1710224873537984,
+  "mae": 0.6227503820241888,
+  "n_genes": 7,
+  "origin": "gen117:jitter_interaction"
  },
  "gate": {
-  "delta_mean": 0.0713732133157267,
-  "delta_median": 0.0006063539226765224,
-  "ci_low": 0.005380350019417826,
-  "ci_high": 0.14116580968781203,
-  "p_one_sided": 0.0185,
-  "frac_improved": 0.5388888888888889,
+  "delta_mean": 0.43765085656106784,
+  "delta_median": 0.11112476838311383,
+  "ci_low": 0.035672263450980735,
+  "ci_high": 0.9461928864485536,
+  "p_one_sided": 0.016,
+  "frac_improved": 0.6814814814814815,
   "significant": true,
   "n": 540
  },
@@ -30,14 +30,17 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.5097050439827859,
+  "leakage_delta": -0.7610267301600513,
   "leakage_flag": false
  },
  "active_interactions": [
-  "gna x pca",
   "gkr x bradycardia",
-  "gkr x endocardial",
-  "hinge[gkr < -1.5 log2]"
+  "hinge[gkr < -1.5 log2]",
+  "square[gkr]",
+  "low_IKr x M-cell",
+  "M-cell x I_Kr share",
+  "1/weighted reserve x endocardial",
+  "1/I_Kr x M-cell"
  ],
  "training": {
   "train": 990,

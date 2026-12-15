@@ -1,0 +1,17 @@
+{
+ "lung_fibrosis_model": "TITLE:(fibrosis OR fibrotic OR fibroblast) AND TITLE:(mathematical OR computational OR \"in silico\" OR \"dynamical\" OR \"systems\") AND (TITLE:lung OR TITLE:pulmonary OR TITLE:alveolar OR TITLE:fibroblast)",
+ "lung_tgfb_feedback": "TITLE:(\"TGF-beta\" OR \"TGF-β\" OR \"TGFb\" OR TGFB1) AND TITLE:(feedback OR bistab* OR \"positive feedback\" OR amplification OR \"signaling dynamics\" OR \"signalling dynamics\")",
+ "lung_epithelial_fibroblast": "TITLE:(epithelial OR alveolar) AND TITLE:(fibroblast OR mesenchymal) AND TITLE:(crosstalk OR \"cross-talk\" OR communication OR interaction) AND (lung OR pulmonary OR fibrosis)",
+ "lung_organoid_fibrosis": "TITLE:(organoid OR organoids OR \"lung-on-a-chip\" OR \"lung chip\" OR alveolosphere) AND TITLE:(fibrosis OR fibrotic OR \"TGF-beta\" OR myofibroblast)",
+ "lung_at2_senescence": "TITLE:(\"alveolar type II\" OR AT2 OR \"type II pneumocyte\" OR \"alveolar epithelial\") AND TITLE:(senescence OR senescent OR fibrosis OR fibrotic)",
+ "beta_dual_oscillation": "TITLE:(\"beta-cell\" OR \"beta cell\" OR \"beta-cells\" OR β-cell OR pancreatic) AND TITLE:(oscillation OR oscillations OR bursting OR pulsatile) AND (mathematical OR model OR modeling OR modelling OR simulation)",
+ "beta_insulin_secretion_model": "TITLE:(\"insulin secretion\" OR \"insulin secretory\") AND TITLE:(mathematical OR model OR modeling OR modelling OR computational OR simulation) AND (glucose OR biphasic OR oscillation)",
+ "beta_metabolic_coupling": "TITLE:(\"beta-cell\" OR \"beta cell\" OR β-cell OR pancreatic) AND TITLE:(metabolism OR metabolic OR glycolysis OR mitochondria*) AND (model OR modeling OR coupling OR \"stimulus-secretion\")",
+ "oocyte_spindle_model": "TITLE:(spindle) AND (TITLE:oocyte OR TITLE:meiotic OR TITLE:meiosis OR TITLE:acentrosomal) AND (model OR modeling OR simulation OR biophysical OR mechanical)",
+ "oocyte_aneuploidy_mechanism": "TITLE:(aneuploidy OR \"chromosome segregation\" OR missegregation OR \"segregation errors\") AND TITLE:(oocyte OR oocytes OR meiosis OR meiotic) AND (oxidative OR \"reactive oxygen\" OR age OR cohesion OR spindle OR tension)",
+ "oocyte_kinetochore_tension": "TITLE:(tension OR \"error correction\" OR \"spindle assembly checkpoint\" OR Aurora) AND TITLE:(kinetochore OR chromosome) AND (oocyte OR meiosis OR meiotic OR model)",
+ "oocyte_microtubule_dynamics": "TITLE:(microtubule OR spindle) AND TITLE:(dynamics OR instability OR nucleation) AND TITLE:(oocyte OR meiosis OR meiotic OR acentrosomal)",
+ "nsc_grn_model": "TITLE:(\"neural stem cell\" OR \"neural progenitor\" OR neurogenesis OR \"cortical development\") AND TITLE:(\"gene regulatory network\" OR \"regulatory network\" OR \"transcription factor\") AND (model OR modeling OR reconstruction OR inference)",
+ "nsc_differentiation_trajectory": "TITLE:(\"neural stem cell\" OR \"neural stem cells\" OR \"neural progenitor\") AND TITLE:(differentiation) AND (TITLE:trajectory OR TITLE:\"single-cell\" OR TITLE:\"single cell\" OR TITLE:multiomic OR TITLE:multi-omic) AND (model OR inference OR prediction)",
+ "nsc_tf_perturbation": "TITLE:(\"transcription factor\" OR \"transcription factors\" OR CRISPR) AND TITLE:(perturbation OR knockout OR \"loss of function\") AND TITLE:(\"neural stem\" OR neurogenesis OR \"neural progenitor\" OR \"cortical\")"
+}

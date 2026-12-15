@@ -1,0 +1,12 @@
+{
+ "kinome1": "AlphaFold Kinome",
+ "kinome2": "kinome-wide AlphaFold2 structure kinase",
+ "kinome3": "kinase structural proteome virtual screening AlphaFold",
+ "cardiac1": "O'Hara Rudy dynamic ORd human ventricular action potential model",
+ "cardiac2": "in silico cardiomyocyte long QT mutation action potential early afterdepolarization",
+ "cardiac3": "reentry vulnerability action potential duration restitution computational",
+ "liver1": "hepatocyte lipid accumulation steatosis mathematical model glucose fatty acid",
+ "liver2": "single cell liver zonation metabolic zonation hepatocyte",
+ "immune1": "tumor immune evasion T cell killing mathematical model cancer cell state",
+ "immune2": "tumor organoid T cell co-culture killing computational model"
+}

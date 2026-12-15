@@ -1,0 +1,10 @@
+{
+ "kinome_af": "\"AlphaFold Kinome\" OR (TITLE:\"kinase signalling\" AND TITLE:AlphaFold)",
+ "cardiac_ord": "TITLE:\"O'Hara\" AND TITLE:\"ventricular action potential\"",
+ "cardiac_lqt": "TITLE:\"long QT\" AND (in silico OR \"action potential\" OR \"computational model\") AND (mutation OR variant)",
+ "cardiac_ead": "TITLE:(early afterdepolarization OR \"early after-depolarizations\") AND (model OR simulation)",
+ "cardiac_reentry": "TITLE:reentry AND (\"action potential duration\" OR restitution) AND (vulnerability OR computational)",
+ "liver_steatosis_model": "TITLE:(hepatocyte OR liver) AND TITLE:(lipid OR steatosis OR \"fatty acid\") AND (mathematical model OR kinetic model OR ODE OR \"systems model\")",
+ "liver_zonation": "TITLE:(liver OR hepatocyte) AND TITLE:zonation AND (single-cell OR \"single cell\")",
+ "liver_nafld_model": "TITLE:NAFLD AND (mathematical OR computational OR \"in silico\" OR model)"
+}

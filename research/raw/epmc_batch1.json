@@ -1,0 +1,529 @@
+{
+ "kinome_af": {
+  "query": "\"AlphaFold Kinome\" OR (TITLE:\"kinase signalling\" AND TITLE:AlphaFold)",
+  "count": 1,
+  "results": [
+   {
+    "title": "Structure-based prediction of kinase signalling across evolution",
+    "year": "2026",
+    "doi": "10.64898/2026.12.10.772706",
+    "journal": "bioRxiv",
+    "authors": "Basu S, Zielinski M, Assael Y, Curran J, Mottram A, Latysheva N, Abramson J, Taylor C, Cowie A, Zemgulyte A, Willmore L,",
+    "pmid": null,
+    "pmcid": null,
+    "cites": 0,
+    "abstract": "",
+    "source": "PPR",
+    "id": "PPR1390938"
+   }
+  ]
+ },
+ "cardiac_ord": {
+  "query": "TITLE:\"O'Hara\" AND TITLE:\"ventricular action potential\"",
+  "error": "HTTP Error 503: Service Temporarily Unavailable"
+ },
+ "cardiac_lqt": {
+  "query": "TITLE:\"long QT\" AND (in silico OR \"action potential\" OR \"computational model\") AND (mutation OR variant)",
+  "count": 662,
+  "results": [
+   {
+    "title": "Patient-specific induced pluripotent stem-cell models for long-QT syndrome.",
+    "year": "2010",
+    "doi": "10.1056/nejmoa0908679",
+    "journal": "N Engl J Med",
+    "authors": "Moretti A, Bellin M, Welling A, Jung CB, Lam JT, Bott-Flügel L, Dorn T, Goedel A, Höhnke C, Hofmann F, Seyfarth M, Sinne",
+    "pmid": "20660394",
+    "pmcid": null,
+    "cites": 943,
+    "abstract": "",
+    "source": "MED",
+    "id": "20660394"
+   },
+   {
+    "title": "Modelling the long QT syndrome with induced pluripotent stem cells.",
+    "year": "2011",
+    "doi": "10.1038/nature09747",
+    "journal": "Nature",
+    "authors": "Itzhaki I, Maizels L, Huber I, Zwi-Dantsis L, Caspi O, Winterstern A, Feldman O, Gepstein A, Arbel G, Hammerman H, Boulo",
+    "pmid": "21240260",
+    "pmcid": null,
+    "cites": 788,
+    "abstract": "",
+    "source": "MED",
+    "id": "21240260"
+   },
+   {
+    "title": "Ankyrin-B mutation causes type 4 long-QT cardiac arrhythmia and sudden cardiac death.",
+    "year": "2003",
+    "doi": "10.1038/nature01335",
+    "journal": "Nature",
+    "authors": "Mohler PJ, Schott JJ, Gramolini AO, Dilly KW, Guatimosim S, duBell WH, Song LS, Haurogné K, Kyndt F, Ali ME, Rogers TB, ",
+    "pmid": "12571597",
+    "pmcid": null,
+    "cites": 658,
+    "abstract": "",
+    "source": "MED",
+    "id": "12571597"
+   },
+   {
+    "title": "Long-QT syndrome: from genetics to management.",
+    "year": "2012",
+    "doi": "10.1161/circep.111.962019",
+    "journal": "Circ Arrhythm Electrophysiol",
+    "authors": "Schwartz PJ, Crotti L, Insolia R.",
+    "pmid": "22895603",
+    "pmcid": "PMC3461497",
+    "cites": 493,
+    "abstract": "",
+    "source": "MED",
+    "id": "22895603"
+   },
+   {
+    "title": "A single Na(+) channel mutation causing both long-QT and Brugada syndromes.",
+    "year": "1999",
+    "doi": "10.1161/01.res.85.12.1206",
+    "journal": "Circ Res",
+    "authors": "Bezzina C, Veldkamp MW, van Den Berg MP, Postma AV, Rook MB, Viersma JW, van Langen IM, Tan-Sindhunata G, Bink-Boelkens ",
+    "pmid": "10590249",
+    "pmcid": null,
+    "cites": 395,
+    "abstract": "",
+    "source": "MED",
+    "id": "10590249"
+   },
+   {
+    "title": "Multiple mechanisms in the long-QT syndrome. Current knowledge, gaps, and future directions. The SADS Foundation Task Force on LQTS.",
+    "year": "1996",
+    "doi": "10.1161/01.cir.94.8.1996",
+    "journal": "Circulation",
+    "authors": "Roden DM, Lazzara R, Rosen M, Schwartz PJ, Towbin J, Vincent GM.",
+    "pmid": "8873679",
+    "pmcid": null,
+    "cites": 369,
+    "abstract": "",
+    "source": "MED",
+    "id": "8873679"
+   }
+  ]
+ },
+ "cardiac_ead": {
+  "query": "TITLE:(early afterdepolarization OR \"early after-depolarizations\") AND (model OR simulation)",
+  "count": 126187,
+  "results": [
+   {
+    "title": "Early Transmission Dynamics in Wuhan, China, of Novel Coronavirus-Infected Pneumonia.",
+    "year": "2020",
+    "doi": "10.1056/nejmoa2001316",
+    "journal": "N Engl J Med",
+    "authors": "Li Q, Guan X, Wu P, Wang X, Zhou L, Tong Y, Ren R, Leung KSM, Lau EHY, Wong JY, Xing X, Xiang N, Wu Y, Li C, Chen Q, Li ",
+    "pmid": "31995857",
+    "pmcid": "PMC7121484",
+    "cites": 9431,
+    "abstract": "",
+    "source": "MED",
+    "id": "31995857"
+   },
+   {
+    "title": "Prevention of HIV-1 infection with early antiretroviral therapy.",
+    "year": "2011",
+    "doi": "10.1056/nejmoa1105243",
+    "journal": "N Engl J Med",
+    "authors": "Cohen MS, Chen YQ, McCauley M, Gamble T, Hosseinipour MC, Kumarasamy N, Hakim JG, Kumwenda J, Grinsztejn B, Pilotto JH, ",
+    "pmid": "21767103",
+    "pmcid": "PMC3200068",
+    "cites": 5292,
+    "abstract": "",
+    "source": "MED",
+    "id": "21767103"
+   },
+   {
+    "title": "Detection of circulating tumor DNA in early- and late-stage human malignancies.",
+    "year": "2014",
+    "doi": "10.1126/scitranslmed.3007094",
+    "journal": "Sci Transl Med",
+    "authors": "Bettegowda C, Sausen M, Leary RJ, Kinde I, Wang Y, Agrawal N, Bartlett BR, Wang H, Luber B, Alani RM, Antonarakis ES, Az",
+    "pmid": "24553385",
+    "pmcid": "PMC4017867",
+    "cites": 3997,
+    "abstract": "",
+    "source": "MED",
+    "id": "24553385"
+   },
+   {
+    "title": "Dynamic mapping of human cortical development during childhood through early adulthood.",
+    "year": "2004",
+    "doi": "10.1073/pnas.0402680101",
+    "journal": "Proc Natl Acad Sci U S A",
+    "authors": "Gogtay N, Giedd JN, Lusk L, Hayashi KM, Greenstein D, Vaituzis AC, Nugent TF, Herman DH, Clasen LS, Toga AW, Rapoport JL",
+    "pmid": "15148381",
+    "pmcid": "PMC419576",
+    "cites": 3882,
+    "abstract": "",
+    "source": "MED",
+    "id": "15148381"
+   },
+   {
+    "title": "Isolation of a pluripotent cell line from early mouse embryos cultured in medium conditioned by teratocarcinoma stem cells.",
+    "year": "1981",
+    "doi": "10.1073/pnas.78.12.7634",
+    "journal": "Proc Natl Acad Sci U S A",
+    "authors": "Martin GR.",
+    "pmid": "6950406",
+    "pmcid": "PMC349323",
+    "cites": 3564,
+    "abstract": "",
+    "source": "MED",
+    "id": "6950406"
+   },
+   {
+    "title": "NLRP3 inflammasomes are required for atherogenesis and activated by cholesterol crystals.",
+    "year": "2010",
+    "doi": "10.1038/nature08938",
+    "journal": "Nature",
+    "authors": "Duewell P, Kono H, Rayner KJ, Sirois CM, Vladimer G, Bauernfeind FG, Abela GS, Franchi L, Nuñez G, Schnurr M, Espevik T,",
+    "pmid": "20428172",
+    "pmcid": "PMC2946640",
+    "cites": 3357,
+    "abstract": "",
+    "source": "MED",
+    "id": "20428172"
+   }
+  ]
+ },
+ "cardiac_reentry": {
+  "query": "TITLE:reentry AND (\"action potential duration\" OR restitution) AND (vulnerability OR computational)",
+  "count": 43,
+  "results": [
+   {
+    "title": "Mechanisms of discordant alternans and induction of reentry in simulated cardiac tissue.",
+    "year": "2000",
+    "doi": "10.1161/01.cir.102.14.1664",
+    "journal": "Circulation",
+    "authors": "Qu Z, Garfinkel A, Chen PS, Weiss JN.",
+    "pmid": "11015345",
+    "pmcid": null,
+    "cites": 283,
+    "abstract": "",
+    "source": "MED",
+    "id": "11015345"
+   },
+   {
+    "title": "Stimulus-induced critical point. Mechanism for electrical initiation of reentry in normal canine myocardium.",
+    "year": "1989",
+    "doi": "10.1172/jci113945",
+    "journal": "J Clin Invest",
+    "authors": "Frazier DW, Wolf PD, Wharton JM, Tang AS, Smith WM, Ideker RE.",
+    "pmid": "2921316",
+    "pmcid": "PMC303781",
+    "cites": 246,
+    "abstract": "",
+    "source": "MED",
+    "id": "2921316"
+   },
+   {
+    "title": "Effects of fibroblast-myocyte coupling on cardiac conduction and vulnerability to reentry: A computational study.",
+    "year": "2009",
+    "doi": "10.1016/j.hrthm.2009.08.003",
+    "journal": "Heart Rhythm",
+    "authors": "Xie Y, Garfinkel A, Camelliti P, Kohl P, Weiss JN, Qu Z.",
+    "pmid": "19879544",
+    "pmcid": "PMC3013501",
+    "cites": 144,
+    "abstract": "",
+    "source": "MED",
+    "id": "19879544"
+   },
+   {
+    "title": "Early afterdepolarizations promote transmural reentry in ischemic human ventricles with reduced repolarization reserve.",
+    "year": "2016",
+    "doi": "10.1016/j.pbiomolbio.2016.01.008",
+    "journal": "Prog Biophys Mol Biol",
+    "authors": "Dutta S, Mincholé A, Zacur E, Quinn TA, Taggart P, Rodriguez B.",
+    "pmid": "26850675",
+    "pmcid": "PMC4821233",
+    "cites": 62,
+    "abstract": "",
+    "source": "MED",
+    "id": "26850675"
+   },
+   {
+    "title": "Effects of Na(+) channel and cell coupling abnormalities on vulnerability to reentry: a simulation study.",
+    "year": "2004",
+    "doi": "10.1152/ajpheart.00561.2003",
+    "journal": "Am J Physiol Heart Circ Physiol",
+    "authors": "Qu Z, Karagueuzian HS, Garfinkel A, Weiss JN.",
+    "pmid": "14630634",
+    "pmcid": null,
+    "cites": 62,
+    "abstract": "",
+    "source": "MED",
+    "id": "14630634"
+   },
+   {
+    "title": "Properties of two human atrial cell models in tissue: restitution, memory, propagation, and reentry.",
+    "year": "2008",
+    "doi": "10.1016/j.jtbi.2008.06.030",
+    "journal": "J Theor Biol",
+    "authors": "Cherry EM, Evans SJ.",
+    "pmid": "18652834",
+    "pmcid": "PMC2630028",
+    "cites": 57,
+    "abstract": "",
+    "source": "MED",
+    "id": "18652834"
+   }
+  ]
+ },
+ "liver_steatosis_model": {
+  "query": "TITLE:(hepatocyte OR liver) AND TITLE:(lipid OR steatosis OR \"fatty acid\") AND (mathematical model OR kinetic model OR ODE OR \"systems model\")",
+  "count": 68,
+  "results": [
+   {
+    "title": "Alterations in adipose tissue and hepatic lipid kinetics in obese men and women with nonalcoholic fatty liver disease.",
+    "year": "2008",
+    "doi": "10.1053/j.gastro.2007.11.038",
+    "journal": "Gastroenterology",
+    "authors": "Fabbrini E, Mohammed BS, Magkos F, Korenblat KM, Patterson BW, Klein S.",
+    "pmid": "18242210",
+    "pmcid": "PMC2705923",
+    "cites": 459,
+    "abstract": "",
+    "source": "MED",
+    "id": "18242210"
+   },
+   {
+    "title": "Correlation between liver histology and novel magnetic resonance imaging in adult patients with non-alcoholic fatty liver disease - MRI accurately quantifies hepatic steatosis in NAFLD.",
+    "year": "2012",
+    "doi": "10.1111/j.1365-2036.2012.05121.x",
+    "journal": "Aliment Pharmacol Ther",
+    "authors": "Permutt Z, Le TA, Peterson MR, Seki E, Brenner DA, Sirlin C, Loomba R.",
+    "pmid": "22554256",
+    "pmcid": "PMC3437221",
+    "cites": 289,
+    "abstract": "",
+    "source": "MED",
+    "id": "22554256"
+   },
+   {
+    "title": "Comparison of liver fat indices for the diagnosis of hepatic steatosis and insulin resistance.",
+    "year": "2014",
+    "doi": "10.1371/journal.pone.0094059",
+    "journal": "PLoS One",
+    "authors": "Kahl S, Straßburger K, Nowotny B, Livingstone R, Klüppelholz B, Keßel K, Hwang JH, Giani G, Hoffmann B, Pacini G, Gastal",
+    "pmid": "24732091",
+    "pmcid": "PMC3986069",
+    "cites": 131,
+    "abstract": "",
+    "source": "MED",
+    "id": "24732091"
+   },
+   {
+    "title": "Acoustic radiation force impulse-imaging and transient elastography for non-invasive assessment of liver fibrosis and steatosis in NAFLD.",
+    "year": "2012",
+    "doi": "10.1016/j.ejrad.2011.10.029",
+    "journal": "Eur J Radiol",
+    "authors": "Friedrich-Rust M, Romen D, Vermehren J, Kriener S, Sadet D, Herrmann E, Zeuzem S, Bojunga J.",
+    "pmid": "22119555",
+    "pmcid": null,
+    "cites": 130,
+    "abstract": "",
+    "source": "MED",
+    "id": "22119555"
+   },
+   {
+    "title": "The Mammalian \"Obesogen\" Tributyltin Targets Hepatic Triglyceride Accumulation and the Transcriptional Regulation of Lipid Metabolism in the Liver and Brain of Zebrafish.",
+    "year": "2015",
+    "doi": "10.1371/journal.pone.0143911",
+    "journal": "PLoS One",
+    "authors": "Lyssimachou A, Santos JG, André A, Soares J, Lima D, Guimarães L, Almeida CM, Teixeira C, Castro LF, Santos MM.",
+    "pmid": "26633012",
+    "pmcid": "PMC4669123",
+    "cites": 87,
+    "abstract": "",
+    "source": "MED",
+    "id": "26633012"
+   },
+   {
+    "title": "Integrated transcriptomics and metabolomics reveal signatures of lipid metabolism dysregulation in HepaRG liver cells exposed to PCB 126.",
+    "year": "2018",
+    "doi": "10.1007/s00204-018-2235-7",
+    "journal": "Arch Toxicol",
+    "authors": "Mesnage R, Biserni M, Balu S, Frainay C, Poupin N, Jourdan F, Wozniak E, Xenakis T, Mein CA, Antoniou MN.",
+    "pmid": "29947894",
+    "pmcid": "PMC6063328",
+    "cites": 64,
+    "abstract": "",
+    "source": "MED",
+    "id": "29947894"
+   }
+  ]
+ },
+ "liver_zonation": {
+  "query": "TITLE:(liver OR hepatocyte) AND TITLE:zonation AND (single-cell OR \"single cell\")",
+  "count": 76,
+  "results": [
+   {
+    "title": "Single-Cell Transcriptomics Uncovers Zonation of Function in the Mesenchyme during Liver Fibrosis.",
+    "year": "2019",
+    "doi": "10.1016/j.celrep.2019.10.024",
+    "journal": "Cell Rep",
+    "authors": "Dobie R, Wilson-Kanamori JR, Henderson BEP, Smith JR, Matchett KP, Portman JR, Wallenborg K, Picelli S, Zagorska A, Pend",
+    "pmid": "31722201",
+    "pmcid": "PMC6856722",
+    "cites": 362,
+    "abstract": "",
+    "source": "MED",
+    "id": "31722201"
+   },
+   {
+    "title": "Commensal-driven immune zonation of the liver promotes host defence.",
+    "year": "2021",
+    "doi": "10.1038/s41586-020-2977-2",
+    "journal": "Nature",
+    "authors": "Gola A, Dorrington MG, Speranza E, Sala C, Shih RM, Radtke AJ, Wong HS, Baptista AP, Hernandez JM, Castellani G, Fraser ",
+    "pmid": "33239787",
+    "pmcid": "PMC8691525",
+    "cites": 265,
+    "abstract": "",
+    "source": "MED",
+    "id": "33239787"
+   },
+   {
+    "title": "Liver zonation: Novel aspects of its regulation and its impact on homeostasis.",
+    "year": "2014",
+    "doi": "10.3748/wjg.v20.i26.8491",
+    "journal": "World J Gastroenterol",
+    "authors": "Gebhardt R, Matz-Soja M.",
+    "pmid": "25024605",
+    "pmcid": "PMC4093700",
+    "cites": 221,
+    "abstract": "",
+    "source": "MED",
+    "id": "25024605"
+   },
+   {
+    "title": "Spatial sorting enables comprehensive characterization of liver zonation.",
+    "year": "2019",
+    "doi": "10.1038/s42255-019-0109-9",
+    "journal": "Nat Metab",
+    "authors": "Ben-Moshe S, Shapira Y, Moor AE, Manco R, Veg T, Bahar Halpern K, Itzkovitz S.",
+    "pmid": "31535084",
+    "pmcid": "PMC6751089",
+    "cites": 204,
+    "abstract": "",
+    "source": "MED",
+    "id": "31535084"
+   },
+   {
+    "title": "Spatial Transcriptomics to define transcriptional patterns of zonation and structural components in the mouse liver.",
+    "year": "2021",
+    "doi": "10.1038/s41467-021-27354-w",
+    "journal": "Nat Commun",
+    "authors": "Hildebrandt F, Andersson A, Saarenpää S, Larsson L, Van Hul N, Kanatani S, Masek J, Ellis E, Barragan A, Mollbrink A, An",
+    "pmid": "34857782",
+    "pmcid": "PMC8640072",
+    "cites": 186,
+    "abstract": "",
+    "source": "MED",
+    "id": "34857782"
+   },
+   {
+    "title": "Lipid zonation and phospholipid remodeling in nonalcoholic fatty liver disease.",
+    "year": "2017",
+    "doi": "10.1002/hep.28953",
+    "journal": "Hepatology",
+    "authors": "Hall Z, Bond NJ, Ashmore T, Sanders F, Ament Z, Wang X, Murray AJ, Bellafante E, Virtue S, Vidal-Puig A, Allison M, Davi",
+    "pmid": "27863448",
+    "pmcid": "PMC5396354",
+    "cites": 182,
+    "abstract": "",
+    "source": "MED",
+    "id": "27863448"
+   }
+  ]
+ },
+ "liver_nafld_model": {
+  "query": "TITLE:NAFLD AND (mathematical OR computational OR \"in silico\" OR model)",
+  "count": 2499,
+  "results": [
+   {
+    "title": "Mechanisms of NAFLD development and therapeutic strategies.",
+    "year": "2018",
+    "doi": "10.1038/s41591-018-0104-9",
+    "journal": "Nat Med",
+    "authors": "Friedman SL, Neuschwander-Tetri BA, Rinella M, Sanyal AJ.",
+    "pmid": "29967350",
+    "pmcid": "PMC6553468",
+    "cites": 3386,
+    "abstract": "",
+    "source": "MED",
+    "id": "29967350"
+   },
+   {
+    "title": "The global epidemiology of nonalcoholic fatty liver disease (NAFLD) and nonalcoholic steatohepatitis (NASH): a systematic review.",
+    "year": "2023",
+    "doi": "10.1097/hep.0000000000000004",
+    "journal": "Hepatology",
+    "authors": "Younossi ZM, Golabi P, Paik JM, Paik JM, Henry A, Van Dongen C, Henry L.",
+    "pmid": "36626630",
+    "pmcid": "PMC10026948",
+    "cites": 2931,
+    "abstract": "",
+    "source": "MED",
+    "id": "36626630"
+   },
+   {
+    "title": "The NAFLD fibrosis score: a noninvasive system that identifies liver fibrosis in patients with NAFLD.",
+    "year": "2007",
+    "doi": "10.1002/hep.21496",
+    "journal": "Hepatology",
+    "authors": "Angulo P, Hui JM, Marchesini G, Bugianesi E, George J, Farrell GC, Enders F, Saksena S, Burt AD, Bida JP, Lindor K, Sand",
+    "pmid": "17393509",
+    "pmcid": null,
+    "cites": 2421,
+    "abstract": "",
+    "source": "MED",
+    "id": "17393509"
+   },
+   {
+    "title": "Inflammasome-mediated dysbiosis regulates progression of NAFLD and obesity.",
+    "year": "2012",
+    "doi": "10.1038/nature10809",
+    "journal": "Nature",
+    "authors": "Henao-Mejia J, Elinav E, Jin C, Hao L, Mehal WZ, Strowig T, Thaiss CA, Kau AL, Eisenbarth SC, Jurczak MJ, Camporez JP, S",
+    "pmid": "22297845",
+    "pmcid": "PMC3276682",
+    "cites": 1935,
+    "abstract": "",
+    "source": "MED",
+    "id": "22297845"
+   },
+   {
+    "title": "Global epidemiology of NAFLD-related HCC: trends, predictions, risk factors and prevention.",
+    "year": "2021",
+    "doi": "10.1038/s41575-020-00381-6",
+    "journal": "Nat Rev Gastroenterol Hepatol",
+    "authors": "Huang DQ, El-Serag HB, Loomba R.",
+    "pmid": "33349658",
+    "pmcid": "PMC8016738",
+    "cites": 1585,
+    "abstract": "",
+    "source": "MED",
+    "id": "33349658"
+   },
+   {
+    "title": "Modeling NAFLD disease burden in China, France, Germany, Italy, Japan, Spain, United Kingdom, and United States for the period 2016-2030.",
+    "year": "2018",
+    "doi": "10.1016/j.jhep.2018.05.036",
+    "journal": "J Hepatol",
+    "authors": "Estes C, Anstee QM, Arias-Loste MT, Bantel H, Bellentani S, Caballeria J, Colombo M, Craxi A, Crespo J, Day CP, Eguchi Y",
+    "pmid": "29886156",
+    "pmcid": null,
+    "cites": 1452,
+    "abstract": "",
+    "source": "MED",
+    "id": "29886156"
+   }
+  ]
+ }
+}

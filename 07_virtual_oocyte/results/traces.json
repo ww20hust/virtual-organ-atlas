@@ -1,0 +1,525 @@
+{
+ "curves": {
+  "ros_grid": [
+   0.0,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0,
+   1.2,
+   1.5,
+   1.8
+  ],
+  "backgrounds": {
+   "Wild-type oocyte": [
+    0.054,
+    0.096,
+    0.135,
+    0.204,
+    0.281,
+    0.365,
+    0.473,
+    0.65,
+    0.8
+   ],
+   "Aurora B hypomorph (0.5×)": [
+    0.073,
+    0.123,
+    0.185,
+    0.262,
+    0.346,
+    0.462,
+    0.627,
+    0.796,
+    0.892
+   ],
+   "Cohesin loss (0.7×)": [
+    0.131,
+    0.158,
+    0.165,
+    0.269,
+    0.331,
+    0.381,
+    0.519,
+    0.662,
+    0.815
+   ],
+   "SAC weakness (0.4×)": [
+    0.112,
+    0.192,
+    0.242,
+    0.327,
+    0.462,
+    0.569,
+    0.662,
+    0.812,
+    0.923
+   ],
+   "Microtubule destabilisation (catastrophe 1.6×)": [
+    0.054,
+    0.108,
+    0.185,
+    0.273,
+    0.335,
+    0.431,
+    0.565,
+    0.75,
+    0.908
+   ]
+  },
+  "morph": {
+   "ros": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.5,
+    1.8
+   ],
+   "mt_mass": [
+    0.7407407407407406,
+    0.662251655629139,
+    0.5917159763313611,
+    0.5291005291005292,
+    0.4739336492890994,
+    0.4255319148936171,
+    0.38314176245210735,
+    0.3292181069958847,
+    0.28490028490028496
+   ],
+   "spindle_len": [
+    0.8830866025166542,
+    0.8805670816044258,
+    0.8778478990254035,
+    0.8749043420395941,
+    0.8717074440395629,
+    0.8682230281051677,
+    0.8644104803493453,
+    0.8579673135852912,
+    0.8504642936104359
+   ],
+   "tension": [
+    0.5351879877806408,
+    0.4892693490238037,
+    0.4448452245480504,
+    0.4023681723911058,
+    0.362157535761145,
+    0.3244146348126353,
+    0.2892413315370832,
+    0.24132975895594738,
+    0.19906559618117023
+   ]
+  }
+ },
+ "history": [
+  {
+   "gen": 1,
+   "best_dev_fitness": 0.4067163405102243,
+   "best_dev_score": 0.4097163405102243,
+   "n_genes": 1,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.2167
+  },
+  {
+   "gen": 2,
+   "best_dev_fitness": 0.40738514518700475,
+   "best_dev_score": 0.41338514518700475,
+   "n_genes": 2,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.21344950000000001
+  },
+  {
+   "gen": 3,
+   "best_dev_fitness": 0.4937013304320824,
+   "best_dev_score": 0.5027013304320824,
+   "n_genes": 3,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.2102477575
+  },
+  {
+   "gen": 4,
+   "best_dev_fitness": 0.4937013304320824,
+   "best_dev_score": 0.5027013304320824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.2070940411375
+  },
+  {
+   "gen": 5,
+   "best_dev_fitness": 0.4937013304320824,
+   "best_dev_score": 0.5027013304320824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.20398763052043747
+  },
+  {
+   "gen": 6,
+   "best_dev_fitness": 0.4937013304320824,
+   "best_dev_score": 0.5027013304320824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.2009278160626309
+  },
+  {
+   "gen": 7,
+   "best_dev_fitness": 0.4937013304320824,
+   "best_dev_score": 0.5027013304320824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.19791389882169144
+  },
+  {
+   "gen": 8,
+   "best_dev_fitness": 0.5171246438008493,
+   "best_dev_score": 0.5291246438008493,
+   "n_genes": 4,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.19494519033936608
+  },
+  {
+   "gen": 9,
+   "best_dev_fitness": 0.5171246438008493,
+   "best_dev_score": 0.5291246438008493,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.19202101248427558
+  },
+  {
+   "gen": 10,
+   "best_dev_fitness": 0.5176252437431411,
+   "best_dev_score": 0.5266252437431411,
+   "n_genes": 3,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.18914069729701147
+  },
+  {
+   "gen": 11,
+   "best_dev_fitness": 0.544645447060818,
+   "best_dev_score": 0.556645447060818,
+   "n_genes": 4,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.18630358683755627
+  },
+  {
+   "gen": 12,
+   "best_dev_fitness": 0.5451476698272807,
+   "best_dev_score": 0.5541476698272807,
+   "n_genes": 3,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.18350903303499294
+  },
+  {
+   "gen": 13,
+   "best_dev_fitness": 0.5451476698272807,
+   "best_dev_score": 0.5541476698272807,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.18075639753946804
+  },
+  {
+   "gen": 14,
+   "best_dev_fitness": 0.5485597316899623,
+   "best_dev_score": 0.5635597316899623,
+   "n_genes": 5,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.178045051576376
+  },
+  {
+   "gen": 15,
+   "best_dev_fitness": 0.6289909083829128,
+   "best_dev_score": 0.6469909083829128,
+   "n_genes": 6,
+   "accepted": 2,
+   "tried": 20,
+   "sigma": 0.17537437580273038
+  },
+  {
+   "gen": 16,
+   "best_dev_fitness": 0.6289909083829128,
+   "best_dev_score": 0.6469909083829128,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.1727437601656894
+  },
+  {
+   "gen": 17,
+   "best_dev_fitness": 0.6289909083829128,
+   "best_dev_score": 0.6469909083829128,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.17015260376320407
+  },
+  {
+   "gen": 18,
+   "best_dev_fitness": 0.6381728438835302,
+   "best_dev_score": 0.6591728438835303,
+   "n_genes": 7,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.16760031470675602
+  },
+  {
+   "gen": 19,
+   "best_dev_fitness": 0.6381728438835302,
+   "best_dev_score": 0.6591728438835303,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.16508630998615467
+  },
+  {
+   "gen": 20,
+   "best_dev_fitness": 0.6381728438835302,
+   "best_dev_score": 0.6591728438835303,
+   "n_genes": 7,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.16261001533636235
+  },
+  {
+   "gen": 21,
+   "best_dev_fitness": 0.6420760983049327,
+   "best_dev_score": 0.6600760983049327,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.1601708651063169
+  },
+  {
+   "gen": 22,
+   "best_dev_fitness": 0.6420760983049327,
+   "best_dev_score": 0.6600760983049327,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.15776830212972215
+  },
+  {
+   "gen": 23,
+   "best_dev_fitness": 0.6420760983049327,
+   "best_dev_score": 0.6600760983049327,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.15540177759777632
+  },
+  {
+   "gen": 24,
+   "best_dev_fitness": 0.6420760983049327,
+   "best_dev_score": 0.6600760983049327,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.15307075093380967
+  },
+  {
+   "gen": 25,
+   "best_dev_fitness": 0.6420760983049327,
+   "best_dev_score": 0.6600760983049327,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.1507746896698025
+  },
+  {
+   "gen": 26,
+   "best_dev_fitness": 0.6420760983049327,
+   "best_dev_score": 0.6600760983049327,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.1485130693247555
+  },
+  {
+   "gen": 27,
+   "best_dev_fitness": 0.6420760983049327,
+   "best_dev_score": 0.6600760983049327,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.14628537328488414
+  },
+  {
+   "gen": 28,
+   "best_dev_fitness": 0.6420760983049327,
+   "best_dev_score": 0.6600760983049327,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.14409109268561088
+  },
+  {
+   "gen": 29,
+   "best_dev_fitness": 0.6420760983049327,
+   "best_dev_score": 0.6600760983049327,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.1419297262953267
+  },
+  {
+   "gen": 30,
+   "best_dev_fitness": 0.6420760983049327,
+   "best_dev_score": 0.6600760983049327,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.1398007804008968
+  },
+  {
+   "gen": 31,
+   "best_dev_fitness": 0.6420760983049327,
+   "best_dev_score": 0.6600760983049327,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.13770376869488335
+  },
+  {
+   "gen": 32,
+   "best_dev_fitness": 0.6702908241812886,
+   "best_dev_score": 0.6882908241812886,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.1356382121644601
+  },
+  {
+   "gen": 33,
+   "best_dev_fitness": 0.6702908241812886,
+   "best_dev_score": 0.6882908241812886,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.1336036389819932
+  },
+  {
+   "gen": 34,
+   "best_dev_fitness": 0.6783530126024673,
+   "best_dev_score": 0.6963530126024673,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.1315995843972633
+  },
+  {
+   "gen": 35,
+   "best_dev_fitness": 0.6783530126024673,
+   "best_dev_score": 0.6963530126024673,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.12962559063130435
+  },
+  {
+   "gen": 36,
+   "best_dev_fitness": 0.6783530126024673,
+   "best_dev_score": 0.6963530126024673,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.12768120677183478
+  },
+  {
+   "gen": 37,
+   "best_dev_fitness": 0.6783530126024673,
+   "best_dev_score": 0.6963530126024673,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.12576598867025726
+  },
+  {
+   "gen": 38,
+   "best_dev_fitness": 0.6933354249183377,
+   "best_dev_score": 0.7113354249183377,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.1238794988402034
+  },
+  {
+   "gen": 39,
+   "best_dev_fitness": 0.6933354249183377,
+   "best_dev_score": 0.7113354249183377,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.12202130635760035
+  },
+  {
+   "gen": 40,
+   "best_dev_fitness": 0.6948021524129234,
+   "best_dev_score": 0.7128021524129234,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.12019098676223633
+  },
+  {
+   "gen": 41,
+   "best_dev_fitness": 0.6948021524129234,
+   "best_dev_score": 0.7128021524129234,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.1183881219608028
+  },
+  {
+   "gen": 42,
+   "best_dev_fitness": 0.6948021524129234,
+   "best_dev_score": 0.7128021524129234,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 20,
+   "sigma": 0.11661230013139075
+  },
+  {
+   "gen": 43,
+   "best_dev_fitness": 0.7022630668475637,
+   "best_dev_score": 0.7202630668475637,
+   "n_genes": 6,
+   "accepted": 2,
+   "tried": 20,
+   "sigma": 0.11486311562941989
+  },
+  {
+   "gen": 44,
+   "best_dev_fitness": 0.7025039999508126,
+   "best_dev_score": 0.7205039999508126,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.1131401688949786
+  },
+  {
+   "gen": 45,
+   "best_dev_fitness": 0.7232629068580663,
+   "best_dev_score": 0.7412629068580663,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 20,
+   "sigma": 0.11144306636155392
+  }
+ ]
+}

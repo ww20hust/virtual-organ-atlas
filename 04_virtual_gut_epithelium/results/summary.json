@@ -1,0 +1,49 @@
+{
+ "baseline": {
+  "score": 0.37747494191793296,
+  "r2": 0.37747494191793296,
+  "rmse": 0.45563324411844347,
+  "mae": 0.3057825543203162,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.5385968728235617,
+  "r2": 0.5385968728235617,
+  "rmse": 0.39226291543014885,
+  "mae": 0.26673552220180224,
+  "n_genes": 3,
+  "origin": "gen10:jitter_all"
+ },
+ "gate": {
+  "delta_mean": 0.053731458324137005,
+  "delta_median": 0.01465254066224718,
+  "ci_low": 0.03127675201065065,
+  "ci_high": 0.07926470478569903,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.5972222222222222,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "B",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.32165241157796554,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "ros_potency x cytotoxicity",
+  "cytotoxicity x rbase",
+  "conc x ros x mlck"
+ ],
+ "spearman_all": 0.8663659681190917,
+ "spearman_test": 0.8659275320104142,
+ "top100_recall": 0.13363363363363365,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

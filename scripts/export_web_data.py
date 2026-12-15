@@ -1,0 +1,120 @@
+"""Export compact, web-ready data for the Virtual Organ Atlas site.
+
+Reads each organ's results/*.json and writes docs/data.json (plus copies of the
+static figures into docs/assets/figures/).
+"""
+from __future__ import annotations
+
+import glob
+import json
+import os
+import shutil
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DOCS = os.path.join(ROOT, "docs")
+os.makedirs(os.path.join(DOCS, "assets", "figures"), exist_ok=True)
+
+ORGANS = sorted(glob.glob(os.path.join(ROOT, "0[1-8]_*")))
+
+out = {"generated": "2026-12-16", "organs": []}
+for d in ORGANS:
+    slug_dir = os.path.basename(d)
+    res = json.load(open(os.path.join(d, "results", "rsi_result.json")))
+    payload = json.load(open(os.path.join(d, "results", "web_payload.json")))
+    summary = json.load(open(os.path.join(d, "results", "summary.json")))
+    traces = json.load(open(os.path.join(d, "results", "traces.json")))
+    # copy figures
+    figs = []
+    for f in sorted(glob.glob(os.path.join(d, "results", "figures", "*.png"))):
+        dst = os.path.join(DOCS, "assets", "figures", f"{payload['slug']}_{os.path.basename(f)}")
+        shutil.copyfile(f, dst)
+        figs.append(os.path.basename(dst))
+    spec = res["architecture"]
+    names = None
+    # recover feature names from model source by import (cheap, static)
+    import importlib.util, sys
+    spec_mod = importlib.util.spec_from_file_location("run_rsi_" + payload["slug"], os.path.join(d, "run_rsi.py"))
+    mod = importlib.util.module_from_spec(spec_mod)
+    sys.path.insert(0, ROOT)
+    sys.path.insert(0, d)
+    spec_mod.loader.exec_module(mod)
+    names = list(mod.twin_spec().base_names)
+    inter_names = list(mod.twin_spec().inter_names)
+    theta = spec["theta"]
+    n_main = len(names)
+    main_weights = [{"name": n, "weight": float(w)} for n, w in zip(names, theta[1:1 + n_main])]
+    inter_weights = [{"name": n, "weight": float(w), "active": bool(g)}
+                     for n, w, g in zip(inter_names, theta[1 + n_main:], spec["genes"])]
+    # normalise metric names: every organ exposes baseline_r2 / evolved_r2 (cardiomyocyte stores them under *_auroc)
+    hm = dict(payload["headline_metrics"])
+    if "baseline_r2" not in hm:
+        hm["baseline_r2"] = res["baseline"]["r2"]
+        hm["evolved_r2"] = res["evolved"]["r2"]
+    if "baseline_auroc" in hm and "baseline_auroc_cls" in hm:
+        hm["auroc_cls"] = hm.pop("evolved_auroc_cls")
+        hm.pop("baseline_auroc_cls", None)
+        hm.pop("baseline_auroc", None)
+        hm.pop("evolved_auroc", None)
+    entry = {
+        "index": payload["index"], "slug": payload["slug"], "title": payload["title"], "headline": payload["headline"],
+        "summary": payload["summary"], "mechanism": payload["mechanism"], "data": payload["data"],
+        "headline_metrics": hm,
+        "task": res["task"],
+        "baseline": res["baseline"], "evolved": res["evolved"], "gate": res["gate"], "tier": res["tier"],
+        "probes": res["probes"], "calibration": res.get("calibration", {}),
+        "active_interactions": spec["active_interactions"],
+        "main_weights": main_weights, "inter_weights": [x for x in inter_weights if x["active"]],
+        "n_inter_candidates": len(inter_names),
+        "history": [{"gen": h["gen"], "best_dev_score": h["best_dev_score"], "n_genes": h["n_genes"],
+                     "accepted": h["accepted"], "tried": h["tried"]} for h in res["history"]],
+        "history_base_dev": None,
+        "figures": figs,
+        "curves": traces.get("curves", payload.get("curves", {})),
+        "extras": {k: v for k, v in payload.items() if k in ("traces", "top_list", "breakpoints", "niche_top", "screen",
+                                                              "decline", "baseline_composition", "niche_grid", "curves")},
+    }
+    # compute baseline dev score for history plot
+    try:
+        base_dev = None
+        hb = res.get("baseline", {})
+        # use the first history point's parent (baseline) score = not stored; approximate with test baseline
+        bd = res.get("baseline_dev") or {}
+        entry["history_base_dev"] = bd.get("score", hb.get("score"))
+    except Exception:
+        pass
+    # keep curves small: thin long point lists
+    def thin(obj, max_len=140):
+        if isinstance(obj, list) and len(obj) > max_len and all(isinstance(x, (int, float)) for x in obj):
+            step = max(1, len(obj) // max_len)
+            return obj[::step]
+        if isinstance(obj, list):
+            return [thin(x, max_len) for x in obj]
+        if isinstance(obj, dict):
+            return {k: thin(v, max_len) for k, v in obj.items()}
+        return obj
+    entry["curves"] = thin(entry["curves"])
+    entry["extras"] = thin(entry["extras"])
+    out["organs"].append(entry)
+
+out["organs"].sort(key=lambda o: o["index"])
+
+
+def sanitize(obj):
+    """Replace non-finite floats (NaN/Inf) with None so the output is strict JSON."""
+    import math
+    if isinstance(obj, float):
+        return obj if math.isfinite(obj) else None
+    if isinstance(obj, dict):
+        return {k: sanitize(v) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [sanitize(v) for v in obj]
+    return obj
+
+
+out = sanitize(out)
+with open(os.path.join(DOCS, "data.json"), "w", encoding="utf-8") as f:
+    json.dump(out, f, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+print("wrote docs/data.json:", os.path.getsize(os.path.join(DOCS, "data.json")) // 1024, "KB;", len(out["organs"]), "organs")
+for o in out["organs"]:
+    hm = o["headline_metrics"]
+    print(f"  {o['index']:2d} {o['title']:36s} tier={o['tier']} r2 {hm['baseline_r2']:.3f} -> {hm['evolved_r2']:.3f}  figs={len(o['figures'])} active={o['active_interactions']}")

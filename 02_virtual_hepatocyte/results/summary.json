@@ -1,0 +1,46 @@
+{
+ "baseline": {
+  "score": 0.1609644601727499,
+  "r2": 0.1609644601727499,
+  "rmse": 1.3694075144109608,
+  "mae": 1.1630617768746438,
+  "n_calibration": 660,
+  "n_dev": 180,
+  "n_test": 360
+ },
+ "evolved": {
+  "score": 0.4963416626211993,
+  "r2": 0.4963416626211993,
+  "rmse": 1.0609881708255053,
+  "mae": 0.8790219915286852,
+  "n_genes": 3,
+  "origin": "gen38:jitter_interaction"
+ },
+ "gate": {
+  "delta_mean": 0.7495810418935539,
+  "delta_median": 0.562331133438644,
+  "ci_low": 0.5855469361524492,
+  "ci_high": 0.9085511151427553,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.6861111111111111,
+  "significant": true,
+  "n": 360
+ },
+ "tier": "B",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.08718538245901764,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "n_meals x ffa_base",
+  "n_meals x chrebp_gain",
+  "chrebp_gain x vldl_max"
+ ],
+ "training": {
+  "train": 660,
+  "dev": 180,
+  "test": 360
+ }
+}

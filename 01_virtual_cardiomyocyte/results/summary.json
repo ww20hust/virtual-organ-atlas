@@ -1,0 +1,47 @@
+{
+ "baseline": {
+  "score": 0.4538162809737367,
+  "r2": 0.4538162809737367,
+  "rmse": 1.3449700823621855,
+  "mae": 0.7094046296394614,
+  "n_calibration": 990,
+  "n_dev": 270,
+  "n_test": 540
+ },
+ "evolved": {
+  "score": 0.4753663542921017,
+  "r2": 0.4753663542921017,
+  "rmse": 1.3181696814650297,
+  "mae": 0.6662083454596781,
+  "n_genes": 4,
+  "origin": "gen57:refit+add_gene"
+ },
+ "gate": {
+  "delta_mean": 0.0713732133157267,
+  "delta_median": 0.0006063539226765224,
+  "ci_low": 0.005380350019417826,
+  "ci_high": 0.14116580968781203,
+  "p_one_sided": 0.0185,
+  "frac_improved": 0.5388888888888889,
+  "significant": true,
+  "n": 540
+ },
+ "tier": "B",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.5097050439827859,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "gna x pca",
+  "gkr x bradycardia",
+  "gkr x endocardial",
+  "hinge[gkr < -1.5 log2]"
+ ],
+ "training": {
+  "train": 990,
+  "dev": 270,
+  "test": 540
+ }
+}

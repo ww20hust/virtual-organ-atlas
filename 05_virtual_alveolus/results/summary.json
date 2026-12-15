@@ -1,0 +1,86 @@
+{
+ "baseline": {
+  "score": 0.24786688769533383,
+  "r2": 0.24786688769533383,
+  "rmse": 1.3186609022664635,
+  "mae": 1.1977631544321075,
+  "n_calibration": 1980,
+  "n_dev": 540,
+  "n_test": 1080
+ },
+ "evolved": {
+  "score": 0.3462295610188385,
+  "r2": 0.3462295610188385,
+  "rmse": 1.2294147382529161,
+  "mae": 1.1036440563241912,
+  "n_genes": 5,
+  "origin": "gen43:refit+add_gene"
+ },
+ "gate": {
+  "delta_mean": 0.2274059765327174,
+  "delta_median": 0.1600511719742801,
+  "ci_low": 0.18397926636413184,
+  "ci_high": 0.2723439999745868,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.6287037037037037,
+  "significant": true,
+  "n": 1080
+ },
+ "tier": "B",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.2306966758698923,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "injury x mmp_inhibit",
+  "injury_dur x k_stiff_myo",
+  "injury_dur x mmp_inhibit",
+  "latent_act x sen_rate",
+  "stiffness x ecm_deposit"
+ ],
+ "self_sustaining_auroc": 0.8716785771873788,
+ "breakpoints": [
+  {
+   "target": "Block autocrine latent-TGF-β activation",
+   "latest_effective_switch_day": 16.0,
+   "effective": true
+  },
+  {
+   "target": "Boost myofibroblast apoptosis / reversion",
+   "latest_effective_switch_day": 16.0,
+   "effective": true
+  },
+  {
+   "target": "Boost MMP-mediated ECM degradation",
+   "latest_effective_switch_day": 16.0,
+   "effective": true
+  },
+  {
+   "target": "Accelerate TGF-β clearance (decorin-like)",
+   "latest_effective_switch_day": 15.5,
+   "effective": true
+  },
+  {
+   "target": "Block epithelial → TGF-β secretion",
+   "latest_effective_switch_day": 2.5,
+   "effective": true
+  },
+  {
+   "target": "Restore epithelial regeneration",
+   "latest_effective_switch_day": 0.0,
+   "effective": true
+  },
+  {
+   "target": "Block stiffness mechanotransduction (YAP/TAZ)",
+   "latest_effective_switch_day": null,
+   "effective": false
+  }
+ ],
+ "training": {
+  "train": 1980,
+  "dev": 540,
+  "test": 1080
+ }
+}

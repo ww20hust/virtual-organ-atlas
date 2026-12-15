@@ -1,0 +1,375 @@
+"""Verifier-gated Recursive Self-Improvement (RSI) engine.
+
+Each virtual organ is a *structured twin* whose genome is (weights, architecture genes).
+The engine runs a closed loop:
+
+    propose mutations -> evaluate on dev split -> keep only if dev fitness improves
+    -> archive elites -> repeat
+
+The test split is never touched during the loop.  After evolution a statistical
+gate compares the evolved twin against the literature-prior baseline using a
+*paired bootstrap* over held-out scenarios.  Two falsification probes run on the
+gate itself: a label-permutation probe and a leakage probe (evolved twin refit on
+shuffled training labels).  A tier is assigned only if the gate passes.
+"""
+from __future__ import annotations
+
+import copy
+import time
+from dataclasses import dataclass, field
+from typing import Optional
+
+import numpy as np
+
+from .metrics import auroc, brier, calibration_error, ensure_dir, logloss, r2_score, save_json
+from .twin import StructuredTwin
+
+
+@dataclass
+class RSIConfig:
+    generations: int = 28
+    candidates_per_gen: int = 14
+    sigma: float = 0.22
+    sigma_decay: float = 0.985
+    acceptance_tol: float = 1e-4
+    complexity_penalty: float = 0.004
+    archive_size: int = 8
+    bootstrap_ensemble: int = 48
+    bootstrap_gate: int = 2000
+    permutation_probe: int = 200
+    alpha: float = 0.05
+    ridge: float = 1e-2
+    seed: int = 20261215
+    refit_prob: float = 0.22
+    verbose: bool = True
+    init_genome: Optional[tuple] = None
+
+
+def _bucket_metric(task, y, p):
+    y = np.asarray(y, float)
+    if task == "classification":
+        return float(np.mean((np.asarray(p) > 0.5) == (y > 0.5)))
+    return float(r2_score(y, p))
+
+
+def paired_bootstrap_gate(loss_base, loss_evolved, n_boot=2000, alpha=0.05, seed=0):
+    """Paired bootstrap on per-scenario losses. Positive delta = evolved better."""
+    rng = np.random.default_rng(seed)
+    lb = np.asarray(loss_base, float)
+    le = np.asarray(loss_evolved, float)
+    d = lb - le
+    n = len(d)
+    idx = rng.integers(0, n, size=(n_boot, n))
+    boot = d[idx].mean(axis=1)
+    lo, hi = np.percentile(boot, [100 * alpha / 2, 100 * (1 - alpha / 2)])
+    # one-sided p: fraction of resamples with delta <= 0
+    p_one = float(np.mean(boot <= 0))
+    return {
+        "delta_mean": float(d.mean()),
+        "delta_median": float(np.median(d)),
+        "ci_low": float(lo),
+        "ci_high": float(hi),
+        "p_one_sided": p_one,
+        "frac_improved": float(np.mean(d > 0)),
+        "significant": bool(lo > 0),
+        "n": int(n),
+    }
+
+
+def _mutate(twin: StructuredTwin, theta, genes, rng, sigma, refit_prob, X, y, ridge, weights=None):
+    """Propose one mutated genome. Returns (theta_new, genes_new, move_name)."""
+    sub = rng.random()
+    theta = theta.copy()
+    genes = genes.copy()
+    p = twin.p
+    move = "weight_jitter"
+
+    if sub < refit_prob:
+        # structure proposal: optionally toggle one gene, then closed-form refit
+        if rng.random() < 0.65 and twin.q > 0:
+            inactive = np.where(genes < 0.5)[0]
+            active = np.where(genes > 0.5)[0]
+            if len(inactive) and (len(active) == 0 or rng.random() < 0.62):
+                j = rng.choice(inactive)
+                genes[j] = 1.0
+                move = "refit+add_gene"
+            elif len(active):
+                j = rng.choice(active)
+                genes[j] = 0.0
+                move = "refit+drop_gene"
+        else:
+            move = "refit_structure"
+        try:
+            th = twin.fit_closed_form(genes, X, y, ridge=ridge, weights=weights)
+            # optionally blend toward current weights to stabilise
+            if rng.random() < 0.35 and move == "refit_structure":
+                th = 0.5 * th + 0.5 * theta
+                th, genes = twin.project(th, genes)
+            return th, genes, move
+        except np.linalg.LinAlgError:
+            return theta, genes, "refit_failed"
+
+    r = rng.random()
+    if r < 0.16 and twin.q > 0:
+        j = int(rng.integers(0, twin.q))
+        genes[j] = 1.0 - genes[j]
+        if genes[j] > 0.5 and abs(theta[1 + p + j]) < 1e-6:
+            theta[1 + p + j] = rng.normal(0, 0.25)
+        move = "toggle_gene"
+    elif r < 0.28:
+        theta[0] += rng.normal(0, 0.15 * sigma / 0.22)
+        move = "jitter_bias"
+    elif r < 0.52:
+        w = theta[1:1 + p]
+        w += rng.normal(0, sigma, size=p)
+        theta[1:1 + p] = w
+        move = "jitter_main"
+    elif r < 0.74:
+        theta[0] += rng.normal(0, 0.3 * sigma)
+        theta[1:1 + p] += rng.normal(0, sigma, size=p)
+        move = "jitter_all"
+    else:
+        act = np.where(genes > 0.5)[0]
+        if len(act):
+            k = rng.choice(act)
+            theta[1 + p + k] += rng.normal(0, 1.3 * sigma)
+            if rng.random() < 0.15:
+                genes[k] = 0.0
+            move = "jitter_interaction"
+        else:
+            theta[1:1 + p] += rng.normal(0, sigma, size=p)
+            move = "jitter_main"
+    th_p, g_p = twin.project(theta, genes)
+    return th_p, g_p, move
+
+
+def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[str] = None):
+    """Run the RSI loop. `data` must contain X_train,y_train,X_dev,y_dev,X_test,y_test."""
+    rng = np.random.default_rng(cfg.seed)
+    X_tr, y_tr = data["X_train"], data["y_train"]
+    X_dev, y_dev = data["X_dev"], data["y_dev"]
+    X_te, y_te = data["X_test"], data["y_test"]
+    sw = data.get("sample_weight_train")
+
+    P = twin.p
+    Q = twin.q
+
+    def fitness(theta, genes, X, y):
+        s = twin.score(theta, genes, X, y)["score"]
+        return s - cfg.complexity_penalty * twin.complexity(genes)
+
+    if cfg.init_genome is not None:
+        theta0, genes0 = cfg.init_genome[0].copy(), cfg.init_genome[1].copy()
+    else:
+        theta0, genes0 = twin.init_genome(rng)
+    fit0 = fitness(theta0, genes0, X_dev, y_dev)
+    gen_log = []
+    archive = [{"theta": theta0.copy(), "genes": genes0.copy(), "fitness": fit0, "origin": "prior"}]
+    best = archive[0]
+    history_best = [fit0]
+
+    t0 = time.time()
+    for gen in range(1, cfg.generations + 1):
+        sigma = cfg.sigma * (cfg.sigma_decay ** gen)
+        parent_pool = sorted(archive, key=lambda a: -a["fitness"])[:4]
+        accepted = 0
+        tried = 0
+        for _ in range(cfg.candidates_per_gen):
+            tried += 1
+            parent = parent_pool[int(rng.integers(0, len(parent_pool)))]
+            th, ge, move = _mutate(twin, parent["theta"], parent["genes"], rng, sigma,
+                                   cfg.refit_prob, X_tr, y_tr, cfg.ridge, sw)
+            f = fitness(th, ge, X_dev, y_dev)
+            if f > parent["fitness"] + cfg.acceptance_tol and f > best["fitness"] + 1e-9:
+                accepted += 1
+                cand = {"theta": th, "genes": ge, "fitness": f, "origin": f"gen{gen}:{move}",
+                        "gen": gen, "parent_fitness": parent["fitness"]}
+                archive.append(cand)
+                # deduplicate on (genes, rounded theta)
+                archive = _prune_archive(archive, cfg.archive_size)
+                if f > best["fitness"]:
+                    best = cand
+        # occasional pure refit of the best structure (exploitation)
+        try:
+            th_ref = twin.fit_closed_form(best["genes"], X_tr, y_tr, ridge=cfg.ridge, weights=sw)
+            f_ref = fitness(th_ref, best["genes"], X_dev, y_dev)
+            if f_ref > best["fitness"] + cfg.acceptance_tol:
+                cand = {"theta": th_ref, "genes": best["genes"].copy(), "fitness": f_ref,
+                        "origin": f"gen{gen}:closed_form_refit", "gen": gen}
+                archive.append(cand)
+                archive = _prune_archive(archive, cfg.archive_size)
+                best = cand
+        except np.linalg.LinAlgError:
+            pass
+        history_best.append(best["fitness"])
+        gen_log.append({
+            "gen": gen, "best_dev_fitness": float(best["fitness"]),
+            "best_dev_score": float(twin.score(best["theta"], best["genes"], X_dev, y_dev)["score"]),
+            "n_genes": twin.complexity(best["genes"]), "accepted": accepted, "tried": tried,
+            "sigma": float(sigma),
+        })
+        if cfg.verbose and (gen % 4 == 0 or gen == 1 or gen == cfg.generations):
+            print(f"  gen {gen:02d}  dev_fit={best['fitness']:.4f}  genes={twin.complexity(best['genes'])}  "
+                  f"accepted={accepted}/{tried}  origin={best['origin']}")
+
+    # ------------------------------------------------------------------ ensemble
+    th_boot = []
+    n_tr = len(X_tr)
+    for b in range(cfg.bootstrap_ensemble):
+        idx = rng.integers(0, n_tr, size=n_tr)
+        Xb = X_tr[idx]
+        yb = y_tr[idx]
+        wb = sw[idx] if sw is not None else None
+        try:
+            th = twin.fit_closed_form(best["genes"], Xb, yb, ridge=cfg.ridge, weights=wb)
+        except np.linalg.LinAlgError:
+            continue
+        # normalisation stays fixed to calibration set; refit uses same design
+        th_boot.append(th)
+    th_boot = np.asarray(th_boot)
+    if len(th_boot) < 8:
+        # fall back: jittered copies of best
+        th_boot = np.stack([twin.project(best["theta"] + rng.normal(0, 0.03, twin.n_theta), best["genes"])[0]
+                            for _ in range(16)])
+
+    # --------------------------------------------------------- baseline ensemble
+    th0_boot = []
+    for b in range(cfg.bootstrap_ensemble):
+        idx = rng.integers(0, n_tr, size=n_tr)
+        Xb, yb = X_tr[idx], y_tr[idx]
+        wb = sw[idx] if sw is not None else None
+        try:
+            th = twin.fit_closed_form(genes0, Xb, yb, ridge=cfg.ridge, weights=wb)
+        except np.linalg.LinAlgError:
+            continue
+        th0_boot.append(th)
+    th0_boot = np.asarray(th0_boot)
+
+    # ------------------------------------------------------------ held-out test
+    task = twin.spec.task
+    base_metrics = twin.score(theta0, genes0, X_te, y_te)
+    evo_metrics = twin.score(best["theta"], best["genes"], X_te, y_te)
+    mean_b, sd_b = twin.predict_interval(th_boot, best["genes"], X_te)
+    mean_0, sd_0 = twin.predict_interval(th0_boot, genes0, X_te)
+
+    lb = twin.item_loss(theta0, genes0, X_te, y_te)
+    le = twin.item_loss(best["theta"], best["genes"], X_te, y_te)
+    gate = paired_bootstrap_gate(lb, le, n_boot=cfg.bootstrap_gate, alpha=cfg.alpha, seed=cfg.seed + 1)
+
+    # ---------------------------------------------------------- falsification probes
+    # 1) label-permutation probe: under shuffled test labels the gate must rarely fire
+    perm_pass = 0
+    y_te_arr = np.asarray(y_te)
+    n_te = len(y_te_arr)
+    for k in range(cfg.permutation_probe):
+        yp = rng.permutation(y_te_arr)
+        if task == "classification":
+            p_e = mean_b
+            p_0 = mean_0
+            lpe = -(yp * np.log(np.clip(p_e, 1e-9, 1)) + (1 - yp) * np.log(np.clip(1 - p_e, 1e-9, 1)))
+            lp0 = -(yp * np.log(np.clip(p_0, 1e-9, 1)) + (1 - yp) * np.log(np.clip(1 - p_0, 1e-9, 1)))
+        else:
+            lpe = (yp - mean_b) ** 2
+            lp0 = (yp - mean_0) ** 2
+        # quick bootstrap with 300 resamples
+        idx = rng.integers(0, n_te, size=(300, n_te))
+        d = (lp0 - lpe)[idx].mean(axis=1)
+        if np.percentile(d, 100 * cfg.alpha / 2) > 0:
+            perm_pass += 1
+    perm_rate = perm_pass / max(1, cfg.permutation_probe)
+
+    # 2) leakage probe: refit the evolved structure on shuffled training labels.
+    #    If the evolved structure still beats the baseline on real test labels, the
+    #    "improvement" was structural leakage, not learning.
+    y_tr_perm = rng.permutation(y_tr)
+    leak_theta = twin.fit_closed_form(best["genes"], X_tr, y_tr_perm, ridge=cfg.ridge, weights=sw)
+    leak_metrics = twin.score(leak_theta, best["genes"], X_te, y_te)
+    leak_delta = (leak_metrics["score"] - base_metrics["score"])
+    # tolerance: leaked structure must not beat baseline by more than a generous margin
+    leak_flag = bool(task == "regression" and leak_delta > 0.05) or bool(task == "classification" and leak_delta > 0.03)
+
+    # ------------------------------------------------------------- tier assignment
+    improved = bool(gate["significant"] and (evo_metrics["score"] - base_metrics["score"]) > 0.01)
+    probes_ok = (perm_rate <= 0.10) and (not leak_flag)
+    if improved and probes_ok and task == "regression" and evo_metrics["score"] >= 0.60:
+        tier = "A"
+    elif improved and probes_ok and task == "classification" and evo_metrics.get("auroc", 0) >= 0.80:
+        tier = "A"
+    elif improved and probes_ok:
+        tier = "B"
+    elif gate["delta_mean"] > 0 and probes_ok:
+        tier = "C"
+    else:
+        tier = "D"
+
+    # slice diagnostics (OOD / hard regimes) if groups provided
+    slices = {}
+    if data.get("test_groups") is not None:
+        g = np.asarray(data["test_groups"])
+        for gname in np.unique(g):
+            m = g == gname
+            if m.sum() < 3:
+                continue
+            if task == "classification":
+                a_b = auroc(y_te[m], mean_0[m]) if len(np.unique(y_te[m])) > 1 else float("nan")
+                a_e = auroc(y_te[m], mean_b[m]) if len(np.unique(y_te[m])) > 1 else float("nan")
+                slices[str(gname)] = {"n": int(m.sum()), "baseline_auroc": float(a_b), "evolved_auroc": float(a_e)}
+            else:
+                slices[str(gname)] = {"n": int(m.sum()),
+                                      "baseline_r2": float(r2_score(y_te[m], mean_0[m])),
+                                      "evolved_r2": float(r2_score(y_te[m], mean_b[m]))}
+
+    # calibration diagnostics on test
+    cal = {}
+    if task == "classification":
+        cal = {"brier_base": brier(y_te, mean_0), "brier_evolved": brier(y_te, mean_b),
+               "ll_base": logloss(y_te, mean_0), "ll_evolved": logloss(y_te, mean_b),
+               "ece_base": calibration_error(y_te, mean_0), "ece_evolved": calibration_error(y_te, mean_b),
+               "mean_uncertainty": float(sd_b.mean())}
+    else:
+        cal = {"mean_uncertainty": float(sd_b.mean()), "coverage90": float(np.mean(np.abs(y_te - mean_b) <= 1.645 * np.maximum(sd_b, 1e-6)))}
+
+    result = {
+        "slug": twin.spec.slug, "title": twin.spec.title, "task": task,
+        "config": {k: v for k, v in cfg.__dict__.items() if k != "init_genome"},
+        "baseline": {**base_metrics, "n_calibration": int(len(X_tr)), "n_dev": int(len(X_dev)), "n_test": int(len(X_te))},
+        "baseline_dev": twin.score(theta0, genes0, X_dev, y_dev),
+        "evolved": {**evo_metrics, "n_genes": twin.complexity(best["genes"]), "origin": best["origin"]},
+        "gate": gate, "tier": tier, "improved": improved,
+        "probes": {"permutation_pass_rate": float(perm_rate), "permutation_n": cfg.permutation_probe,
+                   "leakage_delta": float(leak_delta), "leakage_flag": leak_flag},
+        "calibration": cal, "slices": slices,
+        "history": gen_log,
+        "architecture": {
+            "active_interactions": [twin.spec.inter_names[j] for j in np.where(best["genes"] > 0.5)[0]],
+            "theta": best["theta"].tolist(), "genes": best["genes"].tolist(),
+            "theta_boot": th_boot.tolist()[:12],
+        },
+        "architecture_base": {"genes": genes0.tolist(), "theta": theta0.tolist()},
+        "runtime_sec": float(time.time() - t0),
+        "seed": cfg.seed,
+    }
+    if out_dir:
+        ensure_dir(out_dir)
+        save_json(result, f"{out_dir}/rsi_result.json")
+    # attach predictions for plotting / web
+    pred = {"y_test": y_te_arr.tolist(), "pred_baseline": np.asarray(mean_0).tolist(),
+            "pred_evolved": np.asarray(mean_b).tolist(), "unc_evolved": np.asarray(sd_b).tolist(),
+            "pred_baseline_point": np.asarray(twin.predict(theta0, genes0, X_te)).tolist(),
+            "pred_evolved_point": np.asarray(twin.predict(best["theta"], best["genes"], X_te)).tolist()}
+    result["_pred"] = pred
+    return result, best, (theta0, genes0), th_boot
+
+
+def _prune_archive(archive, size):
+    """Keep best + diverse elites (distinct gene vectors)."""
+    archive = sorted(archive, key=lambda a: -a["fitness"])
+    kept, seen = [], set()
+    for a in archive:
+        key = tuple(np.where(a["genes"] > 0.5)[0].tolist())
+        if key not in seen:
+            kept.append(a)
+            seen.add(key)
+        if len(kept) >= size:
+            break
+    return kept

@@ -1,0 +1,12 @@
+{
+ "cardiac_ord": "TITLE:\"ventricular action potential\" AND (\"O'Hara\" OR \"O'Hara-Rudy\" OR ORd)",
+ "cardiac_ead": "TITLE:\"early afterdepolarization\" OR TITLE:\"early afterdepolarizations\" OR TITLE:afterdepolarizations",
+ "cardiac_mutation_insilico": "(TITLE:mutation OR TITLE:variant OR TITLE:mutations) AND TITLE:(cardiomyocyte OR myocyte OR \"ion channel\") AND (TITLE:\"in silico\" OR TITLE:computational OR TITLE:simulation)",
+ "immune_coculture_model": "TITLE:(T cell OR \"T-cell\" OR TIL OR lymphocyte) AND TITLE:(killing OR cytotoxicity OR \"immune evasion\" OR evasion) AND (TITLE:model OR TITLE:mathematical OR TITLE:computational OR TITLE:simulation)",
+ "immune_tumor_state": "TITLE:(tumor OR cancer OR tumour) AND TITLE:(\"cell state\" OR \"cell states\" OR plasticity) AND TITLE:(immune OR \"T cell\" OR evasion)",
+ "immune_organoid": "TITLE:organoid AND TITLE:(T cell OR \"T-cell\" OR immunotherapy OR killing)",
+ "gut_teer_model": "TITLE:(TEER OR \"transepithelial electrical resistance\" OR \"transepithelial resistance\") AND (TITLE:model OR TITLE:mathematical OR TITLE:kinetic OR TITLE:modelling)",
+ "gut_tj_turnover": "TITLE:(\"tight junction\" OR \"tight junctions\" OR claudin OR occludin) AND TITLE:(turnover OR dynamics OR trafficking OR \"internalization\" OR endocytosis)",
+ "gut_envchem_barrier": "TITLE:(\"intestinal barrier\" OR \"gut barrier\" OR \"epithelial barrier\") AND (TITLE:PFAS OR TITLE:PFOA OR TITLE:PFOS OR TITLE:bisphenol OR TITLE:BPA OR TITLE:phthalate OR TITLE:cadmium OR TITLE:pesticide OR TITLE:microplastic)",
+ "gut_envchem_teer": "(TITLE:PFAS OR TITLE:PFOA OR TITLE:PFOS OR TITLE:bisphenol OR TITLE:BPA OR TITLE:phthalate OR TITLE:cadmium OR TITLE:pesticide) AND (TEER OR \"transepithelial electrical resistance\" OR \"intestinal barrier\")"
+}

@@ -1,0 +1,274 @@
+"""Virtual intestinal epithelium RSI: environmental-chemical barrier disruption.
+
+Ground truth: the tight-junction turnover / TEER model in ``gut_model.py``.
+Each scenario is a chemical exposure defined by its *mode-of-action profile*
+(ROS potency, MLCK-activating potency, claudin-2 pore induction, cytotoxicity,
+exposure concentration, TJ turnover rate) — a virtual library of 2,400 chemicals
+spanning PFAS-, bisphenol-, phthalate-, cadmium- and microplastic-like mechanisms.
+
+Targets predicted by the RSI-evolved twin:
+  * TEER nadir (% of baseline over 24 h exposure)  -- primary
+  * 24-h TEER AUC (%·h)                              -- integrated barrier insult
+  * time to nadir (h)                                -- kinetics
+
+The evolved twin is used to produce a *non-invasive priority screening list* of
+chemicals with the highest predicted barrier-disruption risk.
+"""
+from __future__ import annotations
+
+import os
+import sys
+import time
+
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, ROOT)
+sys.path.insert(0, HERE)
+
+from core.metrics import ensure_dir, save_json, auroc, r2_score, spearman
+from core.rsi import RSIConfig, evolve
+from core.twin import StructuredTwin, TwinSpec
+
+DIM = ["log_conc", "ros_potency", "mlck_potency", "pore_induction", "cytotoxicity",
+       "k_int_occ", "k_int_zo1", "k_int_cldn", "claudin2_alpha", "rbase", "cldn2_kd", "ros_clearance"]
+DIM_LABEL = {
+    "log_conc": "exposure (log10 conc.)", "ros_potency": "oxidative potency (ROS)",
+    "mlck_potency": "MLCK-activating potency", "pore_induction": "claudin-2 pore induction",
+    "cytotoxicity": "cytotoxic potency", "k_int_occ": "occludin internalisation rate",
+    "k_int_zo1": "ZO-1 dissociation rate", "k_int_cldn": "claudin internalisation rate",
+    "claudin2_alpha": "claudin-2 pore weight", "rbase": "baseline TEER (Ω·cm²)",
+    "cldn2_kd": "claudin-2 turnover", "ros_clearance": "antioxidant clearance",
+}
+# prior: sign of effect on TEER nadir (more disruption -> lower nadir => higher risk)
+RISK_SIGN = {"log_conc": +0.6, "ros_potency": +0.45, "mlck_potency": +0.45, "pore_induction": +0.25,
+             "cytotoxicity": +0.35, "k_int_occ": +0.25, "k_int_zo1": +0.2, "k_int_cldn": +0.15,
+             "claudin2_alpha": +0.15, "rbase": -0.2, "cldn2_kd": -0.1, "ros_clearance": -0.3}
+INTERACTION_DIMS = ["log_conc", "ros_potency", "mlck_potency", "pore_induction", "cytotoxicity",
+                    "ros_clearance", "rbase", "claudin2_alpha"]
+
+
+def _simulate_one(task):
+    idx, vec, seed = task
+    import gut_model as G
+    p = G.default_params()
+    p[G.P_EXPOSURE] = 10.0 ** (vec[0] - 0.7)          # log_conc in [-1, 0.3] -> exposure ~0.2-2.0
+    p[G.P_ROS_POT] = vec[1]; p[G.P_MLCK_POT] = vec[2]; p[G.P_POROGEN] = vec[3]; p[G.P_CYTOTOX] = vec[4]
+    p[G.P_K_INT_OCC] = vec[5]; p[G.P_K_INT_ZO1] = vec[6]; p[G.P_K_INT_CLDN] = vec[7]
+    p[G.P_CLDN2_ALPHA] = vec[8]; p[G.P_RBASE] = 2000.0; p[G.P_CLDN2_KD] = vec[10]; p[G.P_ROS_CLR] = vec[11]
+    t, teer, cldn, occ, zo1, c2, ros, via = G.simulate(p, hours=24.0, dt=0.05, warm_hours=24.0, recovery_hours=0.0)
+    base = float(teer[0])
+    pct = 100.0 * teer / base
+    nadir = float(pct.min())
+    t_nadir = float(t[np.argmin(pct)])
+    auc = float(np.trapezoid(pct, t) / 24.0)       # time-averaged TEER (%) over the 24-h exposure
+    # recovery: re-simulate with 24 h washout
+    t2, teer2, *_ = G.simulate(p, hours=24.0, dt=0.05, warm_hours=24.0, recovery_hours=24.0)
+    rec = float(100.0 * teer2[-1] / base)
+    return {"idx": idx, "nadir_pct": nadir, "auc_pct": auc, "t_nadir_h": t_nadir, "recovery_pct": rec,
+            "via_24h": float(via[-1]), "ros_24h": float(ros[-1]), "cldn2_kd": float(c2[-1]),
+            "base_teer": base}
+
+
+def generate_dataset(n=2400, seed=20261218):
+    rng = np.random.default_rng(seed)
+    tasks = []
+    for i in range(n):
+        log_conc = float(rng.uniform(-1.0, 0.3))
+        ros_pot = float(np.exp(rng.normal(0.0, 0.55)))
+        mlck_pot = float(np.exp(rng.normal(0.0, 0.55)))
+        pore_ind = float(rng.uniform(0.0, 2.5))
+        cytotox = float(np.exp(rng.normal(-0.6, 0.8)))
+        k_occ = float(rng.uniform(0.6, 2.2)); k_zo1 = float(rng.uniform(0.4, 1.8)); k_cldn = float(rng.uniform(0.3, 1.2))
+        c2a = float(rng.uniform(0.8, 3.2)); rbase = 2000.0; c2kd = float(rng.uniform(0.5, 1.6)); ros_clr = float(rng.uniform(0.4, 1.4))
+        vec = [log_conc, ros_pot, mlck_pot, pore_ind, cytotox, k_occ, k_zo1, k_cldn, c2a, rbase, c2kd, ros_clr]
+        tasks.append((i, vec, seed + i))
+    t0 = time.time()
+    res = [_simulate_one(t) for t in tasks]
+    res.sort(key=lambda d: d["idx"])
+    nad = np.array([r["nadir_pct"] for r in res])
+    print(f"simulated {n} chemical scenarios in {time.time()-t0:.1f}s | TEER nadir (% baseline) mean={nad.mean():.1f} sd={nad.std():.1f} "
+          f"| nadir<70% frac={np.mean(nad<70):.3f} | <50% frac={np.mean(nad<50):.3f}")
+    return tasks, res
+
+
+def build_features(tasks, results):
+    X = np.asarray([t[1] for t in tasks], float)
+    # target: barrier risk = -log(nadir%)  (higher = more disruption), smooth & unbounded
+    y = -np.log(np.clip(np.array([r["nadir_pct"] for r in results]), 0.5, 100.0))
+    return X, y
+
+
+def twin_spec():
+    names = [DIM_LABEL[d] for d in DIM]
+    sign = np.array([RISK_SIGN[d] for d in DIM])
+    idx_map = {d: i for i, d in enumerate(DIM)}
+    inter_names, pairs = [], []
+    for a in range(len(INTERACTION_DIMS)):
+        for b in range(a + 1, len(INTERACTION_DIMS)):
+            da, db = INTERACTION_DIMS[a], INTERACTION_DIMS[b]
+            inter_names.append(f"{da} x {db}")
+            pairs.append((idx_map[da], idx_map[db]))
+    inter_names += ["log_conc^2", "ros_potency^2", "cystotoxicity_hinge", "conc x ros x mlck"]
+    special = ["log2", "ros2", "toxhinge", "triple"]
+
+    def base_fn(X):
+        return X
+
+    def inter_fn(X):
+        cols = [X[:, i] * X[:, j] for i, j in pairs]
+        cols += [X[:, 0] ** 2, X[:, 1] ** 2,
+                 np.maximum(0.0, X[:, 4] - 1.2) ** 2,
+                 X[:, 0] * X[:, 1] * X[:, 2]]
+        return np.stack(cols, axis=1)
+
+    return TwinSpec(
+        slug="gut_epithelium", title="Virtual Intestinal Epithelium", slug_zh="虚拟肠上皮屏障",
+        base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
+        base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=6,
+        raw_feature_names=DIM,
+        notes="Tight-junction turnover (claudins, occludin, ZO-1, claudin-2, MLCK, ROS, viability) ODE model with TEER readout.",
+    )
+
+
+def main(quick=False):
+    out_dir = os.path.join(HERE, "results")
+    data_dir = ensure_dir(os.path.join(HERE, "data"))
+    n = 500 if quick else 2400
+    cache = os.path.join(data_dir, "chemical_library.npy")
+    if os.path.exists(cache) and not quick:
+        blob = np.load(cache, allow_pickle=True).item()
+        tasks, results = blob["tasks"], blob["results"]
+        print(f"loaded cached library: {len(results)} scenarios")
+    else:
+        tasks, results = generate_dataset(n=n, seed=20261218)
+        np.save(cache, {"tasks": tasks, "results": results}, allow_pickle=True)
+    X, y = build_features(tasks, results)
+    rng = np.random.default_rng(7)
+    perm = rng.permutation(len(X))
+    n_tr, n_dev = int(0.55 * len(X)), int(0.15 * len(X))
+    idx_tr, idx_dev, idx_te = perm[:n_tr], perm[n_tr:n_tr + n_dev], perm[n_tr + n_dev:]
+    data = {"X_train": X[idx_tr], "y_train": y[idx_tr], "X_dev": X[idx_dev], "y_dev": y[idx_dev],
+            "X_test": X[idx_te], "y_test": y[idx_te],
+            "test_groups": np.array([["low" if X[i, 0] < -0.67 else ("mid" if X[i, 0] < -0.3 else "high")][0] for i in idx_te])}
+    spec = twin_spec()
+    twin = StructuredTwin(spec, X[idx_tr])
+    genes0 = np.zeros(twin.q)
+    th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
+    print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
+    cfg = RSIConfig(generations=45, candidates_per_gen=20, bootstrap_ensemble=40, permutation_probe=120,
+                    seed=20261218, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003)
+    res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
+    print("\n== Gut epithelium RSI ==")
+    print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),
+          "| gate delta:", round(res["gate"]["delta_mean"], 4), "| perm pass rate:", res["probes"]["permutation_pass_rate"])
+    print("active interactions:", res["architecture"]["active_interactions"])
+
+    # ------------- priority screening list (non-invasive pre-screen ranking) -------------
+    pred_all, sd_all = twin.predict_interval(th_boot, best["genes"], X)
+    nadir_true = np.array([r["nadir_pct"] for r in results])
+    nadir_pred = np.exp(-pred_all)   # y = -ln(nadir_pct) with nadir_pct in percent of baseline
+    order = np.argsort(-pred_all)
+    # rank correlation over the whole library and over the held-out test set
+    rho_all = float(spearman(-nadir_true, pred_all))
+    rho_test = float(spearman(-nadir_true[idx_te], pred_all[idx_te]))
+    topk = 100
+    hits = sum(1 for i in order[:topk] if nadir_true[i] < 50.0) / max(1, np.sum(nadir_true < 50.0))
+    top_list = []
+    for rank, i in enumerate(order[:30], start=1):
+        top_list.append({"rank": rank, "scenario": int(i), "pred_nadir_pct": float(nadir_pred[i]),
+                         "pred_sd": float(sd_all[i]), "true_nadir_pct": float(nadir_true[i]),
+                         "log_conc": float(X[i, 0]), "ros_potency": float(X[i, 1]), "mlck_potency": float(X[i, 2]),
+                         "cytotoxicity": float(X[i, 4])})
+    print(f"screening list: Spearman(all)={rho_all:.3f} (test {rho_test:.3f}); recall of severe (nadir<50%) in top-100: {hits:.2f}")
+
+    # ---------------- figures ----------------
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    import gut_model as G
+    fig_dir = ensure_dir(os.path.join(out_dir, "figures"))
+
+    # 1) TEER time-courses for archetypal chemical classes
+    classes = [
+        ("Vehicle", dict()),
+        ("PFAS-like (mild ROS, pore)", dict(EXPOSURE=0.28, ROS_POT=0.9, MLCK_POT=0.5, POROGEN=1.8, CYTOTOX=0.2)),
+        ("Bisphenol-like (MLCK, ER stress)", dict(EXPOSURE=0.45, ROS_POT=0.8, MLCK_POT=1.6, POROGEN=1.2, CYTOTOX=0.4)),
+        ("Cadmium-like (strong ROS, cytotoxic)", dict(EXPOSURE=0.6, ROS_POT=2.2, MLCK_POT=0.8, POROGEN=0.8, CYTOTOX=1.6)),
+        ("Microplastic-like (pore + ROS)", dict(EXPOSURE=0.75, ROS_POT=1.4, MLCK_POT=1.0, POROGEN=2.4, CYTOTOX=0.8)),
+    ]
+    colors = ["#0f172a", "#2563eb", "#d97706", "#dc2626", "#7c3aed"]
+    fig, axes = plt.subplots(1, 2, figsize=(11.5, 3.8), dpi=140)
+    curves = {}
+    for (nm, kw), c in zip(classes, colors):
+        p = G.default_params()
+        for k, v in kw.items():
+            p[getattr(G, "P_" + k)] = v
+        t, teer, cldn, occ, zo1, c2, ros, via = G.simulate(p, hours=24.0, dt=0.05, warm_hours=24.0, recovery_hours=24.0)
+        pct = 100.0 * teer / teer[0]
+        axes[0].plot(t, pct, color=c, lw=1.7, label=nm)
+        axes[1].plot(t, via, color=c, lw=1.7, label=nm)
+        curves[nm] = {"t": t[::8].tolist(), "teer_pct": np.round(pct[::8], 2).tolist(), "via": np.round(via[::8], 3).tolist()}
+    axes[0].axvline(24.0, color="#94a3b8", ls=":", lw=1)
+    axes[0].set(xlabel="Time (h; 0–24 exposure, 24–48 washout)", ylabel="TEER (% baseline)", title="TEER under virtual chemical exposures")
+    axes[0].legend(fontsize=7, frameon=False, loc="lower left")
+    axes[1].axvline(24.0, color="#94a3b8", ls=":", lw=1)
+    axes[1].set(xlabel="Time (h)", ylabel="Epithelial viability", title="Viability / recovery")
+    for ax in axes:
+        ax.spines[["top", "right"]].set_visible(False)
+    fig.tight_layout(); fig.savefig(os.path.join(fig_dir, "teer_curves.png")); plt.close(fig)
+
+    # 2) RSI summary
+    hist = res["history"]
+    fig, axes = plt.subplots(1, 2, figsize=(11, 3.6), dpi=140)
+    axes[0].plot([0] + [h["gen"] for h in hist],
+                 [twin.score(th0, g0, data["X_dev"], data["y_dev"])["score"]] + [h["best_dev_score"] for h in hist], color="#b45309", lw=2)
+    axes[0].set(xlabel="RSI generation", ylabel="Dev R²", title="Verifier-gated evolution (dev split only)")
+    axes[0].spines[["top", "right"]].set_visible(False)
+    axes[1].plot([0, 1], [res["baseline"]["r2"], res["evolved"]["r2"]], "o-", color="#0f766e", lw=2)
+    axes[1].set_xticks([0, 1]); axes[1].set_xticklabels(["Sign-constrained linear", "Evolved twin"])
+    axes[1].set(ylabel="Held-out R²", title="Held-out prediction of TEER disruption")
+    axes[1].spines[["top", "right"]].set_visible(False)
+    fig.tight_layout(); fig.savefig(os.path.join(fig_dir, "rsi_summary.png")); plt.close(fig)
+
+    # 3) predicted vs true TEER nadir (test set)
+    fig, ax = plt.subplots(figsize=(5.4, 4.6), dpi=140)
+    yt = nadir_true[idx_te]; pe = nadir_pred[idx_te]
+    sc = ax.scatter(yt, pe, c=X[idx_te, 1], cmap="magma", s=14, alpha=0.8, edgecolors="none")
+    ax.plot([10, 100], [10, 100], "k--", lw=0.8)
+    ax.set(xscale="log", yscale="log", xlabel="ABM TEER nadir (% baseline)", ylabel="Twin-predicted TEER nadir (%)",
+           title=f"Held-out chemicals (ρ={rho_test:.2f})")
+    fig.colorbar(sc, ax=ax, label="oxidative potency")
+    ax.spines[["top", "right"]].set_visible(False)
+    fig.tight_layout(); fig.savefig(os.path.join(fig_dir, "pred_vs_true.png")); plt.close(fig)
+
+    res_public = {k: v for k, v in res.items() if not k.startswith("_")}
+    payload = {
+        "slug": "gut_epithelium", "title": "Virtual Intestinal Epithelium", "index": 4,
+        "headline": "Tight-junction turnover translates chemical exposure into TEER loss",
+        "summary": "An ODE model of enterocyte tight-junction protein turnover (sealing claudins, occludin, ZO-1 scaffold, pore-forming claudin-2, MLCK activation, ROS and viability) with a derived TEER readout, simulated across 2,400 virtual chemical mode-of-action profiles with a 24-h exposure plus 24-h washout.",
+        "mechanism": ["7-pool ODE: claudins, occludin, ZO-1, claudin-2, active MLCK, ROS, viability",
+                      "Chemical mode-of-action profile: oxidative potency, MLCK activation, pore induction, cytotoxicity",
+                      "TEER derived from paracellular gate = claudins × occludin × √ZO-1 / (1 + α·claudin-2) × viability",
+                      "24-h exposure + 24-h washout reveals reversible vs irreversible barrier disruption"],
+        "data": {"source": "Rule-based TJ-turnover/TEER model (gut_model.py); 2,400 virtual chemicals", "n_scenarios": len(results),
+                 "severe_fraction": float(np.mean(nadir_true < 50))},
+        "headline_metrics": {"baseline_r2": res["baseline"]["r2"], "evolved_r2": res["evolved"]["r2"],
+                             "delta": res["gate"]["delta_mean"], "ci": [res["gate"]["ci_low"], res["gate"]["ci_high"]],
+                             "tier": res["tier"], "n_genes": res["evolved"]["n_genes"], "n_scenarios": len(results),
+                             "spearman_all": rho_all, "spearman_test": rho_test, "top100_recall": float(hits)},
+        "curves": curves, "top_list": top_list,
+    }
+    save_json({**payload, "result": res_public}, os.path.join(out_dir, "web_payload.json"))
+    save_json({"curves": curves, "history": hist, "top_list": top_list}, os.path.join(out_dir, "traces.json"))
+    save_json({"baseline": res["baseline"], "evolved": res["evolved"], "gate": res["gate"], "tier": res["tier"],
+               "probes": res["probes"], "active_interactions": res["architecture"]["active_interactions"],
+               "spearman_all": rho_all, "spearman_test": rho_test, "top100_recall": float(hits),
+               "training": {"train": len(idx_tr), "dev": len(idx_dev), "test": len(idx_te)}},
+              os.path.join(out_dir, "summary.json"))
+    return res
+
+
+if __name__ == "__main__":
+    main(quick="--quick" in sys.argv)

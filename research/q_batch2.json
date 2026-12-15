@@ -1,0 +1,18 @@
+{
+ "gut1": "intestinal epithelial barrier tight junction TEER mathematical model",
+ "gut2": "environmental chemicals PFAS bisphenol intestinal barrier TEER Caco-2",
+ "gut3": "tight junction protein turnover claudin occludin ZO-1 dynamics",
+ "lung1": "alveolar epithelial fibroblast crosstalk pulmonary fibrosis mathematical model",
+ "lung2": "TGF-beta feedback loop fibrosis bistability model",
+ "lung3": "alveolar type II cell senescence fibrosis computational model",
+ "beta1": "Magnus Kukuljan dual oscillation pancreatic beta cells mathematical model",
+ "beta2": "insulin secretion biphasic mathematical model beta cell glucose",
+ "beta3": "beta cell membrane potential bursting metabolism model channels",
+ "oocyte1": "oocyte spindle assembly chromosome segregation error aneuploidy mechanical model",
+ "oocyte2": "kinetochore tension spindle assembly checkpoint oocyte meiosis",
+ "oocyte3": "oxidative stress oocyte spindle microtubule dynamics aneuploidy",
+ "nsc1": "neural stem cell differentiation trajectory single cell multiomics transcription factor",
+ "nsc2": "virtual cell perturbation gene regulatory network differentiation prediction",
+ "rsi1": "recursive self-improvement language model agent",
+ "rsi2": "AlphaEvolve evolutionary coding agent"
+}

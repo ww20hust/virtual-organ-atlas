@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local scratch
+*.log

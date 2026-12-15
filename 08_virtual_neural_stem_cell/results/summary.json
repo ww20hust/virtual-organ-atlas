@@ -1,0 +1,227 @@
+{
+ "baseline": {
+  "score": 0.3041406021521035,
+  "r2": 0.3041406021521035,
+  "rmse": 3.2954488108158677,
+  "mae": 2.8736600615184416,
+  "n_calibration": 1760,
+  "n_dev": 480,
+  "n_test": 960
+ },
+ "evolved": {
+  "score": 0.3232830599947879,
+  "r2": 0.3232830599947879,
+  "rmse": 3.24980532242583,
+  "mae": 2.8287308353567138,
+  "n_genes": 4,
+  "origin": "gen30:refit+add_gene"
+ },
+ "gate": {
+  "delta_mean": 0.29874823104046416,
+  "delta_median": 0.0907431931918756,
+  "ci_low": 0.15288293021507582,
+  "ci_high": 0.43853797748062495,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.54375,
+  "significant": true,
+  "n": 960
+ },
+ "tier": "B",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.34839455615885917,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "shh x th",
+  "bmp4 x notch",
+  "notch x th",
+  "shh x tf_oligo"
+ ],
+ "brier": 0.13499745541515226,
+ "ece": 0.09018844015674292,
+ "screen": [
+  {
+   "perturbation": "Neurog2 knockdown",
+   "neuron": 0.0,
+   "astrocyte": 0.15,
+   "oligodendrocyte": 0.85,
+   "progenitor": 0.0,
+   "delta_neuron": -0.3625,
+   "delta_astro": -0.30625,
+   "delta_oligo": 0.66875,
+   "direction": "→ oligodendrocyte"
+  },
+  {
+   "perturbation": "Neurog2 overexpression",
+   "neuron": 1.0,
+   "astrocyte": 0.0,
+   "oligodendrocyte": 0.0,
+   "progenitor": 0.0,
+   "delta_neuron": 0.6375,
+   "delta_astro": -0.45625,
+   "delta_oligo": -0.18125,
+   "direction": "→ neuron"
+  },
+  {
+   "perturbation": "Hes1 knockdown (progenitor module)",
+   "neuron": 0.40625,
+   "astrocyte": 0.43125,
+   "oligodendrocyte": 0.1625,
+   "progenitor": 0.0,
+   "delta_neuron": 0.04375000000000001,
+   "delta_astro": -0.024999999999999967,
+   "delta_oligo": -0.01874999999999999,
+   "direction": "no shift"
+  },
+  {
+   "perturbation": "Sox2 overexpression (progenitor module)",
+   "neuron": 0.35,
+   "astrocyte": 0.44375,
+   "oligodendrocyte": 0.20625,
+   "progenitor": 0.0,
+   "delta_neuron": -0.012500000000000011,
+   "delta_astro": -0.012500000000000011,
+   "delta_oligo": 0.024999999999999994,
+   "direction": "no shift"
+  },
+  {
+   "perturbation": "Sox9 overexpression (astrocyte module)",
+   "neuron": 0.0,
+   "astrocyte": 1.0,
+   "oligodendrocyte": 0.0,
+   "progenitor": 0.0,
+   "delta_neuron": -0.3625,
+   "delta_astro": 0.54375,
+   "delta_oligo": -0.18125,
+   "direction": "→ astrocyte"
+  },
+  {
+   "perturbation": "Sox9 knockdown",
+   "neuron": 0.9375,
+   "astrocyte": 0.0,
+   "oligodendrocyte": 0.0625,
+   "progenitor": 0.0,
+   "delta_neuron": 0.575,
+   "delta_astro": -0.45625,
+   "delta_oligo": -0.11875,
+   "direction": "→ neuron"
+  },
+  {
+   "perturbation": "Olig2 overexpression (oligo module)",
+   "neuron": 0.0,
+   "astrocyte": 0.0,
+   "oligodendrocyte": 1.0,
+   "progenitor": 0.0,
+   "delta_neuron": -0.3625,
+   "delta_astro": -0.45625,
+   "delta_oligo": 0.81875,
+   "direction": "→ oligodendrocyte"
+  },
+  {
+   "perturbation": "Olig2 knockdown",
+   "neuron": 0.4375,
+   "astrocyte": 0.5625,
+   "oligodendrocyte": 0.0,
+   "progenitor": 0.0,
+   "delta_neuron": 0.07500000000000001,
+   "delta_astro": 0.10625000000000001,
+   "delta_oligo": -0.18125,
+   "direction": "→ astrocyte"
+  },
+  {
+   "perturbation": "Notch inhibition (DAPT-like)",
+   "neuron": 0.74375,
+   "astrocyte": 0.0875,
+   "oligodendrocyte": 0.16875,
+   "progenitor": 0.0,
+   "delta_neuron": 0.38125000000000003,
+   "delta_astro": -0.36875,
+   "delta_oligo": -0.012499999999999983,
+   "direction": "→ neuron"
+  },
+  {
+   "perturbation": "Notch activation",
+   "neuron": 0.0,
+   "astrocyte": 1.0,
+   "oligodendrocyte": 0.0,
+   "progenitor": 0.0,
+   "delta_neuron": -0.3625,
+   "delta_astro": 0.54375,
+   "delta_oligo": -0.18125,
+   "direction": "→ astrocyte"
+  },
+  {
+   "perturbation": "Wnt activation (CHIR-like)",
+   "neuron": 1.0,
+   "astrocyte": 0.0,
+   "oligodendrocyte": 0.0,
+   "progenitor": 0.0,
+   "delta_neuron": 0.6375,
+   "delta_astro": -0.45625,
+   "delta_oligo": -0.18125,
+   "direction": "→ neuron"
+  },
+  {
+   "perturbation": "Shh activation (SAG-like)",
+   "neuron": 0.0,
+   "astrocyte": 0.0,
+   "oligodendrocyte": 1.0,
+   "progenitor": 0.0,
+   "delta_neuron": -0.3625,
+   "delta_astro": -0.45625,
+   "delta_oligo": 0.81875,
+   "direction": "→ oligodendrocyte"
+  },
+  {
+   "perturbation": "BMP4 activation",
+   "neuron": 0.0,
+   "astrocyte": 1.0,
+   "oligodendrocyte": 0.0,
+   "progenitor": 0.0,
+   "delta_neuron": -0.3625,
+   "delta_astro": 0.54375,
+   "delta_oligo": -0.18125,
+   "direction": "→ astrocyte"
+  },
+  {
+   "perturbation": "IL-6 inflammatory tone",
+   "neuron": 0.0,
+   "astrocyte": 1.0,
+   "oligodendrocyte": 0.0,
+   "progenitor": 0.0,
+   "delta_neuron": -0.3625,
+   "delta_astro": 0.54375,
+   "delta_oligo": -0.18125,
+   "direction": "→ astrocyte"
+  },
+  {
+   "perturbation": "FGF withdrawal",
+   "neuron": 0.1875,
+   "astrocyte": 0.71875,
+   "oligodendrocyte": 0.09375,
+   "progenitor": 0.0,
+   "delta_neuron": -0.175,
+   "delta_astro": 0.2625,
+   "delta_oligo": -0.0875,
+   "direction": "→ astrocyte"
+  },
+  {
+   "perturbation": "Thyroid hormone (TH) addition",
+   "neuron": 0.25625,
+   "astrocyte": 0.70625,
+   "oligodendrocyte": 0.0375,
+   "progenitor": 0.0,
+   "delta_neuron": -0.10625000000000001,
+   "delta_astro": 0.25000000000000006,
+   "delta_oligo": -0.14375,
+   "direction": "→ astrocyte"
+  }
+ ],
+ "training": {
+  "train": 1760,
+  "dev": 480,
+  "test": 960
+ }
+}

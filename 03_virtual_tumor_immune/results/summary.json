@@ -1,0 +1,50 @@
+{
+ "baseline": {
+  "score": 0.3100701589831899,
+  "r2": 0.3100701589831899,
+  "rmse": 0.9767415414006827,
+  "mae": 0.7271253297834324,
+  "n_calibration": 1650,
+  "n_dev": 450,
+  "n_test": 900
+ },
+ "evolved": {
+  "score": 0.4790266953068988,
+  "r2": 0.4790266953068988,
+  "rmse": 0.8487600489520306,
+  "mae": 0.6014569768797552,
+  "n_genes": 6,
+  "origin": "gen44:refit+add_gene"
+ },
+ "gate": {
+  "delta_mean": 0.23363041800072804,
+  "delta_median": 0.11886419702392292,
+  "ci_low": 0.1840988266864871,
+  "ci_high": 0.28740726373881187,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.68,
+  "significant": true,
+  "n": 900
+ },
+ "tier": "B",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.37277782557935646,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "t_cell_n x avidity",
+  "avidity x mhc_base",
+  "pd1_block x mhc_base",
+  "pd1_block x frac_immsup",
+  "tgfb x frac_agdown",
+  "pd1_block x exhaustion_propensity"
+ ],
+ "niche_spearman": 0.9511599511599511,
+ "training": {
+  "train": 1650,
+  "dev": 450,
+  "test": 900
+ }
+}

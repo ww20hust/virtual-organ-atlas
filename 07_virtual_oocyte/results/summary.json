@@ -1,0 +1,51 @@
+{
+ "baseline": {
+  "score": 0.39150117228445425,
+  "r2": 0.39150117228445425,
+  "rmse": 1.4561511748996026,
+  "mae": 1.0919349902252447,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.7486355322355309,
+  "r2": 0.7486355322355309,
+  "rmse": 0.9358980350988925,
+  "mae": 0.7116464038156938,
+  "n_genes": 6,
+  "origin": "gen45:jitter_interaction"
+ },
+ "gate": {
+  "delta_mean": 1.2444711120595255,
+  "delta_median": 0.39334039924642095,
+  "ci_low": 1.0495311327564312,
+  "ci_high": 1.4424304251476885,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.6875,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.3051500544297726,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "ros x sac",
+  "ros x k_corr",
+  "aurora x k_corr",
+  "ros^2",
+  "ros x cata",
+  "ros x nuc"
+ ],
+ "brier": 0.019297217617148327,
+ "ece": 0.058631223628901864,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

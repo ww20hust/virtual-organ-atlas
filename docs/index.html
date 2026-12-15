@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virtual Organ Atlas — eight virtual tissues, each evolved by verifier-gated RSI</title>
+<meta name="description" content="Eight mechanistic virtual organs and tissues — cardiomyocyte, hepatocyte, tumour–immune co-culture, intestinal epithelium, alveolar niche, pancreatic β-cell, oocyte spindle, neural stem cell — each a simulation-grounded structured model improved by recursive self-improvement under a statistical gate.">
+<style>
+:root{
+  --font-display:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif;
+  --font-body:system-ui,-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;
+  --font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --page:#f9f9f9; --surface:#ffffff; --surface-2:#f3f5f8; --ink:#191919; --ink-2:#5f6672; --ink-3:#8a919c;
+  --rule:#e4e7ec; --rule-2:#d3d8e0; --accent:#1f4fd8; --accent-ink:#173fb0; --accent-wash:#eaf0ff;
+  --good:#0a7f2e; --good-wash:#e7f5ec; --warn:#8a5a00; --warn-wash:#fdf1d7; --bad:#b42318; --bad-wash:#fde8e6;
+  --s1:#257de0; --s2:#f47230; --s3:#00a888; --s4:#c98a00; --s5:#d9538a; --s6:#008a17; --s7:#6a4ce2; --s8:#ec4647;
+  --grid:#e9ecf1; --axis:#9aa1ac;
+  --radius:14px; --radius-sm:8px; --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px -12px rgba(16,24,40,.12);
+  --maxw:1180px;
+  --organ:#1f4fd8; --organ-wash:#eaf0ff;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --page:#0d0f13; --surface:#15181e; --surface-2:#1b1f27; --ink:#eef0f4; --ink-2:#a3aab6; --ink-3:#757d8a;
+    --rule:#262b34; --rule-2:#323844; --accent:#6b97ff; --accent-ink:#9db9ff; --accent-wash:#18233c;
+    --good:#5fd07f; --good-wash:#122a1c; --warn:#f0b63a; --warn-wash:#2e2410; --bad:#ff7b70; --bad-wash:#331917;
+    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#0aac23; --s7:#9887ef; --s8:#eb6263;
+    --grid:#222731; --axis:#5b6470;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px -14px rgba(0,0,0,.6);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;letter-spacing:-.015em;line-height:1.12;margin:0}
+.mono{font-family:var(--font-mono);font-size:12px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+.muted{color:var(--ink-2)}
+.tiny{font-size:12px;color:var(--ink-3)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1px solid var(--rule-2);color:var(--ink-2);background:var(--surface)}
+.tag.good{color:var(--good);background:var(--good-wash);border-color:transparent}
+.tag.warn{color:var(--warn);background:var(--warn-wash);border-color:transparent}
+.tag.bad{color:var(--bad);background:var(--bad-wash);border-color:transparent}
+
+/* ---------- top bar ---------- */
+.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--page) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+.topbar .wrap{display:flex;align-items:center;gap:22px;min-height:56px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px;letter-spacing:.01em;color:var(--ink);white-space:nowrap}
+.brand svg{width:22px;height:22px}
+.nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+.nav a[data-r^='0']{font-variant-numeric:tabular-nums;min-width:32px;text-align:center;font-family:var(--font-mono);font-size:12px}
+.nav a{font-size:13px;color:var(--ink-2);padding:6px 10px;border-radius:8px}
+.nav a:hover,.nav a.active{color:var(--ink);background:var(--surface-2);text-decoration:none}
+.nav a.active{font-weight:600}
+
+/* ---------- hero ---------- */
+.hero{padding:72px 0 40px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:18px}
+.hero h1{font-size:clamp(38px,5.6vw,68px);max-width:980px}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--accent-ink)}
+.hero p.lede{font-size:clamp(16px,1.6vw,19px);max-width:760px;color:var(--ink-2);margin:22px 0 0}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:var(--radius);overflow:hidden;margin-top:40px;background-clip:padding-box}
+.hero-stats div{background:var(--surface);padding:18px 20px}
+.hero-stats .v{font-family:var(--font-display);font-size:32px;line-height:1.1}
+.hero-stats .l{font-size:12px;color:var(--ink-2);margin-top:4px}
+
+/* ---------- section headings ---------- */
+section{padding:44px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:22px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(26px,3vw,36px)}
+.sec-head .sub{font-size:14px;color:var(--ink-2);max-width:560px}
+
+/* ---------- organ grid ---------- */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{position:relative;display:block;background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:22px 22px 18px;color:inherit;transition:border-color .15s,box-shadow .15s,transform .15s;overflow:hidden}
+.card:hover{border-color:var(--rule-2);box-shadow:var(--shadow);transform:translateY(-2px);text-decoration:none}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--c)}
+.card .no{font-family:var(--font-mono);font-size:12px;color:var(--ink-3)}
+.card h3{font-size:23px;margin:8px 0 4px}
+.card .head{font-size:14.5px;color:var(--ink-2);margin:0 0 14px}
+.card .glyph{position:absolute;right:18px;top:16px;width:74px;height:74px;opacity:.9;color:var(--c)}
+.card .row{display:flex;align-items:flex-end;gap:16px;margin-top:14px}
+.card .metric{display:flex;flex-direction:column}
+.card .metric .v{font-family:var(--font-display);font-size:22px;line-height:1.1}
+.card .metric .l{font-size:11px;color:var(--ink-3);letter-spacing:.04em;text-transform:uppercase}
+.card .arrow{margin-left:auto;font-size:13px;color:var(--accent-ink);font-weight:600;white-space:nowrap}
+.spark{height:36px;margin-top:14px;width:100%}
+.spark path{fill:none;stroke:var(--c);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.spark .base{stroke:var(--axis);stroke-width:1.5;stroke-dasharray:5 4}
+.spark .area{fill:var(--c);opacity:.08;stroke:none}
+
+/* ---------- pipeline strip ---------- */
+.pipeline{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.step{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:18px 18px 16px}
+.step .k{font-family:var(--font-mono);font-size:11px;color:var(--accent-ink);letter-spacing:.06em}
+.step h4{font-family:var(--font-display);font-size:19px;font-weight:500;margin:6px 0 6px}
+.step p{margin:0;font-size:13.5px;color:var(--ink-2)}
+
+/* ---------- leaderboard table ---------- */
+.table-wrap{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--ink-3);font-weight:600;text-align:left;padding:12px 14px;border-bottom:1px solid var(--rule);white-space:nowrap}
+td{padding:12px 14px;border-bottom:1px solid var(--rule);vertical-align:middle}
+tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr:hover{background:var(--surface-2)}
+.namelink{font-weight:600;color:var(--ink)}
+.bar{height:6px;border-radius:3px;background:var(--grid);position:relative;min-width:90px}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:3px}
+.check{color:var(--good);font-weight:600}
+
+/* ---------- detail view ---------- */
+#detail{padding-top:20px}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-2);margin:10px 0 18px}
+.back:hover{color:var(--ink);text-decoration:none}
+.d-head{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:end;padding-bottom:26px;border-bottom:1px solid var(--rule)}
+.d-head .kicker{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.d-head h1{font-size:clamp(32px,4.4vw,54px);margin:10px 0 8px}
+.d-head .headline{font-family:var(--font-display);font-size:clamp(18px,2vw,23px);font-style:italic;color:var(--ink-2);margin:0}
+.d-head .glyph{width:100%;max-width:260px;justify-self:end;color:var(--c)}
+.d-body{display:grid;grid-template-columns:1.25fr .95fr;gap:34px;padding-top:28px}
+.d-body h3{font-size:21px;margin:0 0 10px}
+.d-body p{margin:0 0 12px;color:var(--ink-2)}
+.d-body p.lead{color:var(--ink);font-size:16px}
+.mech{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.mech li{position:relative;padding:10px 12px 10px 14px;background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius-sm);font-size:13.5px;color:var(--ink)}
+.mech li::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:0 2px 2px 0;background:var(--c)}
+.verdict{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:18px 18px 16px}
+.verdict .tier{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.tier-badge{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;font-family:var(--font-display);font-size:24px;font-weight:600;background:var(--good-wash);color:var(--good)}
+.tier-badge.B{background:var(--accent-wash);color:var(--accent-ink)}
+.tier-badge.C{background:var(--warn-wash);color:var(--warn)}
+.tier-badge.D{background:var(--bad-wash);color:var(--bad)}
+.gate-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gate-cell{background:var(--surface-2);border-radius:var(--radius-sm);padding:10px 12px}
+.gate-cell .v{font-family:var(--font-display);font-size:22px;line-height:1.15}
+.gate-cell .l{font-size:11px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.05em}
+.probe{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;padding:7px 0;border-bottom:1px solid var(--rule)}
+.probe:last-child{border-bottom:none}
+.probe .ok{color:var(--good);font-weight:600}
+.probe .no{color:var(--bad);font-weight:600}
+
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.chart-card{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:16px 18px 12px}
+.chart-card.wide{grid-column:1/-1}
+.chart-card h4{font-family:var(--font-display);font-size:18px;font-weight:500;margin:0 0 2px}
+.chart-card .cap{font-size:12.5px;color:var(--ink-2);margin:0 0 8px}
+.chart-card svg{display:block;width:100%;height:auto;overflow:visible}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--ink-2);margin:2px 0 6px}
+.legend button{display:inline-flex;align-items:center;gap:6px;background:none;border:none;padding:2px 0;font:inherit;color:inherit;cursor:pointer;border-radius:4px}
+.legend button.off{opacity:.38}
+.legend .key{width:14px;height:3px;border-radius:2px;display:inline-block}
+.legend .dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.tip{position:fixed;z-index:100;pointer-events:none;background:var(--ink);color:var(--page);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.45;box-shadow:var(--shadow);opacity:0;transition:opacity .1s;max-width:280px}
+.tip .tv{font-weight:600;font-variant-numeric:tabular-nums}
+.tip .tl{opacity:.75}
+.tip .tk{display:inline-block;width:10px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.tip-row{display:flex;align-items:center;justify-content:space-between;gap:14px;white-space:nowrap}
+
+.weights{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.wlist{display:grid;gap:4px}
+.wrow{display:grid;grid-template-columns:minmax(120px,1.4fr) 1fr 52px;align-items:center;gap:10px;font-size:12.5px;padding:3px 0}
+.wrow .wn{color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wrow .wv{font-family:var(--font-mono);font-size:11.5px;text-align:right;color:var(--ink-2)}
+.wtrack{height:8px;position:relative;background:linear-gradient(90deg,transparent calc(50% - .5px),var(--rule-2) calc(50% - .5px),var(--rule-2) calc(50% + .5px),transparent calc(50% + .5px))}
+.wtrack i{position:absolute;top:1px;bottom:1px;border-radius:2px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:4px 9px;border-radius:999px;background:var(--surface);border:1px solid var(--rule);margin:0 5px 6px 0;color:var(--ink)}
+.chip b{font-weight:600}
+
+.figs{display:grid;grid-template-columns:1fr;gap:16px;margin-top:18px}
+.fig{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:12px;overflow:hidden}
+.fig img{display:block;width:100%;height:auto;border-radius:8px}
+.fig figcaption{font-size:12px;color:var(--ink-2);padding:8px 4px 2px}
+
+details.tableview{margin-top:14px;background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius-sm);padding:0 14px}
+details.tableview summary{cursor:pointer;font-size:13px;color:var(--ink-2);padding:11px 0;font-weight:500}
+details.tableview table{font-size:12.5px}
+details.tableview td,details.tableview th{padding:7px 8px}
+
+footer{border-top:1px solid var(--rule);margin-top:50px;padding:30px 0 50px;font-size:13px;color:var(--ink-2)}
+footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:28px}
+footer h5{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:0 0 10px}
+footer a{color:var(--ink-2)}
+.hidden{display:none!important}
+
+@media (max-width:900px){
+  .grid,.charts,.weights,.d-body,.d-head,.hero-stats,.pipeline,footer .cols{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .d-head .glyph{display:none}
+  .wrap{padding:0 18px}
+  .nav{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/><circle cx="12" cy="3.6" r="1.7"/><circle cx="20.2" cy="8.6" r="1.7"/><circle cx="20.2" cy="15.4" r="1.7"/><circle cx="12" cy="20.4" r="1.7"/><circle cx="3.8" cy="15.4" r="1.7"/><circle cx="3.8" cy="8.6" r="1.7"/><path d="M12 5.3v4.5M18.5 9.5l-4 2.3M18.5 14.5l-4-2.3M12 18.7v-4.5M5.5 14.5l4-2.3M5.5 9.5l4 2.3"/></svg>
+      Virtual Organ Atlas
+    </a>
+    <nav class="nav" id="nav"></nav>
+  </div>
+</header>
+
+<main id="app"></main>
+<div class="tip" id="tip" role="status" aria-live="polite"></div>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <div style="font-family:var(--font-display);font-size:20px;color:var(--ink);margin-bottom:8px">Virtual Organ Atlas</div>
+      <p style="margin:0;max-width:420px">Eight mechanistic virtual tissues. Each is a simulation-grounded structured model whose interaction architecture was discovered by verifier-gated recursive self-improvement (RSI) on held-out virtual perturbations. Research software; not a medical device. Predictions are computational phenotypes, not clinical claims.</p>
+    </div>
+    <div>
+      <h5>Method</h5>
+      <p style="margin:0">Mechanistic ODE / agent-based / gene-regulatory ground truth → structured twin → verifier-gated RSI (dev split) → paired-bootstrap gate, label-permutation and leakage probes (held-out test split).</p>
+    </div>
+    <div>
+      <h5>Source</h5>
+      <p style="margin:0"><a href="https://github.com/ww20hust/virtual-organ-atlas" id="repo-link">github.com/ww20hust/virtual-organ-atlas</a><br>Data: <span class="mono">docs/data.json</span> · built 2026-12-16</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------- tiny DOM & SVG helpers ---------- */
+const $ = (s, el=document) => el.querySelector(s);
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, ...kids){ const e=document.createElement(tag); if(attrs) for(const k in attrs){ if(k==='class') e.className=attrs[k]; else if(k==='style') e.style.cssText=attrs[k]; else if(k.startsWith('on')) e.addEventListener(k.slice(2), attrs[k]); else if(k==='html') e.innerHTML=attrs[k]; else e.setAttribute(k, attrs[k]); } for(const k of kids.flat()){ if(k==null) continue; e.append(k.nodeType?k:document.createTextNode(String(k))); } return e; }
+function svg(tag, attrs, ...kids){ const e=document.createElementNS(NS, tag); if(attrs) for(const k in attrs){ if(k==='class') e.setAttribute('class', attrs[k]); else if(k.startsWith('on')) e.addEventListener(k.slice(2), attrs[k]); else e.setAttribute(k, attrs[k]); } for(const k of kids.flat()){ if(k==null) continue; e.append(k.nodeType?k:document.createTextNode(String(k))); } return e; }
+const fmt = (v, d=3) => (v==null||isNaN(v)) ? '–' : (Math.abs(v)>=100 ? v.toFixed(0) : v.toFixed(d));
+const pct = (v, d=1) => (v*100).toFixed(d)+'%';
+
+/* categorical palette — validated with dataviz validate_palette.js (light + dark) */
+const ORG_COLORS = ['#257de0','#f47230','#00a888','#c98a00','#d9538a','#008a17','#6a4ce2','#ec4647'];
+const SERIES_DARK = ['#338ced','#e76624','#00a888','#d28e05','#e24d8b','#0aac23','#9887ef','#eb6263'];
+const SERIES = ['#257de0','#f47230','#00a888','#c98a00','#d9538a','#008a17','#6a4ce2','#ec4647'];
+const isDark = () => window.matchMedia('(prefers-color-scheme: dark)').matches;
+const seriesColor = i => (isDark()?SERIES_DARK:SERIES)[i % 8];
+const pal = () => isDark() ? SERIES_DARK : SERIES;
+
+/* ---------- organ glyphs (hand-drawn SVG, one per tissue) ---------- */
+const GLYPHS = {
+  cardiomyocyte: `<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 64h18l7-34 10 62 9-46 8 28 6-10h14"/><path d="M90 64h22" opacity=".35"/><circle cx="95" cy="64" r="3" fill="currentColor" stroke="none"/><path d="M84 44c8-6 16 2 10 10" opacity=".5"/></svg>`,
+  hepatocyte: `<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="60" r="40"/><circle cx="60" cy="60" r="13"/><circle cx="38" cy="48" r="5"/><circle cx="78" cy="42" r="4"/><circle cx="82" cy="74" r="6"/><circle cx="46" cy="80" r="4"/><circle cx="64" cy="22" r="3"/><circle cx="94" cy="56" r="3"/></svg>`,
+  tumor_immune: `<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M30 46c-6-12 8-24 20-18 8-10 26-6 26 6 12 0 18 14 10 22 8 10 0 24-12 24-4 10-20 12-28 4-12 4-24-6-20-18-8-6-6-16 4-20z"/><circle cx="96" cy="98" r="9"/><circle cx="108" cy="82" r="5"/><path d="M76 86l10 6M84 76l10 4" opacity=".6"/><circle cx="46" cy="50" r="4" fill="currentColor" stroke="none"/><circle cx="66" cy="44" r="4" fill="currentColor" stroke="none"/><circle cx="56" cy="66" r="4" fill="currentColor" stroke="none"/></svg>`,
+  gut_epithelium: `<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 44c10-16 22-16 32 0s22 16 32 0 22-16 36 0"/><path d="M10 60h100" stroke-dasharray="3 6"/><path d="M22 60v36M42 60v36M62 60v36M82 60v36M100 60v36" opacity=".7"/><circle cx="22" cy="60" r="3" fill="currentColor" stroke="none"/><circle cx="42" cy="60" r="3" fill="currentColor" stroke="none"/><circle cx="62" cy="60" r="3" fill="currentColor" stroke="none"/><circle cx="82" cy="60" r="3" fill="currentColor" stroke="none"/><circle cx="100" cy="60" r="3" fill="currentColor" stroke="none"/><path d="M14 26v10M14 42v4" opacity=".45"/></svg>`,
+  alveolus: `<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M60 14v18"/><circle cx="34" cy="52" r="19"/><circle cx="86" cy="52" r="19"/><circle cx="60" cy="84" r="19"/><path d="M60 32l-14 8M60 32l14 8M48 68l-2-2M72 68l2-2" opacity=".6"/><path d="M26 100c10 8 22 10 34 6M94 100c-10 8-22 10-34 6" opacity=".45" stroke-dasharray="2 5"/><circle cx="34" cy="52" r="3" fill="currentColor" stroke="none"/><circle cx="86" cy="52" r="3" fill="currentColor" stroke="none"/><circle cx="60" cy="84" r="3" fill="currentColor" stroke="none"/></svg>`,
+  beta_cell: `<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="60" r="42"/><path d="M16 60h14l6-20 8 44 8-34 6 18h10l5-10 5 10h16" fill="none"/><circle cx="88" cy="34" r="4"/><circle cx="98" cy="48" r="3" opacity=".6"/><circle cx="94" cy="22" r="2.5" opacity=".5"/></svg>`,
+  oocyte: `<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="60" r="46"/><path d="M60 14v92M38 26v68M82 26v68" opacity=".55"/><path d="M60 40l-16 12M60 40l16 12M60 56l-16 12M60 56l16 12M60 72l-16 12M60 72l16 12" opacity=".55"/><circle cx="60" cy="34" r="6" fill="currentColor" stroke="none"/><circle cx="60" cy="60" r="6" fill="currentColor" stroke="none"/><circle cx="60" cy="86" r="6" fill="currentColor" stroke="none"/><circle cx="14" cy="60" r="3" fill="currentColor" stroke="none"/><circle cx="106" cy="60" r="3" fill="currentColor" stroke="none"/></svg>`,
+  neural_stem_cell: `<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="42" cy="60" r="13" fill="currentColor" stroke="none"/><path d="M55 52c14-14 26-18 42-14"/><path d="M55 60h34"/><path d="M55 68c14 14 26 18 42 14"/><circle cx="100" cy="36" r="5"/><circle cx="96" cy="60" r="6"/><circle cx="100" cy="84" r="5"/><path d="M29 60H10M22 46l-8-4M22 74l-8 4" opacity=".6"/><circle cx="16" cy="60" r="2.5" fill="currentColor" stroke="none"/></svg>`,
+};
+
+/* ---------- state ---------- */
+let DATA = null;
+window.addEventListener('hashchange', route);
+
+function boot(){
+  const finish = (data)=>{ DATA = data; const nav = $('#nav');
+    nav.append(el('a',{href:'#/', 'data-r':'home'}, 'Overview'));
+    nav.append(el('a',{href:'#/method', 'data-r':'method'}, 'Method'));
+    for(const o of DATA.organs) nav.append(el('a',{href:'#/'+o.slug, 'data-r':o.slug, title:o.title}, String(o.index).padStart(2,'0')));
+    route();
+    const mq = window.matchMedia('(prefers-color-scheme: dark)'); if(mq.addEventListener) mq.addEventListener('change', ()=>{ route(); });
+  };
+  fetch('data.json', {cache:'no-cache'}).then(r=>r.json()).then(finish).catch(err=>{
+    // file:// fallback: optional inline data bundle (data.js) is not shipped, so explain instead of failing silently
+    document.getElementById('app').innerHTML = '<div class="wrap" style="padding:60px 0"><h1>Could not load atlas data</h1><p class="muted">Serve this folder over HTTP (e.g. GitHub Pages) so that <span class="mono">data.json</span> can be fetched.</p></div>';
+    console.error(err);
+  });
+}
+
+function route(){
+  if(!DATA) return;
+  const h = location.hash.replace(/^#\/?/, '');
+  const app = $('#app');
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active', a.getAttribute('data-r')===h || (h===''&&a.getAttribute('data-r')==='home')));
+  window.scrollTo(0,0);
+  $('#tip').style.opacity = 0;
+  if(h==='' || h==='home'){ renderHome(app); }
+  else if(h==='method'){ renderMethod(app); }
+  else { const o = DATA.organs.find(x=>x.slug===h); if(o) renderOrgan(app, o); else renderHome(app); }
+}
+
+/* ---------- HOME ---------- */
+function sparkline(hist, base, color){
+  const W=320, H=36, pad=3;
+  const vals = hist.map(h=>h.best_dev_score);
+  const all = [base, ...vals].filter(v=>v!=null);
+  const lo = Math.min(...all), hi = Math.max(...all), span = (hi-lo)||1;
+  const x = i => pad + (W-2*pad) * i/(vals.length-1);
+  const y = v => H-pad - (H-2*pad) * (v-lo)/span;
+  let d=''; vals.forEach((v,i)=>{ d += (i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)+' '; });
+  const area = d + `L${x(vals.length-1).toFixed(1)} ${H-pad} L${x(0).toFixed(1)} ${H-pad} Z`;
+  const s = svg('svg',{class:'spark', viewBox:`0 0 ${W} ${H}`, preserveAspectRatio:'none', role:'img', 'aria-label':'Development-split R² during RSI evolution'});
+  s.append(svg('path',{class:'area', d:area, style:`fill:${color}`}));
+  if(base!=null) s.append(svg('line',{class:'base', x1:0, x2:W, y1:y(base), y2:y(base), opacity:.9, style:'stroke:var(--axis)'}));
+  s.append(svg('path',{d, style:`stroke:${color}`}));
+  return s;
+}
+
+function renderHome(app){
+  const organs = DATA.organs;
+  const hmOf = (o)=>o.headline_metrics;
+  const avg = k => organs.reduce((s,o)=>s+hmOf(o)[k],0)/organs.length;
+  const totScen = organs.reduce((s,o)=>s+o.data.n_scenarios,0);
+  const totGenes = organs.reduce((s,o)=>s+o.evolved.n_genes,0);
+  const tierA = organs.filter(o=>o.tier==='A').length, tierB = organs.filter(o=>o.tier==='B').length;
+  app.innerHTML = '';
+  app.style.removeProperty('--c');
+  const hero = el('section',{class:'hero'},
+    el('div',{class:'wrap'},
+      el('div',{class:'eyebrow'}, 'Eight virtual organs · each improved by verifier-gated RSI'),
+      el('h1',{html:'Biology, simulated until it <em>learns its own rules</em>.'}),
+      el('p',{class:'lede'}, 'Eight mechanistic tissues, from a beating cardiomyocyte to a self-renewing neural stem cell. Each organ is an executable biophysical model whose phenotype library trains a compact structured twin; recursive self-improvement proposes, verifies and keeps only the interaction terms that survive a held-out statistical gate.'),
+      el('div',{class:'hero-stats'},
+        el('div',null, el('div',{class:'v'}, String(organs.length)), el('div',{class:'l'}, 'mechanistic virtual organs')),
+        el('div',null, el('div',{class:'v'}, totScen.toLocaleString()), el('div',{class:'l'}, 'simulated virtual perturbations')),
+        el('div',null, el('div',{class:'v'}, totGenes), el('div',{class:'l'}, 'interaction genes kept by the gate')),
+        el('div',null, el('div',{class:'v'}, (avg('evolved_r2')-avg('baseline_r2')).toFixed(3)), el('div',{class:'l'}, 'mean held-out R² gain over prior')),
+      )
+    )
+  );
+  app.append(hero);
+
+  // organ grid
+  const grid = el('div',{class:'grid'});
+  organs.forEach((o,i)=>{
+    const hm=hmOf(o); const dR = hm.evolved_r2 - hm.baseline_r2;
+    const card = el('a',{class:'card', href:'#/'+o.slug, style:`--c:${ORG_COLORS[i]}`},
+      el('div',{class:'no'}, String(o.index).padStart(2,'0')+' · '+o.slug.replace(/_/g,' ')),
+      el('div',{class:'glyph', html:GLYPHS[o.slug]||''}),
+      el('h3',null, o.title),
+      el('p',{class:'head'}, o.headline),
+    );
+    card.append(sparkline(o.history, o.history_base_dev, ORG_COLORS[i]));
+    card.append(el('div',{class:'row'},
+      el('div',{class:'metric'}, el('div',{class:'v'}, fmt(hm.baseline_r2)), el('div',{class:'l'}, 'prior R²')),
+      el('div',{class:'metric'}, el('div',{class:'v'}, fmt(hm.evolved_r2)), el('div',{class:'l'}, 'evolved R²')),
+      el('div',{class:'metric'}, el('div',{class:'v'}, (dR>=0?'+':'')+dR.toFixed(3)), el('div',{class:'l'}, 'held-out gain')),
+      el('span',{class:'arrow'}, 'Explore →')
+    ));
+    grid.append(card);
+  });
+  app.append(el('section',null, el('div',{class:'wrap'},
+    el('div',{class:'sec-head'}, el('h2',null,'The eight organs'), el('div',{class:'sub'}, 'Every tile is a self-contained biophysical simulation. The sparkline is the development-split R² during RSI evolution; the dashed line is the sign-constrained linear prior.')),
+    grid)));
+
+  // pipeline
+  const steps = [
+    ['01','Mechanistic ground truth','Published-biophysics ODEs, rule-based agents or gene-regulatory networks generate a library of virtual perturbations and phenotypes.'],
+    ['02','Structured twin','A compact model: sign-constrained main effects + a library of candidate interaction / nonlinearity genes that can be switched on or off.'],
+    ['03','Verifier-gated RSI','Close a loop on the development split: propose mutations (weights, genes, refits), keep only improvements, archive elites, repeat.'],
+    ['04','Held-out gate & probes','Paired-bootstrap gate on untouched scenarios, plus label-permutation and shuffled-label leakage probes decide the evidence tier.'],
+  ];
+  app.append(el('section',null, el('div',{class:'wrap'},
+    el('div',{class:'sec-head'}, el('h2',null,'How an organ is evolved'), el('div',{class:'sub'}, 'The same RSI engine (core/rsi.py) runs on every organ. Only the simulator and its candidate interaction library change.')),
+    el('div',{class:'pipeline'}, steps.map(s=>el('div',{class:'step'}, el('div',{class:'k'}, s[0]), el('h4',null,s[1]), el('p',null,s[2]))))
+  )));
+
+  // leaderboard
+  const rows = organs.map((o,i)=>{
+    const hm=hmOf(o);
+    return el('tr',null,
+      el('td',null, el('span',{style:`display:inline-block;width:8px;height:8px;border-radius:50%;background:${ORG_COLORS[i]};margin-right:8px`}), el('a',{class:'namelink', href:'#/'+o.slug}, o.title)),
+      el('td',{class:'num'}, String(o.data.n_scenarios).toLocaleString()),
+      el('td',{class:'num'}, fmt(hm.baseline_r2)),
+      el('td',{class:'num'}, el('b',null, fmt(hm.evolved_r2))),
+      el('td',null, el('div',{class:'bar', style:'width:120px'}, el('i',{style:`width:${Math.max(0,Math.min(100,hm.evolved_r2*100))}%;background:${ORG_COLORS[i]}`}))),
+      el('td',{class:'num'}, (hm.evolved_r2-hm.baseline_r2>=0?'+':'')+(hm.evolved_r2-hm.baseline_r2).toFixed(3)),
+      el('td',{class:'num'}, o.evolved.n_genes),
+      el('td',{class:'num'}, pct(o.probes.permutation_pass_rate, 0)+' / '+(o.probes.leakage_flag?'flag':'clear')),
+      el('td',null, el('span',{class:'tag '+(o.tier==='A'?'good':'warn')}, 'Tier '+o.tier))
+    );
+  });
+  app.append(el('section',null, el('div',{class:'wrap'},
+    el('div',{class:'sec-head'}, el('h2',null,'Evidence ledger'), el('div',{class:'sub'}, 'All numbers are from the untouched test split. “Probes” = label-permutation false-pass rate / leakage-probe verdict. ' + tierA + ' organ reaches Tier A, ' + tierB + ' reach Tier B.')),
+    el('div',{class:'table-wrap'}, el('table',null,
+      el('thead',null, el('tr',null, ['Organ','Scenarios','Prior R²','Evolved R²','','Δ R²','Genes kept','Probes (perm / leak)','Tier'].map((t,j)=>el('th',{class: j>=1&&j<=6?'num':''}, t)))),
+      el('tbody',null, rows)))
+  )));
+}
+
+/* ---------- METHOD ---------- */
+function renderMethod(app){
+  app.innerHTML=''; app.style.removeProperty('--c');
+  app.append(el('section',{class:'hero', style:'padding-bottom:10px'}, el('div',{class:'wrap'},
+    el('div',{class:'eyebrow'}, 'Method'),
+    el('h1',{html:'A verifier-gated <em>recursive self-improvement</em> loop for virtual organs.'}),
+    el('p',{class:'lede'}, 'Borrowing the spirit of AlphaFold Kinome — a precomputed library of predictions with per-item confidence and an explicit abstention tier — each virtual organ ships a simulated perturbation library, a compact interpretable model and a confidence-aware acceptance gate.')
+  )));
+  const box = (t, body) => el('div',{class:'step'}, el('h4',null,t), body);
+  const sec = (title, sub, ...kids)=> el('section',null, el('div',{class:'wrap'}, el('div',{class:'sec-head'}, el('h2',null,title), el('div',{class:'sub'},sub)), ...kids));
+  app.append(sec('The structured twin','What RSI is allowed to change.',
+    el('div',{class:'d-body', style:'grid-template-columns:1.1fr 1fr'},
+      el('div',null,
+        el('p',{class:'lead'}, 'A twin predicts a phenotype from a perturbation vector x:'),
+        el('p',{class:'mono', style:'background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;color:var(--ink);font-size:12.5px;overflow:auto'}, 'η(x) = b + Σₖ wₖ · zₖ(x) + Σⱼ gⱼ · vⱼ · uⱼ(x)'),
+        el('p',null, 'z are normalised main-effect features; u are candidate interaction / nonlinearity terms; g ∈ {0,1} are architecture genes switched by evolution. Regression heads use η directly; classification heads pass it through a logistic link. Main-effect weights carry sign priors from the organ’s physiology and are projected back after every mutation, so the search cannot drift into implausible territory on known axes.'),
+        el('p',null, 'The “prior” baseline is the sign-constrained linear model fitted on the training split (directions from biology, magnitudes from data). RSI adds whatever interaction structure survives the gate.')
+      ),
+      el('div',null,
+        box('Genome', el('p',null,'Continuous weights θ (bias, main-effect weights, interaction weights) plus binary architecture genes g.')),
+        box('Mutations', el('p',null,'Weight jitter (bias / main / interaction), gene toggle, closed-form ridge refit of the structure, and structure+refit moves.')),
+        box('Archive', el('p',null,'Elite solutions ranked by dev fitness (R² − 0.003·genes); parents sampled from the top 4. Sigma decays 0.985 per generation.'))
+      ))))
+  app.append(sec('The gate and its falsification probes','A tier is only awarded when the improvement survives held-out statistics and two adversarial probes.',
+    el('div',{class:'pipeline', style:'grid-template-columns:repeat(3,1fr)'},
+      box('Paired-bootstrap gate', el('p',null,'Per-scenario squared-error differences between the prior and evolved twin on untouched test scenarios; 2,000 resamples; the 95% CI of the mean improvement must exclude zero.')),
+      box('Label-permutation probe', el('p',null,'Re-run the gate with shuffled test labels 120 times. The gate must almost never fire (pass rate ≤ 0.10); observed rate is 0% for all eight organs.')),
+      box('Leakage probe', el('p',null,'Refit the evolved structure on shuffled training labels. If it still beats the prior on real labels, the “improvement” was structural leakage and the tier is denied.'))
+    ),
+    el('div',{class:'table-wrap', style:'margin-top:18px'}, el('table',null,
+      el('thead',null, el('tr',null, ['Tier','Requirement'].map(t=>el('th',null,t)))),
+      el('tbody',null,
+        el('tr',null, el('td',null, el('span',{class:'tag good'},'Tier A')), el('td',null,'Gate significant, probes clear, held-out R² ≥ 0.60.')),
+        el('tr',null, el('td',null, el('span',{class:'tag warn'},'Tier B')), el('td',null,'Gate significant (paired-bootstrap CI excludes zero, R² gain > 0.01), probes clear, held-out R² < 0.60.')),
+        el('tr',null, el('td',null, el('span',{class:'tag'},'Tier C')), el('td',null,'Positive mean improvement but not significant, probes clear.')),
+        el('tr',null, el('td',null, el('span',{class:'tag bad'},'Tier D')), el('td',null,'No improvement or a probe fired.'))
+      )))
+  ));
+  app.append(sec('Honest limitations','What this atlas is, and is not.',
+    el('div',{class:'grid'},
+      el('div',{class:'step'}, el('h4',null,'Simulation-grounded, not patient-grounded'), el('p',null,'Ground truth is each organ’s mechanistic simulator. The twin learns the simulator’s input→phenotype map (a surrogate with interpretable interaction terms), and RSI improves that surrogate. Validation against wet-lab or clinical cohorts is future work.')),
+      el('div',{class:'step'}, el('h4',null,'Parameter provenance varies by organ'), el('p',null,'The cardiomyocyte is a direct re-implementation of the published ORd model (O’Hara et al. 2011). Other organs are mechanistic models calibrated to qualitative phenotypes from the literature; rate constants are not fitted to a single dataset and should be read as a hypothesis space.')),
+      el('div',{class:'step'}, el('h4',null,'Evidence tiers, not headlines'), el('p',null,'Seven organs reach Tier B and one (the oocyte) reaches Tier A. A Tier B result means “the interaction structure is statistically real on held-out scenarios”, not “the model is complete”. Absolute R² is modest for the alveolar niche (0.35) and the neural stem cell (0.32).')),
+      el('div',{class:'step'}, el('h4',null,'Reproducibility'), el('p',null,'Every number on this site is regenerated by running each organ’s run_rsi.py; seeds are fixed; the full RSI history, theta vectors and bootstrap ensembles are in each organ’s results/rsi_result.json.'))
+    )));
+}
+
+/* ---------- ORGAN DETAIL ---------- */
+function renderOrgan(app, o){
+  const i = DATA.organs.indexOf(o);
+  const c = ORG_COLORS[i];
+  const hm = o.headline_metrics;
+  app.innerHTML = '';
+  app.style.setProperty('--c', c);
+  const top = el('section',{id:'detail'}, el('div',{class:'wrap'},
+    el('a',{class:'back', href:'#/'}, '← All organs'),
+    el('div',{class:'d-head', style:`--c:${c}`},
+      el('div',null,
+        el('div',{class:'kicker'}, el('span',{class:'no mono', style:'color:var(--ink-3)'}, String(o.index).padStart(2,'0')), ' · ', o.slug.replace(/_/g,' ')),
+        el('h1',null, o.title),
+        el('p',{class:'headline'}, '“'+o.headline+'”')
+      ),
+      el('div',{class:'glyph', html:GLYPHS[o.slug]||''})
+    ),
+    el('div',{class:'d-body'},
+      el('div',null,
+        el('h3',null,'The virtual organ'),
+        el('p',{class:'lead'}, o.summary),
+        el('ul',{class:'mech'}, o.mechanism.map(m=>el('li',null,m))),
+        el('p',{class:'tiny', style:'margin-top:12px'}, 'Ground-truth simulator: '+o.data.source)
+      ),
+      el('div',null,
+        el('div',{class:'verdict'},
+          el('div',{class:'tier'},
+            el('span',{class:'tier-badge '+o.tier}, o.tier),
+            el('div',null, el('div',{style:'font-weight:600'}, 'Evidence tier '+o.tier), el('div',{class:'tiny'}, 'verifier-gated RSI · held-out scenarios'))
+          ),
+          el('div',{class:'gate-grid'},
+            el('div',{class:'gate-cell'}, el('div',{class:'v'}, fmt(hm.baseline_r2)), el('div',{class:'l'}, 'prior R² (held-out)')),
+            el('div',{class:'gate-cell'}, el('div',{class:'v'}, fmt(hm.evolved_r2)), el('div',{class:'l'}, 'evolved R² (held-out)')),
+            el('div',{class:'gate-cell'}, el('div',{class:'v'}, fmt(o.gate.delta_mean, 2)), el('div',{class:'l'}, 'mean paired-loss Δ')),
+            el('div',{class:'gate-cell'}, el('div',{class:'v'}, '['+fmt(o.gate.ci_low,2)+', '+fmt(o.gate.ci_high,2)+']'), el('div',{class:'l'}, '95% bootstrap CI')),
+          ),
+          el('div',{style:'margin-top:12px'},
+            el('div',{class:'probe'}, el('span',null,'Label-permutation probe'), el('span',{class: o.probes.permutation_pass_rate<=0.10?'ok':'no'}, pct(o.probes.permutation_pass_rate,0)+' false pass · '+(o.probes.permutation_pass_rate<=0.10?'clear':'FAILED'))),
+            el('div',{class:'probe'}, el('span',null,'Leakage probe (shuffled-train refit)'), el('span',{class: o.probes.leakage_flag?'no':'ok'}, o.probes.leakage_flag?'FLAGGED':'clear (Δ '+fmt(o.probes.leakage_delta,3)+')')),
+            el('div',{class:'probe'}, el('span',null,'Scenarios (train / dev / test)'), el('span',{class:'mono'}, [Math.round(o.data.n_scenarios*0.55), Math.round(o.data.n_scenarios*0.15), Math.round(o.data.n_scenarios*0.30)].join(' / '))),
+            el('div',{class:'probe'}, el('span',null,'Architecture genes kept'), el('span',{class:'mono'}, o.evolved.n_genes+' of '+o.n_inter_candidates+' candidates')),
+          ),
+          extraMetrics(o)
+        )
+      )
+    ),
+    chartsSection(o, c)
+  ));
+  app.append(top);
+}
+
+function extraMetrics(o){
+  const hm=o.headline_metrics; const wrap=el('div',{style:'margin-top:12px;display:flex;flex-wrap:wrap;gap:6px'});
+  const add=(t)=>{ if(t) wrap.append(el('span',{class:'chip'}, t)); };
+  if(hm.auroc_cls!=null) add(el('span',null, el('b',null, 'AUROC '+fmt(hm.auroc_cls)), ' arrhythmogenic-vs-not classification'));
+  if(hm.niche_spearman!=null) add(el('span',null, el('b',null, 'ρ '+fmt(hm.niche_spearman,2)), ' niche ranking vs ABM re-test'));
+  if(hm.spearman_all!=null) add(el('span',null, el('b',null, 'ρ '+fmt(hm.spearman_all,2)), ' chemical risk ranking (n='+hm.spearman_all.toFixed(0)+'–)'));
+  if(hm.self_sustaining_auroc!=null) add(el('span',null, el('b',null, fmt(hm.self_sustaining_auroc)), ' AUROC self-sustaining fibrosis'));
+  if(hm.responder_auroc!=null) add(el('span',null, el('b',null, fmt(hm.responder_auroc)), ' AUROC glucose responder'));
+  if(hm.brier!=null) add(el('span',null, el('b',null, fmt(hm.brier)), ' Brier score'));
+  if(hm.ece!=null) add(el('span',null, el('b',null, fmt(hm.ece)), ' ECE'));
+  return wrap;
+}
+
+/* ---------- generic line chart with crosshair + tooltip ---------- */
+function lineChart(container, cfg){
+  // cfg: {series:[{name, color, x:[], y:[], dash?, hidden?}], xLabel, yLabel, xFmt, yFmt, logY, yDomain, yTicks, xTicks, height, thin, title}
+  const W=640, H=cfg.height||300, m={l:68,r:22,t:14,b:42};
+  const pw=W-m.l-m.r, ph=H-m.t-m.b;
+  const s = svg('svg',{viewBox:`0 0 ${W} ${H}`, role:'img', 'aria-label':cfg.title||cfg.yLabel||'line chart'});
+  const vis = cfg.series.filter(sr=>!sr.hidden);
+  const allX = vis.flatMap(sr=>sr.x), allY = vis.flatMap(sr=>sr.y).filter(v=>v!=null&&isFinite(v));
+  let x0=Math.min(...allX), x1=Math.max(...allX);
+  let y0, y1;
+  if(cfg.yDomain){ y0=cfg.yDomain[0]; y1=cfg.yDomain[1]; }
+  else { y0=Math.min(...allY); y1=Math.max(...allY); const pad=(y1-y0)*0.06||0.5; y0-=pad; y1+=pad; if(y0>0 && Math.min(...allY)>=0) y0=Math.max(0, Math.min(y0, Math.min(...allY))); }
+  const X = v => m.l + pw*(v-x0)/((x1-x0)||1);
+  const Y = v => m.t + ph*(1-(v-y0)/((y1-y0)||1));
+  const ticksY = cfg.yTicks || niceTicks(y0,y1,4);
+  const g = svg('g',{class:'grid'});
+  ticksY.forEach(t=>{
+    const yy=Y(t); if(yy<m.t-1||yy>m.t+ph+1) return;
+    g.append(svg('line',{x1:m.l,x2:m.l+pw,y1:yy,y2:yy,stroke:'var(--grid)','stroke-width':1}));
+    g.append(svg('text',{x:m.l-8,y:yy+4,'text-anchor':'end','font-size':11,fill:'var(--ink-3)',style:'font-variant-numeric:tabular-nums'}, (cfg.yTickFmt||cfg.yFmt||(v=>String(Math.round(v*100)/100)))(t)));
+  });
+  const ticksX = cfg.xTicks || niceTicks(x0,x1,6);
+  ticksX.forEach(t=>{
+    const xx=X(t); if(xx<m.l-1||xx>m.l+pw+1) return;
+    g.append(svg('line',{x1:xx,x2:xx,y1:m.t+ph,y2:m.t+ph+4,stroke:'var(--axis)','stroke-width':1}));
+    g.append(svg('text',{x:xx,y:m.t+ph+18,'text-anchor':'middle','font-size':11,fill:'var(--ink-3)'}, cfg.xFmt?cfg.xFmt(t):String(t)));
+  });
+  g.append(svg('line',{x1:m.l,x2:m.l+pw,y1:m.t+ph,y2:m.t+ph,stroke:'var(--axis)','stroke-width':1}));
+  s.append(g);
+  if(cfg.xLabel) s.append(svg('text',{x:m.l+pw/2,y:H-4,'text-anchor':'middle','font-size':11,fill:'var(--ink-2)'}, cfg.xLabel));
+  if(cfg.yLabel) s.append(svg('text',{x:11,y:m.t+ph/2,'text-anchor':'middle','font-size':11,fill:'var(--ink-2)',transform:`rotate(-90 11 ${m.t+ph/2})`}, cfg.yLabel));
+  cfg.series.forEach((sr,si)=>{
+    if(sr.hidden) return;
+    let d='', pen=false;
+    sr.x.forEach((xv,k)=>{
+      const yv=sr.y[k];
+      if(yv==null||!isFinite(yv)){ pen=false; return; }
+      if(cfg.breakAt!=null && xv>=cfg.breakAt && pen && sr.x[k-1]<cfg.breakAt){ d += `L${X(cfg.breakAt).toFixed(1)} ${Y(yv).toFixed(1)} `; }
+      d += (pen?'L':'M')+X(xv).toFixed(1)+' '+Y(yv).toFixed(1)+' '; pen=true;
+    });
+    s.append(svg('path',{d, fill:'none', stroke:sr.color, 'stroke-width':cfg.thin?1.4:2.2, 'stroke-linejoin':'round', 'stroke-linecap':'round', 'stroke-dasharray':sr.dash||null, opacity:sr.opacity||1}));
+    const last = sr.x.length-1;
+    if(last>=0 && sr.y[last]!=null && isFinite(sr.y[last])){
+      s.append(svg('circle',{cx:X(sr.x[last]), cy:Y(sr.y[last]), r:3.4, fill:sr.color, stroke:'var(--surface)', 'stroke-width':2}));
+    }
+  });
+  // crosshair layer
+  const cross = svg('line',{x1:0,x2:0,y1:m.t,y2:m.t+ph,stroke:'var(--ink-3)','stroke-width':1,opacity:0});
+  s.append(cross);
+  const dots = cfg.series.map(sr=> svg('circle',{r:6, fill:sr.color, stroke:'var(--surface)','stroke-width':2, opacity:0}));
+  dots.forEach(d=>s.append(d));
+  const hit = svg('rect',{x:m.l,y:m.t,width:pw,height:ph,fill:'transparent',style:'cursor:crosshair'});
+  s.append(hit);
+  const tip = $('#tip');
+  function hide(){ cross.setAttribute('opacity',0); dots.forEach(d=>d.setAttribute('opacity',0)); tip.style.opacity=0; }
+  hit.addEventListener('pointermove', ev=>{
+    const r = s.getBoundingClientRect();
+    const px = (ev.clientX - r.left) * (W / r.width);
+    const xv = x0 + (px - m.l)/pw * (x1-x0);
+    let rows = []; let snapX = null;
+    cfg.series.forEach((sr,si)=>{
+      if(sr.hidden){ dots[si].setAttribute('opacity',0); return; }
+      let best=0, bd=Infinity;
+      for(let k=0;k<sr.x.length;k++){ const dd=Math.abs(sr.x[k]-xv); if(dd<bd){bd=dd; best=k;} }
+      const yv=sr.y[best]; snapX = sr.x[best];
+      dots[si].setAttribute('cx',X(sr.x[best])); dots[si].setAttribute('cy',Y(yv)); dots[si].setAttribute('opacity',1);
+      rows.push({color:sr.color, name:sr.name, v:yv});
+    });
+    if(snapX!=null){ cross.setAttribute('x1',X(snapX)); cross.setAttribute('x2',X(snapX)); cross.setAttribute('opacity',1); }
+    tip.innerHTML='';
+    tip.append(el('div',{class:'tl', style:'margin-bottom:3px'}, (cfg.xTip||cfg.xFmt||String)(snapX)));
+    rows.forEach(rw=>{
+      const row = el('div',{class:'tip-row'});
+      row.append(el('span',null, el('span',{class:'tk', style:`background:${rw.color}`}), rw.name));
+      row.append(el('span',{class:'tv'}, (cfg.yFmt||(v=>String(v)))(rw.v)));
+      tip.append(row);
+    });
+    tip.style.opacity=1;
+    const tw=tip.offsetWidth||200; const left = Math.min(window.innerWidth-tw-10, ev.clientX+14);
+    tip.style.left = left+'px'; tip.style.top = (ev.clientY-12)+'px';
+  });
+  hit.addEventListener('pointerleave', hide);
+  container.append(s);
+  return s;
+}
+function niceTicks(lo,hi,n){
+  const span=(hi-lo)||1; const step0=span/n; const mag=Math.pow(10,Math.floor(Math.log10(step0)));
+  const norm=step0/mag; const step=(norm<1.5?1:norm<3?2:norm<7?5:10)*mag;
+  const out=[]; for(let t=Math.ceil(lo/step)*step; t<=hi+step*1e-9; t+=step) out.push(Math.round(t/step)*step);
+  return out;
+}
+
+function legendFor(container, series, chartHost){
+  const lg = el('div',{class:'legend'});
+  series.forEach((sr)=>{
+    const b = el('button',{type:'button', 'aria-pressed': sr.hidden?'false':'true', class: sr.hidden?'off':''}, el('span',{class:'key', style:`background:${sr.color}`}), sr.name);
+    b.addEventListener('click', ()=>{ sr.hidden=!sr.hidden; b.classList.toggle('off', sr.hidden); b.setAttribute('aria-pressed', String(!sr.hidden)); chartHost.render(); });
+    lg.append(b);
+  });
+  container.append(lg);
+}
+
+function chartsSection(o, c){
+  const sec = el('section',{style:'padding-top:6px'}, el('div',{class:'wrap'}));
+  const charts = el('div',{class:'charts'});
+  sec.firstChild.append(charts);
+  const slug=o.slug, cv=o.curves||{}, ex=o.extras||{};
+  const P = pal();
+
+  // card with title + caption + optional legend + host; rerenders on legend toggle
+  const makeCard = (title, cap, wide, legendItems) => {
+    const card = el('div',{class:'chart-card'+(wide?' wide':'')}, el('h4',null,title), el('p',{class:'cap'}, cap));
+    const host = el('div'); card.append(host); charts.append(card);
+    return {card, host};
+  };
+  const addLine = (title, cap, spec, opts={}) => {
+    const wide = opts.wide!==false;
+    const {card, host} = makeCard(title, cap, wide);
+    const series = spec.series.map((s,i)=>({color: s.color||seriesColor(i), ...s}));
+    const ctl = {render:()=>{ host.innerHTML=''; lineChart(host, {...spec, series}); }};
+    if(series.length>1){ legendFor(card, series, ctl); }
+    ctl.render();
+    return card;
+  };
+
+  // ---- chassis: head depends on organ ----
+  if(slug==='cardiomyocyte'){
+    const tr = ex.traces || {}; const names = Object.keys(tr);
+    addLine('Action potential under channel remodelling', 'ORd human ventricular myocyte (epicardial pacing, 1000 ms cycle, 3 beats). Hover for voltage at any time; legend toggles series.', {
+      series: names.map((nm,i)=>({name:nm, color:P[i], x:tr[nm].t, y:tr[nm].V})),
+      xLabel:'Time (ms)', yLabel:'Membrane potential (mV)', xFmt:v=>Math.round(v)+' ms', yFmt:v=>v.toFixed(1)+' mV', yTickFmt:v=>v.toFixed(0), xTicks:[0,100,200,300,400,500,600,700], yTicks:[-80,-40,0,40], yDomain:[-95,45], height:300
+    });
+    addLine('Cytosolic Ca²⁺ transient', 'Same four mutation scenarios; Ca²⁺ handling is coupled to voltage through I_CaL and RyR2. Units: µmol/L.', {
+      series: names.map((nm,i)=>({name:nm, color:P[i], x:tr[nm].t, y:tr[nm].cai})),
+      xLabel:'Time (ms)', yLabel:'Cytosolic Ca²⁺ (µM)', xFmt:v=>Math.round(v)+' ms', yFmt:v=>v.toFixed(3)+' µM', yTickFmt:v=>v.toFixed(2), xTicks:[0,100,200,300,400,500,600,700], yTicks:[0.06,0.10,0.14,0.18,0.22], height:280
+    });
+  }
+  else if(slug==='hepatocyte'){
+    const names = Object.keys(cv);
+    addLine('Hepatocyte triglyceride trajectory under diet rhythms', 'Day 2–3 of a periodic diet (48 h window after a 24 h pre-equilibration). The time-averaged TG over day 3–4 is the “balance point” the twin predicts. Legend toggles diets.', {
+      series: names.map((nm,i)=>({name:nm, color:P[i], x:cv[nm].t_h, y:cv[nm].tg})),
+      xLabel:'Time (h, day 2–3)', yLabel:'TG pool (relative units)', xFmt:v=>Math.round(v)+' h', yFmt:v=>v.toFixed(1), yTickFmt:v=>v.toFixed(0), height:300
+    });
+    addLine('Lipotoxic stress marker (ROS)', 'Oxidative stress rises with β-oxidation under high-fat / high-sucrose load; same colour = same diet.', {
+      series: names.map((nm,i)=>({name:nm, color:P[i], x:cv[nm].t_h, y:cv[nm].ros})),
+      xLabel:'Time (h, day 2–3)', yLabel:'ROS marker', xFmt:v=>Math.round(v)+' h', yFmt:v=>v.toFixed(3), yTickFmt:v=>v.toFixed(1), height:280
+    });
+  }
+  else if(slug==='tumor_immune'){
+    const tn=[5,10,20,40,60,80,120,160];
+    addLine('T-cell dose–response with and without checkpoint blockade', 'Virtual co-culture: immune-escape index vs T-cell number per well (mean of 4 seeds). Negative = tumour controlled; positive = escape.', {
+      series: Object.keys(cv).map((nm,i)=>({name:nm, color: i===0?(isDark()?'#eb6263':'#ec4647'):(isDark()?'#00a888':'#00a888'), x:tn, y:cv[nm]})),
+      xLabel:'T cells per well', yLabel:'Immune escape index', xFmt:v=>String(v), yFmt:v=>v.toFixed(2), yTickFmt:v=>v.toFixed(1), height:300, yTicks:[-1,0,1,2], yDomain:[-1.4, 2.1]
+    });
+    if(ex.niche_grid && ex.niche_grid.abm){
+      const ng=ex.niche_grid;
+      const {card, host} = makeCard('Twin prediction vs ABM re-test across 27 state-combination niches', 'Each point is a tumour-state composition (immunosuppressive × antigen-down × stem-like × mesenchymal; 27 compositions). x = ABM (ground-truth) escape index, y = twin prediction; colour = immunosuppressive fraction. ρ = '+fmt(o.headline_metrics.niche_spearman,2)+'.', true);
+      const W=640,H=330,m={l:60,r:20,t:14,b:44}; const pw=W-m.l-m.r, ph=H-m.t-m.b;
+      const s=svg('svg',{viewBox:`0 0 ${W} ${H}`, role:'img','aria-label':'scatter of twin vs ABM escape index'});
+      const xmin=Math.min(0,...ng.abm), xmax=Math.max(...ng.abm), ymin=Math.min(0,...ng.pred), ymax=Math.max(...ng.pred);
+      const X=v=>m.l+pw*(v-xmin)/((xmax-xmin)||1), Y=v=>m.t+ph*(1-(v-ymin)/((ymax-ymin)||1));
+      [ymin,(ymin+ymax)/2,ymax].forEach(t=>{ s.append(svg('line',{x1:m.l,x2:m.l+pw,y1:Y(t),y2:Y(t),stroke:'var(--grid)'})); s.append(svg('text',{x:m.l-8,y:Y(t)+4,'text-anchor':'end','font-size':11,fill:'var(--ink-3)'}, t.toFixed(1))); });
+      [xmin,(xmin+xmax)/2,xmax].forEach(t=>{ s.append(svg('text',{x:X(t),y:m.t+ph+18,'text-anchor':'middle','font-size':11,fill:'var(--ink-3)'}, t.toFixed(1))); });
+      s.append(svg('line',{x1:m.l,x2:m.l+pw,y1:m.t+ph,y2:m.t+ph,stroke:'var(--axis)'}));
+      // identity reference
+      s.append(svg('line',{x1:X(Math.max(xmin,ymin)),y1:Y(Math.max(xmin,ymin)),x2:X(Math.min(xmax,ymax)),y2:Y(Math.min(xmax,ymax)),stroke:'var(--axis)','stroke-dasharray':'4 4','stroke-width':1}));
+      const seq=isDark()?['#173a66','#1f5fa8','#338ced','#84b9f3','#cfe4fd']:['#cce3fd','#84b9f3','#338ced','#1b64be','#0e3d7e'];
+      ng.abm.forEach((xv,k)=>{ const col=seq[Math.min(4,Math.max(0,Math.floor(ng.imm_sup[k]*3)))];
+        const dot=svg('circle',{cx:X(xv),cy:Y(ng.pred[k]),r:6,fill:col,stroke:'var(--surface)','stroke-width':1.5,style:'cursor:default'});
+        dot.addEventListener('pointerenter',ev=>{ const tip=$('#tip'); tip.innerHTML=''; tip.append(el('div',{class:'tl',style:'margin-bottom:3px'},`immunosuppressive ${(ng.imm_sup[k]*100).toFixed(0)}% · antigen-down ${(ng.ag_down[k]*100).toFixed(0)}%`)); [['ABM escape (re-test)',xv],['Twin prediction',ng.pred[k]]].forEach(([nm,vv])=>{ const r=el('div',{class:'tip-row'}); r.append(el('span',null,nm)); r.append(el('span',{class:'tv'},vv.toFixed(3))); tip.append(r); }); tip.style.opacity=1; tip.style.left=(ev.clientX+14)+'px'; tip.style.top=(ev.clientY-12)+'px'; });
+        dot.addEventListener('pointerleave',()=>{ $('#tip').style.opacity=0; });
+        s.append(dot); });
+      s.append(svg('text',{x:m.l+pw/2,y:H-4,'text-anchor':'middle','font-size':11,fill:'var(--ink-2)'},'ABM escape index (virtual organoid re-test)'));
+      s.append(svg('text',{x:14,y:m.t+ph/2,'text-anchor':'middle','font-size':11,fill:'var(--ink-2)',transform:`rotate(-90 14 ${m.t+ph/2})`},'Twin-predicted escape'));
+      const lg=el('div',{class:'legend'}, [['immunosuppressive 0%',seq[0]],['0.3',seq[1]],['0.6',seq[2]]].map(([nm,col])=>el('span',null, el('span',{class:'dot', style:`background:${col}`}), nm)));
+      card.insertBefore(lg, host);
+      host.append(s);
+    }
+  }
+  else if(slug==='gut_epithelium'){
+    const names=Object.keys(cv);
+    addLine('TEER time-course under virtual chemical exposures', '0–24 h exposure, 24–48 h washout (dotted line at 24 h). TEER as % of each monolayer’s baseline. Vehicle stays at 100%.', {
+      series: names.map((nm,i)=>({name:nm, color:P[i], x:cv[nm].t, y:cv[nm].teer_pct})),
+      xLabel:'Time (h)', yLabel:'TEER (% baseline)', xFmt:v=>Math.round(v)+' h', yFmt:v=>v.toFixed(0)+'%', yTickFmt:v=>v.toFixed(0)+'%', yTicks:[0,25,50,75,100], yDomain:[0,105], height:300, xTicks:[0,12,24,36,48], breakAt:24
+    });
+    addLine('Epithelial viability', 'Cytotoxic threshold crossing separates reversible barrier opening from irreversible injury. Same colours as above.', {
+      series: names.map((nm,i)=>({name:nm, color:P[i], x:cv[nm].t, y:cv[nm].via})),
+      xLabel:'Time (h)', yLabel:'Viability (fraction)', xFmt:v=>Math.round(v)+' h', yFmt:v=>v.toFixed(2), yTickFmt:v=>v.toFixed(1), yTicks:[0,0.25,0.5,0.75,1], yDomain:[0,1.05], height:280, xTicks:[0,12,24,36,48], breakAt:24
+    });
+    if(ex.top_list && ex.top_list.length){
+      const {card, host} = makeCard('Priority screening list: top 20 of 2,400 virtual chemicals', 'Ranked by the RSI-evolved twin’s predicted TEER loss (100 − nadir, % of baseline). Blue bar = twin-predicted TEER loss; dark dot = ground-truth ABM TEER loss. Spearman ρ = '+fmt(o.headline_metrics.spearman_all,2)+' across all 2,400 chemicals.', true);
+      const list=ex.top_list.slice(0,20);
+      const W=640, rowH=21, H=26+list.length*rowH+22, m={l:118,r:70,t:8,b:22}; const pw=W-m.l-m.r;
+      const s=svg('svg',{viewBox:`0 0 ${W} ${H}`, role:'img','aria-label':'screening list'});
+      const X=v=>m.l+pw*(v/100);
+      [0,25,50,75,100].forEach(t=>{ s.append(svg('line',{x1:X(t),x2:X(t),y1:m.t,y2:H-m.b,stroke:'var(--grid)'})); s.append(svg('text',{x:X(t),y:H-4,'text-anchor':'middle','font-size':11,fill:'var(--ink-3)'}, t+'%')); });
+      list.forEach((d,k)=>{ const yy=m.t+k*rowH+rowH/2;
+        s.append(svg('text',{x:m.l-8,y:yy+4,'text-anchor':'end','font-size':11,fill:'var(--ink-2)'}, '#'+d.rank+'  conc '+Math.pow(10,d.log_conc).toFixed(2)+'×'));
+        const lossPred=100-d.pred_nadir_pct, lossTrue=100-d.true_nadir_pct;
+        s.append(svg('rect',{x:X(0),y:yy-5.5,width:Math.max(1,pw*Math.min(100,lossPred)/100),height:11,rx:3,fill:isDark()?'#338ced':'#257de0',opacity:.9}));
+        s.append(svg('circle',{cx:X(Math.min(100,lossTrue)),cy:yy,r:4.2,fill:'var(--ink)',stroke:'var(--surface)','stroke-width':1.5}));
+        s.append(svg('text',{x:W-m.r+4,y:yy+4,'font-size':11,fill:'var(--ink-2)'}, lossPred.toFixed(0)+'%'));
+        s.append(svg('rect',{x:m.l,y:m.t+k*rowH,width:pw,height:rowH,fill:'transparent',style:'cursor:default'}));
+      });
+      const hits=s.querySelectorAll('rect[fill="transparent"]'); hits.forEach((r,k)=>{ const d=list[k]; r.addEventListener('pointerenter',ev=>{ const tip=$('#tip'); tip.innerHTML=''; tip.append(el('div',{class:'tl',style:'margin-bottom:3px'},'Scenario '+d.scenario+' · rank #'+d.rank)); [['Twin-predicted TEER loss',(100-d.pred_nadir_pct).toFixed(1)+'%'],['ABM TEER loss',(100-d.true_nadir_pct).toFixed(1)+'%'],['ROS potency',d.ros_potency.toFixed(2)],['MLCK potency',d.mlck_potency.toFixed(2)],['Cytotoxicity',d.cytotoxicity.toFixed(2)]].forEach(([nm,vv])=>{ const row=el('div',{class:'tip-row'}); row.append(el('span',null,nm)); row.append(el('span',{class:'tv'},vv)); tip.append(row); }); tip.style.opacity=1; tip.style.left=Math.min(window.innerWidth-250,ev.clientX+14)+'px'; tip.style.top=(ev.clientY-12)+'px'; }); r.addEventListener('pointerleave',()=>{ $('#tip').style.opacity=0; }); });
+      host.append(s);
+    }
+  }
+  else if(slug==='alveolus'){
+    const bis=cv.bistability||{}, ints=cv.interventions||{};
+    const bisOrder=Object.keys(bis);
+    addLine('Bistable injury threshold: collagen trajectories', 'Injury strength 0.8; the x-axis is virtual time from injury onset (days). Duration 0.5 d resolves; past a critical duration the circuit locks into the fibrotic attractor. Legend toggles durations.', {
+      series: bisOrder.map((nm,i)=>({name:nm, color:P[i], x:bis[nm].t, y:bis[nm].C, hidden: i===1||i===2})),
+      xLabel:'Virtual time (days)', yLabel:'Collagen / ECM burden', xFmt:v=>Math.round(v)+' d', yFmt:v=>v.toFixed(2), yTickFmt:v=>v.toFixed(1), yTicks:[0,0.5,1,1.5], height:300, yDomain:[0,1.9]
+    });
+    const intOrder=Object.keys(ints);
+    addLine('Communication break-points (intervention at day 4)', 'Untreated fibrosis (injury 0.8, 2 d) vs blocking one communication node at day 4. Only blocking autocrine latent-TGF-β activation or boosting myofibroblast apoptosis reverses the fibrotic trajectory at this time point.', {
+      series: intOrder.map((nm,i)=>({name:nm, color: ['#4b5563', P[0], P[5], P[1], P[2]][i]||P[i], x:ints[nm].t, y:ints[nm].C, hidden: i===1||i===3})),
+      xLabel:'Virtual time (days)', yLabel:'Collagen / ECM burden', xFmt:v=>Math.round(v)+' d', yFmt:v=>v.toFixed(2), yTickFmt:v=>v.toFixed(1), yTicks:[0,0.5,1,1.5], height:300, yDomain:[0,1.9]
+    });
+    if(ex.breakpoints && ex.breakpoints.length){
+      const {card, host} = makeCard('Latest effective switch day for each communication break-point', 'Largest day (after injury onset) at which switching the node off still returns collagen to baseline (< 0.4). “—” means never effective from day 0.', true);
+      const bp=ex.breakpoints; const W=640, rowH=24, H=18+bp.length*rowH+10, m={l:250,r:58,t:6,b:10}; const pw=W-m.l-m.r;
+      const s=svg('svg',{viewBox:`0 0 ${W} ${H}`, role:'img','aria-label':'break-point chart'});
+      const X=d=>m.l+pw*d/16;
+      [0,4,8,12,16].forEach(t=>{ s.append(svg('line',{x1:X(t),x2:X(t),y1:m.t,y2:H-m.b,stroke:'var(--grid)'})); s.append(svg('text',{x:X(t),y:H-0,'text-anchor':'middle','font-size':11,fill:'var(--ink-3)'}, t+' d')); });
+      bp.forEach((d,k)=>{ const yy=m.t+k*rowH+rowH/2; const eff=d.effective;
+        s.append(svg('text',{x:m.l-10,y:yy+4,'text-anchor':'end','font-size':11.5,fill:'var(--ink)'}, d.target));
+        s.append(svg('rect',{x:m.l,y:yy-5.5,width:pw,height:11,rx:3,fill:'var(--grid)'}));
+        if(eff){ s.append(svg('rect',{x:m.l,y:yy-5.5,width:Math.max(4,pw*d.latest_effective_switch_day/16),height:11,rx:4,fill:isDark()?'#338ced':'#257de0'})); s.append(svg('text',{x:W-m.r+8,y:yy+4,'font-size':11.5,fill:'var(--ink-2)'}, 'day '+d.latest_effective_switch_day)); }
+        else s.append(svg('text',{x:m.l+6,y:yy+4,'font-size':11.5,fill:'var(--ink-3)'}, 'no effective window from injury onset'));
+      });
+      host.append(s);
+    }
+  }
+  else if(slug==='beta_cell'){
+    addLine('Glucose dose–response: mean insulin secretion', 'Mean insulin secretion rate after the glucose step (virtual perifusion, steady window) for healthy and channel/metabolic-remodelled β-cells. GCK loss shifts the Km × 1.5 rightward, as in MODY2.', {
+      series: Object.keys(cv).map((nm,i)=>({name:nm, color:P[i], x:[4,6,8,10,12,15,20], y:cv[nm]})),
+      xLabel:'Glucose step (mM)', yLabel:'Mean insulin secretion rate', xFmt:v=>v+' mM', yFmt:v=>v.toFixed(2), yTickFmt:v=>v.toFixed(0), height:300, yDomain:[0, Math.max(...Object.values(cv).flat())*1.12]
+    });
+    if(ex.decline && ex.decline.length){
+      const d0=ex.decline[0];
+      const {card, host} = makeCard('Membrane potential and insulin pulses in the healthy β-cell', '60-min virtual perifusion; glucose steps from basal to 11 mM at t = 5 min. Each Ca²⁺-driven burst produces an insulin pulse. Two stacked panels share the time axis (one measure each, never dual-axis).', true);
+      const s1=el('div'); host.append(s1);
+      const ch1 = lineChart(s1, {series:[{name:'Membrane potential', color:isDark()?'#338ced':'#257de0', x:d0.t_min, y:d0.v_curve}], xLabel:'', yLabel:'V (mV)', xFmt:v=>v.toFixed(0), yFmt:v=>v.toFixed(0), height:170, thin:true, yTicks:[-70,-50,-30,-10,10], yDomain:[-75,15], xTicks:[0,10,20,30,40,50,60]});
+      const s2=el('div'); host.append(s2);
+      lineChart(s2, {series:[{name:'Insulin secretion rate', color:isDark()?'#eb6263':'#ec4647', x:d0.t_min, y:d0.ins_curve}], xLabel:'Time (min; glucose step at 5 min)', yLabel:'Insulin secretion', xFmt:v=>v.toFixed(0)+' min', yFmt:v=>v.toFixed(1), yTickFmt:v=>v.toFixed(0), height:190, thin:true, xTicks:[0,10,20,30,40,50,60]});
+      const strip = el('div',{class:'tiny',style:'margin-top:6px'}, 'Healthy readout: stimulated secretion '+d0.stim_rate.toFixed(1)+' /min · bursting period '+d0.period.toFixed(2)+' min · first-phase peak '+d0.first_peak.toFixed(2)+' · pulsatility CV '+d0.cv.toFixed(2)+'.');
+      host.append(strip);
+      // static comparison table of the eight decline states
+      const t=el('table',{style:'margin-top:10px'}, el('thead',null, el('tr',null, ['State','Stimulated secretion (/min)','First-phase peak','Bursting period (min)','Pulsatility CV'].map(x=>el('th',null,x)))));
+      const tb=el('tbody'); ex.decline.forEach(d=>{ tb.append(el('tr',null, el('td',null,d.name), el('td',{class:'num'},d.stim_rate.toFixed(2)), el('td',{class:'num'},d.first_peak.toFixed(2)), el('td',{class:'num'}, d.period!=null && isFinite(d.period)?d.period.toFixed(2):'—'), el('td',{class:'num'},d.cv.toFixed(2)))); });
+      t.append(tb); host.append(t);
+    }
+  }
+  else if(slug==='oocyte'){
+    const g=cv.ros_grid||[], bg=cv.backgrounds||{};
+    addLine('Oxidative stress → aneuploidy probability across genetic backgrounds', 'Virtual oocytes (n = 260 per point; fraction with ≥1 mis-segregated chromosome). Colours: wild-type vs Aurora B, cohesin, SAC and microtubule-destabilisation backgrounds.', {
+      series: Object.keys(bg).map((nm,i)=>({name:nm, color:P[i], x:g, y:bg[nm]})),
+      xLabel:'Oxidative stress level', yLabel:'Aneuploidy probability', xFmt:v=>v.toFixed(1), yFmt:v=>v.toFixed(2), yTickFmt:v=>v.toFixed(1), yTicks:[0,0.25,0.5,0.75,1], height:300, yDomain:[0,1]
+    });
+    if(cv.morph){
+      addLine('Spindle mechanochemical phenotype vs oxidative stress', 'Microtubule mass falls and kinetochore tension rises with oxidative stress; spindle length is buffered by the Eg5/dynein force balance.', {
+        series: [{name:'Microtubule mass', x:g, y:cv.morph.mt_mass, color:P[0]},{name:'Kinetochore tension', x:g, y:cv.morph.tension, color:P[7]},{name:'Spindle length', x:g, y:cv.morph.spindle_len, color:P[2]}],
+        xLabel:'Oxidative stress level', yLabel:'Normalised value', xFmt:v=>v.toFixed(1), yFmt:v=>v.toFixed(2), yTickFmt:v=>v.toFixed(1), height:280
+      });
+    }
+  }
+  else if(slug==='neural_stem_cell'){
+    const tr=cv.trajectories||{}; const keys=Object.keys(tr);
+    addLine('GRN trajectory: neuronal module N(t)', 'Deterministic integration from the NSC state (P, N, A, O modules) for baseline and four perturbations. Population composition at t = 72 h in the screen below.', {
+      series: keys.map((nm,i)=>({name:nm, color:P[i], x:tr[nm].t_h, y:tr[nm].N})),
+      xLabel:'Differentiation time (h)', yLabel:'Neuronal module activity', xFmt:v=>Math.round(v)+' h', yFmt:v=>v.toFixed(2), yTickFmt:v=>v.toFixed(1), height:280
+    });
+    addLine('GRN trajectory: astrocytic module A(t)', 'Notch inhibition or Shh activation steer the network away from the astrocytic attractor; BMP4 + IL-6 locks it in.', {
+      series: keys.map((nm,i)=>({name:nm, color:P[i], x:tr[nm].t_h, y:tr[nm].A})),
+      xLabel:'Differentiation time (h)', yLabel:'Astrocytic module activity', xFmt:v=>Math.round(v)+' h', yFmt:v=>v.toFixed(2), yTickFmt:v=>v.toFixed(1), height:280
+    });
+    if(ex.screen && ex.screen.length){
+      const bc=ex.baseline_composition||{};
+      const {card, host} = makeCard('Virtual transcription-factor and morphogen perturbation screen', 'Endpoint lineage composition (fraction of 160 virtual NSCs at 72 h) after pulling single network nodes. Baseline (no perturbation): neuron '+(bc.N*100).toFixed(0)+'%, astrocyte '+(bc.A*100).toFixed(0)+'%, oligodendrocyte '+(bc.O*100).toFixed(0)+'%. Arrow marks the fate whose probability increases most over baseline; hover a row for exact values.', true);
+      const list=ex.screen; const W=640, rowH=24, H=26+list.length*rowH+6, m={l:205,r:76,t:8,b:22}; const pw=W-m.l-m.r;
+      const s=svg('svg',{viewBox:`0 0 ${W} ${H}`, role:'img','aria-label':'perturbation screen'});
+      const cN=isDark()?'#338ced':'#257de0', cA=isDark()?'#e76624':'#f47230', cO=isDark()?'#9887ef':'#6a4ce2', cP=isDark()?'#8a919c':'#a3aab6';
+      s.append(svg('text',{x:m.l+pw/2,y:H-4,'text-anchor':'middle','font-size':11,fill:'var(--ink-2)'},'Fraction of virtual NSCs at 72 h'));
+      list.forEach((d,k)=>{ const yy=m.t+k*rowH+rowH/2;
+        s.append(svg('text',{x:m.l-10,y:yy+4,'text-anchor':'end','font-size':11,fill:'var(--ink)'}, d.perturbation));
+        let bx=m.l; const segs=[['neuron',cN],['astrocyte',cA],['oligodendrocyte',cO],['progenitor',cP]];
+        segs.forEach(([key,col],si)=>{ const wv=d[key]*pw; if(wv>0.5){ s.append(svg('rect',{x:bx+ (si>0?1:0),y:yy-6,width:Math.max(0,wv-(si>0?2:1)),height:12,rx:2.5,fill:col})); } bx+=wv; });
+        s.append(svg('text',{x:m.l+pw+8,y:yy+4,'font-size':11,fill:'var(--ink-2)'}, d.direction));
+        s.append(svg('rect',{x:m.l-190,y:m.t+k*rowH,width:pw+190,height:rowH,fill:'transparent',style:'cursor:default'}));
+      });
+      const lg=el('div',{class:'legend'}, [['Neuronal',cN],['Astrocytic',cA],['Oligodendroglial',cO],['Progenitor',cP]].map(([nm,col])=>el('span',null, el('span',{class:'dot', style:`background:${col}`}), nm)));
+      card.insertBefore(lg, host);
+      host.append(s);
+      const hits=s.querySelectorAll('rect[fill="transparent"]'); hits.forEach((r,k)=>{ const d=list[k]; r.addEventListener('pointerenter',ev=>{ const tip=$('#tip'); tip.innerHTML=''; tip.append(el('div',{class:'tl',style:'margin-bottom:3px'}, d.perturbation)); [['Neuronal',d.neuron,cN],['Astrocytic',d.astrocyte,cA],['Oligodendroglial',d.oligodendrocyte,cO],['Progenitor',d.progenitor,cP]].forEach(([nm,v,col])=>{ const row=el('div',{class:'tip-row'}); row.append(el('span',null, el('span',{class:'tk', style:`background:${col}`}), nm)); row.append(el('span',{class:'tv'}, (v*100).toFixed(0)+'%')); tip.append(row); }); const row=el('div',{class:'tip-row'}); row.append(el('span',null,'Δ vs baseline (max)')); const best=Math.max(d.delta_neuron,d.delta_astro,d.delta_oligo); row.append(el('span',{class:'tv'}, (best>=0?'+':'')+(best*100).toFixed(0)+' pp')); tip.append(row); tip.style.opacity=1; tip.style.left=Math.min(window.innerWidth-250,ev.clientX+14)+'px'; tip.style.top=(ev.clientY-12)+'px'; }); r.addEventListener('pointerleave',()=>{ $('#tip').style.opacity=0; }); });
+    }
+  }
+
+  // ---- RSI evolution curve (shared by all organs) ----
+  const hist = o.history;
+  const gx=[0, ...hist.map(h=>h.gen)], gy=[o.history_base_dev, ...hist.map(h=>h.best_dev_score)];
+  addLine('Verifier-gated evolution on the development split', 'Best dev-split R² after each generation (the test split is never seen during the loop). Dashed line: sign-constrained linear prior. Final held-out R²: prior '+fmt(o.headline_metrics.baseline_r2)+' → evolved '+fmt(o.headline_metrics.evolved_r2)+'.', {
+    series: [{name:'Evolved twin (dev R²)', x:gx, y:gy, color:c}, {name:'Prior (dev R²)', x:[0, Math.max(...gx)], y:[o.history_base_dev, o.history_base_dev], color: isDark()?'#a3aab6':'#5f6672', dash:'6 4'}],
+    xLabel:'RSI generation', yLabel:'Dev-split R²', xFmt:v=>'gen '+Math.round(v), yFmt:v=>v.toFixed(3), yTickFmt:v=>v.toFixed(2), height:280
+  });
+
+  // ---- architecture weights ----
+  const wsec = el('div',{class:'weights'});
+  const mainCard = el('div',{class:'chart-card'}, el('h4',null,'Main-effect weights (after evolution)'), el('p',{class:'cap'}, 'Signed standardised effect of each perturbation axis on the predicted phenotype (after sign-constraint projection). Bars to the right are positive, left negative.'));
+  const mw = [...o.main_weights].sort((a,b)=>Math.abs(b.weight)-Math.abs(a.weight)).slice(0,14);
+  const maxW = Math.max(...mw.map(x=>Math.abs(x.weight)), 1e-6);
+  const wl = el('div',{class:'wlist'});
+  mw.forEach(w=>{ const frac=Math.abs(w.weight)/maxW; const track=el('div',{class:'wtrack'}); const bar=el('i',{style:`${w.weight>=0?'left:50%':'right:50%'};width:${(frac*50).toFixed(1)}%;background:${w.weight>=0?(isDark()?'#338ced':'#257de0'):(isDark()?'#eb6263':'#ec4647')}`}); track.append(bar); wl.append(el('div',{class:'wrow'}, el('span',{class:'wn', title:w.name}, w.name), track, el('span',{class:'wv'}, (w.weight>=0?'+':'')+w.weight.toFixed(2)))); });
+  mainCard.append(wl);
+  const interCard = el('div',{class:'chart-card'}, el('h4',null,'Interaction genes discovered by RSI'), el('p',{class:'cap'}, `Of ${o.n_inter_candidates} candidate interaction / nonlinearity terms, the gate kept ${o.active_interactions.length}. Bars show the evolved interaction weight (teal positive, orange negative).`));
+  const iw = [...o.inter_weights].sort((a,b)=>Math.abs(b.weight)-Math.abs(a.weight));
+  const maxI = Math.max(...iw.map(x=>Math.abs(x.weight)), 1e-6);
+  const il = el('div',{class:'wlist'});
+  iw.forEach(w=>{ const frac=Math.abs(w.weight)/maxI; const track=el('div',{class:'wtrack'}); const bar=el('i',{style:`${w.weight>=0?'left:50%':'right:50%'};width:${(frac*50).toFixed(1)}%;background:${w.weight>=0?(isDark()?'#00a888':'#00a888'):(isDark()?'#e76624':'#f47230')}`}); track.append(bar); il.append(el('div',{class:'wrow'}, el('span',{class:'wn', title:w.name}, w.name), track, el('span',{class:'wv'}, (w.weight>=0?'+':'')+w.weight.toFixed(2)))); });
+  interCard.append(il);
+  wsec.append(mainCard, interCard);
+  sec.firstChild.append(wsec);
+
+  // ---- static figures ----
+  if(o.figures && o.figures.length){
+    const fg = el('div',{class:'figs'});
+    o.figures.forEach(fn=>{
+      const nice = fn.replace(/^[a-z_]+?_/,'').replace(/_/g,' ').replace('.png','').replace(/\b\w/g, ch=>ch.toUpperCase());
+      fg.append(el('figure',{class:'fig'}, el('img',{src:'assets/figures/'+fn, alt:nice, loading:'lazy', width:'1400', height:'520'}), el('figcaption',null, nice)));
+    });
+    sec.firstChild.append(el('div',{class:'sec-head', style:'margin-top:38px'}, el('h2',null,'Published figures'), el('div',{class:'sub'}, 'Matplotlib renderings produced by the organ’s run_rsi.py and shipped in the repository.')));
+    sec.firstChild.append(fg);
+  }
+  // ---- table view (accessibility) ----
+  const tv = el('details',{class:'tableview'}, el('summary',null,'Table view: headline numbers and gate diagnostics'));
+  const rowsTv = [
+    ['Held-out R² (prior)', fmt(o.baseline.r2)], ['Held-out R² (evolved)', fmt(o.evolved.r2)], ['Paired-bootstrap Δ (mean)', fmt(o.gate.delta_mean,3)],
+    ['95% CI', '['+fmt(o.gate.ci_low,3)+', '+fmt(o.gate.ci_high,3)+']'], ['One-sided p (fraction of resamples ≤ 0)', fmt(o.gate.p_one_sided,4)],
+    ['Permutation probe', pct(o.probes.permutation_pass_rate,1)+' false pass ('+o.probes.permutation_n+' permutations)'], ['Leakage probe', (o.probes.leakage_flag?'FLAGGED':'clear')+' (Δ '+fmt(o.probes.leakage_delta,3)+')'],
+    ['Active interactions', o.active_interactions.join('; ')||'—'], ['Evidence tier', o.tier],
+  ];
+  const tbTv = el('tbody');
+  rowsTv.forEach(pair=>{ tbTv.append(el('tr',null, el('td',{style:'width:280px;color:var(--ink-2)'}, pair[0]), el('td',null, pair[1]))); });
+  tv.append(el('table',null, tbTv));
+  sec.firstChild.append(tv);
+  return sec;
+}
+
+boot();
+</script>
+</body>
+</html>

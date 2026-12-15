@@ -3041,7 +3041,11 @@
    "n_genes": 1,
    "accepted": 1,
    "tried": 20,
-   "sigma": 0.2167
+   "sigma": 0.2167,
+   "origin": "gen1:refit+add_gene",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 2,
@@ -3050,7 +3054,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.21344950000000001
+   "sigma": 0.21344950000000001,
+   "origin": "gen1:refit+add_gene",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 3,
@@ -3059,7 +3067,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.2102477575
+   "sigma": 0.2102477575,
+   "origin": "gen1:refit+add_gene",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 4,
@@ -3068,7 +3080,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.2070940411375
+   "sigma": 0.2070940411375,
+   "origin": "gen1:refit+add_gene",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 5,
@@ -3077,7 +3093,12 @@
    "n_genes": 2,
    "accepted": 1,
    "tried": 20,
-   "sigma": 0.20398763052043747
+   "sigma": 0.20398763052043747,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 6,
@@ -3086,7 +3107,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.2009278160626309
+   "sigma": 0.2009278160626309,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 7,
@@ -3095,7 +3121,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.19791389882169144
+   "sigma": 0.19791389882169144,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 8,
@@ -3104,7 +3135,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.19494519033936608
+   "sigma": 0.19494519033936608,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 9,
@@ -3113,7 +3149,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.19202101248427558
+   "sigma": 0.19202101248427558,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 10,
@@ -3122,7 +3163,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.18914069729701147
+   "sigma": 0.18914069729701147,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 11,
@@ -3131,7 +3177,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.18630358683755627
+   "sigma": 0.18630358683755627,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 12,
@@ -3140,7 +3191,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.18350903303499294
+   "sigma": 0.18350903303499294,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 13,
@@ -3149,7 +3205,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.18075639753946804
+   "sigma": 0.18075639753946804,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 14,
@@ -3158,7 +3219,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.178045051576376
+   "sigma": 0.178045051576376,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 15,
@@ -3167,7 +3233,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.17537437580273038
+   "sigma": 0.17537437580273038,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 16,
@@ -3176,7 +3247,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1727437601656894
+   "sigma": 0.1727437601656894,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 17,
@@ -3185,7 +3261,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.17015260376320407
+   "sigma": 0.17015260376320407,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 18,
@@ -3194,7 +3275,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.16760031470675602
+   "sigma": 0.16760031470675602,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 19,
@@ -3203,7 +3289,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.16508630998615467
+   "sigma": 0.16508630998615467,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 20,
@@ -3212,7 +3303,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.16261001533636235
+   "sigma": 0.16261001533636235,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 21,
@@ -3221,7 +3317,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1601708651063169
+   "sigma": 0.1601708651063169,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 22,
@@ -3230,7 +3331,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.15776830212972215
+   "sigma": 0.15776830212972215,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 23,
@@ -3239,7 +3345,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.15540177759777632
+   "sigma": 0.15540177759777632,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 24,
@@ -3248,7 +3359,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.15307075093380967
+   "sigma": 0.15307075093380967,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 25,
@@ -3257,7 +3373,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1507746896698025
+   "sigma": 0.1507746896698025,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 26,
@@ -3266,7 +3387,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1485130693247555
+   "sigma": 0.1485130693247555,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 27,
@@ -3275,7 +3401,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.14628537328488414
+   "sigma": 0.14628537328488414,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 28,
@@ -3284,7 +3415,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.14409109268561088
+   "sigma": 0.14409109268561088,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 29,
@@ -3293,7 +3429,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1419297262953267
+   "sigma": 0.1419297262953267,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 30,
@@ -3302,7 +3443,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1398007804008968
+   "sigma": 0.1398007804008968,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 31,
@@ -3311,7 +3457,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.13770376869488335
+   "sigma": 0.13770376869488335,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 32,
@@ -3320,7 +3471,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1356382121644601
+   "sigma": 0.1356382121644601,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 33,
@@ -3329,7 +3485,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1336036389819932
+   "sigma": 0.1336036389819932,
+   "origin": "gen5:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 34,
@@ -3338,7 +3499,13 @@
    "n_genes": 3,
    "accepted": 1,
    "tried": 20,
-   "sigma": 0.1315995843972633
+   "sigma": 0.1315995843972633,
+   "origin": "gen34:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial"
+   ]
   },
   {
    "gen": 35,
@@ -3347,7 +3514,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.12962559063130435
+   "sigma": 0.12962559063130435,
+   "origin": "gen34:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial"
+   ]
   },
   {
    "gen": 36,
@@ -3356,7 +3529,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.12768120677183478
+   "sigma": 0.12768120677183478,
+   "origin": "gen34:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial"
+   ]
   },
   {
    "gen": 37,
@@ -3365,7 +3544,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.12576598867025726
+   "sigma": 0.12576598867025726,
+   "origin": "gen34:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial"
+   ]
   },
   {
    "gen": 38,
@@ -3374,7 +3559,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1238794988402034
+   "sigma": 0.1238794988402034,
+   "origin": "gen34:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial"
+   ]
   },
   {
    "gen": 39,
@@ -3383,7 +3574,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.12202130635760035
+   "sigma": 0.12202130635760035,
+   "origin": "gen34:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial"
+   ]
   },
   {
    "gen": 40,
@@ -3392,7 +3589,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.12019098676223633
+   "sigma": 0.12019098676223633,
+   "origin": "gen34:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial"
+   ]
   },
   {
    "gen": 41,
@@ -3401,7 +3604,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1183881219608028
+   "sigma": 0.1183881219608028,
+   "origin": "gen34:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial"
+   ]
   },
   {
    "gen": 42,
@@ -3410,7 +3619,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.11661230013139075
+   "sigma": 0.11661230013139075,
+   "origin": "gen34:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial"
+   ]
   },
   {
    "gen": 43,
@@ -3419,7 +3634,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.11486311562941989
+   "sigma": 0.11486311562941989,
+   "origin": "gen34:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial"
+   ]
   },
   {
    "gen": 44,
@@ -3428,7 +3649,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1131401688949786
+   "sigma": 0.1131401688949786,
+   "origin": "gen34:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial"
+   ]
   },
   {
    "gen": 45,
@@ -3437,7 +3664,11 @@
    "n_genes": 1,
    "accepted": 1,
    "tried": 20,
-   "sigma": 0.11144306636155392
+   "sigma": 0.11144306636155392,
+   "origin": "gen45:jitter_main",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 46,
@@ -3446,7 +3677,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.10977142036613059
+   "sigma": 0.10977142036613059,
+   "origin": "gen45:jitter_main",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 47,
@@ -3455,7 +3690,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.10812484906063864
+   "sigma": 0.10812484906063864,
+   "origin": "gen45:jitter_main",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 48,
@@ -3464,7 +3703,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.10650297632472906
+   "sigma": 0.10650297632472906,
+   "origin": "gen45:jitter_main",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 49,
@@ -3473,7 +3716,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.10490543167985812
+   "sigma": 0.10490543167985812,
+   "origin": "gen45:jitter_main",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 50,
@@ -3482,7 +3729,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.10333185020466025
+   "sigma": 0.10333185020466025,
+   "origin": "gen45:jitter_main",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 51,
@@ -3491,7 +3742,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.10178187245159034
+   "sigma": 0.10178187245159034,
+   "origin": "gen45:jitter_main",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 52,
@@ -3500,7 +3755,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.10025514436481649
+   "sigma": 0.10025514436481649,
+   "origin": "gen45:jitter_main",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 53,
@@ -3509,7 +3768,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.09875131719934424
+   "sigma": 0.09875131719934424,
+   "origin": "gen45:jitter_main",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 54,
@@ -3518,7 +3781,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.09727004744135406
+   "sigma": 0.09727004744135406,
+   "origin": "gen45:jitter_main",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 55,
@@ -3527,7 +3794,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.09581099672973376
+   "sigma": 0.09581099672973376,
+   "origin": "gen45:jitter_main",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 56,
@@ -3536,7 +3807,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.09437383177878775
+   "sigma": 0.09437383177878775,
+   "origin": "gen45:jitter_main",
+   "active_interactions": [
+    "gkr x bradycardia"
+   ]
   },
   {
    "gen": 57,
@@ -3545,7 +3820,14 @@
    "n_genes": 4,
    "accepted": 1,
    "tried": 20,
-   "sigma": 0.09295822430210593
+   "sigma": 0.09295822430210593,
+   "origin": "gen57:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial",
+    "hinge[gkr < -1.5 log2]"
+   ]
   },
   {
    "gen": 58,
@@ -3554,7 +3836,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.09156385093757435
+   "sigma": 0.09156385093757435,
+   "origin": "gen57:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial",
+    "hinge[gkr < -1.5 log2]"
+   ]
   },
   {
    "gen": 59,
@@ -3563,7 +3852,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.09019039317351073
+   "sigma": 0.09019039317351073,
+   "origin": "gen57:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial",
+    "hinge[gkr < -1.5 log2]"
+   ]
   },
   {
    "gen": 60,
@@ -3572,7 +3868,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.08883753727590805
+   "sigma": 0.08883753727590805,
+   "origin": "gen57:refit+add_gene",
+   "active_interactions": [
+    "gna x pca",
+    "gkr x bradycardia",
+    "gkr x endocardial",
+    "hinge[gkr < -1.5 log2]"
+   ]
   }
  ]
 }

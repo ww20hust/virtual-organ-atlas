@@ -207,6 +207,8 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
             "best_dev_score": float(twin.score(best["theta"], best["genes"], X_dev, y_dev)["score"]),
             "n_genes": twin.complexity(best["genes"]), "accepted": accepted, "tried": tried,
             "sigma": float(sigma),
+            "origin": str(best["origin"]),
+            "active_interactions": [twin.spec.inter_names[j] for j in np.where(best["genes"] > 0.5)[0]],
         })
         if cfg.verbose and (gen % 4 == 0 or gen == 1 or gen == cfg.generations):
             print(f"  gen {gen:02d}  dev_fit={best['fitness']:.4f}  genes={twin.complexity(best['genes'])}  "

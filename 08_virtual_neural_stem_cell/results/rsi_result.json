@@ -73,7 +73,9 @@
    "n_genes": 0,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.2167
+   "sigma": 0.2167,
+   "origin": "prior",
+   "active_interactions": []
   },
   {
    "gen": 2,
@@ -82,7 +84,11 @@
    "n_genes": 1,
    "accepted": 1,
    "tried": 20,
-   "sigma": 0.21344950000000001
+   "sigma": 0.21344950000000001,
+   "origin": "gen2:refit+add_gene",
+   "active_interactions": [
+    "notch x th"
+   ]
   },
   {
    "gen": 3,
@@ -91,7 +97,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.2102477575
+   "sigma": 0.2102477575,
+   "origin": "gen2:refit+add_gene",
+   "active_interactions": [
+    "notch x th"
+   ]
   },
   {
    "gen": 4,
@@ -100,7 +110,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.2070940411375
+   "sigma": 0.2070940411375,
+   "origin": "gen2:refit+add_gene",
+   "active_interactions": [
+    "notch x th"
+   ]
   },
   {
    "gen": 5,
@@ -109,7 +123,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.20398763052043747
+   "sigma": 0.20398763052043747,
+   "origin": "gen2:refit+add_gene",
+   "active_interactions": [
+    "notch x th"
+   ]
   },
   {
    "gen": 6,
@@ -118,7 +136,11 @@
    "n_genes": 1,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.2009278160626309
+   "sigma": 0.2009278160626309,
+   "origin": "gen2:refit+add_gene",
+   "active_interactions": [
+    "notch x th"
+   ]
   },
   {
    "gen": 7,
@@ -127,7 +149,12 @@
    "n_genes": 2,
    "accepted": 1,
    "tried": 20,
-   "sigma": 0.19791389882169144
+   "sigma": 0.19791389882169144,
+   "origin": "gen7:refit+add_gene",
+   "active_interactions": [
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 8,
@@ -136,7 +163,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.19494519033936608
+   "sigma": 0.19494519033936608,
+   "origin": "gen7:refit+add_gene",
+   "active_interactions": [
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 9,
@@ -145,7 +177,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.19202101248427558
+   "sigma": 0.19202101248427558,
+   "origin": "gen7:refit+add_gene",
+   "active_interactions": [
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 10,
@@ -154,7 +191,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.18914069729701147
+   "sigma": 0.18914069729701147,
+   "origin": "gen7:refit+add_gene",
+   "active_interactions": [
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 11,
@@ -163,7 +205,12 @@
    "n_genes": 2,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.18630358683755627
+   "sigma": 0.18630358683755627,
+   "origin": "gen7:refit+add_gene",
+   "active_interactions": [
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 12,
@@ -172,7 +219,13 @@
    "n_genes": 3,
    "accepted": 1,
    "tried": 20,
-   "sigma": 0.18350903303499294
+   "sigma": 0.18350903303499294,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 13,
@@ -181,7 +234,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.18075639753946804
+   "sigma": 0.18075639753946804,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 14,
@@ -190,7 +249,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.178045051576376
+   "sigma": 0.178045051576376,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 15,
@@ -199,7 +264,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.17537437580273038
+   "sigma": 0.17537437580273038,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 16,
@@ -208,7 +279,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1727437601656894
+   "sigma": 0.1727437601656894,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 17,
@@ -217,7 +294,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.17015260376320407
+   "sigma": 0.17015260376320407,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 18,
@@ -226,7 +309,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.16760031470675602
+   "sigma": 0.16760031470675602,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 19,
@@ -235,7 +324,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.16508630998615467
+   "sigma": 0.16508630998615467,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 20,
@@ -244,7 +339,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.16261001533636235
+   "sigma": 0.16261001533636235,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 21,
@@ -253,7 +354,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1601708651063169
+   "sigma": 0.1601708651063169,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 22,
@@ -262,7 +369,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.15776830212972215
+   "sigma": 0.15776830212972215,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 23,
@@ -271,7 +384,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.15540177759777632
+   "sigma": 0.15540177759777632,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 24,
@@ -280,7 +399,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.15307075093380967
+   "sigma": 0.15307075093380967,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 25,
@@ -289,7 +414,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1507746896698025
+   "sigma": 0.1507746896698025,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 26,
@@ -298,7 +429,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1485130693247555
+   "sigma": 0.1485130693247555,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 27,
@@ -307,7 +444,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.14628537328488414
+   "sigma": 0.14628537328488414,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 28,
@@ -316,7 +459,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.14409109268561088
+   "sigma": 0.14409109268561088,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 29,
@@ -325,7 +474,13 @@
    "n_genes": 3,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1419297262953267
+   "sigma": 0.1419297262953267,
+   "origin": "gen12:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 30,
@@ -334,7 +489,14 @@
    "n_genes": 4,
    "accepted": 1,
    "tried": 20,
-   "sigma": 0.1398007804008968
+   "sigma": 0.1398007804008968,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 31,
@@ -343,7 +505,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.13770376869488335
+   "sigma": 0.13770376869488335,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 32,
@@ -352,7 +521,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1356382121644601
+   "sigma": 0.1356382121644601,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 33,
@@ -361,7 +537,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1336036389819932
+   "sigma": 0.1336036389819932,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 34,
@@ -370,7 +553,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1315995843972633
+   "sigma": 0.1315995843972633,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 35,
@@ -379,7 +569,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.12962559063130435
+   "sigma": 0.12962559063130435,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 36,
@@ -388,7 +585,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.12768120677183478
+   "sigma": 0.12768120677183478,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 37,
@@ -397,7 +601,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.12576598867025726
+   "sigma": 0.12576598867025726,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 38,
@@ -406,7 +617,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1238794988402034
+   "sigma": 0.1238794988402034,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 39,
@@ -415,7 +633,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.12202130635760035
+   "sigma": 0.12202130635760035,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 40,
@@ -424,7 +649,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.12019098676223633
+   "sigma": 0.12019098676223633,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 41,
@@ -433,7 +665,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1183881219608028
+   "sigma": 0.1183881219608028,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 42,
@@ -442,7 +681,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.11661230013139075
+   "sigma": 0.11661230013139075,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 43,
@@ -451,7 +697,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.11486311562941989
+   "sigma": 0.11486311562941989,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 44,
@@ -460,7 +713,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.1131401688949786
+   "sigma": 0.1131401688949786,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   },
   {
    "gen": 45,
@@ -469,7 +729,14 @@
    "n_genes": 4,
    "accepted": 0,
    "tried": 20,
-   "sigma": 0.11144306636155392
+   "sigma": 0.11144306636155392,
+   "origin": "gen30:refit+add_gene",
+   "active_interactions": [
+    "shh x th",
+    "bmp4 x notch",
+    "notch x th",
+    "shh x tf_oligo"
+   ]
   }
  ],
  "architecture": {
@@ -1796,6 +2063,6 @@
    0.0
   ]
  },
- "runtime_sec": 0.4253082275390625,
+ "runtime_sec": 0.47493720054626465,
  "seed": 20261222
 }

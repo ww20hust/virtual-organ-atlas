@@ -16,7 +16,9 @@ The Virtual Organ Atlas is a research codebase and interactive showcase of eight
 
 **<https://ww20hust.github.io/virtual-organ-atlas/>**
 
-A single-page, dependency-free (no CDN, no build step) interactive site in `docs/`, published with GitHub Pages from the `/docs` folder. It renders, for every organ:
+A single-page, dependency-free (no CDN, no build step) interactive site in `docs/`, published with GitHub Pages from the `/docs` folder. On landing, the **Live RSI console** shows all eight organs evolving side by side — replaying each organ's recorded generation-by-generation history (dev R² rising, candidate moves accepted, interaction genes entering the archive), then applying the held-out gate and evidence tier. Pause, replay and speed controls are in the console bar.
+
+For every organ the site renders:
 
 - the headline R² (prior → evolved) and the paired-bootstrap Δ with 95% CI;
 - interactive charts with crosshair tooltips — action potentials, diet trajectories, T-cell dose–response, TEER washout curves, bistable collagen trajectories, insulin pulse trains, aneuploidy dose–response, GRN trajectories, perturbation screens, and the RSI dev-split evolution curve;

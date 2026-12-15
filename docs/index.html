@@ -179,6 +179,56 @@ details.tableview summary{cursor:pointer;font-size:13px;color:var(--ink-2);paddi
 details.tableview table{font-size:12.5px}
 details.tableview td,details.tableview th{padding:7px 8px}
 
+
+/* ---------- live RSI console ---------- */
+.live{padding:34px 0 26px}
+.live-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:10px}
+.live-dot{width:9px;height:9px;border-radius:50%;background:var(--good);box-shadow:0 0 0 0 var(--good);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--good) 55%,transparent)}70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.live-title{font-family:var(--font-display);font-size:22px;font-weight:600;letter-spacing:-.01em}
+.live-sub{font-size:12.5px;color:var(--ink-2);margin-left:auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.live-ctl{display:inline-flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--rule);border-radius:999px;padding:4px 10px;font-size:12px;color:var(--ink-2)}
+.live-ctl button{background:none;border:none;padding:1px 6px;font:inherit;font-weight:600;color:var(--accent-ink);cursor:pointer;border-radius:6px}
+.live-ctl button:hover{background:var(--surface-2)}
+.live-ctl button[aria-pressed="true"]{color:var(--ink);background:var(--surface-2)}
+.live-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media (max-width:1080px){.live-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.live-grid{grid-template-columns:1fr}}
+.lcell{position:relative;background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:13px 13px 11px;cursor:pointer;transition:border-color .15s,box-shadow .15s;overflow:hidden;min-width:0}
+.lcell:hover{border-color:var(--rule-2);box-shadow:var(--shadow)}
+.lcell.running{border-color:color-mix(in srgb,var(--lc) 55%,var(--rule))}
+.lcell.running::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--lc)}
+.lcell-head{display:flex;align-items:center;gap:8px;margin-bottom:6px;min-width:0}
+.lcell-head svg{width:24px;height:24px;flex:0 0 auto;color:var(--lc)}
+.lcell-name{font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lcell-badge{margin-left:auto;font-size:10px;font-weight:700;letter-spacing:.07em;padding:2px 7px;border-radius:999px;white-space:nowrap;background:var(--surface-2);color:var(--ink-2)}
+.lcell.running .lcell-badge{background:var(--good-wash);color:var(--good)}
+.lcell.running .lcell-glyph{animation:glyphpulse 1.5s ease-in-out infinite}
+@keyframes glyphpulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.08);opacity:1}}
+.lcell-badge.done{background:var(--accent-wash);color:var(--accent-ink)}
+.lcell-badge.done.A{background:var(--good-wash);color:var(--good)}
+.lcell-mid{display:flex;align-items:center;gap:8px;margin:4px 0 2px}
+.lcell-glyph{width:30px;height:30px;flex:0 0 auto;color:var(--lc);opacity:.85}
+.lcell-spark{flex:1;min-width:0;height:40px}
+.lcell-spark svg{display:block;width:100%;height:40px;overflow:visible}
+.lcell-r2{margin-left:auto;text-align:right;flex:0 0 auto}
+.lcell-r2 .v{font-family:var(--font-display);font-size:24px;line-height:1;font-variant-numeric:tabular-nums}
+.lcell-r2 .l{font-size:10px;color:var(--ink-3);letter-spacing:.04em;text-transform:uppercase;margin-top:2px}
+.lcell-r2 .up{color:var(--good);font-size:11px;font-weight:600}
+.lcell-meta{display:flex;align-items:center;gap:10px;font-size:11px;color:var(--ink-3);margin-top:2px;font-variant-numeric:tabular-nums;flex-wrap:wrap}
+.lcell-meta b{color:var(--ink-2);font-weight:600}
+.lcell-gen{height:3px;border-radius:2px;background:var(--grid);margin-top:7px;overflow:hidden}
+.lcell-gen i{display:block;height:100%;width:0;background:var(--lc);border-radius:2px;transition:width .25s linear}
+.lcell-chip{font-size:11px;color:var(--ink-2);margin-top:7px;height:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lcell-chip.bump{animation:chipin .45s ease}
+@keyframes chipin{0%{opacity:0;transform:translateY(3px);color:var(--accent-ink)}100%{opacity:1;transform:none}}
+.lcell-log{margin-top:6px;font-size:11px;line-height:1.45;color:var(--ink-2);font-family:var(--font-mono);height:46px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.lcell-log div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lcell-log .ok{color:var(--good)}
+.lcell-log .no{color:var(--ink-3)}
+.lcell-log .dim{opacity:.55}
+@media (prefers-reduced-motion:reduce){.live-dot{animation:none}.lcell-chip.bump{animation:none}}
+
 footer{border-top:1px solid var(--rule);margin-top:50px;padding:30px 0 50px;font-size:13px;color:var(--ink-2)}
 footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:28px}
 footer h5{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:0 0 10px}
@@ -281,6 +331,7 @@ function route(){
   document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active', a.getAttribute('data-r')===h || (h===''&&a.getAttribute('data-r')==='home')));
   window.scrollTo(0,0);
   $('#tip').style.opacity = 0;
+  stopLive();
   if(h==='' || h==='home'){ renderHome(app); }
   else if(h==='method'){ renderMethod(app); }
   else { const o = DATA.organs.find(x=>x.slug===h); if(o) renderOrgan(app, o); else renderHome(app); }
@@ -303,32 +354,308 @@ function sparkline(hist, base, color){
   return s;
 }
 
+/* ---------- LIVE RSI CONSOLE (replays each organ's actual recorded evolution) ---------- */
+const LIVE = {timer:null, raf:null};
+function stopLive(){ if(LIVE.timer){ clearInterval(LIVE.timer); LIVE.timer=null; } if(LIVE.raf){ cancelAnimationFrame(LIVE.raf); LIVE.raf=null; } }
+
 function renderHome(app){
   const organs = DATA.organs;
   const hmOf = (o)=>o.headline_metrics;
   const avg = k => organs.reduce((s,o)=>s+hmOf(o)[k],0)/organs.length;
   const totScen = organs.reduce((s,o)=>s+o.data.n_scenarios,0);
   const totGenes = organs.reduce((s,o)=>s+o.evolved.n_genes,0);
+  const totTried = organs.reduce((s,o)=>s+o.history.reduce((a,h)=>a+h.tried,0),0);
+  const totGens = organs.reduce((s,o)=>s+o.history.length,0);
   const tierA = organs.filter(o=>o.tier==='A').length, tierB = organs.filter(o=>o.tier==='B').length;
+  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   app.innerHTML = '';
   app.style.removeProperty('--c');
-  const hero = el('section',{class:'hero'},
-    el('div',{class:'wrap'},
-      el('div',{class:'eyebrow'}, 'Eight virtual organs · each improved by verifier-gated RSI'),
-      el('h1',{html:'Biology, simulated until it <em>learns its own rules</em>.'}),
-      el('p',{class:'lede'}, 'Eight mechanistic tissues, from a beating cardiomyocyte to a self-renewing neural stem cell. Each organ is an executable biophysical model whose phenotype library trains a compact structured twin; recursive self-improvement proposes, verifies and keeps only the interaction terms that survive a held-out statistical gate.'),
-      el('div',{class:'hero-stats'},
-        el('div',null, el('div',{class:'v'}, String(organs.length)), el('div',{class:'l'}, 'mechanistic virtual organs')),
-        el('div',null, el('div',{class:'v'}, totScen.toLocaleString()), el('div',{class:'l'}, 'simulated virtual perturbations')),
-        el('div',null, el('div',{class:'v'}, totGenes), el('div',{class:'l'}, 'interaction genes kept by the gate')),
-        el('div',null, el('div',{class:'v'}, (avg('evolved_r2')-avg('baseline_r2')).toFixed(3)), el('div',{class:'l'}, 'mean held-out R² gain over prior')),
-      )
-    )
-  );
-  app.append(hero);
 
-  // organ grid
-  const grid = el('div',{class:'grid'});
+  // compact intro
+  app.append(el('section',{class:'hero', style:'padding:40px 0 8px'},
+    el('div',{class:'wrap'},
+      el('div',{class:'eyebrow'}, 'Eight virtual organs · live verifier-gated RSI'),
+      el('h1',{style:'font-size:clamp(30px,4vw,48px);max-width:900px', html:'Biology, simulated until it <em>learns its own rules</em>.'}),
+      el('p',{class:'lede', style:'margin-top:14px;max-width:820px'}, 'Each organ is a mechanistic simulation whose phenotype library trains a compact structured twin. Below, all eight RSI loops replay their recorded evolution generation by generation: propose a mutation, evaluate it on the development split, keep it only if it improves — and finally face the held-out statistical gate.')
+    )
+  ));
+
+  // ---------- live console ----------
+  const consoleEl = el('section',{class:'live'}, el('div',{class:'wrap'}));
+  const bar = el('div',{class:'live-bar'});
+  const liveDot = el('span',{class:'live-dot'});
+  const liveStatus = el('span',{class:'live-title'}, 'Live RSI console');
+  const liveCount = el('span',{class:'live-ctl mono'}, '');
+  const btnPlay = el('button',{type:'button','aria-pressed':'true', title:'Play / pause the replay'}, '❚❚ pause');
+  const btnSpeed = el('button',{type:'button', title:'Replay speed'}, '1×');
+  const btnReplay = el('button',{type:'button', title:'Replay from generation 0'}, '↻ replay');
+  const ctlWrap = el('div',{class:'live-ctl'}, el('span',null,'replay'), btnPlay, btnSpeed, btnReplay);
+  bar.append(liveDot, liveStatus, el('span',{class:'live-sub'}, liveCount, ctlWrap));
+  consoleEl.firstChild.append(bar);
+  const grid = el('div',{class:'live-grid'});
+  consoleEl.firstChild.append(grid);
+  app.append(consoleEl);
+
+  // per-organ state + DOM
+  const SPARK_W=300, SPARK_H=40, PAD=3;
+  const cells = organs.map((o,idx)=>{
+    const color = ORG_COLORS[idx];
+    const hist = o.history, N = hist.length;
+    const baseDev = o.history_base_dev;
+    const all = [baseDev, ...hist.map(h=>h.best_dev_score)].filter(v=>v!=null);
+    const lo = Math.min(...all), hi = Math.max(...all), span=(hi-lo)||1;
+    const sx = i => PAD + (SPARK_W-2*PAD) * i/N;           // i = 0..N points
+    const sy = v => SPARK_H-PAD - (SPARK_H-2*PAD) * (v-lo)/span;
+
+    const badge = el('span',{class:'lcell-badge'}, 'queued');
+    const r2v = el('div',{class:'v'}, fmt(baseDev));
+    const r2lab = el('div',{class:'l', style:'margin-top:2px'}, 'dev R²');
+    const r2up = el('div',{class:'up'}, '');
+    const genEl = el('span',null, el('b',null,'gen 0'), ' / '+N);
+    const accEl = el('span',null, el('b',null,'0'), ' accepted');
+    const geneEl = el('span',null, el('b',null,'0'), ' genes');
+    const chip = el('div',{class:'lcell-chip'}, 'prior: sign-constrained linear model');
+    const logEl = el('div',{class:'lcell-log'});
+    const fill = el('i'); const genBar = el('div',{class:'lcell-gen'}, fill);
+
+    const s = svg('svg',{viewBox:`0 0 ${SPARK_W} ${SPARK_H}`, preserveAspectRatio:'none', role:'img', 'aria-label':o.title+' dev-split R² during RSI'});
+    // prior baseline (dashed) + area + traced path + head dot
+    s.append(svg('line',{x1:0,x2:SPARK_W,y1:sy(baseDev),y2:sy(baseDev),stroke:'var(--axis)','stroke-width':1.2,'stroke-dasharray':'5 4',opacity:.9}));
+    let full=''; for(let k=1;k<=N;k++){ full += (k===1?'M':'L')+sx(k).toFixed(1)+' '+sy(hist[k-1].best_dev_score).toFixed(1)+' '; }
+    const area = svg('path',{d:'', fill:color, opacity:.09, stroke:'none'});
+    const trace = svg('path',{d:'', fill:'none', stroke:color, 'stroke-width':2.2, 'stroke-linejoin':'round', 'stroke-linecap':'round'});
+    const head = svg('circle',{cx:sx(0), cy:sy(baseDev), r:3.6, fill:color, stroke:'var(--surface)','stroke-width':2, opacity:0});
+    s.append(area, trace, head);
+    const spark = el('div',{class:'lcell-spark'}, s);
+
+    const cell = el('div',{class:'lcell', style:`--lc:${color}`, role:'button', tabindex:'0', title:'Open '+o.title},
+      el('div',{class:'lcell-head'}, el('span',{class:'lcell-name'}, o.title.replace(/^Virtual /,'')), badge),
+      el('div',{class:'lcell-mid'},
+        el('div',{class:'lcell-r2'}, r2v, r2lab, r2up),
+        spark
+      ),
+      el('div',{class:'lcell-meta'}, genEl, accEl, geneEl),
+      genBar,
+      chip,
+      el('div',{class:'lcell-log'})
+    );
+    cell.querySelector('.lcell-mid').prepend(el('div',{class:'lcell-glyph', html:GLYPHS[o.slug]||''}));
+    cell.querySelector('.lcell-log').replaceWith(logEl);
+    const open = ()=>{ location.hash = '#/'+o.slug; };
+    cell.addEventListener('click', open);
+    cell.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(); } });
+    grid.append(cell);
+    return {o, idx, color, hist, N, baseDev, sx, sy, badge, r2v, r2lab, r2up, genEl, accEl, geneEl, chip, logEl, fill, genBar, area, trace, head, cell, s, lastGen:-1, lastChip:'', intD:'', done:false};
+  });
+
+  // global counters
+  let totalGen = 0;
+  const totalGensAll = totGens;
+  const metaEls = [];
+
+  function resetAll(){
+    cells.forEach(c=>{
+      c.lastGen=-1; c.lastChip=''; c.intD=''; c.done=false;
+      c.logEl.innerHTML=''; c.chip.textContent='prior: sign-constrained linear model'; c.chip.classList.remove('bump');
+      c.badge.textContent='queued'; c.badge.className='lcell-badge'; c.cell.classList.remove('running');
+      c.r2v.textContent=fmt(c.baseDev); c.r2lab.textContent='dev R²'; c.r2lab.style.color=''; c.r2up.textContent=''; c.r2up.style.color='';
+      c.genEl.firstChild.textContent='gen 0'; c.accEl.firstChild.textContent='0'; c.geneEl.firstChild.textContent='0';
+      c.fill.style.width='0%'; c.trace.setAttribute('d',''); c.area.setAttribute('d',''); c.head.setAttribute('opacity',0);
+    });
+    liveCount.textContent = 'gen 0 / '+MAXN+' · 0 / '+totTried.toLocaleString()+' candidates tried';
+    liveStatus.textContent = 'Live RSI console';
+  }
+
+  // draw one organ's integer state at generation g (0..N)
+  function paint(c, g){
+    g = Math.max(0, Math.min(c.N, g));
+    if(g === c.lastGen) return;
+    c.lastGen = g;
+    const baseY = c.sy(c.baseDev);
+    let d='';
+    for(let k=1;k<=g;k++){ const px=c.sx(k).toFixed(1), py=c.sy(c.hist[k-1].best_dev_score).toFixed(1); d += (k===1?'M':'L')+px+' '+py+' '; }
+    c.intD = d;
+    let areaD = '';
+    if(g>0){
+      areaD = 'M'+c.sx(0).toFixed(1)+' '+baseY.toFixed(1)+' L'+d.slice(1)+' L'+c.sx(g).toFixed(1)+' '+baseY.toFixed(1)+' Z';
+      c.head.setAttribute('cx', c.sx(g)); c.head.setAttribute('cy', c.sy(c.hist[g-1].best_dev_score)); c.head.setAttribute('opacity',1);
+    } else { c.head.setAttribute('opacity',0); }
+    c.trace.setAttribute('d', d);
+    c.area.setAttribute('d', areaD);
+    const rec = g>0 ? c.hist[g-1] : null;
+    if(rec){
+      c.r2v.textContent = fmt(rec.best_dev_score);
+      const gainDev = rec.best_dev_score - c.baseDev;
+      c.r2up.textContent = (gainDev>=0?'+':'')+gainDev.toFixed(3)+' dev';
+    }
+    c.genEl.firstChild.textContent = 'gen '+g;
+    c.fill.style.width = (100*g/c.N).toFixed(1)+'%';
+  }
+
+  // smooth partial head while the cursor sits between generation g and g+1
+  function paintPartial(c, f){
+    if(f<=0 || f>=c.N){ if(f<=0){ c.trace.setAttribute('d',''); c.head.setAttribute('opacity',0); } return; }
+    const g = Math.floor(f), frac = f-g;
+    let d = c.intD || '';
+    if(frac > 0.001){
+      const prevV = g===0 ? c.baseDev : c.hist[g-1].best_dev_score;
+      const nextV = c.hist[g].best_dev_score;
+      const pv = prevV + (nextV-prevV)*frac;
+      const p1x = c.sx(g+frac), py = c.sy(pv);
+      if(g === 0 || !d){ d = 'M'+c.sx(0).toFixed(1)+' '+c.sy(c.baseDev).toFixed(1)+' L'+p1x.toFixed(1)+' '+py.toFixed(1); }
+      else { d = d + 'L'+p1x.toFixed(1)+' '+py.toFixed(1); }
+      c.head.setAttribute('cx', p1x); c.head.setAttribute('cy', py); c.head.setAttribute('opacity',1);
+    }
+    c.trace.setAttribute('d', d);
+  }
+
+  function finish(c){
+    const o=c.o, hm=o.headline_metrics;
+    c.badge.textContent = 'complete · tier '+o.tier; c.badge.className = 'lcell-badge done '+o.tier;
+    c.cell.classList.remove('running');
+    c.r2v.textContent = fmt(hm.evolved_r2);
+    c.r2lab.textContent = 'held-out R²'; c.r2lab.style.color = 'var(--good)';
+    c.r2up.style.color = 'var(--good)'; c.r2up.textContent = 'gate Δ '+fmt(o.gate.delta_mean,2)+' · prior '+fmt(hm.baseline_r2);
+    c.chip.textContent = o.active_interactions.length + ' interactions kept: ' + o.active_interactions.join(' · ');
+    c.chip.title = c.chip.textContent;
+    c.genEl.firstChild.textContent = 'gen '+c.N;
+    c.fill.style.width = '100%';
+    // final log line
+    pushLog(c, 'gate: Δ '+fmt(o.gate.delta_mean,2)+' CI ['+fmt(o.gate.ci_low,2)+', '+fmt(o.gate.ci_high,2)+'] · perm '+pct(o.probes.permutation_pass_rate,0)+' · tier '+o.tier, 'ok');
+  }
+
+  function pushLog(c, text, cls){
+    const d = el('div',{class:cls||''}, text);
+    c.logEl.append(d);
+    while(c.logEl.children.length>3) c.logEl.removeChild(c.logEl.firstChild);
+  }
+
+  function applyGen(c, g){
+    const rec = c.hist[g];
+    const acc = c.hist.slice(0,g+1).reduce((a,h)=>a+h.accepted,0);
+    c.accEl.firstChild.textContent = acc;
+    c.geneEl.firstChild.textContent = rec.active.length;
+    // archive chip: update when the active interaction set changes
+    const activeKey = rec.active.join('|');
+    if(activeKey !== c.lastChip){
+      c.lastChip = activeKey;
+      c.chip.textContent = rec.active.length ? 'archive genome: '+rec.active.join(' · ') : 'archive genome: main effects only';
+      c.chip.title = c.chip.textContent;
+      c.chip.classList.remove('bump'); void c.chip.offsetWidth; c.chip.classList.add('bump');
+    }
+    if(rec.accepted>0){
+      const move = (rec.origin||'').split(':')[1] || 'mutation';
+      pushLog(c, `gen ${String(g+1).padStart(2,'0')} ✓ ${rec.accepted}/${rec.tried} kept · ${move} · dev ${rec.best_dev_score.toFixed(3)}`, 'ok');
+    } else if((g+1)%10===0){
+      pushLog(c, `gen ${String(g+1).padStart(2,'0')} · 0/${rec.tried} kept · dev ${rec.best_dev_score.toFixed(3)}`, 'no');
+    }
+  }
+
+  // main clock: a single global generation cursor g (0..MAXN). Every organ advances
+  // one generation per tick in lockstep and finishes when g reaches its own length.
+  const TOTAL = totalGensAll;
+  const MAXN = Math.max(...cells.map(c=>c.N));
+  let pos = reduceMotion ? MAXN : 0;
+  let playing = !reduceMotion;
+  let speed = 1;
+  const SPEEDS = [1, 2, 4];
+  const TICK_MS = 130;                    // real ms per generation at 1×
+  let lastTs = null;
+
+  function syncedCount(){
+    let tried=0, gens=0;
+    for(const c of cells){
+      const g = Math.min(c.N, Math.floor(pos));
+      for(let k=0;k<g;k++) tried += c.hist[k].tried;
+    }
+    return {tried};
+  }
+
+  function setPlaying(p){
+    playing = p; btnPlay.textContent = p ? '❚❚ pause' : '▶ play'; btnPlay.setAttribute('aria-pressed', String(p));
+    liveDot.style.opacity = p ? 1 : .35;
+  }
+
+  function applyGenFor(c, target){
+    target = Math.min(c.N, target);
+    while(c.lastAppliedGen < target){
+      const g = c.lastAppliedGen;     // 0-based index of next generation to log
+      c.lastAppliedGen = g+1;
+      applyGen(c, g);
+    }
+  }
+
+  function onAllDone(){
+    cells.forEach(c=>{ applyGenFor(c, c.N); if(c.lastAppliedGen!==c.N+1){ finish(c); c.lastAppliedGen = c.N+1; } });
+  }
+
+  function frame(ts){
+    if(!document.body.contains(grid)) return;            // view changed
+    if(playing){
+      if(lastTs==null) lastTs = ts;
+      const dt = Math.min(120, ts-lastTs); lastTs = ts;
+      pos = Math.min(MAXN, pos + (dt / TICK_MS) * speed);
+      if(pos >= MAXN){ pos = MAXN; setPlaying(false); }
+    } else { lastTs = null; }
+    const gNow = Math.min(MAXN, Math.floor(pos));
+    cells.forEach(c=>{
+      const f = Math.min(c.N, pos);
+      const gInt = Math.min(c.N, Math.floor(f));
+      paint(c, gInt);
+      if(f < c.N){
+        paintPartial(c, f);
+        if(f>0){
+          applyGenFor(c, gInt);
+          c.cell.classList.add('running');
+          if(c.badge.textContent !== 'evolving'){ c.badge.textContent='evolving'; c.badge.className='lcell-badge'; }
+        }
+      } else {
+        paintPartial(c, c.N);
+        if(c.lastAppliedGen < c.N){ applyGenFor(c, c.N); }
+        if(c.done !== true){ c.done = true; finish(c); }
+      }
+    });
+    const sc = syncedCount();
+    liveCount.textContent = 'gen '+gNow+' / '+MAXN+' · '+sc.tried.toLocaleString()+' / '+totTried.toLocaleString()+' candidates tried';
+    if(pos>=MAXN){ liveStatus.textContent='Replay complete — held-out gate applied'; }
+    else { liveStatus.textContent='Live RSI console'; }
+    LIVE.raf = requestAnimationFrame(frame);
+  }
+
+  function fullReset(){
+    resetAll();
+    cells.forEach(c=>{ c.lastAppliedGen=0; c.done=false; c.intD=''; });
+    pos = 0; lastTs = null;
+  }
+
+  btnPlay.addEventListener('click', ()=>{ if(pos>=MAXN){ fullReset(); } setPlaying(!playing); lastTs=null; });
+  btnSpeed.addEventListener('click', ()=>{ speed = SPEEDS[(SPEEDS.indexOf(speed)+1)%SPEEDS.length]; btnSpeed.textContent = speed+'×'; });
+  btnReplay.addEventListener('click', ()=>{ fullReset(); setPlaying(true); });
+
+  if(reduceMotion){
+    resetAll();
+    cells.forEach(c=>{ c.lastAppliedGen=0; paint(c, c.N); applyGenFor(c, c.N); c.done=true; finish(c); });
+    liveCount.textContent = 'gen '+MAXN+' / '+MAXN+' · '+totTried.toLocaleString()+' / '+totTried.toLocaleString()+' candidates tried';
+    liveStatus.textContent='Replay complete — held-out gate applied';
+    setPlaying(false);
+  } else {
+    fullReset();
+    setPlaying(true);
+    LIVE.raf = requestAnimationFrame(frame);
+  }
+
+  // ---------- compact summary strip (final evidence, always visible below the console) ----------
+  app.append(el('section',{style:'padding:18px 0 8px'}, el('div',{class:'wrap'},
+    el('div',{class:'hero-stats', style:'margin-top:0'},
+      el('div',null, el('div',{class:'v'}, String(organs.length)), el('div',{class:'l'}, 'mechanistic virtual organs')),
+      el('div',null, el('div',{class:'v'}, totScen.toLocaleString()), el('div',{class:'l'}, 'simulated virtual perturbations')),
+      el('div',null, el('div',{class:'v'}, totGenes), el('div',{class:'l'}, 'interaction genes kept by the gate')),
+      el('div',null, el('div',{class:'v'}, (avg('evolved_r2')-avg('baseline_r2')).toFixed(3)), el('div',{class:'l'}, 'mean held-out R² gain over prior')),
+    )
+  )));
+
+  // ---------- organ grid (static cards linking to detail pages) ----------
+  const grid2 = el('div',{class:'grid'});
   organs.forEach((o,i)=>{
     const hm=hmOf(o); const dR = hm.evolved_r2 - hm.baseline_r2;
     const card = el('a',{class:'card', href:'#/'+o.slug, style:`--c:${ORG_COLORS[i]}`},
@@ -344,11 +671,11 @@ function renderHome(app){
       el('div',{class:'metric'}, el('div',{class:'v'}, (dR>=0?'+':'')+dR.toFixed(3)), el('div',{class:'l'}, 'held-out gain')),
       el('span',{class:'arrow'}, 'Explore →')
     ));
-    grid.append(card);
+    grid2.append(card);
   });
   app.append(el('section',null, el('div',{class:'wrap'},
     el('div',{class:'sec-head'}, el('h2',null,'The eight organs'), el('div',{class:'sub'}, 'Every tile is a self-contained biophysical simulation. The sparkline is the development-split R² during RSI evolution; the dashed line is the sign-constrained linear prior.')),
-    grid)));
+    grid2)));
 
   // pipeline
   const steps = [

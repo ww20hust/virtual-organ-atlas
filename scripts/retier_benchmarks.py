@@ -42,6 +42,10 @@ def retier(folder):
     save_json(sw, os.path.join(folder, "results", "benchmark_summary.json"))
     if res:
         save_json(res, rp)
+        sp = os.path.join(folder, "results", "summary.json")
+        if os.path.exists(sp):
+            summ = json.load(open(sp)); summ["tier"] = tier
+            save_json(summ, sp)
     wp = os.path.join(folder, "results", "web_payload.json")
     if os.path.exists(wp):
         w = json.load(open(wp))

@@ -86,6 +86,10 @@ def rescore_compact(folder, idx):
     res["tier"] = bm.get("tier") or res.get("tier")
     res["benchmark"] = {"B": bm["headline"]["B"], "tier": bm.get("tier")}
     save_json(res, os.path.join(folder, "results", "rsi_result.json"))
+    sp = os.path.join(folder, "results", "summary.json")
+    if os.path.exists(sp):
+        summ = json.load(open(sp)); summ["tier"] = res["tier"]
+        save_json(summ, sp)
     wp = os.path.join(folder, "results", "web_payload.json")
     if os.path.exists(wp):
         w = json.load(open(wp))

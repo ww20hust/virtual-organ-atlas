@@ -1,0 +1,48 @@
+{
+ "baseline": {
+  "score": 0.4748010861523856,
+  "r2": 0.4748010861523856,
+  "rmse": 1.1511659110307262,
+  "mae": 0.9477647532199269,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.990669618162144,
+  "r2": 0.990669618162144,
+  "rmse": 0.153435452882023,
+  "mae": 0.09883049899706285,
+  "n_genes": 3,
+  "origin": "gen1:verifier_sweep:auto-activation gain 1 + beta u_peak^1.5"
+ },
+ "gate": {
+  "delta_mean": 1.3016405165180904,
+  "delta_median": 0.7238231215639026,
+  "ci_low": 1.1850882338377333,
+  "ci_high": 1.4210062300312172,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.9208333333333333,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.40320771166329283,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "auto-activation gain 1 + beta u_peak^1.5",
+  "cyst intermediate C",
+  "log(1 + cysts formed)"
+ ],
+ "spearman_all": 0.9967764555267707,
+ "spearman_test": 0.9961391316289783,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

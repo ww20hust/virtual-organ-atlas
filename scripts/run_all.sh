@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Re-run the verifier-gated RSI loop for all 30 virtual organs, then rebuild
+# Re-run the verifier-gated RSI loop for all 31 virtual organs, then rebuild
 # the web data used by docs/index.html.
 #
 # Usage: bash scripts/run_all.sh

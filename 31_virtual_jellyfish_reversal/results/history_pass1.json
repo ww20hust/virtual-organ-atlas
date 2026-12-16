@@ -1,0 +1,1924 @@
+{
+ "note": "Recorded history of the first pass (fresh search, no prior-sign audit, no de-duplication) of this organ. The exporter stitches it before results/rsi_result.json history to form one continuous RSI record; generations are renumbered 1..N.",
+ "n_gens": 120,
+ "prior_cv": 0.45076928738763955,
+ "history": [
+  {
+   "gen": 1,
+   "best_dev_fitness": 0.9293861249597369,
+   "best_dev_score": 0.9323861249597369,
+   "best_dev_split_score": 0.9286120547558194,
+   "n_genes": 1,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen1:verifier_sweep:auto-activation gain 1 + beta u_peak^1.5",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5"
+   ]
+  },
+  {
+   "gen": 2,
+   "best_dev_fitness": 0.9593356276902822,
+   "best_dev_score": 0.9653356276902822,
+   "best_dev_split_score": 0.9621158462434322,
+   "n_genes": 2,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen2:verifier_sweep:log(1 + cysts formed)",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 3,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 4,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 5,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 6,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 7,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 8,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 9,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 10,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 11,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 12,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 13,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 14,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 15,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 16,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 17,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 18,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 19,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 20,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 21,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 22,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 23,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 24,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 25,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 26,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 27,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 28,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 29,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 30,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 31,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 32,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 33,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 34,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 35,
+   "best_dev_fitness": 0.9811648074053264,
+   "best_dev_score": 0.9901648074053264,
+   "best_dev_split_score": 0.9907638574232628,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "active_interactions": [
+    "auto-activation gain 1 + beta u_peak^1.5",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 36,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 37,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 38,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 39,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 40,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 41,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 42,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 43,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 44,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 45,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 46,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 47,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 48,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 49,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 50,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 51,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 52,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 53,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 54,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 55,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 56,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 57,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 58,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 59,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 60,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 61,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 62,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 63,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 64,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 65,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 66,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 67,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 68,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 69,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 70,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 71,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 72,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 73,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 74,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 75,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 76,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 77,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 78,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 79,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 80,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 81,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 82,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 83,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 84,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 85,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 86,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 87,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 88,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 89,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 90,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 91,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 92,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 93,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 94,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 95,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 96,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 97,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 98,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 99,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 100,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 101,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 102,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 103,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 104,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 105,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 106,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 107,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 108,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 109,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 110,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 111,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 112,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 113,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 114,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 115,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 116,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 117,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 118,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 119,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  },
+  {
+   "gen": 120,
+   "best_dev_fitness": 0.9814671590931777,
+   "best_dev_score": 0.9904671590931777,
+   "best_dev_split_score": 0.9904787949090275,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen36:refit+swap_gene",
+   "active_interactions": [
+    "medusa tissue remaining M",
+    "cyst intermediate C",
+    "log(1 + cysts formed)"
+   ]
+  }
+ ]
+}

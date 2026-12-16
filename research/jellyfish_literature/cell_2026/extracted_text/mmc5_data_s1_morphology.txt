@@ -1,0 +1,707 @@
+          Data S1. Morphological, histological, and ultrastructural data
+
+
+
+
+Contents
+1 Turritopsis dohrnii life cycle and reverse development                                                                                 2
+   1.1    Turritopsis dohrnii life cycle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     2
+   1.2    Histology and ultrastructure of Turritopsis dohrnii . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          3
+       1.2.1 Hydranths . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       4
+       1.2.2 Medusa . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        5
+       1.2.3 4-leaf . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      7
+       1.2.4 Cyst . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      9
+       1.2.5 I-cells TEM . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      13
+       1.2.6 Phalloidin staining for actin . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      13
+   1.3    Video . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   16
+
+2 Medusa reverse development in Aurelia aurita                                                                                          17
+  2.1  Aurelia aurita life cycle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      18
+  2.2  Anatomy and ultrastructure of degrading ephyra at “manubrium” stage . . . . . . . . . . . . . . . . . . . . . .                  20
+
+References                                                                                                                              27
+
+
+Additional related data is available in the associated Mendeley Data repository at https://data.mendeley.com/datasets/vj2gp7zpxk.
+
+
+
+
+                                                                    1
+1     Turritopsis dohrnii life cycle and reverse development
+
+1.1     Turritopsis dohrnii life cycle
+
+Experiments were performed both on wild type and laboratory animals. Turritopsis dohrnii colonies from Grotta Verde (An-
+drano/Tricase Porto) were successfully cultivated in laboratory conditions for more than eight years. Videos illustrating the
+processes described below are provided in section 1.3.
+Polyp colony (polypoid stage in the life cycle of T. dohrnii) consists of the net of tubular stolons growing along the substrate,
+often fouled by detritus and algae. Short shoots protrude from the stolons at irregular distances. Shoots can sporadically branch.
+Each shoot bears one or several hydranths (gastrozooids – zooids that catch and engulf prey) (Figure DS1.1 A). Stolons and
+shoots up to the base of the hydranths are covered by a rigid chitinous perisarc (outer skeleton).
+Hydranths are terminally located on the stem and branches, naked, elongated, fusiform, with filiform tentacles irregularly
+scattered over distal three quarters of hydranth body. Medusa buds arise mostly one by one from shoot just below the hydranth
+base on short pedicels (Figure DS1.1 B). At the beginning the medusa buds are enclosed in perisarc.
+Free medusa has a bell-shaped umbrella with 4 radial canals and circular canal. Medusa has solitary solid tentacles, few in a
+just liberated medusa and numerous in adults. Ocelli (eye-spots) are located at the base of the tentacles over the tentacle bulbs.
+‘Gonads’ (aggregation of developing germ cells) are located on the manubrium of medusa. Velum characteristic for hydrozoan
+medusae is located at the edge of the umbrella (Figure DS1.1 C).
+Mean number of tentacles in freshly liberated T. dohrnii medusa is 8.7 (SD = 0.98), for the regular length, excluding short ten-
+tacles - 7.13 (SD = 1.46) (n=100).
+The cultivation protocol (procedure) was developed to obtain the predictable phenomenon of “reverse development” of hydrozoan
+T. dohrnii. It includes maintenance of the stock culture of hydrozoan polyp colonies in artificial sea water (ASW) at constant
+temperature and natural light conditions, with daily feeding and cleaning of the culture. Small variations in temperature
+regime cause the medusae bud development. Influence of the exact stress factors causes the onset of the “reverse development”
+of medusae.
+Interestingly, our attempts to induce reverse development in laboratory animals, unlike freshly collected in the wild, by heat
+shock were unsuccessful. Cutting laboratory jellyfish horizontally into two parts, with an upper part containing manubrium and
+a bottom part with tentacles only, in rare cases resulted in the induction of reverse development in both parts, but in many
+cases caused partial regeneration (tentacle bottom part) and later degradation. We suggested that particular epigenetic and
+gene expression changes are likely responsible for the induction of RD in T. dohrnii medusa.
+In the case of the “reverse development” medusae pass the following stages (Figure 1B):
+
+    1. Starting point - normal healthy medusa (NM) - actively swimming animals with extended tentacles.
+    2. Early stage transforming medusa (ESTM) (Degenerating/unhealthy) - the bell of medusa shrinks a bit, the tentacles
+       are retracted and start shortening, and remain motionless. At this stage medusa cannot swim actively, but pulsations of
+       the bell happen periodically.
+
+    3. The following stage of medusa transformation is characterized by the considerable shrinkage of the medusa bell: the
+       subumbrella cavity practically disappears and its remainder is occupied by the manubrium; the bell rim decreases so that
+       the bundle of shortened tentacles protrude from one side of the transforming animal. The medusa is characterized by the
+       4 radial canals and circular canal along the bell rim. During reverse transformation the tissues of the radial and circular
+       canals shrink considerably more than the rest of the bell with water-enriched mesoglea, causing the appearance of the
+       characteristic “4-leaf ” stage. The lobes protruded from the sides of the tissue mass (residuals of the medusa bell) are
+       translucent, while the inner part is occupied by the residual of the manubrium and tentacles.
+    4. The 4-leaf stage gradually shrinks (“bubble” stage) and transforms into rounded tissue mass with more or less smooth
+       surface and no sign of tentacles. The tissue mass looks more or less homogeneous, and sticks to the surface (bottom of the
+       dish) due to the newly laid perisarc (outer skeleton of the hydrozoan polyp colony). That “cyst” stage is able to complete
+       the reverse development. The “cysts” not attached to the substrate disintegrate, indicating that the ability for perisarc
+       deposition is an important and obligatory condition for completion of reverse development. As perisarc deposition is a
+       characteristic feature of the hydranth epidermis, this is an evidence of medusae reverse cell transformation.
+    5. The final stage of T. dohrnii reverse development is the appearance of one or several stolon growing tips and development
+       of the polyp colony. At first, the stolon tip grows over the substrate for ~2-5 mm, and then the hydranth bud emerges
+       some distance from the stolon terminus. The bud gives rise to the hydranth that starts feeding. In favorable conditions
+       this will end in polyp colony growth with further medusae budding.
+
+
+                                                                 2
+For wild type animals after the induction of RD by heat shock, in ~16 h about 1/3 of animals were still at the medusa stage,
+1/3 on the 4-leaf stage, and the rest were bubbles with some precysts. In two days the last induced animals reached the cyst
+stage. In ~4 days new hydranths after RD can be found. Similar timing was observed for the laboratory animals.
+Similar stages of reverse development were described for the polyps/hydranths of T. dohrnii. Hydranths were cut off from the
+colony at the base of their pedicels (the transition from the ‘naked’ hydranth tissue to the colony branch covered with perisarc)
+(Figure 1C). Separated hydranths were left in the dish with fresh filtered sea water (day 0).
+Starting from the next day, day 1 of RD, the stolon tip appeared at the cut surface in some hydranths. On the 2nd day most of
+the hydranths produced stolons growing over the dish bottom (Figure 1C). Concurrently with growth of the stolons, the signs of
+hydranth degradation became apparent: the tentacles of the hydranth shortened and shrank, and on the 2nd day most hydranth
+rudiments lacked tentacles. The hydranth rudiments shrank too, became oval and rounded, and gradually within the next day
+disappeared. Obviously, their tissues moved to the growing stolons.
+Depending on the primary hydranth size and temperature, the new hydranth bud emerged some distance from the stolon growing
+tip on the 5-6-th day (Figure 1C). On the 6-7-th day the hydranth bud formed tentacles and new hydranth became completely
+functional – it was able to catch and engulf prey. In the proximal part of the stolon (former place of the maternal hydranth
+location) the tissues gradually shrank, so the total length of the stolon tissue slightly decreased, until the beginning of the new
+hydranth feeding.
+Our data support the hypothesis that transdifferentiation occurs during MRD. Turritopsis dohrnii medusae reach the cyst stage
+in less than a day, at which point the development of a new stolon begins. Moreover, no signs of cell proliferation were found
+during the bubble or early cyst stage. Both direct pluripotent cell differentiation and differentiation after reprogramming require
+cell division, and each cell cycle takes ~1 to 4 days1–3 . These observations suggest that transdifferentiation is the fastest and
+most energy-efÏcient way to restructure whole organism, although other processes could still be important.
+
+
+
+
+             Figure DS1.1. Details of T. dohrnii colony. A – organization of a shoot. B – terminus of a shoot
+             branch with hydranth and medusa buds. C – young medusa. b – medusa bell-shaped umbrella, br –
+             branch of a shoot, g – ‘gonads’, h – hydranth, hb – hydranth base, hh – hydranth hypostome, mb –
+             medusa bud, mn – medusa manubrium, p – pedicel of the medusa bud, rc – radial canal, sh – shoot, t
+             – tentacle, tb – tentacle bulb, v – velum.
+
+
+1.2 Histology and ultrastructure of Turritopsis dohrnii
+
+Description of the main stages of T. dohrnii during RD is based on the cytological, histological and ultrastructural features that
+have been reliably characterized in healthy functional animals. During tissue degradation, dedifferentiation and transdifferen-
+
+                                                                3
+tiation the cells essentially change their shape, cytological and ultrastructural features, which hampers identification of their
+types.
+
+
+1.2.1 Hydranths
+
+Hydranths (polyps) of Turritopsis dohrnii have a classic histological organization (Figure DS1.2).
+The epidermis is thin (approximately 10 µm) in comparison with the gastrodermis (30-40 µm) and is composed mostly of
+epithelio-muscular (supportive) cells, some gland cells, nematocytes (cnidocytes), nerve cells and nematoblasts. Organization of
+the epidermis looks more or less uniform across the hydranth, differing slightly in terms of the relative number of cnidocytes,
+which are more numerous on the tentacles, and nerve cells which form more dense nerve networks on the hypostome and on the
+tentacles. The epithelio-muscular digestive cells form the basis of the gastrodermis. However, in comparison with the epidermis,
+the gastrodermis is more differentiated in accordance with the polyp parts. The hypostomal gastrodermis is enriched in several
+types of gland cells (mucous, spumous, zymogen, etc.). The hydranth gastric region is characterized by an intermixture of
+digestive and gland (zymogen) cells. The gastrodermis of the base of the hydranth is composed primarily of vacuolated epithelio-
+muscular cells performing supportive function (hydroskeleton). Similar vacuolated gastrodermal cells constitute the axis of the
+tentacles.
+
+
+
+
+             Figure DS1.2. Details of the histological organization and ultrastructure of T. dohrnii hydranth. A,
+             B - Histological sections; C-E – ultrastructure (TEM). A – Longitudinal section showing differences
+             in the cell composition of the main hydranth parts. B – longitudinal section of the upper part of the
+             hydranth showing the cell composition of the hypostome and gastric regions. C – ultrastructure of the
+             hypostome region, longitudinal section. D – epidermis in the hypostome region. E – Details of the
+             gastrodermis ultrastructure in the hypostome region showing different gland and mucous cells. ep –
+             epidermis, fp – food particles, gc – gastric cavity, gd – gastrodermis, gr – gastric region, hb – hydranth
+             base (pedicel), hh – hydranth hypostome, m – mesoglea, n – functional nucleus, t – tentacle bases, v
+             – vacuoles.
+
+
+
+                                                                 4
+1.2.2 Medusa
+
+The young medusa of T. dohrnii has a practically spherical morphology with a little apical knob and ~8 tentacles at the umbrella
+rim (Figure DS1.3 A,B). The exumbrella epidermis is thin and composed of one cell layer approximately 1 µm thick that consists
+of strongly flattened and vacuolated cells (Figure DS1.3 C,D). There are no signs of contractile filaments at the base of the
+exumbrella epidermis. The subumbrella epidermis is also a single-cell layer of the same thickness, but the cells practically lack
+large vacuoles (Figure DS1.3 B,D). The basal half of the cells are occupied by circular bundles of striated contractile filaments.
+Numerous mitochondria fill most of the upper cytoplasm of the subumbrella epidermal cells (Figure DS1.3 F,E). Both epidermal
+layers are separated by a pronounced layer of translucent mesoglea (Figure DS1.3 A-C,E).
+The epidermis of a manubrium is also a thin one-layer epithelium, composed mostly of epithelio-muscular cells with smooth
+contractile filaments. Manubrium epidermis turns into a subumbrella epidermis without any visible borders. Only close to the
+oral opening does the epidermis of the manubrium become thicker due to the presence of numerous nematocytes and sensory
+cells (Figure DS1.4 A-C).
+At the edge of the umbrella, there is a pronounced thickening of tissues due to the presence of the radial canal and numerous
+i-cells and nematoblasts in the epidermis (Figure DS1.3 B). The umbrella opening is partly screened by a thin fold of tissue –
+the velum (Figure DS1.3 A,B,J). The velum consists of two epidermal single-cell layers: the inner surface is a continuation of
+the subumbrella epidermis, and the outer surface is the continuation of the exumbrella epidermis. Therefore, the subumbrella
+epidermal layer of the velum is characterized by circular striated contractile filaments, while the exumbrella epidermal layer of
+the velum has radially oriented smooth contractile filaments (Figure DS1.3 F,J).
+Several solitary solid tentacles (generally 8 in a young medusa) start from tentacle bulbs located along the umbrella edge over the
+ring canal at equal distances. The epidermis of the tentacles is composed of the epithelio-muscular cells(with smooth contractile
+filaments), nerve and sensory cells and nematocytes. The axial rod of a tentacle is formed by the stack of strongly vacuolated
+gastrodermal cells (Figure DS1.3 B).
+The medusa gastric system consists of the manubrium cavity and four radial canals starting just from the ‘roof’ of the manubrium
+cavity and running to the circular canal at the edge of the umbrella. The gastrodermis of the radial and circular canals
+is composed of a thin one-cell layer of flattened epithelio-muscular digestive cells with few gland cells and, probably, some
+nerve cells. The manubrium gastrodermis differs noticeably from the gastrodermis of the rest of the digestive system. The
+manubrium gastrodermis is much thicker (approximately 20-25 µm) and composed of columnar epithelio-muscular digestive cells
+and numerous different gland cells (Figure DS1.4 A,C,D). Epithelio-muscular digestive cells are strongly vacuolated. Even in just
+liberated medusae, the manubrium contains the aggregation of several dozen of germ cells (‘gonad’) (Figure DS1.4 A,B). The
+outer surface of the manubrium epidermis is covered by numerous microvilli. Smooth contractile filaments run longitudinally at
+the base of the manubrium epidermis (Figure DS1.4 E,F).
+
+
+
+
+                                                                5
+Figure DS1.3. Some features of histological and ultrastructural organization of T. dohrnii young
+medusa. A-B – histological sections, C, E-J – TEM, D - CLSM. A – Longitudinal section through
+the manubrium. B – Details of the longitudinal section of the umbrella edge through the tentacle
+base. C – Ultrastructure of the exumbrella epidermis. D - Flattened cells of the exumbrella epidermis
+of young medusa, z-projection of the umbrella wall; staining with anti-myosin II antibodies was used
+to visualize the cytoskeleton. E - Ultrastructure of the subumbrella epidermis. F - Ultrastructure
+of the subumbrella epidermis at the artificial fold; the contractile filaments of the cells in the upper
+layer are cut transversely, and the contractile filaments of the cells in the lower layer are cut obliquely
+(practically – longitudinally). J – Longitudinal cross-section of the velum. cc – circular canal of the
+gastric system, cf – smooth contractile filaments, ep – epidermis, exs – exumbrella epidermis, g –
+‘gonads’, gc – gastric cavity at the base of the manubrium, gd – gastrodermis, gt – gastrodermis of the
+tentacle axial rod, m – mesoglea, mn – manubrium, mt – mitochondrion, n – functional nucleus, scf –
+striated contractile filaments, sub – subumbrella epidermis, t – tentacle, v – velum, vc – vacuole.
+
+
+
+
+                                                    6
+             Figure DS1.4. Manubrium ultrastructure of T. dohrnii young medusa (TEM). A – General view
+             of the longitudinal section of the manubrium. B – ‘gonad’ within the manubrium. C – lips of the
+             manubrium. D – gland cells of the manubrium lip. E – outer part of the manubrium wall. F –
+             Epidermal smooth contractile filaments of the manubrium. cf – smooth contractile filaments, ep –
+             epidermis, g – ‘gonad’, gc – gastric cavity, gd – gastrodermis, gl – gland cells, m – mesoglea, mo –
+             mouth opening, mv – microvilli, n – nucleus, vc – vacuole.
+
+
+1.2.3 4-leaf
+
+Histologically, early-stage degenerating medusae (ESDMs) differ only in terms of shrinkage of the tentacles and motionlessness.
+Tentacles look contracted but do not move.
+Further transformation leads to the development of the next characteristic stage, the “4-leaf” stage. The lobes (the number of
+lobes depends on the number of radial canals, as they correspond to the umbrella parts located between the radial canals) look
+translucent, while the rest of the medusa tissues (manubrium, radial and circular canals, tentacles) form a solid central mass
+(Figure DS1.5 A). The umbrella rim contracts almost completely, leaving no opening. As a result, the remainder of the tentacles
+protrude from one point as a bundle of short protuberances (Figure DS1.5 B).
+At this stage, the exumbrella epithelium (rests of umbrella) retains its epithelial organization, but the cells of the epithelia
+contract and become columnar or rounded, not flattened, as in healthy medusa (Figure DS1.5 C-E). The subumbrella epidermal
+layer contacts the rest of the manubrium, which forms the main part of the inner tissue mass, loses its striated muscle processes
+and can hardly be distinguished from the rest of the tissue mass (Figure DS1.5 C). The inner translucent parts of the lobes are
+filled with the rest of the umbrella mesoglea (Figure DS1.5 C-E). At the early stages of development, the rest of the manubrium
+with ‘gonads’, gastric cavity and tentacle residuals can be recognized (Figure DS1.5 B,F). All the lumens of the radial and circular
+canals disappear. Most of the cells lose vacuoles and have dark cytoplasm filled with dark inclusions (Figure DS1.5 A-D). Some
+cells fall into the residue of the gastric cavity and can be recognized at the beginning of the “4-leaf” stage of development (Figure
+DS1.5 A, Figure DS1.6 E). However, during gradual transition to the next stage, the residues of the gastric cavity and lumens
+of the umbrella filled with mesoglea progressively shrink and disappear (Figure DS1.5 B).
+At this stage already, cell types can hardly be defined at the histological level. However, most of the cells remained alive, as
+determined by the appearance of their nuclei and mitochondria (Figure DS1.5 D-F, Figure DS1.6 A,B,E). The cytoplasm of
+these cells was filled with phagosomes and, quite possibly, autophagosomes of different sizes (at the ultrastructural level it is
+problematic to distinguish between phagosome and autophagosome; Figure DS1.5 D-F, Figure DS1.6 A-E). The nuclei of certain
+cells look like they are undergoing chromatin fragmentation (Figure DS1.5 D, Figure DS1.6 D). Until the next stage of tissue
+transformation, the residues of the ‘gonad’ tissue remained clearly distinguishable (Figure DS1.5 F, Figure DS1.6 B).
+
+
+                                                                 7
+An interesting point is the transformation of the epidermal cells of the subumbrella with striated contractile filaments. From
+the very beginning of the “4-leaf” stage, ordinary (normal) epidermal cells with functional striated contractile filaments could
+not be identified. However, a considerable portion of the cells in the inner tissue mass contained residual sarcomeres from the
+contractile filaments in the cytoplasm (Figure DS1.6 C-E). Such sarcomere residues are predominantly located in the cytoplasm
+and are surrounded by numerous mitochondria that look active and are not degrading (Figure DS1.6 C,D). Other sarcomeres
+can be found in numerous phagosomes or apoptotic bodies that are located in the remainder of the gastric cavity (Figure DS1.6
+E,F). These represent the different ways of striated contractile filament transformation or different stages of the process of the
+epidermal cells with striated contractile filaments degradation.
+Due to the alteration of the ultrastructural features (presence of microtubules, translucent and core-dense vesicles, etc.), no
+specialized cell types (nerve cells or gland cells) were unambiguously identified. No mitotic spindles testifying to cell proliferation
+at this stage were found.
+
+
+
+
+             Figure DS1.5. Some histological (A, B) and ultrastructural (C-F) features of the T. dohrnii “4-leaf”
+             stage. A – Cross-section through the “4-leaf” stage. B - Cross-section through the late “4-leaf” stage.
+             C – General view of part of the “4-leaf” stage (TEM). D – Part of the umbrella lobe with the residual
+             radial canal; nuclei of certain cells have signs of chromatin fragmentation. E – Cross-section through
+             the late “4-leaf” stage umbrella lobe. F – Cross-section through the residual manubrial tissues. cn –
+             cnidoblasts, dcn – digested cnidocyst, ex – exumbrella epidermis, g – ‘gonad’ cells, gc – gastric cavity
+             of manubrium, gd – gastrodermal tissue, m – mesoglea of the umbrella, mr – residuals of manubrium,
+             n – nucleus, ph – phagosome, rc – residuals of the radial canal, rests – residual of the subumbrella and
+             manubrium tissues, sub – part of the subumbrella epidermis, tr – tentacle residual.
+
+
+
+
+                                                                  8
+             Figure DS1.6. Some features of the “4-leaf” stage ultrastructural organization of T. dohrnii. A –
+             Part of the inner tissue mass with residual tissue in the gastric cavity. B – Similar tissue with residuals
+             of a ‘gonad’. C, D – Cells of the inner tissue mass with residual sarcomeres of the contractile filaments
+             in their cytoplasm. In D, the nuclei of certain cells exhibit chromatin fragmentation. E – Part of the
+             inner tissue mass with the residual gastric cavity filled with ‘apoptotic bodies’. F – Close view of the
+             ‘apoptotic bodies’. an – apoptotic nucleus, g – ‘gonad’ cells, gc – gastric cavity of the manubrium, m
+             – mesoglea residuals, mt – mitochondria, n – nucleus, ph – phagosome, scm – rests of the sarcomeres,
+             vc – vacuole.
+
+
+1.2.4 Cyst
+
+The cyst stage is characterized by its definitive structure, which allows its discrimination from the medusa and “4-leaf” stages.
+The cyst is rounded, with a smooth surface (Figures DS1.7 A, DS1.8 A). The cyst continuing its RD starts production of the
+perisarc (outer skeleton), which glues the cyst to the substrate. Those cysts that do not start perisarc secretion degrade quickly.
+The perisarc layer is very thin and distinguishable unambiguously only at the ultrastructural level (Figures DS1.7 C-D, DS1.8
+D).
+From the outside, the cyst is covered by the epithelium, the epidermis (ep – on figure). This epithelium is characterized by a
+relatively constant thickness (Figures DS1.7 A, DS1.8 A) and is composed of a few cell types. The main type of cells is the
+epithelio-muscular cells with relatively light cytoplasm and numerous small vacuoles (Figures DS1.7 B-D, DS1.8 D). The nuclei
+
+                                                                 9
+of these cells include prominent nucleoli, and the chromatin is evenly distributed within the nuclei without condensation (Figure
+DS1.7 B-D). The muscular processes were not observed, at least in the growing tip and growing stolon. The muscular processes
+in the stolon and its growing tip could be visualized by ICC (immunocytochemical) labeling with phalloidin, but could not be
+found at ultrastructural level4 . Other types of cells found within the cyst epidermis include i-cells (Figure DS1.7 B, D) and
+nematoblasts (cnidoblasts – immature cnidocytes) (Figure DS1.8 D). They are not numerous.
+The inner space of the cyst enclosed in the epidermis has no regular organization yet. It is filled with a dense mass of cells
+resembling parenchyma or mesenchymal cells not arranged in the epithelium (Figures DS1.7 A,E-J, DS1.8 A). Most of the
+cells contain numerous phagosomes (Figures DS1.7 E-J). Some nematocysts (cnidocysts) (medusa origin) can be found in these
+phagosomes (Figure DS1.8 D). The residuals of gonads can be distinguished within this cell mass (Figure DS1.7 A, J, DS1.8 A,
+E).
+There are many hollow parts at the periphery of the inner cell mass (Figures DS1.7 A-C,H, DS1.8 A). All these features indicate
+that the process of degradation and phagocytosis of the cell from the degrading medusa is not finished.
+The main features of the cyst stage that differ from medusa and testify that this stage strongly resembles the polypoid stage of
+T. dohrnii life cycle (i.e. colony of polyps), in particular, of the stolon part, are the organization of the epidermal layer (the cells
+are not flattened but are more cuboid in shape) and the secretion of the perisarc.
+The histological organization characteristic of the stolon was acquired at the cyst stage when the growing stolon appeared (Figure
+DS1.8 A). The growing tip of the stolon has a peculiar organization typical of only the growing tips of the colony. The epidermis
+is composed of cells that are bent with their apical parts toward the apex of the tip. The gastrodermis is epithelialized and
+composed of cells with large vacuoles occupying most of the cell volume. The cytoplasm and nuclei are located at the base of
+the gastrodermal cells (Figure DS1.8 B, C). Among germ cells, some contain apoptotic-like nuclei (Figure DS1.8 E).
+During medusa degradation, there are signs of apoptosis (or other types of cell death accompanied by further phagocytosis of the
+cell rests—at least some of the germ cells), degradation of striated contractile filaments (perhaps via autophagocytosis or some
+type of disassembling), or phagocytosis of the cnidocytes (only a few are retained). No evidence of cell proliferation (mitotic
+spindles) were found during histological or ultrastructural investigation. It was also not possible to detect nerve and gland cells.
+Desorption of umbrella mesoglea is observed. Due to small numbers as a result of cessation of nematocytes differentiation during
+RD, only few i-cells can be identified at the ultrastructural level.
+
+
+
+
+                                                                  10
+Figure DS1.7. Organization of the T. dohrnii cyst stage. A – histological section, B-J – details of
+the ultrastructure (TEM). A - General view of the histological cross section of the cyst. B, C – Cross
+
+                                                 11
+section of the cyst wall with remaining vacuolated manubrial gastrodermal cells. D - Cross section
+of the cyst wall with dense packaging of gastrodermal cells. E - Cross section of the cyst inner solid
+tissue mass (‘gastrodermis’); the cells are densely packed and filled with numerous phagosomes; the
+remainder of the gonads are distinguishable. F – inner vacuolated cells with phagosomes and, probably,
+autophagosomes. G – Close view of an autophagosome shown in F. H - Inner vacuolated cells with
+phagosomes. I – Close view of cells filled with phagosomes. J – rest of the ‘gonad’ in the inner tissue
+mass. a-ph – probable autophagosome, an apoptotic nucleus, cfc – cell-free cavities, ep – epidermis, g
+– gonad, gd – gastrodermis, i – i-cell, m – mesoglea, mr – residuals of manubrium, mt – mitochondrion,
+n – functional nucleus, nb – nematoblast, p – perisarc, ph – phagosome, sm – residuals of sarcomeres,
+vc - vacuole.
+
+
+
+
+Figure DS1.8. Histological cross-section of a T. dohrnii stage of a cyst with a growing stolon tip. A
+– General view of the histological cross section of the cyst with a growing stolon tip. B – longitudinal
+section of a stolon growing tip (TEM). C - Longitudinal section of an apex of the growing tip (TEM).
+D – Longitudinal section of the epidermis on the side of a growing tip (TEM). E – A fragment
+of a ‘gonad’ residual with apoptotic nuclei (TEM). an – apoptotic nucleus, cn – cnidoblast, ep –
+epidermis, gd – gastrodermis, mr+gr – residuals of manubrium with gonad residuals, m – mesoglea,
+
+                                                  12
+             mt - mitochondrion, n – functional nucleus, p – perisarc, ph – phagosome, v – vacuole. The bracket
+             marks the stolon growing tip.
+
+
+1.2.5 I-cells TEM
+
+I-cells were detected in all stages of T. dohrnii reverse development (Figure DS1.9). However, most distinctly, numerous small
+i-cells are observed in the young medusa stage, where they accumulate in the exumbrella epidermis along the circular canal and
+tentacles. As precursors of nematocytes, small i-cells proliferate in the locations close to the places of their final usage. That is
+why proliferating i-cells are also observed in the manubrial epidermis. The manubrial lips also bear nematocyte clusters.
+During degradation of the medusa and development of a cyst and new stolon with hydranth, the i-cells are found in the epidermis
+but never form aggregations. Even at the “4-leaf” stage, no aggregations of i-cells were observed. Quite possibly, with the onset
+of reverse development, cell proliferation stops (declines), and most of the small i-cells in the medusa stage are phagocytized. At
+the bubble and cyst stages, few i-cells were observed, so identifying them as large or small was difÏcult.
+
+
+
+
+             Figure DS1.9. Examples of i-cells in the epidermis at different stages of medusa dedifferentiation.
+             TEM. A – Cross-section through the medusa umbrella margin; the epidermal layer is thickened due
+             to the accumulation of the i-cells and nematoblasts. B – Longitudinal section above the circular canal
+             through the epidermis of the medusa umbrella margin; numerous nematoblasts at different stages of
+             differentiation can be recognized. C – I-cell in the epidermis at the bubble stage. D – Cross section of
+             the cyst wall. E – Cross section of the cyst with the growing stolon tip and epidermis on the growing
+             tip side. F – An i-cell and an i-cell with two nuclei. cc – lumen of the circular canal, ep – epidermis,
+             gd – gastrodermis, m – mesoglea, nb – nematoblasts, subep – epidermis of subumbrella, v – velum.
+             i-cells are marked with asterisks.
+
+
+1.2.6 Phalloidin staining for actin
+
+Actin-phalloidin staining of medusa samples revealed an organized striated muscle structure with circularly oriented contractile
+processes (Figure DS1.10). A layer of striated contractile processes of the epithelio-muscular cells could still be visualized at this
+stage but showed the first signs of degradation in 4-leaf/bubbles (Figure DS1.11). No organized structures of striated contractile
+processes could be detected in the cysts (Figure DS1.12).
+
+
+
+
+                                                                 13
+Figure DS1.10. The medusa subumbrella surface with a layer of circularly oriented striated con-
+tractile processes of the epithelio-muscular cells. The epithelio-muscular cells are mononucleated. The
+nuclei are characterized by globular chromatin. The medusae were labeled for actin with phalloidin
+(green) and nuclei with DAPI (magenta). Confocal laser scanning microscopy. Middle panel – overview
+of medusa. Transmitted light brightfield. On the right image, the regions enlarged in (A) and (B) are
+marked (Overlay).
+
+
+
+
+                                                  14
+Figure DS1.11. 4-leaf/bubble labeling for actin with phalloidin (green) and nuclei with DAPI (ma-
+genta). Confocal laser scanning microscopy, DIC. On the left image, the region enlarged in the lower
+panels is shown (overlay). Lower panels: left panel - merged image (DAPI, phalloidin), middle panel
+- phalloidin labeling, right panel - nuclear labeling (DAPI).
+
+
+
+
+                                                15
+            Figure DS1.12. Labeling of the late cyst with the growing tip of a stolon (central row) for actin
+            with phalloidin (green) and nuclei with DAPI (magenta). Confocal laser scanning microscopy, DIC.
+            Overview of the cyst with a new growing tip of a stolon. Light microscopy, DIC. On the left image, the
+            regions enlarged in (A) and (B) are marked (Overlay). (A) Surface of the cyst. Left panel - merged
+            image (DAPI, phalloidin). Middle panel - phalloidin labeling. Right panel - nuclear labeling (DAPI).
+            (B) Surface of the growing tip of a stolon. Left panel - merged image (DAPI, phalloidin). Middle
+            panel - phalloidin labeling. Right panel - nuclear labeling (DAPI). Lower (B) panels - enlarged stolon
+            growing tip; images were obtained at different optical depths from the upper surface. Arrowheads point
+            to the cell borders visualized by actin staining; arrows point to circular contractile elements (ce) of the
+            gastrodermal epithelio-muscular cells within the stolon tip. Numerous green vesicles and globules are
+            visible within the cells after staining with phalloidin due to autofluorescence.
+
+
+1.3 Video
+
+We were able to record several movies which capture T. dohrnii life at polyp and medusa stages (Videos DS1.1 and DS1.2) and
+during RD (Videos DS1.3 and DS1.4).
+
+            Video DS1.1. Pulsations of the late medusae buds.
+
+                         Available as a separate file in the associated Mendeley Data repository at
+                         https://data.mendeley.com/datasets/vj2gp7zpxk.
+
+
+                                                                16
+             Video DS1.2. Medusae.
+
+                          Available as a separate file in the associated Mendeley Data repository at
+                          https://data.mendeley.com/datasets/vj2gp7zpxk.
+
+             Video DS1.3. Reverse development transformation of laboratory T. dohrnii: from the shrunk medusa
+             to the early bubble stage.
+
+                      • A. The picture shows the shrinkage of the medusa bell, not from the very beginning
+                        of the process – in the between normal medusa and 4-leaf stage. The view from the
+                        side of the medusa. The bell of the medusa is translucent, the dark mass in the
+                        middle are the manubrium and the remains of the tentacles.
+                        Several processes are recognized. 1) Some epidermal cells on the surface of the bell
+                        (umbrella) lost flattened form, became rounded and migrated randomly over the
+                        surface of the umbrella. 2) The orifice of the umbrella with the tentacles has already
+                        shrunk and pulled into the rounded umbrella. 3) During progressive shrinkage the
+                        umbrella rounds at first, then transforms into the mass with four lobes – that happens
+                        due to the shortening of the radial canals that cause more pronounced shrinkage of
+                        the bell at the places of their location.
+                      • B. The same stages of medusa degradation visible from the oral pole of medusa (from
+                        the shrank umbrella orifice). At the beginning the thickened umbrella rim with
+                        shrank tentacles are shown. Inside the medusa the manubrium base with gonads
+                        and rests of the radial canals are distinguishable. Gradually the umbrella shrinks
+                        and decreases in size, the rests of the circular canal and of the tentacles lose their
+                        organization and fuse with tissue of the manubrium, forming common tissue mass
+                        at one pole of the degrading medusa.
+                      • C. The beginning is the early bubble stage viewed, perhaps, from the former aboral
+                        pole. This fragment shows gradual slow compacting of the tissue and transformation
+                        of the bubble stage into the early cyst stage. The remains of the umbrella are still
+                        distinguished with cell groups distributed over its surface. The inner space of the
+                        bubble contains the remains of the manubrium, gonads and tentacles. The tissue
+                        permanently changes its form that indicates the movement of the cells within this
+                        tissue mass.
+
+                          Available as a separate file in the associated Mendeley Data repository at
+                          https://data.mendeley.com/datasets/vj2gp7zpxk.
+
+             Video DS1.4. Intensive stolon growth was observed during the MRD after the stimulation with the
+             pan-RAS inhibitor ADT-007. The experimental timeline designates time point 0 as the moment when
+             the inhibitor was washed out, which occurred 28 hours after the initial stimulation.
+
+                          Available as a separate file in the associated Mendeley Data repository at
+                          https://data.mendeley.com/datasets/vj2gp7zpxk.
+
+
+2    Medusa reverse development in Aurelia aurita
+Although Turritopsis dohrnii is renowned for its reversible life cycle, we found that another cnidarian, representative of scypho-
+zoans, Aurelia aurita, could also undergo a similar process, although in a much lower efÏcacy and over a considerably longer
+timescale. We analyzed ultrastructural and transcriptomic data to elucidate this process and found similarities in both ultra-
+structural and molecular signatures between MRD of T. dohrnii and A. aurita, which diverged approximately 600 million years
+ago5 , including substantial overlap in activation of key genes and pathways (e.g. NFI, FoxO, apoptosis and Wnt). These parallels
+suggest that ROT relies at least in part on conserved components across cnidarians.
+
+
+
+
+                                                               17
+            Figure DS1.13. Schematic representation of Aurelia aurita life cycle.
+
+
+
+
+            Figure DS1.14. Aurelia aurita strobilation and reverse development.
+
+
+2.1   Aurelia aurita life cycle
+
+Experiments were performed on laboratory Aurelia aurita from the Black Sea. After induction of strobilation Aurelia aurita
+development passed through the specific characteristic stages.
+
+
+                                                            18
+Stages of direct and reverse development in A. aurita (Figures DS1.13, DS1.14)
+
+Direct development:
+
+  1. Polyps before the induction of strobilation (polyp, stage 1D).
+  2. Polyps 24 hours after induction (stage 2D) - no external changes in polyp morphology were observed.
+  3. The appearance of the first constriction on the polyp body under the tentacles - the beginning of strobila development (4-5
+     days after induction) (early strobila, stage 3D).
+  4. Increase in the number of constrictions, gradual shortening of polyp tentacles (4-7 days).
+  5. Appearance of lobe rudiments on disk-shaped segments (future ephyrae), and gradual complete disappearance of polyp
+     tentacles (8-10 days).
+  6. Development of the lobes on the ephyrae rudiments, differentiation of rhopalia (sense organs) (10-12 days).
+  7. Change in the strobila coloration - the ephyra “reddens”, the polyp tissues remain colorless (white) (12-14 days) (late
+     strobila, stage 4D).
+  8. Beginning of pulsation of the ephyra rudiments.
+  9. Beginning of the ephyrae separation (14-15 days).
+ 10. The beginning of the polyp tentacles restoration at the base of the strobila as the ephyrae were separated (15-17 days).
+ 11. Completion of ephyrae separation, renewal of the maternal polyp - restoration of the polyp hypostome (17-20 days).
+ 12. The freshly separated ephyrae are still inactive and look like a ”ball”, bending under the lobes (ephyra, stage 5D/1R).
+
+Reverse development:
+
+  1. Reverse development starts from freshly separated ephyrae (ephyra, stage 5D/1R).
+  2. In a day ephyrae ”open” (straighten the lobes) and begin to pulsate periodically. On the second day, ephyrae completely
+     straightened and actively pulsate, however, they could rise into the water column only by water currents (healthy ephyra
+     when some neighbour ephyrae show first signs of degradation, stage 2R). Some ephyrae were degrading at this
+     stage.
+  3. About 3-4 days after separation from the strobila, degradation of the ephyra begins. Initially, the ephyra tucks up the
+     lobes and rounds, while the umbrella slightly thickens (early degradation/RD, stage 3R). Then the umbrella begins to
+     shrink in size and ”turns out” to the aboral side. On the oral side, unchanged ephyra manubrium is clearly visible (Figure
+     DS1.15 C).
+  4. As degradation progresses, the tissues of the umbrella contract, while the manubrium does not change its size (Figure
+     DS1.15 E, F). In this case, the rests of the exumbrella epidermis invaginate at the aboral pole into the residuals of the
+     umbrella and sink into the mesoglea (Figures DS1.15 F, DS1.16 A,B) As a result, the remains of the umbrella are covered
+     from the outside by the epidermis of the subumbrella (Figure DS1.17 C). Gradually, the rests of the umbrella tissue become
+     denser and form a rounded dense structure at the aboral pole of the degrading organism. For a long time it is possible to
+     distinguish fragments of gastric filaments in the cavity of the manubrium, which are normally located at the bottom of the
+     ephyra stomach (Figure DS1.15 F).
+  5. In this state of ”manubrium” with dense tissue mass from the rests of the umbrella, the degrading ephyra can remain
+     unchanged and retain some mobility for another 5-10 days. The degradation process progresses slowly (Figure DS1.16 A,
+     B) (late degradation/RD, stage 4R and cyst, stage 5R).
+  6. In some cases, in 30-35 day after induction, the rudiments of tentacles characteristic of the polyp stage, become visible in the
+     tissue mass at the aboral pole of the degrading ephyra (Figure DS1.16 C). Slowly, within 7-10 days, such residual fragments
+     of degrading ephyra transforms into small secondary polyps (juvenile polyp after RD, stage 6R). Occasionally, residuals
+     of the ephyra manubrium remain distinguishable at the aboral pole of the secondary polyp for 3-5 days (Figure DS1.16
+     D). On the 8-10th day of differentiation, secondary polyps are able to capture, swallow and digest Artemia nauplii (polyp
+     after RD with tentacles, stage 7R).
+
+The frequency of the secondary polyps formation from the degrading ephyrae of A. aurita is rather low - at the end of the
+experiments the formation of no more than 4-8 secondary polyps out of 200 ephyra (2-4%) was observed.
+
+                                                                19
+2.2 Anatomy and ultrastructure of degrading ephyra at “manubrium” stage
+
+The umbrella of the newly separated ephyra is covered from the outside by a single-layer epidermis, which includes well-visible
+stinging cells (cnidocytes). The height of the exumbrella epidermis cells is approximately twice that of the subumbrella and
+gastrodermal epidermis (Figure DS1.17 A). In the subumbrella epidermis at a distance of approximately 50 µm from the edge of
+the central disc, a circular thickening is observed, corresponding to the layer of epithelial-muscle cells with striated contractile
+processes (Figure DS1.17 A, B). The width of this ring of epithelial-muscle cells is approximately 70-100 microns. This thickening,
+corresponding to the circular layer of epithelial-muscle cells with striated contractile processes, branches into the ephyra lobes
+(Figure DS1.18).
+On longitudinal sections of degrading ephyra at the ”manubrium” stage, it can be seen that the outer surfaces of the manubrium
+and the gastric cavity are lined with a single-layer epithelia, which do not fundamentally differ in their organization from those
+of the newly separated ephyra. The main difference between this part is a pronounced layer of mesoglea, the thickness of which
+reaches 30-50 microns in certain places. In the rests of the stomach part of the gastric cavity, gastric filaments are clearly visible,
+the ultrastructure of which testifies to their functionality (Figure DS1.19 B).
+At the aboral pole of the degrading ”manubrium”, the accumulation of dark cells in the area of the umbrella residual is clearly
+visible (Figure DS1.17 C). In addition, numerous transparent vesicles and cell fragments are found in the mesoglea of the aboral
+pole, the thickness of which reaches 20-30 µm (Figures DS1.17 C, DS1.19 A). Apparently, these are the rests of degraded cells of
+the exumbrella epidermis, which sank into the mesoglea during the contraction of the umbrella.
+Analysis of the accumulation of dark cells in the area of the umbrella residual reveals that it is formed by cells with striated
+contractile processes of the former annular layer of the subumbrella epidermis, which have lost their epithelial organization
+and sank into the mesoglea. The surface of this cluster, facing the mesoglea, lacks basal lamina (another confirmation of the
+epithelial structure loss), and there are numerous, still clearly distinguishable fragments of sarcomeres of contractile elements
+(Figures DS1.17 C, DS1.19 A, DS1.20 A,B). Most of the cytoplasm of the cells of this cluster is filled with mitochondria,
+phagosomes and fragments of degrading (or transforming) sarcomeres (Figures DS1.19 C, D, DS1.20). That is why, both on
+histological sections and in ultrastructural studies, the cytoplasm of these cells looks dark.
+The outer layer of the considered accumulation of former cells with striated contractile processes is formed by a properly organized
+layer of flattened cells with vacuoles. However, they do not form epithelium, since they are not separated from the underlying
+cells by the basal lamina (Figures DS1.19 C, D). Their cytoplasm also contains numerous mitochondria and small phagosomes
+with electron-dense contents.
+The inner cells of the cluster are characterized by numerous mitochondria, phagosomes, and fragments of sarcomeres at different
+stages of ”degradation”. It is important that virtually all mitochondria look functional, with no signs of degradation. Only
+occasionally, phagosomes containing mitochondria with signs of degradation, are observed (Figure DS1.20 D). In addition, it
+is remarkable that most of the sarcomere fragments of the contractile processes lie directly in the cytoplasm of cells, and not
+within phagosomes (not surrounded by membranes) (Figures DS1.19, DS1.20). At the same time, at the studied stage (3-4 weeks
+from the beginning of ephyra liberation, i.e. approximately 3-6 days before the probable development of a secondary polyp),
+both relatively large fragments of contractile processes, retaining clear signs of transverse striation (Figures DS1.20 A,B), and
+fragments that lose their striation and more similar to contractile processes with myofibrils belonging to the smooth type (Figures
+DS1.20 A,D) are noticeable. Thus, it can be assumed that the transformation of epithelial-muscle cells with contractile striated
+processes occurs: their contractile elements ”degrade” (disassemble).
+Few fragments of nerve cell processes, including well-distinguishable characteristic microtubules, were found in the cluster of
+”dark” cells. Comparison of the anatomy and the ultrastructure of the polyp and ephyra on the one hand, and degrading ephyra
+at the ”manubrium” stage on the other hand, shows that the main difference of the ”manubrium” stage (preceding the formation
+of a secondary polyp) is the almost complete absence of (functional) stinging cells and diminution of the number of epidermal
+epithelial-muscle cells with smooth processes (apparently due to apoptosis and phagocytosis), and the transformation of almost
+all epidermal cells with striated contractile processes. The epidermis of the manubrium and gastrodermis is apparently involved
+in the formation of the corresponding structures (epidermis of the calyx and the gastric cavity lining) of the secondary polyp.
+At the late stages (“manubrium” stage) of ephyra degradation the phagosomes are numerous, and granules of reserve nutrients
+(”lipid drops”) are observed in the cells' cytoplasm, which indicates a partial ”digestion” of cellular material.
+
+
+
+
+                                                                  20
+Figure DS1.15. Successive stages of Aurelia aurita ephyra degradation. A - young ephyra imme-
+diately after separation, lying on the substrate. B - young ephyra in the water column. C-D - the
+beginning of ephyra degradation: turning out of the umbrella to the aboral side, reduction of the
+ephyra central disc (umbrella). E - the final stages of the degradation of the ephyra umbrella, the dis-
+appearance of the lobes. F - “manubrium” stage - a rounded aggregate of tissues and gastric filaments
+represent the rests of the ephyra central disc (umbrella). Manubrium remains unchanged. cd – central
+disk (umbrella); gf – gastric filaments; l – ephyra lobes; m – manubrium; rh – rhopalium (sense organ);
+rl – rests of the lobes; ru - rests of umbrella.
+
+
+
+
+                                                  21
+Figure DS1.16. Final stages of Aurelia aurita degrading ephyra transformation into a new polyp.
+A-B - the final stages of “manubrium” degradation. C - the formation of the tentacles of a new polyp.
+D - a new polyp with an oral disc and five tentacles; rests of the ephyra manubrium are still retained
+at the aboral pole of the new polyp. m – manubrium; od – polyp oral disk; ru – rests of umbrella; tp
+– polyp tentacles.
+
+
+
+
+                                                 22
+Figure DS1.17. Anatomy of the newly separated Aurelia aurita ephyra (A, B) and the degrading
+ephyra at the “manubrium” stage (C). A - longitudinal section through the manubrium and one of the
+ephyra lobes. The inset shows an approximate location of the section. B - enlarged area highlighted in
+A. C - longitudinal section through the “manubrium” stage. cn – cnidocytes; gc – gastric cavity; gd -
+gastroderm; gd-m – manubrium gastroderm; gd-s – stomach gastroderm; gf – gastric filaments; ep-exu
+– exumbrella epiderm; ep-m – manubrium epiderm; ep-sub – subumbrella epiderm; m – manubrium;
+ms – mesoglea; rh – rhopalium; st-sub – striated epithelio-muscular cells of subumbrella.
+
+
+
+
+                                                 23
+Figure DS1.18. Actin contractile elements staining with phalloidin (green) in the newly separated
+ephyra. The pronounced transversely striated contractile elements of subumbrella epithelial-muscle
+cells form a circular structure in the central disc and send processes into the lobes. gf – gastric
+filaments; l – ephyra lobes; m – manubrium; rh – rhopalia; ste – striated contractile elements.
+
+
+
+
+                                                24
+Figure DS1.19. Ultrastructure of the degrading Aurelia aurita ephyra at the “manubrium” stage.
+TEM. A - general view of a part of the umbrella residual. B - cross section of the gastric filament. C -
+D - areas of the surface of the umbrella residual in the area of accumulation of subumbrella epithelial-
+muscle cells with striated contractile processes. cn – cnidocyst; ep-sub – subumbrella epiderm; gc-s –
+stomach gastric cavity; gd-s – stomach gastroderm; glc – gland cell; fl – flagella; f-st – fragments of
+the subumbrella striated filaments; mt – clusters of mitochondria; ms – mesoglea; n – nucleus; ph –
+phagosomes; st- sub – striated epithelio-muscular cells of subumbrella; y – ‘yolk’ granules.
+
+
+
+
+                                                  25
+Figure DS1.20. Ultrastructure of Aurelia aurita degrading ephyra at the “manubrium” stage in
+the area of accumulation of subumbrella epithelial-muscle cells with striated contractile processes.
+TEM. A-B - sections of the inner surface of the clusters of subumbrella epithelial-muscle cells with
+striated contractile processes. C-D - inner areas of the accumulation of subumbrella epithelial- muscle
+cells with striated contractile processes. f-st – fragments of the subumbrella striated filaments; mt –
+clusters of mitochondria; ms – mesoglea; n – nucleus; ph – phagosomes; sm-lon – longitudinal sections
+of sarcomeres of subumbrella striated filaments; sm-cr – cross-sections of sarcomeres of subumbrella
+striated filaments; st – sarcomeres of the subumbrella striated filaments; y – ‘yolk’ granules.
+
+
+
+
+                                                  26
+References
+1.   David, C.N., and Campbell, R.D. (1972). Cell cycle kinetics and development of Hydra attenuata: I. Epithelial cells.
+     Journal of Cell Science 11, 557–568. 10.1242/jcs.11.2.557.
+2.   Campbell, R.D., and David, C.N. (1974). Cell cycle kinetics and development of Hydra attenuata. II. Interstitial cells. J
+     Cell Sci 16, 349–358. 10.1242/jcs.16.2.349.
+3.   Campbell, R.D. (1967). Tissue dynamics of steady state growth in Hydra littoralis. I. Patterns of cell division. Dev Biol
+     15, 487–502. 10.1016/0012-1606(67)90039-5.
+4.   Kosevich, I.A. (2023). Ultrastructural and immunocytochemical evidence of a colonial nervous system in hydroids. Fron-
+     tiers in Neural Circuits 17.
+5.   Park, E., Hwang, D.-S., Lee, J.-S., Song, J.-I., Seo, T.-K., and Won, Y.-J. (2012). Estimation of divergence times in
+     cnidarian evolution based on mitochondrial protein-coding genes and the fossil record. Mol Phylogenet Evol 62, 329–345.
+     10.1016/j.ympev.2011.10.008.
+
+
+
+
+                                                            27
+

@@ -1,0 +1,116 @@
+                                 Whole-mount in situ hybridization
+
+I.​ RNA extraction, cloning and preparations for the probe synthesis.
+
+​      Total RNA was extracted from medusa-cyst stages using the Monarch® Total RNA Miniprep
+Kit. cDNA synthesis was carried out using the total RNA as a template with the ProtoScript® II First
+Strand cDNA Synthesis Kit (NEB).
+
+Specific primers for the target genes were designed using the Primer3 (Supplementary Table S7).
+Target sequences were amplified from T. dohrnii cDNA consecutively using pairs of nested primers
+(Q5 High-Fidelity DNA Polymerase, NEB) and after A-tailing (NEB) were ligated into pGEM ®-T
+easy vector (Promega). Cloned inserts were verified by Sanger sequencing.
+​
+​       Plasmids were extracted from the overnight XL1-Blue cultures using the QIAprep Spin
+Miniprep Kit (QIAGEN). The Sanger sequencing for gene verification was carried out according to
+the standard procedure with M13 forward and reverse primers.
+Gene-specific primers were used to amplify the target sequences from the plasmids (Program for
+PCR: 98 °C 30 sec -> 30 x (98 °C 10 sec -> 59 °C 30 sec -> 72 °C 30 sec) -> 72 °C 3 min).
+Subsequently inserts were checked in 2% agarose gel (Invitrogen E-Gel EX) and cleaned with
+MinElute Gel Extraction Kit (QIAGEN). The next round of PCR was carried out with specific
+primers containing SP6 (forward) or T7 (reverse) sequences. PCR products were also checked in
+2% agarose gel (Invitrogen E-Gel EX) and cleaned with MinElute Gel Extraction Kit (QIAGEN).​
+
+II.​ Probe synthesis.
+​       In vitro transcription was performed from the T7 and SP6 ends. The composition of the
+mixture for synthesis was:
+ DIG labeling mix RNA (11277073910,         1.8 µL
+ Roche)
+ RNasin ribonuclease inhibitor              0.5 µL
+ (N2111,Promega)
+ DTT (P1171, Promega)                       2 µL
+ Transcription Optimized 5X Buffer          4 µL
+ (Promega)
+ Target DNA                                 ~200 ng of purified PCR product
+ T7 (P207E, Promega) or SP6 (P1085,         1.5 µL
+ Promega) polymerase
+ DEPC-treated water                         to 20 µL
+
+Incubation time was 3.5-4 hours at 37 °C. Then DNase treatment was performed for 30 min at 37
+°C with 1.5 µL of RNase free DNase (M6101, Promega).
+​      Newly synthesized RNA-probes were cleaned using the Quick Spin columns for
+radiolabeled RNA purification (Roche). Probes were stored in 50% formamide at -80 °C.
+
+III.​ Sample fixation
+​       Animals were fixed overnight at 4 °C in the fixation buffer: 0.1M HEPES, 0.1M NaCl, 2mM
+MgSO4*7H2O, paraformaldehyde (PFA) 4%, pH 7.5. Next day all samples were washed twice with
+PBS, 5 min each wash. Then samples were immersed in PBST (Phosphate-Buffered Saline with
+0.1 % Tween-20) for 10 min.
+
+IV.​ Methanol dehydration for long-term storage at -80 °C.
+​       Samples were dehydrated in 50% MeOH for 5 minutes, then 100% MeOH for 5 minutes.
+Samples were stored in fresh 100% MeOH at -80 °C.
+V.​ In situ hybridization
+   1.​ Methanol removal.
+​       Rehydration was carried out using the gradual decreasing of methanol concentration (75%,
+50%, 25%) for 5 min each. The last wash was in PBST 2 times for 5 min each. Alternatively,
+samples from step III were used directly for proteinase K treatment.
+   2.​ Proteinase K treatment, second fixation.
+​       Proteinase K digestion was performed for 5-15 min at room temperature in 20 µg/mL of
+Proteinase K (NEB)/PBST. The reaction was stopped by incubation in glycine solution (1 mg/mL in
+PBST) for 5 min. Then samples were washed twice in PBS for 5 minutes. Second fixation was
+carried out with 4% PFA in PBS for 20 min at room temperature. After this fixation samples were
+washed 3 times with PBST, 5 min each.
+   3.​ Hybridization.
+​       Prior the hybridization samples were washed with hybridization buffer (HS buffer: 50%
+formamide, 5 x SSC, 0.1 mg/mL heparin, 1 mg/mL tRNA, 0.1% Tween-20) for 10 min at room
+temperature. Next pre-hybridization was performed for 2 h at 55 °C in a water bath. ~40h
+hybridization with ~2 ng/µL of the denatured RNA probe (in 50µL HS buffer, 5 min at 80 °C) was
+carried out at 55 °C in a water bath.
+
+*3.2 (optional) Select fixed medusae
+   Wash with PBST 3 x 10 min
+   Wash with MAB buffer 3 x 10 min
+   Smash 20 or more medusae completely in 1mL of 1% blocking buffer, store at -20 °C if
+   necessary
+   Add 2 µL Anti-DIG AP antibody and 3 mL of 1% blocking buffer (15 mL Falcon tube)
+   Incubate for 12h (overnight) at 4 °C with moderate agitation.
+   Centrifuge at 14,000 × g, 10 min (in four 1.5 mL Eppendorf tubes)
+   Use supernatant (pre-incubated antibody solution), diluted 1:1 with a fresh 1% blocking buffer
+   for the probe detection on the next day.
+
+   4.​ Washing to remove probes.
+​      Probes removal was performed by subsequent washings in preheated to 55 °C buffers with
+100% HS 10 min
+75% HS, 25% 2 x SSC, 10 min
+50% HS, 50% 2 x SSC, 10 min
+25% HS, 75% 2 x SSC, 10 min
+2 x SSC 2 x 20 min
+The last wash was carried out in a MAB buffer for 10 min at room temperature.
+
+   5.​ Antibodies incubation.
+​       Samples were incubated in 1% blocking buffer (blocking reagent (Roche)) in maleic acid
+buffer (100 mM maleic acid, 150 mM NaCl, 0.1% Tween-20, pH 7.5) for 2 hours at 4 °C. Then
+overnight incubation with the anti-DIG antibodies (1:2000-4000 in 1 mL of 1% blocking buffer, see
+also section *3.2) was carried out at 4 °C with a moderate agitation.
+
+  6.​ Substrate reaction.
+​      After antibodies incubation samples were washed 4 times with 0.1% BSA/PBS for 1h each
+wash at room temperature on a shaker platform.
+Samples were washed in 0.1% BSA/PBS for additional 24-48h at 4 °C with moderate shaking to
+remove unwanted background.
+Wash 2 times in 0.1% BSA/PBS for 45 minutes each wash, at room temperature.
+Then washed 3 times for 5 min with an equilibration buffer (0.1M tris-HCl pH 9.0, 0.1M NaCl, 50
+mM MgCl2, 0.1% Tween-20).
+​      BCIP/NBT system (Promega) or BM Purple (Roche) was used for the substrate reaction for
+the subsequent color detection. Samples were incubated in the dark, covered with aluminum foil at
+the room temperature shaker. The color was examined each 15 min. The substrate reaction was
+stopped with 10 mM EDTA in PBST after 30 min-1h.
+
+   7. Storage.
+​       Samples were washed in DEPC treated water for 5 min at room temperature. Then
+post-fixation with 4% PFA in PBS for 30 min at room temperature (or overnight at +4 °C) was
+performed. Samples were washed in PBS for 5 min at room temperature. Glycerol solutions of
+25%, 50% and 75% in PBS were used to gradually increase the concentration of glycerol in
+samples (5 min each step). Samples were stored at 4 °C in 75% glycerol.
+

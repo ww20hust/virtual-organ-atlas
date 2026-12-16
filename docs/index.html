@@ -281,6 +281,26 @@ details.tableview td,details.tableview th{padding:7px 8px}
 .fp-detail p{font-size:13.5px;color:var(--ink-2);margin:0 0 8px}
 .fp-detail .lab{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);margin:10px 0 3px}
 
+/* ---------- trajectory: from organ to mind ---------- */
+.traj-spine{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.traj-spine .step{position:relative;border-top:3px solid var(--accent)}
+.traj-spine .step .k{font-weight:700}
+.traj-spine .step p{margin:4px 0 0}
+.traj-rungs{display:grid;gap:0;border-top:1px solid var(--rule)}
+.traj-rung{display:grid;grid-template-columns:86px 1fr auto;gap:20px;align-items:start;padding:20px 16px 20px 14px;border-bottom:1px solid var(--rule);position:relative}
+.traj-rung.now{background:linear-gradient(90deg,var(--accent-wash),transparent 72%);border-radius:0 var(--radius) var(--radius) 0}
+.traj-rung .rn{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;color:var(--ink-3);padding-top:2px}
+.traj-rung .rn b{display:block;font-family:var(--font-display);font-size:30px;font-weight:500;line-height:1.05;color:var(--ink);letter-spacing:0;margin-bottom:4px}
+.traj-rung.now .rn b{color:var(--accent-ink)}
+.traj-rung h3{font-family:var(--font-display);font-size:clamp(19px,2vw,23px);font-weight:600;margin:0 0 5px;line-height:1.2}
+.traj-rung p{margin:0 0 9px;font-size:13.8px;color:var(--ink-2);max-width:820px}
+.traj-rung.now p{color:var(--ink)}
+.traj-rung .rc{display:flex;flex-wrap:wrap;gap:0}
+.traj-rung .rc .chip{margin:0 5px 4px 0;font-size:11.5px;color:var(--ink-2);background:var(--surface-2)}
+.traj-rung.now .rc .chip{color:var(--ink);background:var(--surface);border-color:var(--rule-2)}
+.traj-rung > .tag{margin-top:3px;white-space:nowrap}
+.traj-caveat{font-size:12.5px;color:var(--ink-2);border-left:3px solid var(--warn);padding:10px 14px;background:var(--surface);border-radius:0 8px 8px 0;margin:18px 0 0}
+@media (max-width:900px){.traj-spine{grid-template-columns:1fr}.traj-rung{grid-template-columns:56px 1fr}.traj-rung > .tag{grid-column:2;justify-self:start;margin-top:6px}.traj-rung .rn b{font-size:24px}}
 footer{border-top:1px solid var(--rule);margin-top:50px;padding:30px 0 50px;font-size:13px;color:var(--ink-2)}
 footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:28px}
 footer h5{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:0 0 10px}
@@ -432,9 +452,10 @@ function renderHome(app){
   // compact intro
   app.append(el('section',{class:'hero', style:'padding:40px 0 8px'},
     el('div',{class:'wrap'},
-      el('div',{class:'eyebrow'}, 'Eight virtual organs · live verifier-gated RSI'),
+      el('div',{class:'eyebrow'}, 'First-principles RSI · virtual life from organ to brain · live'),
       el('h1',{style:'font-size:clamp(30px,4vw,48px);max-width:900px', html:'Biology, simulated until it <em>learns its own rules</em>.'}),
       el('p',{class:'lede', style:'margin-top:14px;max-width:820px'}, 'Each organ is built from first principles — membrane charge balance, metabolic mass balance, receptor–ligand kill flux, paracellular conductance, feedback loop gain, stimulus–secretion coupling, spindle mechanics, gene-regulatory priming — and its phenotype library trains a compact structured twin. Below, all eight RSI loops replay 120 recorded generations in lockstep: propose a mutation, score it by 5-fold cross-validation on the calibration pool (train + dev), keep it only if it improves. ★ marks every major improvement (≥ +0.01 CV R²), and at the end every organ faces the held-out test split — never used during the loop — through the paired-bootstrap gate and two falsification probes.'),
+      el('p',{style:'margin-top:14px;font-size:14.5px;max-width:860px;color:var(--ink);line-height:1.6'}, 'The arc: ', el('b',null,'first principles'), ' → ', el('b',null,'verifier-gated RSI'), ' → ', el('b',null,'virtual organ'), ' → coupled physiology → virtual patient → ', el('b',null,'virtual human brain'), ' → ', el('b',null,'consciousness preserved'), '. Only the first step is built; every step after it is labelled for what it is. ', el('a',{href:'#trajectory', onclick:(e)=>{ e.preventDefault(); const t=document.getElementById('trajectory'); if(t) t.scrollIntoView({behavior: reduceMotion?'auto':'smooth', block:'start'}); }}, 'Jump to the ladder ↓')),
       el('p',{style:'margin-top:10px;font-size:13.5px;color:var(--ink-2)'}, el('a',{href:'#/first-principles'}, 'How first principles work here →'), ' · ', el('a',{href:'#/horizon'}, 'Where this is going: a virtual personalised human brain →'))
     )
   ));
@@ -825,7 +846,7 @@ function renderHome(app){
   }
 
   // ---------- horizon / ultimate goal ----------
-  app.append(horizonBand(true));
+  app.append(trajectorySection());
 
   // leaderboard
   const rows = organs.map((o,i)=>{
@@ -853,28 +874,51 @@ function renderHome(app){
 
 
 /* ---------- HORIZON: the long-horizon north star ---------- */
-function horizonBand(compact){
-  const sec = el('section',{id:'horizon-band'}, el('div',{class:'wrap'}));
-  const inner = el('div',{class:'vision'});
-  const left = el('div',null,
-    el('div',{class:'eyebrow', style:'margin-bottom:8px'}, 'Ultimate goal · north star'),
-    el('h3',null, 'A virtual personalised human brain — consciousness preserved.'),
-    el('p',null, 'The end state this atlas points at: a person’s own biology, modelled from their own data from molecule to organ to brain, simulated forward in time, improved by a self-correcting loop like the one on this site. If every organ of a body can be virtualised, personalised and kept learning, then a mind’s physical substrate — its brain — could in principle be modelled with a fidelity that outlasts the tissue. That is what “consciousness preserved” means here: continuity of a human mind through a faithful virtual model of the brain that carries it.'),
-    el('p',null, 'The honest position: we are eight cell- and tissue-scale simulators, two orders of magnitude of scale short of a brain. Nobody has modelled a brain at this fidelity, and nobody knows how consciousness arises from physical structure. It is a direction, not a promise — and every claim on this site is held to the same verifier gate that this north star would demand.')
+function trajectorySection(){
+  const organs = DATA.organs;
+  const ms = organs.reduce((a,o)=>a+((o.milestones||[]).filter(m=>m.gen>0).length),0);
+  const tried = organs.reduce((a,o)=>a+(((o.rsi_ops||{}).candidates_tried)||0),0);
+  const tierA = organs.filter(o=>o.tier==='A').length;
+  const sec = el('section',{id:'trajectory'}, el('div',{class:'wrap'}));
+  sec.firstChild.append(
+    el('div',{class:'sec-head'},
+      el('h2',null,'From organ to mind: first-principles virtual life'),
+      el('div',{class:'sub wide'}, 'One method at every scale — derive the law, let a verifier-gated loop search only what the law allows, gate every claim on data the loop has never seen. The rungs below are where that method is built today, and where it is headed.')
+    ),
+    el('div',{class:'traj-spine'}, [
+      ['I · First principles', 'No organ is a black box: each starts from one physical law — charge balance, mass balance, kill flux, paracellular conductance, loop gain / damping, stimulus–secretion coupling, spindle mechanics, GRN priming — and RSI may only hypothesise terms the law allows.', '#/first-principles', 'Read the derivations →'],
+      ['II · Verifier-gated RSI', 'A compact structured twin evolves which interaction genes to keep. 5-fold cross-validation on the train+dev pool decides what improves; the untouched test split, a paired-bootstrap gate and two falsification probes decide what is true.', '#/method', 'Read the method →'],
+      ['III · Virtual life', 'Each verified twin is an executable organ-level component — a map from perturbation to phenotype that can be personalised, coupled to the other organs and, at the top of the ladder, composed into a brain.', '#/horizon', 'See the full horizon →'],
+    ].map(s=>el('div',{class:'step'}, el('div',{class:'k'}, s[0]), el('p',null,s[1]), el('a',{href:s[2], style:'display:inline-block;margin-top:8px;font-size:12.5px;font-weight:600'}, s[3]))))
   );
-  const right = el('div');
-  if(compact){
-    right.append(el('ol',{class:'ladder'}, [
-      ['01','Eight virtual organs · verifier-gated RSI','built','built'],
-      ['02','Coupled multi-organ physiology (heart–liver–immune–gut–lung–β-cell axes)','next','next'],
-      ['03','A virtual patient avatar from personal omics, imaging and wearable data','far','far'],
-      ['04','A virtual personalised human brain (whole-brain, cell-resolved, dynamic)','far','far'],
-      ['05','Continuity of mind through a faithful brain model — consciousness preserved','far','far'],
-    ].map(r=>el('li',null, el('span',{class:'r'}, r[0]), el('span',{class: r[0]==='05'?'muted':''}, r[1]), el('span',{class:'st '+r[2]}, r[3])))));
-    right.append(el('p',{class:'caveat', style:'margin-top:12px'}, 'Rungs 02–05 are not built. They are the research programme this atlas is a first rung of. ', el('a',{href:'#/horizon'}, 'Read the full horizon →')));
-  }
-  inner.append(left, right);
-  sec.firstChild.append(inner);
+  const rungs = [
+    ['01','Eight virtual organs','built','Built — this site',
+      'Eight cell- and tissue-scale virtual organs, each built from first principles, each improved by 120 verifier-gated RSI generations, each judged on untouched held-out scenarios with falsification probes.',
+      [organs.length+' organs · '+tierA+' Tier A', ms+' ★ milestones', tried.toLocaleString()+' candidates tried']],
+    ['02','Coupled multi-organ physiology','next','Not built — next',
+      'The organs of this atlas share no blood, no nerves and no clock. The next rung couples them: hepatocyte lipid export to cardiomyocyte lipotoxicity, gut barrier failure to systemic inflammation to tumour immunity, β-cell pulsatility to hepatic insulin sensitivity, alveolar injury to circulating TGF-β. A coupled simulation is a virtual organism — where emergent multi-organ phenotypes such as sepsis, metabolic syndrome and cachexia would live.',
+      ['organ twins as components', 'shared blood · nerves · clock']],
+    ['03','The virtual patient avatar','far','Not built',
+      'Replace population-level virtual scenarios with one person: their genome (channel variants, HLA type, metabolic polymorphisms), labs, imaging, wearables, diet and sleep. Calibrate the organ twins to that person, keep them updated as new measurements arrive, and let the same verifier-gated RSI loop run on the person’s own data.',
+      ['personal omics + labs + wearables', 'RSI on one person’s data']],
+    ['04','The virtual personalised human brain','far','Not built — far',
+      'A whole-brain model at cell-type resolution, personalised to one individual’s connectome and physiology, simulated in health and disease. Today’s neuroscience simulates small circuits (a cortical column, a fly connectome); a whole human brain, dynamic and personal, is orders of magnitude away — in data, compute and theory. The neural-stem-cell and oocyte organs here are the smallest first steps: a GRN that decides a neural fate, a spindle that decides whether a neuron is born euploid.',
+      ['cell-type-resolved whole brain', 'personal connectome']],
+    ['05','Consciousness preserved','far','Speculative — not claimed',
+      'If rung 04 were achieved — a faithful, dynamic, personalised model of the brain that carries a mind — then the physical substrate of that mind would exist as information that could, in principle, be maintained independently of the original tissue. That is the sense in which this project takes “consciousness preservation” seriously as a long-horizon goal. It is also the rung about which the most must be said honestly: we do not know how consciousness arises from physical structure, whether a simulation of a brain would be a mind, or whether such a model could ever be faithful enough to count as continuity. The claim on this site is a direction of travel, not a prediction.',
+      ['a direction, not a deliverable']],
+  ];
+  const list = el('div',{class:'traj-rungs'});
+  rungs.forEach(r=>{
+    const no=r[0], title=r[1], kind=r[2], label=r[3], body=r[4], chips=r[5]||[];
+    list.append(el('div',{class:'traj-rung '+(kind==='built'?'now':'')},
+      el('div',{class:'rn'}, el('b',null,no), kind==='built'?'LIVE':'ROAD'),
+      el('div',null, el('h3',null,title), el('p',null,body), el('div',{class:'rc'}, chips.map(c=>el('span',{class:'chip'}, c)))),
+      el('span',{class:'tag '+(kind==='built'?'good':kind==='next'?'':'warn'), style: kind==='far'?'color:var(--ink-2);background:var(--surface-2)':''}, label)
+    ));
+  });
+  sec.firstChild.append(list,
+    el('p',{class:'traj-caveat'}, 'Rungs 02–05 are not built. They are the research programme this atlas is a first rung of. The gate is the point: if personalised models at higher rungs cannot beat simpler surrogates on data they have never seen, the direction fails — the same paired-bootstrap test this site applies to its organs, applied at every rung. ', el('a',{href:'#/horizon'}, 'Read the full horizon →')));
   return sec;
 }
 

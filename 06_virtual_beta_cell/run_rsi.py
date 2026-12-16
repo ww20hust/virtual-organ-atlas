@@ -180,7 +180,7 @@ def twin_spec():
         "glucose step x K_ATP closure drive",
         "KCa gain x CaV1.2 (burst termination)",
         "pump hinge[pump > 0.8]",
-        # --- round 3 (literature: K_ATP closure / metabolism-secretion coupling, CaV1.2 gating,
+        # --- literature pass (literature: K_ATP closure / metabolism-secretion coupling, CaV1.2 gating,
         # KCa burst termination, granule RRP recruitment, beta-cell dedifferentiation) ---
         # Residual diagnosis on the calibration pool: low-fitness (non-responder) floor and
         # K_ATP conductance x KCa interaction dominate the remaining error.
@@ -201,6 +201,12 @@ def twin_spec():
         "CaV1.2 x K_ATP (influx vs K_ATP shunt)",
         "secretory capacity x metabolic output (RRP x ATP_max)",
         "glucose step x K_ATP x KCa (triple conductance load)",
+
+        # ---- pass: PubMed/iCite literature candidates ----
+        "cAMP potentiation x CaV1.2 (potentiation x g_cal_max)",
+        "potentiation x ATP sensitivity (potentiation x atp_katp_ki)",
+        "incretin potentiation x glucose step (potentiation x g_step)",
+        "second-phase reserve (rrp_max x reserve_recruit)",
     ]
 
     def base_fn(X):
@@ -255,7 +261,7 @@ def twin_spec():
             gkca * gcal,
             np.maximum(0.0, pump - 0.8),
         ]
-        # ---- round-3 candidates ----
+        # ---- later-pass candidates ----
         kg = np.exp(X[:, 0]); kgca = np.exp(X[:, 3]); kdr = np.exp(X[:, 2]); kcal = np.exp(X[:, 1])
         gs = X[:, 12]; km2 = np.exp(X[:, 13]); atpm = np.exp(X[:, 5]); ki2 = np.exp(X[:, 6])
         rrp2 = np.exp(X[:, 8]); rec2 = X[:, 9]; pot2 = X[:, 10]; gb = np.exp(X[:, 11])
@@ -280,6 +286,14 @@ def twin_spec():
             rrp2 * atpm,
             gs * kg * kgca,
         ]
+
+        # ---- pass: literature (GLP-1/GIP cAMP potentiation of CaV1.2 and granule recruitment; ATP/K_ATP sensitivity)
+        cols += [
+            pot2 * kcal,
+            pot2 * ki2,
+            pot2 * gs,
+            rrp2 * rec2,
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -287,8 +301,7 @@ def twin_spec():
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
         base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
-        notes="Metabolic–electrical β-cell model: glucose→ATP→K_ATP closure→CaV1.2 bursting→Ca²⁺-triggered insulin granule exocytosis. "
-              "Hypothesis space v3 adds latent stimulus–secretion quantities (ATP fold, K_ATP open fraction, excitability ratio) and K_ATP/KCa coupling terms.",
+        notes="Hypothesis space adds latent stimulus-secretion quantities, K_ATP/KCa coupling and incretin-potentiation terms.",
     )
 
 def main(quick=False):
@@ -316,11 +329,22 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
+    # ---- successive pass: resume from the architecture kept by the previous pass ----
+    import json as _json
+    _prev_path = os.path.join(out_dir, "prev_architecture.json")
+    prev_genes = None
+    if os.path.exists(_prev_path):
+        try:
+            prev_genes = _json.load(open(_prev_path)).get("genes")
+        except Exception:
+            prev_genes = None
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261220, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
                     milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90,
+                    sign_audit=True, dedupe_candidates=True,
+                    init_genes=prev_genes)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== β-cell RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

@@ -1,0 +1,308 @@
+{
+ "query": "circadian clock beta cell insulin secretion",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "31839570",
+   "doi": "10.1016/j.stem.2019.11.011",
+   "title": "Circadian Entrainment Triggers Maturation of Human In Vitro Islets.",
+   "year": 2020,
+   "journal": "Cell stem cell",
+   "iso": "Cell Stem Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Alvarez-Dominguez JR",
+    "Donaghey J",
+    "Rasouli N",
+    "Kenty JHR"
+   ],
+   "abstract": "Stem-cell-derived tissues could transform disease research and therapy, yet most methods generate functionally immature products. We investigate how human pluripotent stem cells (hPSCs) differentiate into pancreatic islets in vitro by profiling DNA methylation, chromatin accessibility, and histone modification changes. We find that enhancer potential is reset upon lineage commitment and show how pervasive epigenetic priming steers endocrine cell fates. Modeling islet differentiation and maturation regulatory circuits reveals genes critical for generating endocrine cells and identifies circadian control as limiting for in vitro islet function. Entrainment to circadian feeding/fasting cycles triggers islet metabolic maturation by inducing cyclic synthesis of energy metabolism and insulin secretion effectors, including antiphasic insulin and glucagon pulses. Following entrainment, hPSC-derived islets gain persistent chromatin changes and rhythmic insulin responses with a raised glucose threshold, a hallmark of functional maturity, and function within days of transplantation. Thus, hPSC-derived tissues are amenable to functional improvement by circadian modulation.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 152,
+   "rcr": 5.343561874476599,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35034472",
+   "doi": "10.1161/CIRCULATIONAHA.121.056076",
+   "title": "Myocardial Rev-erb-Mediated Diurnal Metabolic Rhythm and Obesity Paradox.",
+   "year": 2022,
+   "journal": "Circulation",
+   "iso": "Circulation",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Song S",
+    "Tien CL",
+    "Cui H",
+    "Basil P"
+   ],
+   "abstract": "The nuclear receptor Rev-erbα/β, a key component of the circadian clock, emerges as a drug target for heart diseases, but the function of cardiac Rev-erb has not been studied in vivo. Circadian disruption is implicated in heart diseases, but it is unknown whether cardiac molecular clock dysfunction is associated with the progression of any naturally occurring human heart diseases. Obesity paradox refers to the seemingly protective role of obesity for heart failure, but the mechanism is unclear. We generated mouse lines with cardiac-specific Rev-erbα/β knockout (KO), characterized cardiac phenotype, conducted multi-omics (RNA-sequencing, chromatin immunoprecipitation sequencing, proteomics, and metabolomics) analyses, and performed dietary and pharmacological rescue experiments to assess the time-of-the-day effects. We compared the temporal pattern of cardiac clock gene expression with the cardiac dilation severity in failing human hearts. KO mice display progressive dilated cardiomyopathy and lethal heart failure. Inducible ablation of Rev-erbα/β in adult hearts causes similar phenotypes. Impaired fatty acid oxidation in the KO myocardium, in particular, in the light cycle, precedes contractile dysfunctions with a reciprocal overreliance on carbohydrate utilization, in particular, in the dark cycle. Increasing dietary lipid or sugar supply in the dark cycle does not affect cardiac dysfunctions in KO mice. However, obesity coupled with systemic insulin resistance paradoxically ameliorates cardiac dysfunctions in KO mice, associated with rescued expression of lipid oxidation ",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 83,
+   "rcr": 6.099633597154339,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33762728",
+   "doi": "10.1038/s41586-021-03358-w",
+   "title": "REV-ERB in GABAergic neurons controls diurnal hepatic insulin sensitivity.",
+   "year": 2021,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ding G",
+    "Li X",
+    "Hou X",
+    "Zhou W"
+   ],
+   "abstract": "Systemic insulin sensitivity shows a diurnal rhythm with a peak upon waking1,2. The molecular mechanism that underlies this temporal pattern is unclear. Here we show that the nuclear receptors REV-ERB-α and REV-ERB-β (referred to here as 'REV-ERB') in the GABAergic (γ-aminobutyric acid-producing) neurons in the suprachiasmatic nucleus (SCN) (SCNGABA neurons) control the diurnal rhythm of insulin-mediated suppression of hepatic glucose production in mice, without affecting diurnal eating or locomotor behaviours during regular light-dark cycles. REV-ERB regulates the rhythmic expression of genes that are involved in neurotransmission in the SCN, and modulates the oscillatory firing activity of SCNGABA neurons. Chemogenetic stimulation of SCNGABA neurons at waking leads to glucose intolerance, whereas restoration of the temporal pattern of either SCNGABA neuron firing or REV-ERB expression rescues the time-dependent glucose metabolic phenotype caused by REV-ERB depletion. In individuals with diabetes, an increased level of blood glucose after waking is a defining feature of the 'extended dawn phenomenon'3,4. Patients with type 2 diabetes with the extended dawn phenomenon exhibit a differential temporal pattern of expression of REV-ERB genes compared to patients with type 2 diabetes who do not have the extended dawn phenomenon. These findings provide mechanistic insights into how the central circadian clock regulates the diurnal rhythm of hepatic insulin sensitivity, with implications for our understanding of the extended dawn phenomenon in type 2 diabetes.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 76,
+   "rcr": 4.225022131205817,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39173955",
+   "doi": "10.1016/j.jhep.2024.07.034",
+   "title": "Targeting the liver clock improves fibrosis by restoring TGF-β signaling.",
+   "year": 2025,
+   "journal": "Journal of hepatology",
+   "iso": "J Hepatol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Crouchet E",
+    "Dachraoui M",
+    "Jühling F",
+    "Roehlen N"
+   ],
+   "abstract": "Liver fibrosis is the major driver of hepatocellular carcinoma and liver disease-related death. Approved antifibrotic therapies are absent and compounds in development have limited efficacy. Increased TGF-β signaling drives collagen deposition by hepatic stellate cells (HSCs)/myofibroblasts. Here, we aimed to dissect the role of the circadian clock (CC) in controlling TGF-β signaling and liver fibrosis. Using CC-mutant mice, enriched HSCs and myofibroblasts obtained from healthy and fibrotic mice in different CC phases and loss-of-function studies in human hepatocytes and myofibroblasts, we investigated the relationship between CC and TGF-β signaling. We explored hepatocyte-myofibroblast communication through bioinformatic analyses of single-nuclei transcriptomes and performed validation in cell-based models. Using mouse models for MASH (metabolic dysfunction-associated steatohepatitis)-related fibrosis and spheroids from patients with liver disease, we performed proof-of-concept studies to validate pharmacological targetability and clinical translatability. We discovered that the CC oscillator temporally gates TGF-β signaling and this regulation is broken in fibrosis. We demonstrate that HSCs and myofibroblasts contain a functional CC with rhythmic expression of numerous genes, including fibrogenic genes. Perturbation studies in hepatocytes and myofibroblasts revealed a reciprocal relationship between TGF-β activation and CC perturbation, which was confirmed in patient-derived ex vivo and in vivo models. Pharmacological modulation of CC-TGF-β signaling inhibited fibrosis i",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 57,
+   "rcr": 14.424084820859251,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34343629",
+   "doi": "10.1016/j.pneurobio.2021.102129",
+   "title": "The role of circadian rhythm in choroid plexus functions.",
+   "year": 2021,
+   "journal": "Progress in neurobiology",
+   "iso": "Prog Neurobiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Quintela T",
+    "Furtado A",
+    "Duarte AC",
+    "Gonçalves I"
+   ],
+   "abstract": "For several years, a great effort has been devoted to understand how circadian oscillations in physiological processes are determined by the circadian clock system. This system is composed by the master clock at the suprachiasmatic nucleus which sets the pace and tunes peripheral clocks in several organs. It was recently demonstrated that the choroid plexus epithelial cells that compose the blood-cerebrospinal fluid barrier hold a circadian clock which might control their multiple functions with implications for the maintenance of brain homeostasis. However, the choroid plexus activities regulated by its inner clock are still largely unknown. In this review, we propose that several choroid plexus functions might be regulated by the circadian clock, alike in other tissues. We provide evidences that the timing of cerebrospinal fluid secretion, clearance of amyloid-beta peptides and xenobiotics, and the barrier function of the blood-cerebrospinal fluid barrier are regulated by the circadian clock. These data, highlight that the circadian regulation of the blood-cerebrospinal fluid barrier must be taken into consideration for enhancing drug delivery to central nervous system disorders.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 40,
+   "rcr": 2.7885301156642748,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.8"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39665757",
+   "doi": "10.1073/pnas.2417678121",
+   "title": "Genetic synchronization of the brain and liver molecular clocks defend against chrono-metabolic disease.",
+   "year": 2024,
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "iso": "Proc Natl Acad Sci U S A",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Woodie LN",
+    "Alberto AJ",
+    "Krusen BM",
+    "Melink LC"
+   ],
+   "abstract": "Nearly every cell of the body contains a circadian clock mechanism that is synchronized with the light-entrained clock in the suprachiasmatic nucleus (SCN). Desynchrony between the SCN and the external environment leads to metabolic dysfunction in shift workers. Similarly, mice with markedly shortened endogenous period due to the deletion of circadian REV-ERBα/β nuclear receptors in the SCN (SCN DKO) exhibit increased sensitivity to diet-induced obesity (DIO) on a 24 h light:dark cycle while mice with REV-ERBs deleted in hepatocytes (HepDKO) display exacerbated hepatosteatosis in response to a high-fat diet. Here, we show that inducing deletion of hepatocyte REV-ERBs in SCN DKO mice (Hep-SCN DDKO) rescued the exacerbated DIO and hepatic triglyceride accumulation, without affecting the shortened behavioral period. These findings suggest that metabolic disturbances due to environmental desynchrony with the central clock are due to effects on peripheral clocks which can be mitigated by matching peripheral and central clock periods even in a desynchronous environment. Thus, maintaining synchrony within an organism, rather than between endogenous and exogenous clocks, may be a viable target for the treatment of metabolic disorders associated with circadian disruption.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 1.0667030989624895,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41427288",
+   "doi": "10.64898/2025.12.08.693074",
+   "title": "The circadian clock regulates scavenging of fluid-borne substrates by brain border-associated macrophages.",
+   "year": 2025,
+   "journal": "bioRxiv : the preprint server for biology",
+   "iso": "bioRxiv",
+   "type": "preprint",
+   "preprint": true,
+   "authors": [
+    "Barr HJ",
+    "Caldwell SK",
+    "Reimertz JM",
+    "Depp C"
+   ],
+   "abstract": "Circadian disruptions perturb the brain and immune system and increase the risk of developing Alzheimer's Disease (AD), yet whether this involves dysregulation of brain immunity remains less clear. Here, we perform single-cell RNA sequencing of the brain immune compartment around the day-night cycle and identify brain border-associated macrophages (BAMs) as highly rhythmic cells. During the rest phase, we find that BAMs exhibit coordinated upregulation of endocytic genes and enhanced uptake of extracellular fluid-borne material including amyloid-beta (Aβ). Rhythmicity in BAM scavenging is regulated by the clock gene Bmal1, mediated by the endocytic receptor CD206, and perturbed with age. In a mouse model of AD, we show that deletion of Bmal1 in BAMs worsens perivascular and leptomeningeal Aβ plaque burden. Our results identify endocytosis as a specialized and rhythmic BAM function and identify perturbed timing of brain border immune functions as a potential mechanism by which circadian disruptions precipitate amyloidosis.",
+   "ptypes": [
+    "Journal Article",
+    "Preprint"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 0.8327991905588924,
+   "quality": "preprint",
+   "quality_reasons": [
+    "preprint"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34534278",
+   "doi": "10.1210/endocr/bqab199",
+   "title": "Metabolic Homeostasis: It's All in the Timing.",
+   "year": 2022,
+   "journal": "Endocrinology",
+   "iso": "Endocrinology",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Brubaker PL",
+    "Martchenko A"
+   ],
+   "abstract": "Cross-talk between peripheral tissues is essential to ensure the coordination of nutrient intake with disposition during the feeding period, thereby preventing metabolic disease. This mini-review considers the interactions between the key peripheral tissues that constitute the metabolic clock, each of which is considered in a separate mini-review in this collation of articles published in Endocrinology in 2020 and 2021, by Martchenko et al (Circadian rhythms and the gastrointestinal tract: relationship to metabolism and gut hormones); Alvarez et al (The microbiome as a circadian coordinator of metabolism); Seshadri and Doucette (Circadian regulation of the pancreatic beta cell); McCommis et al (The importance of keeping time in the liver); Oosterman et al (The circadian clock, shift work, and tissue-specific insulin resistance); and Heyde et al (Contributions of white and brown adipose tissues to the circadian regulation of energy metabolism). The use of positive- and negative-feedback signals, both hormonal and metabolic, between these tissues ensures that peripheral metabolic pathways are synchronized with the timing of food intake, thus optimizing nutrient disposition and preventing metabolic disease. Collectively, these articles highlight the critical role played by the circadian clock in maintaining metabolic homeostasis.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 0.7294611721197326,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39075492",
+   "doi": "10.1186/s12915-024-01961-7",
+   "title": "Somatostatin signalling coordinates energy metabolism allocation to reproduction in zebrafish.",
+   "year": 2024,
+   "journal": "BMC biology",
+   "iso": "BMC Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chen J",
+    "Zhao W",
+    "Cao L",
+    "Martins RST"
+   ],
+   "abstract": "Energy allocation between growth and reproduction determines puberty onset and fertility. In mammals, peripheral hormones such as leptin, insulin and ghrelin signal metabolic information to the higher centres controlling gonadotrophin-releasing hormone neurone activity. However, these observations could not be confirmed in lower vertebrates, suggesting that other factors may mediate the energetic trade-off between growth and reproduction. A bioinformatic and experimental study suggested co-regulation of the circadian clock, reproductive axis and growth-regulating genes in zebrafish. While loss-of-function of most of the identified co-regulated genes had no effect or only had mild effects on reproduction, no such information existed about the co-regulated somatostatin, well-known for its actions on growth and metabolism. We show that somatostatin signalling is pivotal in regulating fecundity and metabolism. Knock-out of zebrafish somatostatin 1.1 (sst1.1) and somatostatin 1.2 (sst1.2) caused a 20-30% increase in embryonic primordial germ cells, and sst1.2-/- adults laid 40% more eggs than their wild-type siblings. The sst1.1-/- and sst1.2-/- mutants had divergent metabolic phenotypes: the former had 25% more pancreatic α-cells, were hyperglycaemic and glucose intolerant, and had increased adipocyte mass; the latter had 25% more pancreatic β-cells, improved glucose clearance and reduced adipocyte mass. We conclude that somatostatin signalling regulates energy metabolism and fecundity through anti-proliferative and modulatory actions on primordial germ cells, pancreatic insuli",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 0.9547691110682078,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33262142",
+   "doi": "10.1101/gad.345769.120",
+   "title": "A window in time for β-cell regeneration.",
+   "year": 2020,
+   "journal": "Genes & development",
+   "iso": "Genes Dev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Weidemann BJ",
+    "Bass J"
+   ],
+   "abstract": "In vivo regeneration of β cells provides hope for self-renewal of functional insulin-secreting cells following β-cell failure, a historically fatal condition now sustainable only by administration of exogenous insulin. Despite advances in the treatment of diabetes mellitus, the path toward endogenous renewal of β-cell populations has remained elusive. Intensive efforts have focused on elucidating pancreatic transcriptional programs that can drive the division and (trans-)differentiation of non-β cells to produce insulin. A surprise has been the identification of an essential role of the molecular circadian clock in the regulation of competent insulin-producing β cells. In this issue of Genes & Development, work by Petrenko and colleagues (pp. 1650-1665) now shows a requirement for the intrinsic clock in the regenerative capacity of insulin-producing cells following genetic ablation of β cells. These studies raise the possibility that enhancing core clock activity may provide an adjuvant in cell replacement therapies.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Comment"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.027532957409556254,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 6.5 y"
+   ]
+  }
+ ]
+}

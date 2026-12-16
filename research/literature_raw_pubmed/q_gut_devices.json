@@ -1,0 +1,305 @@
+{
+ "query": "gut-on-chip intestinal barrier TEER drug toxicity",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "38876106",
+   "doi": "10.1016/j.stem.2024.05.007",
+   "title": "Bioengineered human colon organoids with in vivo-like cellular complexity and function.",
+   "year": 2024,
+   "journal": "Cell stem cell",
+   "iso": "Cell Stem Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Mitrofanova O",
+    "Nikolaev M",
+    "Xu Q",
+    "Broguiere N"
+   ],
+   "abstract": "Organoids and organs-on-a-chip have emerged as powerful tools for modeling human gut physiology and disease in vitro. Although physiologically relevant, these systems often lack the environmental milieu, spatial organization, cell type diversity, and maturity necessary for mimicking human intestinal mucosa. To instead generate models closely resembling in vivo tissue, we herein integrated organoid and organ-on-a-chip technology to develop an advanced human organoid model, called \"mini-colons.\" By employing an asymmetric stimulation with growth factors, we greatly enhanced tissue longevity and replicated in vivo-like diversity and patterning of proliferative and differentiated cell types. Mini-colons contain abundant mucus-producing goblet cells and, signifying mini-colon maturation, single-cell RNA sequencing reveals emerging mature and functional colonocytes. This methodology is expanded to generate microtissues from the small intestine and incorporate additional microenvironmental components. Finally, our bioengineered organoids provide a precise platform to systematically study human gut physiology and pathology, and a reliable preclinical model for drug safety assessment.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 97,
+   "rcr": 12.272955590051192,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33761417",
+   "doi": "10.1016/j.bios.2021.113156",
+   "title": "Gut-on-a-chip: Mimicking and monitoring the human intestine.",
+   "year": 2021,
+   "journal": "Biosensors & bioelectronics",
+   "iso": "Biosens Bioelectron",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Marrero D",
+    "Pujol-Vila F",
+    "Vera D",
+    "Gabriel G"
+   ],
+   "abstract": "Over the last few years, the intestine has been extensively studied using in vitro microfluidic systems, commonly known as gut-on-a-chip (GOC) devices. This interest has been due not only to the importance of the intestine's proper functions but also to the relationship that this organ and the microbiota that inhabits it has with the rest of the body's organs. The increased complexity of these in vitro systems, together with the need to improve our understanding of intestinal physiology interdependencies, has led to greater focus on the integration of biosensors within these devices. However, the current number of GOC devices with integrated sensors for monitoring relevant physiological parameters are very limited and demand the use of external analytical techniques that delay the analysis and prevent real-time decision-making. This paper reviews the various materials, technologies, and structures that have been used both for mimicking the physiology of the intestine and monitoring relevant physiological parameters, such as permeability of the gut barrier, dissolved oxygen concentration, cytokines profile and the production of microbial short-chain fatty acids. We also propose alternative biosensing techniques demonstrated in other in vitro and lab-on-a-chip devices that could be translated to GOC models. A critical analysis of the requirements, limitations, and current challenges on the microenvironment replication and monitorization of GOC models is included, with a particular focus on the physiological parameters and biomarkers that should be detected simultaneously in r",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 87,
+   "rcr": 5.925253977412414,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 5.9"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32761043",
+   "doi": "10.1039/d0lc00417k",
+   "title": "Neutrophilic infiltration in organ-on-a-chip model of tissue inflammation.",
+   "year": 2020,
+   "journal": "Lab on a chip",
+   "iso": "Lab Chip",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gjorevski N",
+    "Avignon B",
+    "Gérard R",
+    "Cabon L"
+   ],
+   "abstract": "The multiphasic etiology of tissue inflammation and the fundamental immunological differences between species render inflammatory pathologies difficult to recapitulate in animal models, and account for the paucity of therapies that are successfully translated from rodents to humans. Here, we present a human-relevant organ-on-a-chip platform for experimental inflammatory diseases. We created an immunocompetent in vitro gut model by incorporating intestinal epithelial and immune cells into microfluidic chambers that permit cell movement across an extracellular matrix (ECM) and fluidic channels. This is the first model that integrates a mucosal barrier, a three-dimensional ECM, resident and infiltrating immune cells, and simulates a functional crosstalk that ultimately triggers cellular processes representative of inflammation. Under homeostatic conditions, enterocytes form a tight epithelium and subepithelial macrophages are non-activated. Introduction of pro-inflammatory mediators triggers macrophage activation and inflammation-induced intestinal barrier leakiness. Neutrophils in a parallel, matrix-separated non-epithelial channel are attracted by such a pro-inflammatory microenvironment and migrate through the extracellular matrix, further exacerbating tissue inflammation and damage. With this model, we provide the foundations to recapitulate and investigate the onset of tissue inflammation in a controlled, human-relevant system.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 63,
+   "rcr": 2.9722554547079065,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38452399",
+   "doi": "10.1002/adhm.202303943",
+   "title": "An Organ-on-Chip Platform for Simulating Drug Metabolism Along the Gut-Liver Axis.",
+   "year": 2024,
+   "journal": "Advanced healthcare materials",
+   "iso": "Adv Healthc Mater",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lucchetti M",
+    "Aina KO",
+    "Grandmougin L",
+    "Jäger C"
+   ],
+   "abstract": "The human microbiome significantly influences drug metabolism through the gut-liver axis, leading to modified drug responses and potential toxicity. Due to the complex nature of the human gut environment, the understanding of microbiome-driven impacts on these processes is limited. To address this, a multiorgan-on-a-chip (MOoC) platform that combines the human microbial-crosstalk (HuMiX) gut-on-chip (GoC) and the Dynamic42 liver-on-chip (LoC), mimicking the bidirectional interconnection between the gut and liver known as the gut-liver axis, is introduced. This platform supports the viability and functionality of intestinal and liver cells. In a proof-of-concept study, the metabolism of irinotecan, a widely used colorectal cancer drug, is imitated within the MOoC. Utilizing liquid chromatography coupled to tandem mass spectrometry (LC-MS/MS), irinotecan metabolites are tracked, confirming the platform's ability to represent drug metabolism along the gut-liver axis. Further, using the authors' gut-liver platform, it is shown that the colorectal cancer-associated gut bacterium, Escherichia coli, modifies irinotecan metabolism through the transformation of its inactive metabolite SN-38G into its toxic metabolite SN-38. This platform serves as a robust tool for investigating the intricate interplay between gut microbes and pharmaceuticals, offering a representative alternative to animal models and providing novel drug development strategies.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 54,
+   "rcr": 7.807463719404368,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 7.8"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38907996",
+   "doi": "10.1016/j.celrep.2024.114247",
+   "title": "An iPSC-derived small intestine-on-chip with self-organizing epithelial, mesenchymal, and neural cells.",
+   "year": 2024,
+   "journal": "Cell reports",
+   "iso": "Cell Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Moerkens R",
+    "Mooiweer J",
+    "Ramírez-Sánchez AD",
+    "Oelen R"
+   ],
+   "abstract": "Human induced pluripotent stem cell (hiPSC)-derived intestinal organoids are valuable tools for researching developmental biology and personalized therapies, but their closed topology and relative immature state limit applications. Here, we use organ-on-chip technology to develop a hiPSC-derived intestinal barrier with apical and basolateral access in a more physiological in vitro microenvironment. To replicate growth factor gradients along the crypt-villus axis, we locally expose the cells to expansion and differentiation media. In these conditions, intestinal epithelial cells self-organize into villus-like folds with physiological barrier integrity, and myofibroblasts and neurons emerge and form a subepithelial tissue in the bottom channel. The growth factor gradients efficiently balance dividing and mature cell types and induce an intestinal epithelial composition, including absorptive and secretory lineages, resembling the composition of the human small intestine. This well-characterized hiPSC-derived intestine-on-chip system can facilitate personalized studies on physiological processes and therapy development in the human small intestine.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 52,
+   "rcr": 7.364164716353737,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39714032",
+   "doi": "10.1080/19490976.2024.2434685",
+   "title": "Development of a Caco-2-based intestinal mucosal model to study intestinal barrier properties and bacteria-mucus interactions.",
+   "year": 2025,
+   "journal": "Gut microbes",
+   "iso": "Gut Microbes",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Floor E",
+    "Su J",
+    "Chatterjee M",
+    "Kuipers ES"
+   ],
+   "abstract": "The intestinal mucosal barrier is a dynamic system that allows nutrient uptake, stimulates healthy microbe-host interactions, and prevents invasion by pathogens. The mucosa consists of epithelial cells connected by cellular junctions that regulate the passage of nutrients covered by a mucus layer that plays an important role in host-microbiome interactions. Mimicking the intestinal mucosa for in vitro assays, particularly the generation of a mucus layer, has proven to be challenging. The intestinal cell-line Caco-2 is widely used in academic and industrial laboratories due to its capacity to polarize, form an apical brush border, and reproducibly grow into confluent cell layers in different culture systems. However, under normal culture conditions, Caco-2 cultures lack a mucus layer. Here, we demonstrate for the first time that Caco-2 cultures can form a robust mucus layer when cultured under air-liquid interface (ALI) conditions on Transwell inserts with addition of vasointestinal peptide (VIP) in the basolateral compartment. We demonstrate that unique gene clusters are regulated in response to ALI and VIP single stimuli, but the ALI-VIP combination treatment resulted in a significant upregulation of multiple mucin genes and proteins, including secreted MUC2 and transmembrane mucins MUC13 and MUC17. Expression of tight junction proteins was significantly altered in the ALI-VIP condition, leading to increased permeability to small molecules. Commensal Lactiplantibacillus plantarum bacteria closely associated with the Caco-2 mucus layer and differentially colonized the surfa",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 29,
+   "rcr": 9.169042196082687,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33861228",
+   "doi": "10.1039/d0lc01289k",
+   "title": "Measuring barrier function in organ-on-chips with cleanroom-free integration of multiplexable electrodes.",
+   "year": 2021,
+   "journal": "Lab on a chip",
+   "iso": "Lab Chip",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bossink EGBM",
+    "Zakharova M",
+    "de Bruijn DS",
+    "Odijk M"
+   ],
+   "abstract": "Transepithelial/transendothelial electrical resistance (TEER) measurements can be applied in organ-on-chips (OoCs) to estimate the barrier properties of a tissue or cell layer in a continuous, non-invasive, and label-free manner. Assessing the barrier integrity in in vitro models is valuable for studying and developing barrier targeting drugs. Several systems for measuring the TEER have been shown, but each of them having their own drawbacks. This article presents a cleanroom-free fabrication method for the integration of platinum electrodes in a polydimethylsiloxane OoC, allowing the real-time assessment of the barrier function by employing impedance spectroscopy. The proposed method and electrode arrangement allow visual inspection of the cells cultured in the device at the site of the electrodes, and multiplexing of both the electrodes in one OoC and the number of OoCs in one device. The effectiveness of our system is demonstrated by lining the OoC with intestinal epithelial cells, creating a gut-on-chip, where we monitored the formation, as well as the disruption and recovery of the cell barrier during a 21 day culture period. The application is further expanded by creating a blood-brain-barrier, to show that the proposed fabrication method can be applied to monitor the barrier formation in the OoC for different types of biological barriers.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 28,
+   "rcr": 1.9044087414755462,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32395365",
+   "doi": "10.4110/in.2020.20.e13",
+   "title": "Microphysiological Engineering of Immune Responses in Intestinal Inflammation.",
+   "year": 2020,
+   "journal": "Immune network",
+   "iso": "Immune Netw",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ambrosini YM",
+    "Shin W",
+    "Min S",
+    "Kim HJ"
+   ],
+   "abstract": "The epithelial barrier in the gastrointestinal (GI) tract is a protective interface that endures constant exposure to the external environment while maintaining its close contact with the local immune system. Growing evidence has suggested that the intercellular crosstalk in the GI tract contributes to maintaining the homeostasis in coordination with the intestinal microbiome as well as the tissue-specific local immune elements. Thus, it is critical to map the complex crosstalks in the intestinal epithelial-microbiome-immune (EMI) axis to identify a pathological trigger in the development of intestinal inflammation, including inflammatory bowel disease. However, deciphering a specific contributor to the onset of pathophysiological cascades has been considerably hindered by the challenges in current in vivo and in vitro models. Here, we introduce various microphysiological engineering models of human immune responses in the EMI axis under the healthy conditions and gut inflammation. As a prospective model, we highlight how the human \"gut inflammation-on-a-chip\" can reconstitute the pathophysiological immune responses and contribute to understanding the independent role of inflammatory factors in the EMI axis on the initiation of immune responses under barrier dysfunction. We envision that the microengineered immune models can be useful to build a customizable patient's chip for the advance in precision medicine.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 19,
+   "rcr": 0.9795051316062606,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37317109",
+   "doi": "10.3390/microorganisms11051134",
+   "title": "Microfluidics: Insights into Intestinal Microorganisms.",
+   "year": 2023,
+   "journal": "Microorganisms",
+   "iso": "Microorganisms",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Qi P",
+    "Lv J",
+    "Yan X",
+    "Bai L"
+   ],
+   "abstract": "Microfluidics is a system involving the treatment or manipulation of microscale (10-9 to 10-18 L) fluids using microchannels (10 to 100 μm) contained on a microfluidic chip. Among the different methodologies used to study intestinal microorganisms, new methods based on microfluidic technology have been receiving increasing attention in recent years. The intestinal tracts of animals are populated by a vast array of microorganisms that have been established to play diverse functional roles beneficial to host physiology. This review is the first comprehensive coverage of the application of microfluidics technology in intestinal microbial research. In this review, we present a brief history of microfluidics technology and describe its applications in gut microbiome research, with a specific emphasis on the microfluidic technology-based intestine-on-a-chip, and also discuss the advantages and application prospects of microfluidic drug delivery systems in intestinal microbial research.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 12,
+   "rcr": 1.3690690158378966,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34520008",
+   "doi": "10.1007/978-1-0716-1693-2_6",
+   "title": "Intestinal Epithelium Tubules on a Chip.",
+   "year": 2022,
+   "journal": "Methods in molecular biology (Clifton, N.J.)",
+   "iso": "Methods Mol Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kosim K",
+    "Schilt I",
+    "Lanz HL",
+    "Vulto P"
+   ],
+   "abstract": "The study of epithelial barrier properties in the human body is of paramount interest to a range of disciplines, including disease modeling, drug transport studies, toxicology, developmental biology, and regenerative biology. Current day in vitro studies largely rely on growing epithelial cells in a static environment on membrane cell culture inserts. With the advancement of microfluidic and organ-on-a-chip techniques it became possible to culture 3D intestinal tubules directly against an extracellular matrix (ECM) under flow and without the need for artificial membranes. Here we describe detailed protocols for culturing epithelial tubules in a high-throughput format, assessing their permeability and marker expression. The platform harbors 40 independent microfluidic chips in a microtiter plate format. The resulting 40 epithelial tubules are analyzed in parallel using a high-content microscopy. Protocols described here allow for adoption and routine application of microfluidic techniques by nonspecialized end-users.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 0.4697523459940793,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

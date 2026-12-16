@@ -1,0 +1,302 @@
+{
+ "query": "alveolar fluid clearance epithelium model",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "36138145",
+   "doi": "10.1038/s41563-022-01360-9",
+   "title": "Nanoparticle-modified microrobots for in vivo antibiotic delivery to treat acute bacterial pneumonia.",
+   "year": 2022,
+   "journal": "Nature materials",
+   "iso": "Nat Mater",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang F",
+    "Zhuang J",
+    "Li Z",
+    "Gong H"
+   ],
+   "abstract": "Bioinspired microrobots capable of actively moving in biological fluids have attracted considerable attention for biomedical applications because of their unique dynamic features that are otherwise difficult to achieve by their static counterparts. Here we use click chemistry to attach antibiotic-loaded neutrophil membrane-coated polymeric nanoparticles to natural microalgae, thus creating hybrid microrobots for the active delivery of antibiotics in the lungs in vivo. The microrobots show fast speed (>110 µm s-1) in simulated lung fluid and uniform distribution into deep lung tissues, low clearance by alveolar macrophages and superb tissue retention time (>2 days) after intratracheal administration to test animals. In a mouse model of acute Pseudomonas aeruginosa pneumonia, the microrobots effectively reduce bacterial burden and substantially lessen animal mortality, with negligible toxicity. Overall, these findings highlight the attractive functions of algae-nanoparticle hybrid microrobots for the active in vivo delivery of therapeutics to the lungs in intensive care unit settings.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 245,
+   "rcr": 17.99638508548229,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34813629",
+   "doi": "10.1371/journal.pone.0260451",
+   "title": "Intestinal Collinsella may mitigate infection and exacerbation of COVID-19 by producing ursodeoxycholate.",
+   "year": 2021,
+   "journal": "PloS one",
+   "iso": "PLoS One",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hirayama M",
+    "Nishiwaki H",
+    "Hamaguchi T",
+    "Ito M"
+   ],
+   "abstract": "The mortality rates of COVID-19 vary widely across countries, but the underlying mechanisms remain unelucidated. We aimed at the elucidation of relationship between gut microbiota and the mortality rates of COVID-19 across countries. Raw sequencing data of 16S rRNA V3-V5 regions of gut microbiota in 953 healthy subjects in ten countries were obtained from the public database. We made a generalized linear model (GLM) to predict the COVID-19 mortality rates using gut microbiota. GLM revealed that low genus Collinsella predicted high COVID-19 mortality rates with a markedly low p-value. Unsupervised clustering of gut microbiota in 953 subjects yielded five enterotypes. The mortality rates were increased from enterotypes 1 to 5, whereas the abundances of Collinsella were decreased from enterotypes 1 to 5 except for enterotype 2. Collinsella produces ursodeoxycholate. Ursodeoxycholate was previously reported to inhibit binding of SARS-CoV-2 to angiotensin-converting enzyme 2; suppress pro-inflammatory cytokines like TNF-α, IL-1β, IL-2, IL-4, and IL-6; have antioxidant and anti-apoptotic effects; and increase alveolar fluid clearance in acute respiratory distress syndrome. Ursodeoxycholate produced by Collinsella may prevent COVID-19 infection and ameliorate acute respiratory distress syndrome in COVID-19 by suppressing cytokine storm syndrome.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 74,
+   "rcr": 4.509050926822695,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41065279",
+   "doi": "10.1111/jre.70040",
+   "title": "Inflammatory and Immunological Basis of Periodontal Diseases.",
+   "year": 2025,
+   "journal": "Journal of periodontal research",
+   "iso": "J Periodontal Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Baima G",
+    "Arce M",
+    "Romandini M",
+    "Van Dyke T"
+   ],
+   "abstract": "In its most common form, periodontitis is viewed as a chronic immunoinflammatory disorder of the tooth supporting tissues, shaped by host-microbiome disequilibrium, exaggerated immune activation, and impaired resolution mechanisms. This review explores the periodontal battlefield through its inflammatory and immunological lens, beginning with the transformation of the lesion from silent immune surveillance to sustained inflammation, connective tissue degradation, and alveolar bone loss. The classical Page and Schroeder model is used as a foundation but reinterpreted in light of current evidence derived from advanced molecular techniques. The immunological architecture is subsequently dissected through the involvement of its principal cellular players, acting in a dynamic battleground composed of saliva, crevicular fluid, epithelial barriers, and connective tissues. On the frontlines, neutrophils act as double-edged defenders, capable of both microbial clearance and bystander tissue damage. Like macrophages and dendritic cells, they also serve as strategic sensors and shapers of immunity, bridging innate and adaptive responses. Among these, the T cell arsenal includes inflammatory subsets such as Th1, Th17, and cytotoxic cells, balanced by regulatory T cells. B lymphocytes and plasma cells emerge not only as antibody producers but also as pro-inflammatory effectors, with growing evidence implicating autoreactive subsets in tissue damage, particularly in aggressive forms of the disease. Equally critical are the structural cells: gingival fibroblasts, which transition from mat",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 46,
+   "rcr": 15.112877591446328,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 15.1"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33689516",
+   "doi": "10.1152/ajplung.00056.2021",
+   "title": "Molecular mechanisms of Na,K-ATPase dysregulation driving alveolar epithelial barrier failure in severe COVID-19.",
+   "year": 2021,
+   "journal": "American journal of physiology. Lung cellular and molecular physiology",
+   "iso": "Am J Physiol Lung Cell Mol Physiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kryvenko V",
+    "Vadász I"
+   ],
+   "abstract": "A significant number of patients with coronavirus disease 2019 (COVID-19) develop acute respiratory distress syndrome (ARDS) that is associated with a poor outcome. The molecular mechanisms driving failure of the alveolar barrier upon severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection remain incompletely understood. The Na,K-ATPase is an adhesion molecule and a plasma membrane transporter that is critically required for proper alveolar epithelial function by both promoting barrier integrity and resolution of excess alveolar fluid, thus enabling appropriate gas exchange. However, numerous SARS-CoV-2-mediated and COVID-19-related signals directly or indirectly impair the function of the Na,K-ATPase, thereby potentially contributing to disease progression. In this Perspective, we highlight some of the putative mechanisms of SARS-CoV-2-driven dysfunction of the Na,K-ATPase, focusing on expression, maturation, and trafficking of the transporter. A therapeutic mean to selectively inhibit the maladaptive signals that impair the Na,K-ATPase upon SARS-CoV-2 infection might be effective in reestablishing the alveolar epithelial barrier and promoting alveolar fluid clearance and thus advantageous in patients with COVID-19-associated ARDS.",
+   "ptypes": [
+    "Editorial",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 36,
+   "rcr": 2.292769160328751,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40640718",
+   "doi": "10.1186/s11658-025-00757-z",
+   "title": "Mesenchymal stem cell-secreted KGF ameliorates acute lung injury via the Gab1/ERK/NF-κB signaling axis.",
+   "year": 2025,
+   "journal": "Cellular & molecular biology letters",
+   "iso": "Cell Mol Biol Lett",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Xin S",
+    "Ding Y",
+    "Yu T",
+    "Fu Y"
+   ],
+   "abstract": "The epithelial sodium channel (ENaC) situated in the apical membrane of alveolar epithelial type 2 (AT2) cells is beneficial to edematous fluid reabsorption in acute lung injury (ALI). Recently, mesenchymal stem cells (MSCs), particularly their secretome, has emerged as a novel approach for treating pulmonary diseases. Among these secreted factors, keratinocyte growth factor (KGF) plays a critical role in mediating alveolar epithelial repair during ALI by enhancing epithelial cell proliferation, restoring epithelial integrity, and alleviating pulmonary edema, making it a promising candidate for therapeutic strategies. This study primarily focused on investigating the impact of KGF secreted from MSC on ALI, and clarifying its specific mechanism in regulating the expression of ENaC. Lipopolysaccharide (LPS)-stimulated primary mouse AT2 cells were treated with KGF in vitro, and western blots along with immunofluorescence assays were performed to investigate the regulatory mechanism of KGF on ENaC protein expression. To further confirm the role of mouse bone marrow MSC-derived KGF, co-culture experiments with AT2 cells and either MSC or MSC with KGF knockdown (MSC-siKGF) were conducted. In vivo, an ALI model was established in mice by LPS-induced lung injury. The therapeutic effects of tail vein-injected MSC or MSC-siKGF were assessed using hematoxylin-eosin staining, lung wet/dry weight ratio, and alveolar fluid clearance. In primary mouse AT2 cells, KGF stimulation effectively restored the reduction of growth factor receptor-bound protein 2-associated binding protein 1 (Gab1)",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 3.1130965546381533,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39150268",
+   "doi": "10.1128/iai.00304-24",
+   "title": "RSV enhances Staphylococcus aureus bacterial growth in the lung.",
+   "year": 2024,
+   "journal": "Infection and immunity",
+   "iso": "Infect Immun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rich HE",
+    "Bhutia S",
+    "Gonzales de Los Santos F",
+    "Entrup GP"
+   ],
+   "abstract": "Patients coinfected with respiratory syncytial virus (RSV) and bacteria have longer hospital stays, higher risk of intensive care unit admission, and worse outcomes. We describe a model of RSV line 19F/methicillin-resistant Staphylococcus aureus (MRSA) USA300 coinfection that does not impair viral clearance, but prior RSV infection enhances USA300 MRSA bacterial growth in the lung. The increased bacterial burden post-RSV correlates with reduced accumulation of neutrophils and impaired bacterial killing by alveolar macrophages. Surprisingly, reduced neutrophil accumulation is likely not explained by reductions in phagocyte-recruiting chemokines or alterations in proinflammatory cytokine production compared with mice infected with S. aureus alone. Neutrophils from RSV-infected mice retain their ability to migrate toward chemokine signals, and neutrophils from the RSV-infected lung are better able to phagocytize and kill S. aureus ex vivo on a per cell basis. In contrast, while alveolar macrophages could ingest USA300 post-RSV, intracellular bacterial killing was impaired. The RSV/S. aureus coinfected lung promotes a state of overactivation in neutrophils, demonstrated by increased production of reactive oxygen species (ROS) that can drive formation of neutrophil extracellular traps (NETs), resulting in cell death. Mice with RSV/S. aureus coinfection had increased extracellular DNA and protein in bronchoalveolar lavage fluid and histological evidence confirmed NETosis in vivo. Taken together, these data highlight that prior RSV infection can prime the overactivation of neutrop",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 1.2901896963497912,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40177420",
+   "doi": "10.1515/biol-2022-1029",
+   "title": "Low-pressure exposure influences the development of HAPE.",
+   "year": 2025,
+   "journal": "Open life sciences",
+   "iso": "Open Life Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang B",
+    "Hou J",
+    "Li J",
+    "Pei S"
+   ],
+   "abstract": "High-altitude pulmonary edema (HAPE) is non-cardiogenic pulmonary edema that occurs in healthy individuals who are unable to acclimatize when they ascend above 2,500-3,000 m above sea level in a few days. The pathogenesis of HAPE is complex and it is difficult to explain it by a single mechanism. Currently recognized pathogenesis is related to altered pulmonary hemodynamics, increased pulmonary capillary permeability, inflammatory response, dysregulated sodium-water transport, and impaired alveolar fluid clearance, and it is caused by a combination of causes. A high-altitude environment is both hypobaric and hypoxic, and whether hypobaria contributes to the pathogenesis of HAPE is unknown. We established a model in which 30 Institute of Cancer Research Mice (ICR mice) were divided into normal control (C, n = 6), normobaric hypoxic (CH, n = 8), hypobaric normoxic (HC, n = 8), and hypobaric hypoxic (HH, n = 8) groups. The simulated altitude was 5,000 m above sea level. Lung tissue wet/dry (W/D) ratios were determined, and molecular and histologic examinations were performed on each animal. W/D ratios were increased in the CH, HC, and HH groups compared to controls. ELISA revealed increased IL-1β expression in the HC and HH groups and markedly elevated TNF-α levels in the HH group. Histologic sections disclosed septal thickening and edema with inflammatory cell infiltration in the CH, HC, and HH groups compared with the control group. The HH group exhibited the most severe histopathologic abnormalities that included septal rupture. Electron microscopy demonstrated injury to en",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.5546633532435286,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33774062",
+   "doi": "10.1016/j.taap.2021.115460",
+   "title": "Simvastatin attenuates acute lung injury by activation of A2B adenosine receptor.",
+   "year": 2021,
+   "journal": "Toxicology and applied pharmacology",
+   "iso": "Toxicol Appl Pharmacol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li HX",
+    "Liang XY",
+    "Wu JH",
+    "Yuan YP"
+   ],
+   "abstract": "To explore the protective mechanism of simvastatin in acute lung injury (ALI), the lipopolysaccharide (LPS) induced (5 mg/kg) ALI rat model was used to examine the effects of simvastatin. Following simvastatin treatment, the histopathological evaluation of lung tissues was made using hematoxylin and eosin (H&E) staining. Also, myeloperoxidase (MPO) activity and the levels of tumor necrosis factor-alpha (TNF-α), interleukin-1 beta (IL-1β), and IL-10 were determined by ELISA. Blood gas analyses of arterial blood samples were performed to assess the pulmonary gas exchange. Moreover, the neutrophil count and total protein content were determined in the bronchoalveolar lavage (BAL) fluid. The ratio of wet lung to dry lung (W/D) and the alveolar fluid clearance (AFC) were calculated to estimate the severity of edema. Lastly, the levels of A2BAR, CFTR, claudin4, and claudin18 were also measured by qRT-PCR and Western blotting. Simvastatin treatment, in a dose-related manner, markedly improved the lung histological injury and decreased the levels of TNF-α, IL-1β, and increased IL-10 in LPS induced ALI. Also, pulmonary neutrophil count was alleviated. Besides, a decreased ratio of W/D lung also confirmed the simvastatin intervention. Notably, simvastatin reduced the levels of A2BAR, CFTR, and claudin18 but upregulated claudin4 in lung tissues. Additionally, treatment with PSB1115, an antagonist of A2BAR, countered the protective effect of simvastatin in ALI. Our study demonstrates that simvastatin has a protective effect against LPS-induced ALI by activating A2BAR and should be expl",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 0.8748885671117147,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42405337",
+   "doi": "10.3389/fphys.2026.1843219",
+   "title": "The alveolar edema equation.",
+   "year": 2026,
+   "journal": "Frontiers in physiology",
+   "iso": "Front Physiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Grotberg JC",
+    "Romanò F",
+    "Grotberg JB"
+   ],
+   "abstract": "Pulmonary edema is excessive liquid accumulation in the alveolar air spaces and interstitium. This reduces gas exchange leading to increased morbidity and mortality. Clearance of pulmonary edema fluid relies on reabsorption into the alveolar interstitium and then either to the alveolar capillaries or to the lung lymphatics. How it reaches the lymphatics has been a puzzle since 1896. Our 2D model of an interstitial strip resolves that puzzle. We also show that alveolar interstitial pressures differ from values used in traditional medical textbooks. Our approach employs detailed fluid mechanical analysis of the alveolar capillary blood flow, interstitial fluid flow, and the alveolar liquid layer with gas interface and surface tension effects. The governing equations are coupled by Starling equations at both the capillary and alveolar membranes. Traditional approaches only consider the capillary Starling equation. Approximately 80% of the strip is 1D flow directly across the interstitium for either edema or clearance. There, we derive simple equations, usable by physiologists and clinicians, which predict the interstitial fluid pressure and the cross-flow rates (edema or alveolar-capillary clearance). Contrary to conventional tenets, the cross-flow rate magnitude is controlled by the alveolar membrane filtration coefficient, not the capillary membrane. Finally, we derive the critical capillary blood pressure leading to pulmonary edema, i.e., the alveolar edema equation. The latter matches well with clinical data on edema from high blood pressure or ARDS. It can be used to pers",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34555226",
+   "doi": "10.1096/fj.202002712RR",
+   "title": "Phosphodiesterase 4 mediates interleukin-8-induced heterologous desensitization of the β2 -adrenergic receptor.",
+   "year": 2021,
+   "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+   "iso": "FASEB J",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rich TC",
+    "Leavesley SJ",
+    "Brandon AP",
+    "Evans CA"
+   ],
+   "abstract": "Acute respiratory distress syndrome (ARDS) is a life-threatening illness characterized by decreased alveolar-capillary barrier function, pulmonary edema consisting of proteinaceous fluid, and inhibition of net alveolar fluid transport responsible for resolution of pulmonary edema. There is currently no pharmacotherapy that has proven useful to prevent or treat ARDS, and two trials using beta-agonist therapy to treat ARDS demonstrated no effect. Prior studies indicated that IL-8-induced heterologous desensitization of the beta2-adrenergic receptor (β2 -AR) led to decreased beta-agonist-induced mobilization of cyclic adenosine monophosphate (cAMP). Interestingly, phosphodiesterase (PDE) 4 inhibitors have been used in human airway diseases characterized by low intracellular cAMP levels and increases in specific cAMP hydrolyzing activity. Therefore, we hypothesized that PDE4 would mediate IL-8-induced heterologous internalization of the β2 -AR and that PDE4 inhibition would restore beta-agonist-induced functions. We determined that CINC-1 (a functional IL-8 analog in rats) induces internalization of β2 -AR from the cell surface, and arrestin-2, PDE4, and β2 -AR form a complex during this process. Furthermore, we determined that cAMP associated with the plasma membrane was adversely affected by β2 -AR heterologous desensitization. Additionally, we determined that rolipram, a PDE4 inhibitor, reversed CINC-1-induced derangements of cAMP and also caused β2 -AR to successfully recycle back to the cell surface. Finally, we demonstrated that rolipram could reverse CINC-1-mediated inhi",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.06186033449009981,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 5.5 y"
+   ]
+  }
+ ]
+}

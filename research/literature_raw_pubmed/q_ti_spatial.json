@@ -1,0 +1,305 @@
+{
+ "query": "spatial model T cell tumour infiltration exclusion",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "36131018",
+   "doi": "10.1038/s41586-022-05242-7",
+   "title": "A cellular hierarchy in melanoma uncouples growth and metastasis.",
+   "year": 2022,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Karras P",
+    "Bordeu I",
+    "Pozniak J",
+    "Nowosad A"
+   ],
+   "abstract": "Although melanoma is notorious for its high degree of heterogeneity and plasticity1,2, the origin and magnitude of cell-state diversity remains poorly understood. Equally, it is unclear whether growth and metastatic dissemination are supported by overlapping or distinct melanoma subpopulations. Here, by combining mouse genetics, single-cell and spatial transcriptomics, lineage tracing and quantitative modelling, we provide evidence of a hierarchical model of tumour growth that mirrors the cellular and molecular logic underlying the cell-fate specification and differentiation of the embryonic neural crest. We show that tumorigenic competence is associated with a spatially localized perivascular niche, a phenotype acquired through an intercellular communication pathway established by endothelial cells. Consistent with a model in which only a fraction of cells are fated to fuel growth, temporal single-cell tracing of a population of melanoma cells with a mesenchymal-like state revealed that these cells do not contribute to primary tumour growth but, instead, constitute a pool of metastatic initiating cells that switch cell identity while disseminating to secondary organs. Our data provide a spatially and temporally resolved map of the diversity and trajectories of melanoma cell states and suggest that the ability to support growth and metastasis are limited to distinct pools of cells. The observation that these phenotypic competencies can be dynamically acquired after exposure to specific niche signals warrant the development of therapeutic strategies that interfere with the c",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 210,
+   "rcr": 11.197632408499603,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37532934",
+   "doi": "10.1038/s41586-023-06367-z",
+   "title": "Netrin-1 blockade inhibits tumour growth and EMT features in endometrial cancer.",
+   "year": 2023,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cassier PA",
+    "Navaridas R",
+    "Bellina M",
+    "Rama N"
+   ],
+   "abstract": "Netrin-1 is upregulated in cancers as a protumoural mechanism1. Here we describe netrin-1 upregulation in a majority of human endometrial carcinomas (ECs) and demonstrate that netrin-1 blockade, using an anti-netrin-1 antibody (NP137), is effective in reduction of tumour progression in an EC mouse model. We next examined the efficacy of NP137, as a first-in-class single agent, in a Phase I trial comprising 14 patients with advanced EC. As best response we observed 8 stable disease (8 out of 14, 57.1%) and 1 objective response as RECIST v.1.1 (partial response, 1 out of 14 (7.1%), 51.16% reduction in target lesions at 6 weeks and up to 54.65% reduction during the following 6 months). To evaluate the NP137 mechanism of action, mouse tumour gene profiling was performed, and we observed, in addition to cell death induction, that NP137 inhibited epithelial-to-mesenchymal transition (EMT). By performing bulk RNA sequencing (RNA-seq), spatial transcriptomics and single-cell RNA-seq on paired pre- and on-treatment biopsies from patients with EC from the NP137 trial, we noted a net reduction in tumour EMT. This was associated with changes in immune infiltrate and increased interactions between cancer cells and the tumour microenvironment. Given the importance of EMT in resistance to current standards of care2, we show in the EC mouse model that a combination of NP137 with carboplatin-paclitaxel outperformed carboplatin-paclitaxel alone. Our results identify netrin-1 blockade as a clinical strategy triggering both tumour debulking and EMT inhibition, thus potentially alleviating resi",
+   "ptypes": [
+    "Clinical Trial, Phase I",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 147,
+   "rcr": 10.798127213593611,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39231979",
+   "doi": "10.1038/s41467-024-52153-4",
+   "title": "Single-cell and spatial transcriptome analyses reveal tertiary lymphoid structures linked to tumour progression and immunotherapy response in nasopharyngeal carcinoma.",
+   "year": 2024,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu Y",
+    "Ye SY",
+    "He S",
+    "Chi DM"
+   ],
+   "abstract": "Tertiary lymphoid structures are immune cell aggregates linked with cancer outcomes, but their interactions with tumour cell aggregates are unclear. Using nasopharyngeal carcinoma as a model, here we analyse single-cell transcriptomes of 343,829 cells from 77 biopsy and blood samples and spatially-resolved transcriptomes of 31,316 spots from 15 tumours to decipher their components and interactions with tumour cell aggregates. We identify essential cell populations in tertiary lymphoid structure, including CXCL13+ cancer-associated fibroblasts, stem-like CXCL13+CD8+ T cells, and B and T follicular helper cells. Our study shows that germinal centre reaction matures plasma cells. These plasma cells intersperse with tumour cell aggregates, promoting apoptosis of EBV-related malignant cells and enhancing immunotherapy response. CXCL13+ cancer-associated fibroblasts promote B cell adhesion and antibody production, activating CXCL13+CD8+ T cells that become exhausted in tumour cell aggregates. Tertiary lymphoid structure-related cell signatures correlate with prognosis and PD-1 blockade response, offering insights for therapeutic strategies in cancers.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 127,
+   "rcr": 12.427928399894418,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40074893",
+   "doi": "10.1038/s41586-025-08668-x",
+   "title": "Spatial immune scoring system predicts hepatocellular carcinoma recurrence.",
+   "year": 2025,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jia G",
+    "He P",
+    "Dai T",
+    "Goh D"
+   ],
+   "abstract": "Given the high recurrence rates of hepatocellular carcinoma (HCC) post-resection1-3, improved early identification of patients at high risk for post-resection recurrence would help to improve patient outcomes and prioritize healthcare resources4-6. Here we observed a spatial and HCC recurrence-associated distribution of natural killer (NK) cells in the invasive front and tumour centre from 61 patients. Using extreme gradient boosting and inverse-variance weighting, we developed the tumour immune microenvironment spatial (TIMES) score based on the spatial expression patterns of five biomarkers (SPON2, ZFP36L2, ZFP36, VIM and HLA-DRB1) to predict HCC recurrence risk. The TIMES score (hazard ratio = 88.2, P < 0.001) outperformed current standard tools for patient risk stratification including the TNM and BCLC systems. We validated the model in 231 patients from five multicentred cohorts, achieving a real-world accuracy of 82.2% and specificity of 85.7%. The predictive power of these biomarkers emerged through the integration of their spatial distributions, rather than individual marker expression levels alone. In vivo models, including NK cell-specific Spon2-knockout mice, revealed that SPON2 enhances IFNγ secretion and NK cell infiltration at the invasive front. Our study introduces TIMES, a publicly accessible tool for predicting HCC recurrence risk, offering insights into its potential to inform treatment decisions for early-stage HCC.",
+   "ptypes": [
+    "Journal Article",
+    "Validation Study",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 103,
+   "rcr": 17.97444106360853,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40215979",
+   "doi": "10.1016/j.ccell.2025.03.017",
+   "title": "Spatial determinants of antibody-drug conjugate SHR-A1811 efficacy in neoadjuvant treatment for HER2-positive breast cancer.",
+   "year": 2025,
+   "journal": "Cancer cell",
+   "iso": "Cancer Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ma D",
+    "Dai LJ",
+    "Wu XR",
+    "Liu CL"
+   ],
+   "abstract": "Selecting optimal candidates for next-generation anti-human epidermal growth factor receptor 2 (HER2) antibody-drug conjugates (ADCs) remains challenging. We conduct a prespecified translational study to identify treatment biomarkers in SHR-A1811-treated HER2-positive breast cancer patients from the phase 2 neoadjuvant FASCINATE-N trial using DNA and RNA sequencing, computational pathology, and single-cell in situ spatial imaging. In the hormone receptor (HR)-negative subgroup, a higher proportion and more infiltration of immune cells (i.e., tumor-infiltrating lymphocytes [TILs]), particularly cytotoxic T cells, are associated with better treatment responses. In the HR-positive subgroup, the closeness and aggregation of HER2-strong-positive tumor cells, as opposed to a uniform distribution, are linked to a lower response rate and HER2 luminal-like (HER2-LUM) subtype, which more closely resembles HR+/HER2- breast cancer. In addition, we develop a clinically practical predictive model capable of predicting neoadjuvant treatment responses to SHR-A1811 and other novel ADCs based on clinicopathological characteristics and pathological images.",
+   "ptypes": [
+    "Journal Article",
+    "Clinical Trial, Phase II"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 60,
+   "rcr": 10.988303619711765,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40739358",
+   "doi": "10.1038/s41586-025-09297-0",
+   "title": "ACLY inhibition promotes tumour immunity and suppresses liver cancer.",
+   "year": 2025,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gautam J",
+    "Wu J",
+    "Lally JSV",
+    "McNicol JD"
+   ],
+   "abstract": "Immunosuppressive tumour microenvironments are common in cancers such as metabolic dysfunction-associated steatohepatitis (MASH)-driven hepatocellular carcinoma (HCC) (MASH-HCC)1-3. Although immune cell metabolism influences effector function, the effect of tumour metabolism on immunogenicity is less understood4. ATP citrate lyase (ACLY) links substrate availability and mitochondrial metabolism with lipid biosynthesis and gene regulation5-7. Although ACLY inhibition shows antiproliferative effects in various tumours, clinical translation has been limited by challenges in inhibitor development and compensatory metabolic pathways8-12. Here, using a mouse model of MASH-HCC that mirrors human disease, genetic inhibition of ACLY in hepatocytes and tumours reduced neoplastic lesions by over 70%. To evaluate the therapeutic potential of this pathway, a novel small-molecule ACLY inhibitor, EVT0185 (6-[4-(5-carboxy-5-methyl-hexyl)-phenyl]-2,2-dimethylhexanoic acid), was identified via phenotypic screening. EVT0185 is converted to a CoA thioester in the liver by SLC27A2 and structural analysis by cryo-electron microscopy reveals that EVT0185-CoA directly interacts with the CoA-binding site of ACLY. Oral delivery of EVT0185 in three mouse models of MASH-HCC dramatically reduces tumour burden as monotherapy and enhances efficacy of current standards of care including tyrosine kinase inhibitors and immunotherapies. Transcriptomic and spatial profiling in mice and humans linked reduced tumour ACLY with increases in the chemokine CXCL13, tumour-infiltrating B cells and tertiary lymphoid s",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 52,
+   "rcr": 9.929221060431203,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40866703",
+   "doi": "10.1038/s41586-025-09445-6",
+   "title": "Mechanical confinement governs phenotypic plasticity in melanoma.",
+   "year": 2025,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hunter MV",
+    "Joshi E",
+    "Bowker S",
+    "Montal E"
+   ],
+   "abstract": "Phenotype switching is a form of cellular plasticity in which cancer cells reversibly move between two opposite extremes: proliferative versus invasive states1,2. Although it has long been hypothesized that such switching is triggered by external cues, the identity of these cues remains unclear. Here we demonstrate that mechanical confinement mediates phenotype switching through chromatin remodelling. Using a zebrafish model of melanoma coupled with human samples, we profiled tumour cells at the interface between the tumour and surrounding microenvironment. Morphological analysis of interface cells showed elliptical nuclei, suggestive of mechanical confinement by the adjacent tissue. Spatial and single-cell transcriptomics demonstrated that interface cells adopted a gene program of neuronal invasion, including the acquisition of an acetylated tubulin cage that protects the nucleus during migration. We identified the DNA-bending protein HMGB2 as a confinement-induced mediator of the neuronal state. HMGB2 is upregulated in confined cells, and quantitative modelling revealed that confinement prolongs the contact time between HMGB2 and chromatin, leading to changes in chromatin configuration that favour the neuronal phenotype. Genetic disruption of HMGB2 showed that it regulates the trade-off between proliferative and invasive states, in which confined HMGB2high tumour cells are less proliferative but more drug-resistant. Our results implicate the mechanical microenvironment as a mechanism that drives phenotype switching in melanoma.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 46,
+   "rcr": 7.9470463894791115,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39217343",
+   "doi": "10.1186/s12974-024-03206-4",
+   "title": "Microglia LILRB4 upregulation reduces brain damage after acute ischemic stroke by limiting CD8+ T cell recruitment.",
+   "year": 2024,
+   "journal": "Journal of neuroinflammation",
+   "iso": "J Neuroinflammation",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ma Y",
+    "Zheng K",
+    "Zhao C",
+    "Chen J"
+   ],
+   "abstract": "Leukocyte immunoglobulin-like receptor B4 (LILRB4) plays a significant role in regulating immune responses. LILRB4 in microglia might influence the infiltration of peripheral T cells. However, whether and how LILRB4 expression aggravates brain damage after acute ischemic stroke remains unclear. This study investigates the role of LILRB4 in modulating the immune response and its potential protective effects against ischemic brain injury in mice. Microglia-specific LILRB4 conditional knockout (LILRB4-KO) and overexpression transgenic (LILRB4-TG) mice were constructed by a Cre-loxP system. Then, they were used to investigate the role of LILRB4 after ischemic stroke using a transient middle cerebral artery occlusion (tMCAO) mouse model. Spatial transcriptomics analysis revealed increased LILRB4 expression in the ischemic hemisphere. Single-cell RNA sequencing (scRNA-seq) identified microglia-cluster3, an ischemia-associated microglia subcluster with elevated LILRB4 expression in the ischemic brain. Flow cytometry and immunofluorescence staining showed increased CD8+ T cell infiltration into the brain in LILRB4-KO-tMCAO mice. Behavioral tests, cortical perfusion maps, and infarct size measurements indicated that LILRB4-KO-tMCAO mice had more severe functional deficits and larger infarct sizes compared to Control-tMCAO and LILRB4-TG-tMCAO mice. T cell migration assays demonstrated that LILRB4-KD microglia promoted CD8+ T cell recruitment and activation in vitro, which was mitigated by CCL2 inhibition and recombinant arginase-1 addition. The scRNA-seq and spatial transcriptomics i",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 42,
+   "rcr": 5.630699631934019,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 5.6"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40154622",
+   "doi": "10.1016/j.jhep.2025.02.045",
+   "title": "eIF3f promotes tumour malignancy by remodelling fatty acid biosynthesis in hepatocellular carcinoma.",
+   "year": 2025,
+   "journal": "Journal of hepatology",
+   "iso": "J Hepatol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhou S",
+    "Zhang L",
+    "You Y",
+    "Yu K"
+   ],
+   "abstract": "Fatty acid metabolism is closely associated with hepatocellular carcinoma (HCC). Elucidating the molecules that influence fatty acid metabolism in HCC is important for developing precision therapies. However, uncovering the precise molecular mechanisms underlying changes in fatty acid metabolism in tumour cells is challenging. In this study, we aimed to determine the characteristics of fatty acid metabolism in HCC. We employed organoid models, single-cell RNA sequencing, and spatial transcriptomics to identify key genes involved in tumour fatty acid metabolism. Metabolomics, proteomics, metabolic flux analysis, and transmission electron microscopy were utilized to evaluate this metabolic process. Tumour malignancy was characterized using multi-species models. Changes in the immune microenvironment were analysed by time-of-flight mass cytometry and multiplexed immunohistochemistry. Gene knockdown targeting the liver was achieved using lipid nanoparticles. Eukaryotic translation initiation factor 3 subunit f (eIF3f) is upregulated in HCC tissues and is associated with poor prognosis. eIF3f directly interacted with and stabilised long chain acyl CoA synthetase 4 (ACSL4) through K48-linked deubiquitination, promoting fatty acid biosynthesis and malignancy. The increased fatty acid levels in the tumour microenvironment indirectly reduced CD8+ T-cell infiltration. In addition, phosphorylated eIF3f enhanced the interaction between eIF3f and ACSL4. Targeting the eIF3f-ACSL4-fatty acid biosynthesis axis could decelerate the progression of HCC and enhance anti-programmed cell death-1",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 40,
+   "rcr": 7.502701732759012,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40695620",
+   "doi": "10.1136/gutjnl-2025-335084",
+   "title": "Targeting Treg-fibroblast interaction to enhance immunotherapy in steatotic liver disease-related hepatocellular carcinoma.",
+   "year": 2025,
+   "journal": "Gut",
+   "iso": "Gut",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Prawira A",
+    "Xu H",
+    "Mei Y",
+    "Leow WQ"
+   ],
+   "abstract": "Steatotic liver disease-related hepatocellular carcinoma (SLD-HCC), a rising global challenge, is characterised by unique tumour microenvironment (TME) adaptations. This study investigates the immune microenvironment and interactions driving immunosuppression and potential resistance to immunotherapy in SLD-HCC. We employed single-cell transcriptomics, cytometry by time-of-flight (CyTOF) and two independent spatial transcriptomics platforms to study the TME of 22 SLD-HCC and 31 non-SLD-HCC cases. Findings were further validated using multiplex immunohistochemistry in an independent cohort of 103 patients, an HCC model and an immunotherapy-treated patient cohort to evaluate clinical relevance. Our findings revealed significant alterations in immune and lipid metabolism pathways, particularly in regulatory T cells (Tregs) and cancer-associated fibroblasts (CAFs), suggesting distinct cellular adaptations to a high-fat TME and general immunosuppression. CyTOF revealed a cold, immunosuppressive TME with reduced CD8+ T cells and increased Tregs. Spatial transcriptomics further highlighted distinct Treg-CAF clusters localised at tumour margins, suggesting a spatially organised immunosuppressive niche. Mechanistically, tumour necrosis factor superfamily member 14 (TNFSF14)-tumour necrosis factor receptor superfamily member 14 (TNFRSF14)-mediated Treg-CAF interaction was identified as a critical driver of immunotherapy resistance in SLD-HCC. Blocking TNFRSF14 in an HCC model fed with a high-fat diet resulted in reduced Tregs, increased active CD8+ and memory CD4+ T cells, and a syne",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 30,
+   "rcr": 5.346778853149844,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

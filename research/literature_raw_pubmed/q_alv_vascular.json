@@ -1,0 +1,301 @@
+{
+ "query": "vascular remodeling pulmonary fibrosis",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "33512471",
+   "doi": "10.1182/blood.2020005861",
+   "title": "Neutrophil extracellular traps promote fibrous vascular occlusions in chronic thrombosis.",
+   "year": 2021,
+   "journal": "Blood",
+   "iso": "Blood",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sharma S",
+    "Hofbauer TM",
+    "Ondracek AS",
+    "Chausheva S"
+   ],
+   "abstract": "Acute pulmonary embolism generally resolves within 6 months. However, if the thrombus is infected, venous thrombi transform into fibrotic vascular obstructions leading to chronic deep vein thrombosis and/or chronic thromboembolic pulmonary hypertension (CTEPH), but precise mechanisms remain unclear. Neutrophils are crucial in sequestering pathogens; therefore, we investigated the role of neutrophil extracellular traps (NETs) in chronic thrombosis. Because chronic pulmonary thrombotic obstructions are biologically identical to chronic deep venous thrombi, the murine inferior vena cava ligation model was used to study the transformation of acute to chronic thrombus. Mice with staphylococcal infection presented with larger thrombi containing more neutrophils and NETs but less resolution. Targeting NETs with DNase1 diminished fibrosis and promoted thrombus resolution. For translational studies in humans, we focused on patients with CTEPH, a severe type of deep venous and pulmonary artery fibrotic obstruction after thrombosis. Neutrophils, markers of neutrophil activation, and NET formation were increased in CTEPH patients. NETs promoted the differentiation of monocytes to activated fibroblasts with the same cellular phenotype as fibroblasts from CTEPH vascular occlusions. RNA sequencing of fibroblasts isolated from thrombo-endarterectomy specimens and pulmonary artery biopsies revealed transforming growth factor-β (TGF-β) as the central regulator, a phenotype which was replicated in mice with fibroblast-specific TGF-β overactivity. Our findings uncover a role of neutrophil-medi",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 156,
+   "rcr": 9.327291777787039,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 9.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32018347",
+   "doi": "10.4274/balkanmedj.galenos.2020.2020.1.94",
+   "title": "MicroRNA and Cardiovascular Diseases.",
+   "year": 2020,
+   "journal": "Balkan medical journal",
+   "iso": "Balkan Med J",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Çakmak HA",
+    "Demir M"
+   ],
+   "abstract": "Cardiovascular diseases are one of the most common causes of death in both developing and developed countries worldwide. Even though there have been improvements in primary prevention, the prevalence of cardiovascular diseases continues to increase in recent years. Hence, it is crucial to both investigate the molecular pathophysiology of cardiovascular diseases in-depth and find novel biomarkers regarding the early and proper prevention and diagnosis of these diseases. MicroRNAs, or miRNAs, are endogenous, conserved, single-stranded non-coding RNAs of 21-25 nucleotides in length. miRNAs have important roles in various cellular events such as embryogenesis, proliferation, vasculogenesis, apoptosis, cell growth, differentiation, and tumorigenesis. They also have potential roles in the cardiovascular system, including angiogenesis, cardiac cell contractility, control of lipid metabolism, plaque formation, the arrangement of cardiac rhythm, and cardiac cell growth. Circulating miRNAs are promising novel biomarkers for purposes of the diagnosis and prognosis of cardiovascular diseases. Cell or tissue specificity, stability in serum or plasma, resistance to degradative factors such as freeze-thaw cycles or enzymes in the blood, and fast-release kinetics, provide the potential for miRNAs to be surrogate markers for the early and accurate diagnosis of disease and for predicting middle- or long-term prognosis. Moreover, it may be a logical approach to combine miRNAs with traditional biomarkers to improve risk stratification and long-term prognosis. In addition to their efficacy in b",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 147,
+   "rcr": 7.801588508001884,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37581311",
+   "doi": "10.1172/JCI170502",
+   "title": "The vascular perspective on acute and chronic lung disease.",
+   "year": 2023,
+   "journal": "The Journal of clinical investigation",
+   "iso": "J Clin Invest",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Borek I",
+    "Birnhuber A",
+    "Voelkel NF",
+    "Marsh LM"
+   ],
+   "abstract": "The pulmonary vasculature has been frequently overlooked in acute and chronic lung diseases, such as acute respiratory distress syndrome (ARDS), pulmonary fibrosis (PF), and chronic obstructive pulmonary disease (COPD). The primary emphasis in the management of these parenchymal disorders has largely revolved around the injury and aberrant repair of epithelial cells. However, there is increasing evidence that the vascular endothelium plays an active role in the development of acute and chronic lung diseases. The endothelial cell network in the capillary bed and the arterial and venous vessels provides a metabolically highly active barrier that controls the migration of immune cells, regulates vascular tone and permeability, and participates in the remodeling processes. Phenotypically and functionally altered endothelial cells, and remodeled vessels, can be found in acute and chronic lung diseases, although to different degrees, likely because of disease-specific mechanisms. Since vascular remodeling is associated with pulmonary hypertension, which worsens patient outcomes and survival, it is crucial to understand the underlying vascular alterations. In this Review, we describe the current knowledge regarding the role of the pulmonary vasculature in the development and progression of ARDS, PF, and COPD; we also outline future research directions with the hope of facilitating the development of mechanism-based therapies.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 74,
+   "rcr": 7.341358162098221,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37586455",
+   "doi": "10.1016/j.yexcr.2023.113755",
+   "title": "NLRC3 deficiency promotes hypoxia-induced pulmonary hypertension development via IKK/NF-κB p65/HIF-1α pathway.",
+   "year": 2023,
+   "journal": "Experimental cell research",
+   "iso": "Exp Cell Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Maimaitiaili N",
+    "Zeng Y",
+    "Ju P",
+    "Zhakeer G"
+   ],
+   "abstract": "Hypoxia-induced pulmonary hypertension is a subgroup of type 3 pulmonary hypertension (PH) with the recommended treatment limited to oxygen therapy and lacks potential therapeutic targets. To investigate the role of NLRC3 in hypoxia-induced PH and its potential mechanism, we first collected lung tissues of high-altitude pulmonary hypertension (HAPH) patients. Immunohistochemistry and immunofluorescence showed that NLRC3 was downregulated and was mainly co-localized with the smooth muscle cells of the pulmonary vessels in HAPH patients. Besides, we found that NLRC3 was also expressed in endothelial cells in HAPH patients for the first time. Then, wild type (WT) and NLRC3 knockout (NLRC3-/-) mice were used to construct hypoxia models and primary pulmonary arterial smooth muscle cells (PASMCs) of rats and endothelial cells were cultured for verification. Right heart catheterization and echocardiography suggested that NLRC3 knockout promoted right ventricular systolic pressure (RVSP) up-regulation, right ventricular hypertrophy and fibrosis in hypoxia-induced mice. This study first demonstrated that NLRC3 deficiency promoted hypoxia-stimulated PASMCs proliferation, Human umbilical vein endothelial cells (HUVECs) apoptosis, migration and inflammation through IKK/NF-κB p65/HIF-1α pathway in vitro and in vivo, further promoted vascular remodeling and PH progression, which provided a new target for the treatment of hypoxia-induced PH.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 40,
+   "rcr": 4.685140554800228,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36910526",
+   "doi": "10.3389/fcvm.2023.1064290",
+   "title": "Sotatercept analog improves cardiopulmonary remodeling and pulmonary hypertension in experimental left heart failure.",
+   "year": 2023,
+   "journal": "Frontiers in cardiovascular medicine",
+   "iso": "Front Cardiovasc Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Joshi SR",
+    "Atabay EK",
+    "Liu J",
+    "Ding Y"
+   ],
+   "abstract": "Pulmonary hypertension due to left heart disease (PH-LHD) is the most frequent manifestation of PH but lacks any approved treatment. Activin receptor type IIA-Fc fusion protein (ActRIIA-Fc) was found previously to be efficacious in experimental and human pulmonary arterial hypertension (PAH). Here we tested the hypothesis that ActRIIA-Fc improves pulmonary vascular remodeling and alleviates PH in models of PH-LHD, specifically in subtypes of heart failure with reduced ejection fraction (PH-HFrEF) and preserved ejection fraction (PH-HFpEF). Treatment with murine ActRIIA-Fc reduced cardiac remodeling and improved cardiac function in two mouse models of left heart disease without PH, confirming that this inhibitor of activin-class ligand signaling can exert cardioprotective effects in heart failure. In a mouse model of PH-HFrEF with prolonged pressure overload caused by transverse aortic constriction, ActRIIA-Fc treatment significantly reduced pulmonary vascular remodeling, pulmonary fibrosis, and pulmonary hypertension while exerting beneficial structural, functional, and histological effects on both the left and right heart. Additionally, in an obese ZSF1-SU5416 rat model of PH-HFpEF with metabolic dysregulation, therapeutic treatment with ActRIIA-Fc normalized SMAD3 overactivation in pulmonary vascular and perivascular cells, reversed pathologic pulmonary vascular and cardiac remodeling, improved pulmonary and cardiac fibrosis, alleviated PH, and produced marked functional improvements in both cardiac ventricles. Studies in vitro revealed that treatment with ActRIIA-Fc prev",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 29,
+   "rcr": 3.529619097725776,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39265445",
+   "doi": "10.1016/j.phymed.2024.155976",
+   "title": "Parthenolide attenuates hypoxia-induced pulmonary hypertension through inhibiting STAT3 signaling.",
+   "year": 2024,
+   "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+   "iso": "Phytomedicine",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yao Y",
+    "Song L",
+    "Zuo Z",
+    "Chen Z"
+   ],
+   "abstract": "Pulmonary hypertension (PH) is a chronic lung disease characterized by the progressive pulmonary vascular remodeling with increased pulmonary arterial pressure and right ventricular failure. Pulmonary vascular remodeling involves the proliferation, migration, and resistance to apoptosis of pulmonary artery smooth cells (PASMCs). Parthenolide (PTN) is a bioactive compound derived from a traditional medical plant feverfew (Tanacetum parthenium), and it has been studied for treatment of pulmonary fibrosis, lung cancer, and other related ailments. However, the function of PTN in the treatment of PH has not been studied. This study aimed to evaluate the anti-proliferation and pro-apoptosis effects of PTN on PH and investigate its potential mechanisms. An in vivo hypoxia-induced pulmonary hypertension (HPH) model was established by maintaining male rats in a hypoxia chamber (10% O2) for 3 weeks, and PTN was intraperitoneally administered at the dose of 10 or 30 mg/kg. We assessed the impact of PTN on mean pulmonary arterial pressure (mPAP), pulmonary vascular remodeling, and right ventricular hypertrophy. In vitro, we evaluated hypoxia-induced cellular proliferation, migration, and apoptosis of rat PASMCs. Proteins related to the STAT3 signaling axis were analyzed by western blotting and immunofluorescence assays. Recovery experiments were performed using the STAT3 activator, colivelin TFA. PTN significantly alleviated the symptoms of HPH rats by attenuating pulmonary arterial remodeling. It also prevented the proliferation and migration of PASMCs. PTN also induced the apoptosis ",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 21,
+   "rcr": 3.8789753289265554,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38682326",
+   "doi": "10.1161/CIRCULATIONAHA.123.067095",
+   "title": "PDZ-Binding Kinase, a Novel Regulator of Vascular Remodeling in Pulmonary Arterial Hypertension.",
+   "year": 2024,
+   "journal": "Circulation",
+   "iso": "Circulation",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bordan Z",
+    "Batori RK",
+    "Haigh S",
+    "Li X"
+   ],
+   "abstract": "Pulmonary arterial hypertension (PAH) is high blood pressure in the lungs that originates from structural changes in small resistance arteries. A defining feature of PAH is the inappropriate remodeling of pulmonary arteries (PA) leading to right ventricle failure and death. Although treatment of PAH has improved, the long-term prognosis for patients remains poor, and more effective targets are needed. Gene expression was analyzed by microarray, RNA sequencing, quantitative polymerase chain reaction, Western blotting, and immunostaining of lung and isolated PA in multiple mouse and rat models of pulmonary hypertension (PH) and human PAH. PH was assessed by digital ultrasound, hemodynamic measurements, and morphometry. Microarray analysis of the transcriptome of hypertensive rat PA identified a novel candidate, PBK (PDZ-binding kinase), that was upregulated in multiple models and species including humans. PBK is a serine/threonine kinase with important roles in cell proliferation that is minimally expressed in normal tissues but significantly increased in highly proliferative tissues. PBK was robustly upregulated in the medial layer of PA, where it overlaps with markers of smooth muscle cells. Gain-of-function approaches show that active forms of PBK increase PA smooth muscle cell proliferation, whereas silencing PBK, dominant negative PBK, and pharmacological inhibitors of PBK all reduce proliferation. Pharmacological inhibitors of PBK were effective in PH reversal strategies in both mouse and rat models, providing translational significance. In a complementary genetic appro",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 16,
+   "rcr": 2.152847193008018,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41409095",
+   "doi": "10.1002/mco2.70521",
+   "title": "Idiopathic Pulmonary Fibrosis: Cellular Heterogeneity, Mechanisms, and Therapeutic Implications.",
+   "year": 2025,
+   "journal": "MedComm",
+   "iso": "MedComm (2020)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zuo L",
+    "Liu Q",
+    "Ye D",
+    "Fan J"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a progressive and fatal interstitial lung disease characterized by excessive extracellular matrix (ECM) deposition and irreversible alveolar destruction. Despite advances in antifibrotic therapies, the underlying pathogenic mechanisms remain incompletely understood. Recent multiomic studies have revealed that IPF arises from aberrant communication among epithelial, mesenchymal, immune, and vascular cells within the fibrotic microenvironment, rather than from isolated cellular dysfunction. However, the dynamic intercellular networks and spatiotemporal regulation driving disease progression remain poorly defined. This review integrates recent single-cell RNA sequencing and spatial transcriptomic discoveries to delineate key pathogenic cell populations-including aberrant basaloids and IPF-related alveolar type 2 cells (IR_AT2), CTHRC1+ and meflin+ fibroblasts, and SPP1hi macrophages-and their signaling crosstalk through pathways such as transforming growth factor β(TGF-β), Hippo, and Hedgehog. We further discuss how ECM feedback loops and immune-metabolic remodeling reinforce fibrogenesis and explore emerging therapeutic targets derived from these mechanisms. By synthesizing multidimensional data into a cellular and molecular framework, this review advances the understanding of IPF pathogenesis and provides a conceptual foundation for biomarker-guided precision therapies.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 15,
+   "rcr": 4.284902534457674,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38255229",
+   "doi": "10.3390/biomedicines12010124",
+   "title": "Involvement of Lysophospholipids in Pulmonary Vascular Functions and Diseases.",
+   "year": 2024,
+   "journal": "Biomedicines",
+   "iso": "Biomedicines",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kume H",
+    "Harigane R",
+    "Rikimaru M"
+   ],
+   "abstract": "Extracellular lysophospholipids (lysophosphatidic acid, lysophosphatidylcholine, sphingosine 1-phosphate, etc.), which are synthesized from phospholipids in the cell membrane, act as lipid mediators, and mediate various cellular responses in constituent cells in the respiratory system, such as contraction, proliferation, migration, and cytoskeletal organization. In addition to these effects, the expression of the adhesion molecules is enhanced by these extracellular lysophospholipids in pulmonary endothelial cells. These effects are exerted via specific G protein-coupled receptors. Rho, Ras, and phospholipase C (PLC) have been proven to be their signaling pathways, related to Ca2+ signaling due to Ca2+ dynamics and Ca2+ sensitization. Therefore, lysophospholipids probably induce pulmonary vascular remodeling through phenotype changes in smooth muscle cells, endothelial cells, and fibroblasts, likely resulting in acute respiratory distress syndrome due to vascular leak, pulmonary hypertension, and pulmonary fibrosis. Moreover, lysophospholipids induce the recruitment of inflammatory cells to the lungs via the enhancement of adhesion molecules in endothelial cells, potentially leading to the development of asthma. These results demonstrate that lysophospholipids may be novel therapeutic targets not only for injury, fibrosis, and hypertension in the lung, but also for asthma. In this review, we discuss the mechanisms of the effects of lysophospholipids on the respiratory system, and the possibility of precision medicine targeting lysophospholipids as treatable traits of these ",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 1.9029941104788304,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41862476",
+   "doi": "10.1038/s41467-026-70193-w",
+   "title": "Single-cell multiomics uncovers an endothelial mechanosensitive PIEZO1-IL-33 axis driving pulmonary fibrosis.",
+   "year": 2026,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang L",
+    "Gui X",
+    "Hou R",
+    "Jia L"
+   ],
+   "abstract": "Pulmonary fibrosis represents a progressive interstitial lung disease marked by excessive extracellular matrix deposition and architectural distortion. Vascular endothelial cells critically contribute to fibrogenesis through paracrine secretion of pro-fibrotic mediators, yet their mechanobiological regulation remains elusive. Using integrated single-cell multi-omics profiling of human pulmonary fibrosis specimens and experimental fibrosis models induced by bleomycin or silica, we identify mechanosensitive Piezo1 upregulation in Endothelial cells as a hallmark of fibrotic progression. Endothelial-specific Piezo1 knockout significantly attenuates Bleomycin-induced fibrotic remodeling in male mice, establishing its pathogenic necessity. Mechanistically, PIEZO1 activation promotes pulmonary fibrosis development via CAPN2-mediated STAT3 phosphorylation, which may regulate the secretion of the pro-fibrotic molecule interleukin-33. These findings suggest that the endothelial PIEZO1-CAPN2-STAT3-IL33 axis is a potential therapeutic target for PF intervention.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 2.432466282980296,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "query": "Hes1 oscillations Notch signalling neural progenitor",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "31489617",
+   "doi": "10.1111/dgd.12626",
+   "title": "Regulation of active and quiescent somatic stem cells by Notch signaling.",
+   "year": 2020,
+   "journal": "Development, growth & differentiation",
+   "iso": "Dev Growth Differ",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sueda R",
+    "Kageyama R"
+   ],
+   "abstract": "Somatic stem/progenitor cells actively proliferate and give rise to different types of mature cells (active state) in embryonic tissues while they are mostly dormant (quiescent state) in many adult tissues. Notch signaling is known to regulate both active and quiescent states of somatic stem cells, but how it regulates these different states is unknown. Recent studies revealed that the Notch effector Hes1 is expressed differently during the active and quiescent states during neurogenesis and myogenesis: high in the quiescent state and oscillatory in the active state. When the Hes1 expression level is high, both Ascl1 and MyoD expression are continuously suppressed. By contrast, when Hes1 expression oscillates, it periodically represses expression of the neurogenic factor Ascl1 and the myogenic factor MyoD, thereby driving Ascl1 and MyoD oscillations. High levels of Hes1 and the resultant Ascl1 suppression promote the quiescent state of neural stem cells, while Hes1 oscillation-dependent Ascl1 oscillations regulate their active state. Similarly, in satellite cells of muscles, known adult muscle stem cells, high levels of Hes1 and the resultant MyoD suppression seem to promote their quiescent state, while Hes1 oscillation-dependent MyoD oscillations activate their proliferation and differentiation. Therefore, the expression dynamics of Hes1 is a key regulatory mechanism of generating and maintaining active/quiescent stem cell states.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 71,
+   "rcr": 2.8382894109444305,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32059775",
+   "doi": "10.1016/j.devcel.2020.01.015",
+   "title": "Jag1 Modulates an Oscillatory Dll1-Notch-Hes1 Signaling Module to Coordinate Growth and Fate of Pancreatic Progenitors.",
+   "year": 2020,
+   "journal": "Developmental cell",
+   "iso": "Dev Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Seymour PA",
+    "Collin CA",
+    "Egeskov-Madsen AR",
+    "Jørgensen MC"
+   ],
+   "abstract": "Notch signaling controls proliferation of multipotent pancreatic progenitor cells (MPCs) and their segregation into bipotent progenitors (BPs) and unipotent pro-acinar cells (PACs). Here, we showed that fast ultradian oscillations of the ligand Dll1 and the transcriptional effector Hes1 were crucial for MPC expansion, and changes in Hes1 oscillation parameters were associated with selective adoption of BP or PAC fate. Conversely, Jag1, a uniformly expressed ligand, restrained MPC growth. However, when its expression later segregated to PACs, Jag1 became critical for the specification of all but the most proximal BPs, and BPs were entirely lost in Jag1; Dll1 double mutants. Anatomically, ductal morphogenesis and organ architecture are minimally perturbed in Jag1 mutants until later stages, when ductal remodeling fails, and signs of acinar-to-ductal metaplasia appear. Our study thus uncovers that oscillating Notch activity in the developing pancreas, modulated by Jag1, is required to coordinate MPC growth and fate.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 61,
+   "rcr": 2.252259220126853,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39315665",
+   "doi": "10.1242/dev.202936",
+   "title": "Unravelling differential Hes1 dynamics during axis elongation of mouse embryos through single-cell tracking.",
+   "year": 2024,
+   "journal": "Development (Cambridge, England)",
+   "iso": "Development",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "El Azhar Y",
+    "Schulthess P",
+    "van Oostrom MJ",
+    "Weterings SDC"
+   ],
+   "abstract": "The intricate dynamics of Hes expression across diverse cell types in the developing vertebrate embryonic tail have remained elusive. To address this, we have developed an endogenously tagged Hes1-Achilles mouse line, enabling precise quantification of dynamics at the single-cell resolution across various tissues. Our findings reveal striking disparities in Hes1 dynamics between presomitic mesoderm (PSM) and preneural tube (pre-NT) cells. While pre-NT cells display variable, low-amplitude oscillations, PSM cells exhibit synchronized, high-amplitude oscillations. Upon the induction of differentiation, the oscillation amplitude increases in pre-NT cells. Additionally, our study of Notch inhibition on Hes1 oscillations unveils distinct responses in PSM and pre-NT cells, corresponding to differential Notch ligand expression dynamics. These findings suggest the involvement of separate mechanisms driving Hes1 oscillations. Thus, Hes1 demonstrates dynamic behaviour across adjacent tissues of the embryonic tail, yet the varying oscillation parameters imply differences in the information that can be transmitted by these dynamics.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 12,
+   "rcr": 1.2472401346733868,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38772376",
+   "doi": "10.1016/j.devcel.2024.04.019",
+   "title": "The Neurog2-Tbr2 axis forms a continuous transition to the neurogenic gene expression state in neural stem cells.",
+   "year": 2024,
+   "journal": "Developmental cell",
+   "iso": "Dev Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Shimojo H",
+    "Masaki T",
+    "Kageyama R"
+   ],
+   "abstract": "Neural stem cells (NSCs) differentiate into neuron-fated intermediate progenitor cells (IPCs) via cell division. Although differentiation from NSCs to IPCs is a discrete process, recent transcriptome analyses identified a continuous transcriptional trajectory during this process, raising the question of how to reconcile these contradictory observations. In mouse NSCs, Hes1 expression oscillates, regulating the oscillatory expression of the proneural gene Neurog2, while Hes1 expression disappears in IPCs. Thus, the transition from Hes1 oscillation to suppression is involved in the differentiation of NSCs to IPCs. Here, we found that Neurog2 oscillations induce the accumulation of Tbr2, which suppresses Hes1 expression, generating an IPC-like gene expression state in NSCs. In the absence of Tbr2, Hes1 expression is up-regulated, decreasing the formation of IPCs. These results indicate that the Neurog2-Tbr2 axis forms a continuous transcriptional trajectory to an IPC-like neurogenic state in NSCs, which then differentiate into IPCs via cell division.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 12,
+   "rcr": 1.414517925412937,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34793773",
+   "doi": "10.1016/j.yexcr.2021.112933",
+   "title": "An oscillatory network controlling self-renewal of skeletal muscle stem cells.",
+   "year": 2021,
+   "journal": "Experimental cell research",
+   "iso": "Exp Cell Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lahmann I",
+    "Zhang Y",
+    "Baum K",
+    "Wolf J"
+   ],
+   "abstract": "The balance between proliferation and differentiation of muscle stem cells is tightly controlled, ensuring the maintenance of a cellular pool needed for muscle growth and repair. Muscle stem cells can proliferate, they can generate differentiating cells, or they self-renew to produce new stem cells. Notch signaling plays a crucial role in this process. Recent studies revealed that expression of the Notch effector HES1 oscillates in activated muscle stem cells. The oscillatory expression of HES1 periodically represses transcription from the genes encoding the myogenic transcription factor MYOD and the Notch ligand DLL1, thereby driving MYOD and DLL1 oscillations. This oscillatory network allows muscle progenitor cells and activated muscle stem cells to remain in a proliferative and 'undecided' state, in which they can either differentiate or self-renew. When HES1 is downregulated, MYOD oscillations become unstable and are replaced by sustained expression, which drives the cells into terminal differentiation. During development and regeneration, proliferating stem cells contact each other and the stability of the oscillatory expression depends on regular DLL1 inputs provided by neighboring cells. In such communities of cells that receive and provide Notch signals, the appropriate timing of DLL1 inputs is important, as sustained DLL1 cannot replace oscillatory DLL1. Thus, in cell communities, DLL1 oscillations ensure the appropriate balance between self-renewal and differentiation. In summary, oscillations in myogenic cells are an important example of dynamic gene expression d",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 0.7260665038392907,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42811039",
+   "doi": "10.1038/s41540-026-00786-0",
+   "title": "Spatial modelling of NOTCH signalling predicts tuneable dynamic heterogeneity in endothelia.",
+   "year": 2026,
+   "journal": "NPJ systems biology and applications",
+   "iso": "NPJ Syst Biol Appl",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chesnais F",
+    "Hue J",
+    "Sego TJ",
+    "Engstler E"
+   ],
+   "abstract": "Endothelial cells (ECs) are phenotypically heterogeneous to perform specialised functions across different organs and tissues. Although environmental inputs are considered key drivers, we previously observed persistent diversity in NOTCH pathway activation within quiescent endothelia, but the underlying mechanism remains unclear. Here, we developed a computational-experimental framework linking core NOTCH dynamics to emergent EC heterogeneity in space and time. We built an agent-based model of NOTCH signalling incorporating lateral inhibition, lateral induction, cis interactions, and optional HES1 autoregulation, and constrained timescales using HUVEC cultures under γ-secretase inhibition. Model exploration identified regimes with emergent asynchronous HES1 oscillations driven by productive cis interactions or by autoregulation. Contact-modulated cis/trans interactions reproduced the experimentally observed spatial distributions, whereas autoregulation produced globally synchronised dynamics inconsistent with spatial heterogeneity. Additionally, oscillation amplitude and local synchrony were tuneable by varying biologically relevant parameters. Consistent with these predictions, sparse-versus-confluent experiments showed that intercellular contact is required for spatial heterogeneity. Overall, our results support the hypothesis that intrinsic, contact-dependent NOTCH dynamics can generate heterogeneous EC phenotypes, providing a mechanistic basis for functional plasticity in quiescent monolayers. We provide the calibrated model as an open-source, extensible resource for re",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33675998",
+   "doi": "10.1016/j.gep.2021.119170",
+   "title": "Hes1 oscillation frequency correlates with activation of neural stem cells.",
+   "year": 2021,
+   "journal": "Gene expression patterns : GEP",
+   "iso": "Gene Expr Patterns",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kaise T",
+    "Kageyama R"
+   ],
+   "abstract": "Quiescent neural stem cells (NSCs) are occasionally activated to undergo proliferation and subsequent neuronal differentiation. It was previously shown that the transcriptional repressor Hes1 is involved in both active and quiescent states of NSCs: when Hes1 expression oscillates, it periodically represses the proneural gene Ascl1, thereby driving Ascl1 oscillations, which regulate the active state, while sustained Hes1 expression continuously suppresses Ascl1, promoting quiescence. However, it remains to be analyzed how the transition from quiescent to active states of NSCs is controlled. Here, we found that overexpression of the active form of Notch1 significantly activates NSCs in both in-vitro and in-vivo conditions and that its levels are proportional to NSC activation. The active form of Notch1 induces a burst of Hes1 oscillations in quiescent NSCs, and the frequency of Hes1 oscillations, rather than the Hes1 peak levels, correlates with the efficiency of NSC activation. These results raised the possibility that bursting Hes1 oscillations could increase the chance of Ascl1 oscillations in quiescent NSCs, suggesting that Notch1-induced Hes1 oscillation is a cue for a transition from quiescent to active states of NSCs.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 0.3675280826721838,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40836356",
+   "doi": "10.1186/s13104-025-07440-8",
+   "title": "Computer identification of Notch3 in the neurogenic progenitor cells of mammalian early optic vesicles.",
+   "year": 2025,
+   "journal": "BMC research notes",
+   "iso": "BMC Res Notes",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Watabe Y",
+    "Kobayashi S",
+    "Takahashi S",
+    "Yoshihara M"
+   ],
+   "abstract": "The developing mammalian retina initially contains undifferentiated cells, providing a model for investigating the mechanisms of differentiation. Notch signaling, mediated by four Notch receptors (Notch 1-4) in mammals, has been studied in the differentiation of neural progenitor cells. Among the four Notch receptors, the frequency, rather than the peak level, of Notch1-mediated signaling has been suggested to promote the activation of neural progenitor cells. In contrast to Notch1, the involvement of Notch3 in this process is poorly documented, although Notch3 is known for its role in vascular integrity. By re-analyzing publicly available single-cell RNA-seq data from one mouse retinal dataset, two human retinal organoid datasets and two human embryonic retinal datasets, we found that, along with Notch1, Notch3 is expressed in neural progenitor cells in the retina. In addition, the results of the co-expression profile analyses varied among the datasets, leaving uncertainty regarding the regulatory mechanisms of Notch1 and Notch3. Our findings shed light on Notch3 in neurogenic progenitor cells of the developing mammalian retina. Since Notch3 has been suggested to cause ligand-independent signaling, Notch3 expression might antagonize Notch1-mediated signaling oscillations, maintaining the quiescent state of neurogenic progenitor cells.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.23707147050444988,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

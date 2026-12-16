@@ -9,20 +9,20 @@
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9355334088948172,
-  "r2": 0.9355334088948172,
-  "rmse": 0.14662375517358,
-  "mae": 0.09101710240572412,
+  "score": 0.9356336986916184,
+  "r2": 0.9356336986916184,
+  "rmse": 0.14650966049404626,
+  "mae": 0.09041688412733065,
   "n_genes": 5,
-  "origin": "gen118:refit+swap_gene"
+  "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
-  "delta_mean": 0.08633223765263086,
-  "delta_median": 0.027823328759724635,
-  "ci_low": 0.0625051222170311,
-  "ci_high": 0.1168033196330096,
+  "delta_mean": 0.08636568261575209,
+  "delta_median": 0.027947314078931036,
+  "ci_low": 0.06254830926074396,
+  "ci_high": 0.1168307032608723,
   "p_one_sided": 0.0,
-  "frac_improved": 0.8180555555555555,
+  "frac_improved": 0.8222222222222222,
   "significant": true,
   "n": 720
  },
@@ -30,7 +30,7 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.5195508290178916,
+  "leakage_delta": -0.6111532341460022,
   "leakage_flag": false
  },
  "active_interactions": [
@@ -40,8 +40,8 @@
   "ROS load x cytotoxic load",
   "cumulative stress exposure (l_ros + l_mlck) x disassembly rate"
  ],
- "spearman_all": 0.9555719254465148,
- "spearman_test": 0.9566523083570763,
+ "spearman_all": 0.9556419688614529,
+ "spearman_test": 0.9566389016954122,
  "top100_recall": 0.15015015015015015,
  "training": {
   "train": 1320,

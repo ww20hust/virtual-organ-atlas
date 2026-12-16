@@ -1,0 +1,304 @@
+{
+ "query": "lung stiffness mechanotransduction fibroblast fibrosis",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32668329",
+   "doi": "10.1016/j.biocel.2020.105802",
+   "title": "The extracellular matrix and mechanotransduction in pulmonary fibrosis.",
+   "year": 2020,
+   "journal": "The international journal of biochemistry & cell biology",
+   "iso": "Int J Biochem Cell Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Deng Z",
+    "Fear MW",
+    "Suk Choi Y",
+    "Wood FM"
+   ],
+   "abstract": "Pulmonary fibrosis is characterised by excessive scarring in the lung which leads to compromised lung function, serious breathing problems and in some diseases, death. It includes several lung disorders with idiopathic pulmonary fibrosis (IPF) the most common and most severe. Pulmonary fibrosis is considered to be perpetuated by aberrant wound healing which leads to fibroblast accumulation, differentiation and activation, and deposition of excessive amounts of extracellular matrix (ECM) components, in particular, collagen. Recent studies have identified the importance of changes in the composition and structure of lung ECM during the development of pulmonary fibrosis and the interaction between ECM and lung cells. There is strong evidence that increased matrix stiffness induces changes in cell function including proliferation, migration, differentiation and activation. Understanding how changes in the ECM microenvironment influence cell behaviour during fibrogenesis, and the mechanisms regulating these changes, will provide insight for developing new treatments.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 107,
+   "rcr": 5.710165261764368,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35766837",
+   "doi": "10.1002/cphy.c210032",
+   "title": "Extracellular Matrix Stiffness in Lung Health and Disease.",
+   "year": 2022,
+   "journal": "Comprehensive physiology",
+   "iso": "Compr Physiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Guo T",
+    "He C",
+    "Venado A",
+    "Zhou Y"
+   ],
+   "abstract": "The extracellular matrix (ECM) provides structural support and imparts a wide variety of environmental cues to cells. In the past decade, a growing body of work revealed that the mechanical properties of the ECM, commonly known as matrix stiffness, regulate the fundamental cellular processes of the lung. There is growing appreciation that mechanical interplays between cells and associated ECM are essential to maintain lung homeostasis. Dysregulation of ECM-derived mechanical signaling via altered mechanosensing and mechanotransduction pathways is associated with many common lung diseases. Matrix stiffening is a hallmark of lung fibrosis. The stiffened ECM is not merely a sequelae of lung fibrosis but can actively drive the progression of fibrotic lung disease. In this article, we provide a comprehensive view on the role of matrix stiffness in lung health and disease. We begin by summarizing the effects of matrix stiffness on the function and behavior of various lung cell types and on regulation of biomolecule activity and key physiological processes, including host immune response and cellular metabolism. We discuss the potential mechanisms by which cells probe matrix stiffness and convert mechanical signals to regulate gene expression. We highlight the factors that govern matrix stiffness and outline the role of matrix stiffness in lung development and the pathogenesis of pulmonary fibrosis, pulmonary hypertension, asthma, chronic obstructive pulmonary disease (COPD), and lung cancer. We envision targeting of deleterious matrix mechanical cues for treatment of fibrotic lun",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 76,
+   "rcr": 5.95321218602341,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 6.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39015505",
+   "doi": "10.3389/fonc.2024.1406644",
+   "title": "Multiple aspects of matrix stiffness in cancer progression.",
+   "year": 2024,
+   "journal": "Frontiers in oncology",
+   "iso": "Front Oncol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Mancini A",
+    "Gentile MT",
+    "Pentimalli F",
+    "Cortellino S"
+   ],
+   "abstract": "The biophysical and biomechanical properties of the extracellular matrix (ECM) are crucial in the processes of cell differentiation and proliferation. However, it is unclear to what extent tumor cells are influenced by biomechanical and biophysical changes of the surrounding microenvironment and how this response varies between different tumor forms, and over the course of tumor progression. The entire ensemble of genes encoding the ECM associated proteins is called matrisome. In cancer, the ECM evolves to become highly dysregulated, rigid, and fibrotic, serving both pro-tumorigenic and anti-tumorigenic roles. Tumor desmoplasia is characterized by a dramatic increase of α-smooth muscle actin expressing fibroblast and the deposition of hard ECM containing collagen, fibronectin, proteoglycans, and hyaluronic acid and is common in many solid tumors. In this review, we described the role of inflammation and inflammatory cytokines, in desmoplastic matrix remodeling, tumor state transition driven by microenvironment forces and the signaling pathways in mechanotransduction as potential targeted therapies, focusing on the impact of qualitative and quantitative variations of the ECM on the regulation of tumor development, hypothesizing the presence of matrisome drivers, acting alongside the cell-intrinsic oncogenic drivers, in some stages of neoplastic progression and in some tumor contexts, such as pancreatic carcinoma, breast cancer, lung cancer and mesothelioma.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 47,
+   "rcr": 6.441384868086621,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 6.4"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39826027",
+   "doi": "10.1007/s11357-025-01507-x",
+   "title": "Substrate stiffness dictates unique doxorubicin-induced senescence-associated secretory phenotypes and transcriptomic signatures in human pulmonary fibroblasts.",
+   "year": 2025,
+   "journal": "GeroScience",
+   "iso": "Geroscience",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Du H",
+    "Rose JP",
+    "Bons J",
+    "Guo L"
+   ],
+   "abstract": "Cells are subjected to dynamic mechanical environments which impart forces and induce cellular responses. In age-related conditions like pulmonary fibrosis, there is both an increase in tissue stiffness and an accumulation of senescent cells. While senescent cells produce a senescence-associated secretory phenotype (SASP), the impact of physical stimuli on both cellular senescence and the SASP is not well understood. Here, we show that mechanical tension, modeled using cell culture substrate rigidity, influences senescent cell markers like SA-β-gal and secretory phenotypes. Comparing human primary pulmonary fibroblasts (IMR-90) cultured on physiological (2 kPa), fibrotic (50 kPa), and plastic (approximately 3 GPa) substrates, followed by senescence induction using doxorubicin, we identified unique high-stiffness-driven secretory protein profiles using mass spectrometry and transcriptomic signatures, both showing an enrichment in collagen proteins. Consistently, clusters of p21 + cells are seen in fibrotic regions of bleomycin induced pulmonary fibrosis in mice. Computational meta-analysis of single-cell RNA sequencing datasets from human interstitial lung disease confirmed these stiffness SASP genes are highly expressed in disease fibroblasts and strongly correlate with mechanotransduction and senescence-related pathways. Thus, mechanical forces shape cell senescence and their secretory phenotypes.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 19,
+   "rcr": 5.025120804985661,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37770188",
+   "doi": "10.1002/cphy.c230006",
+   "title": "Mechanosensitive Channels in Lung Health and Disease.",
+   "year": 2023,
+   "journal": "Comprehensive physiology",
+   "iso": "Compr Physiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Migulina N",
+    "Kelley B",
+    "Zhang EY",
+    "Pabelick CM"
+   ],
+   "abstract": "The lung is an inherently mechanosensitive organ, where cells of the airway and parenchyma experience a range of mechanical forces throughout life including shear, stretch, and compression, in both health and disease. In this regard, pediatric and adult lung diseases such as wheezing and asthma, bronchopulmonary dysplasia (BPD), chronic obstructive pulmonary disease (COPD), and pulmonary fibrosis (PF) all involve macroscopic and cellular changes to the mechanical properties of the bronchial airways and/or parenchyma to varying extents. Accordingly, understanding how mechanical forces are sensed in the lung, and the responses of cells and tissues in the context of normal development and health versus disease conditions becomes highly relevant. There is increasing recognition that transduction of mechanical forces into cellular responses involves a number of channels, some of which are inherently mechanosensitive. Such channels trigger mechanotransduction pathways that may further mediate cellular remodeling, inflammation, and other pathophysiologic mechanisms in response to stretch, stiffness, and inflammatory cascades. Two particularly important channel families have emerged in pulmonary pathophysiology: the transient receptor potential vanilloid family with focus on member TRPV4 and the recently identified Piezo (PZ) channels. Here, we explore current understanding of the contributions of TRPV4 and PZ channels in lung health and disease states, focusing on the interactions between these mechanosensitive channels and their local environment including immune cells, the extra",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 19,
+   "rcr": 2.077213090425112,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.1"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41151627",
+   "doi": "10.1016/j.jare.2025.10.041",
+   "title": "Matrix stiffness drives squamous cell carcinoma progression via a Piezo1-mediated mechanotransduction feedback loop.",
+   "year": 2026,
+   "journal": "Journal of advanced research",
+   "iso": "J Adv Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jiang Z",
+    "Xu Y",
+    "Wang Y",
+    "Dong Z"
+   ],
+   "abstract": "Squamous cell carcinoma (SCC) is one of the most frequent solid tumor accounting for more than one million cancer deaths annually. Emerging evidence highlights the critical role of mechanical signaling in tumor progression, yet the mechanobiological interplay between extracellular matrix (ECM) stiffness and SCC pathogenesis remains poorly understood. This study aimed to investigate how matrix stiffness drives SCC progression via Piezo1-mediated mechanotransduction and its clinical implications. Atomic force microscopy quantified tissue stiffness in human cutaneous, oral, and lung SCC samples. Spatial transcriptomics and single-cell RNA sequencing (scRNA-seq) analyzed ECM- and mechanoreceptor-related gene expression. In vitro models using tunable-stiffness gels assessed SCC cell proliferation, invasion, and Piezo1/YAP activity. Xenograft models evaluated Piezo1's role in tumor growth and stiffness regulation. Clinical correlation studies analyzed Piezo1 expression and outcomes in a cutaneous SCC cohort (n = 53). SCC tissues exhibited elevated stiffness compared to adjacent normal tissues. Stiff matrices activated Piezo1, promoting proliferation and invasion in SCC cells via a non-canonical Hippo pathway involving RCC2. Piezo1 knockdown reduced tumor growth and stiffness in vivo. Mechanistically, Piezo1 activation induced TGFβ1 secretion, driving fibroblast-to-myofibroblast transition and collagen deposition, thereby reinforcing matrix stiffness. Clinically, high Piezo1 expression correlated with poor differentiation (p = 0.0034), recurrence (p = 0.047), and shorter disease-f",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 14,
+   "rcr": 6.952625859930844,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 7.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41246879",
+   "doi": "10.1002/advs.202512658",
+   "title": "Pulmonary-Targeted Nanoparticles Interrupt the Malignant Mechanical and Biochemical Signaling Crosstalk for Idiopathic Pulmonary Fibrosis Therapy.",
+   "year": 2026,
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "iso": "Adv Sci (Weinh)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li XN",
+    "Lin YP",
+    "Ma XX",
+    "Fang YF"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) involves transforming growth factor-beta, a key factor that drives biochemical signaling pathways, inducing cellular transdifferentiation and excessive extracellular matrix (ECM) deposition. Increased ECM stiffness alters the mechanical microenvironment of the lung, exacerbating pulmonary dysfunction through mechanical signaling transduction. Here, persistent malignant mechanical and biochemical signaling crosstalk in IPF is demonstrated that drives the relentless progression of the disease. Therefore, inhalable lung-targeted lipid nanoparticles (VB-RT NPs) are developed for co-delivering verteporfin and berbamine to effectively treat IPF by interrupting pulmonary mechanical-biochemical signaling malignant crosstalk. Specifically, VB-RT NPs are modified with tannic acid to scavenge reactive oxygen species and enhance lung targeting, and with L-arginine to penetrate dense ECM and reach deeper lung regions. After being inhaled in a bleomycin model, VB-RT NPs inhibited fibroblast activation and promoted the transition of endothelial cell (EC)-like myofibroblasts to ECs, reducing endothelial-to-mesenchymal transition and fibrotic progression. Additionally, VB-RT NPs blocked the nuclear translocation of the mechanotransducers Yes-associated protein, interrupting fibrosis-related mechanotransduction pathways. The results demonstrate that VB-RT NPs effectively reversed dysregulated mechanical-biochemical signaling crosstalk in fibrotic lungs and halted fibrosis progression, offering a promising therapeutic approach for IPF.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 3.580360667694181,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41411681",
+   "doi": "10.1002/cnm.70130",
+   "title": "Modelling the Squishy Effect in Interstitial Pulmonary Fibrosis.",
+   "year": 2025,
+   "journal": "International journal for numerical methods in biomedical engineering",
+   "iso": "Int J Numer Method Biomed Eng",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rizzoni R",
+    "Tonelli R",
+    "Marchioni A"
+   ],
+   "abstract": "In idiopathic pulmonary fibrosis (IPF), the juxtaposition of preserved regions and fibrotic areas creates heterogeneous lung mechanics and abnormal stress environments, which are hypothesized to activate mechanotransduction pathways and drive fibrosis progression. This study uses the \"squishy ball lung\" concept to quantify the potentially injurious mechanical stimuli arising from this heterogeneity. We developed a mechanical model that simulates the static inflation of an alveolus. This is described as a hyperelastic membrane with surface tension that is partially confined by springs representing fibrotic tissue. Finite element analysis (FEA) was used to assess the mechanical state under various confinement conditions. FEA revealed bulging deformation and significant meridian stress/strain peaks at transitions between confined and unconfined zones, which could potentially exceed safe physiological limits. To rigorously evaluate the predicted stress and strain environment, as well as its sensitivity to parameter uncertainty, such as material properties and the extent of confinement, we performed comprehensive uncertainty quantification (UQ) and quantitative sensitivity analysis (QSA). UQ confirmed the robustness of these localized stress peaks across parameter variations, while QSA identified the angle of confinement and spring stiffness as the primary determinants of peak stress magnitude. By quantifying these potentially injurious stress peaks, this study provides insights into the mechanical environment hypothesized to initiate mechanotransduction pathways in idiopathic p",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.5769476507429445,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41212903",
+   "doi": "10.1371/journal.pgen.1011924",
+   "title": "Fibroblast mechanoperception instructs pulmonary developmental and pattern specification gene expression programs.",
+   "year": 2025,
+   "journal": "PLoS genetics",
+   "iso": "PLoS Genet",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Miller AE",
+    "Hu P",
+    "Hannan RT",
+    "Bhogaraju R"
+   ],
+   "abstract": "Dysregulation of the cellular mechanisms that coordinate the interpretation and transduction of microenvironmental biophysical signals are a unifying feature of tissue remodeling pathologies such as fibrosis and cancer. While genomic regulation downstream of normal mechanotransduction (i.e., cases where cells sense soft and stiff appropriately) is well studied, significantly less is known about the consequences of abnormal mechanoperception and subsequent misinterpretation of the mechanical environment. Leveraging Thy-1 (CD90) loss as a model of impaired mechanoperception, we employed ATAC- and RNA-sequencing in parallel to characterize the changes in lung fibroblast genomic activity in response to a combination of substrate stiffness and culture time. Notably, we find perturbed mechanoperception elicits a near-complete shutdown of HOXA5, a transcription factor responsible for pattern specification and development in the nascent lung. In vitro investigation of HOXA5 expression reveals a potential mechanism connecting increased αv integrin signaling, cytoskeletal tension, and SRC kinase activity to HOXA5 silencing. These results establish novel links between integrin signaling and the expression dynamics of genes necessary for tissue formation and regeneration in the injured and/or developing lung, particularly HOXA5.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.25885149861219675,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41671621",
+   "doi": "10.1016/j.intimp.2026.116334",
+   "title": "Unraveling the matrix stiffness landscape in idiopathic pulmonary fibrosis: GSN and ARG1 as novel diagnostic biomarkers and potential therapeutic targets.",
+   "year": 2026,
+   "journal": "International immunopharmacology",
+   "iso": "Int Immunopharmacol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chen J",
+    "Meng J",
+    "Tang X",
+    "Liu G"
+   ],
+   "abstract": "Idiopathic Pulmonary Fibrosis (IPF) is a progressive and fatal interstitial lung disease characterized by excessive extracellular matrix (ECM) deposition and tissue stiffening. Matrix stiffness is a key driver of fibrosis, yet diagnostic biomarkers directly linked to this physical property are lacking. This study aimed to identify robust matrix stiffness-related diagnostic biomarkers and potential therapeutic targets for IPF using an integrated machine learning approach. Gene expression profiles were obtained from the GEO database (Training set: GSE33566; Validation set: GSE93606). Differentially expressed genes (DEGs) were intersected with a matrix stiffness-related gene set. Three machine learning algorithms (SVM-RFE, LASSO, and Naive Bayes) were employed to screen diagnostic feature genes. A diagnostic nomogram was constructed and evaluated. Functional enrichment (GO/KEGG/GSEA), immune infiltration (ssGSEA), and molecular docking analyses were performed to explore biological functions and predict therapeutic drugs. Eighteen matrix stiffness-related DEGs were identified. Through machine learning screening, GSN and ARG1 were determined as robust key genes, exhibiting high diagnostic accuracy (AUC > 0.7) in both training and validation cohorts. Functional analysis revealed that GSN is involved in actin cytoskeleton regulation, while ARG1 participates in immune response modulation. Both genes showed strong positive correlations with the infiltration of macrophages and neutrophils. Furthermore, molecular docking identified RA-2 as a potential therapeutic agent targeting ARG1 ",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": null,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

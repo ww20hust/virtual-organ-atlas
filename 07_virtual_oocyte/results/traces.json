@@ -118,119 +118,147 @@
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.9428908733640285,
-   "best_dev_score": 0.9438908733640285,
-   "best_dev_split_score": 0.9491269113442513,
-   "n_genes": 1,
-   "accepted": 1,
+   "best_dev_fitness": 0.9508159343928119,
+   "best_dev_score": 0.9588159343928119,
+   "best_dev_split_score": 0.9647485097056379,
+   "n_genes": 8,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen1:verifier_sweep:MT turnover under ROS (ros x cata / nuc)",
-   "active_interactions": [
-    "MT turnover under ROS (ros x cata / nuc)"
-   ]
-  },
-  {
-   "gen": 2,
-   "best_dev_fitness": 0.9462525294110946,
-   "best_dev_score": 0.9482525294110946,
-   "best_dev_split_score": 0.9538882569450231,
-   "n_genes": 2,
-   "accepted": 1,
-   "tried": 28,
-   "sigma": 0.21344950000000001,
-   "origin": "gen2:verifier_sweep:SAC slippage time curvature square[tau_sac]",
-   "active_interactions": [
-    "SAC slippage time curvature square[tau_sac]",
-    "MT turnover under ROS (ros x cata / nuc)"
-   ]
-  },
-  {
-   "gen": 3,
-   "best_dev_fitness": 0.9484745737746116,
-   "best_dev_score": 0.9514745737746116,
-   "best_dev_split_score": 0.9568115042434611,
-   "n_genes": 3,
-   "accepted": 1,
-   "tried": 28,
-   "sigma": 0.2102477575,
-   "origin": "gen3:verifier_sweep:syntelic error rate x ROS",
-   "active_interactions": [
-    "syntelic error rate x ROS",
-    "SAC slippage time curvature square[tau_sac]",
-    "MT turnover under ROS (ros x cata / nuc)"
-   ]
-  },
-  {
-   "gen": 4,
-   "best_dev_fitness": 0.9494440016603108,
-   "best_dev_score": 0.9534440016603108,
-   "best_dev_split_score": 0.9608909923722728,
-   "n_genes": 4,
-   "accepted": 1,
-   "tried": 28,
-   "sigma": 0.2070940411375,
-   "origin": "gen4:verifier_sweep:ROS x MT reserve (ROS x mt0)",
-   "active_interactions": [
-    "syntelic error rate x ROS",
-    "SAC slippage time curvature square[tau_sac]",
-    "ROS x MT reserve (ROS x mt0)",
-    "MT turnover under ROS (ros x cata / nuc)"
-   ]
-  },
-  {
-   "gen": 5,
-   "best_dev_fitness": 0.9500834184486318,
-   "best_dev_score": 0.9550834184486318,
-   "best_dev_split_score": 0.9628419259788622,
-   "n_genes": 5,
-   "accepted": 1,
-   "tried": 28,
-   "sigma": 0.20398763052043747,
-   "origin": "gen5:verifier_sweep:ROS x SAC slippage (ROS x tau_sac)",
-   "active_interactions": [
-    "syntelic error rate x ROS",
-    "SAC slippage time curvature square[tau_sac]",
-    "ROS x MT reserve (ROS x mt0)",
-    "ROS x SAC slippage (ROS x tau_sac)",
-    "MT turnover under ROS (ros x cata / nuc)"
-   ]
-  },
-  {
-   "gen": 6,
-   "best_dev_fitness": 0.950485531463343,
-   "best_dev_score": 0.956485531463343,
-   "best_dev_split_score": 0.964107016799141,
-   "n_genes": 6,
-   "accepted": 1,
-   "tried": 28,
-   "sigma": 0.2009278160626309,
-   "origin": "gen6:verifier_sweep:ros x k_corr",
-   "active_interactions": [
-    "ros x k_corr",
-    "syntelic error rate x ROS",
-    "SAC slippage time curvature square[tau_sac]",
-    "ROS x MT reserve (ROS x mt0)",
-    "ROS x SAC slippage (ROS x tau_sac)",
-    "MT turnover under ROS (ros x cata / nuc)"
-   ]
-  },
-  {
-   "gen": 7,
-   "best_dev_fitness": 0.9506978083125835,
-   "best_dev_score": 0.9576978083125836,
-   "best_dev_split_score": 0.963914178659534,
-   "n_genes": 7,
-   "accepted": 1,
-   "tried": 28,
-   "sigma": 0.19791389882169144,
-   "origin": "gen7:verifier_sweep:ros x cohesin",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
     "syntelic error rate x ROS",
     "SAC slippage time curvature square[tau_sac]",
     "ROS x MT reserve (ROS x mt0)",
+    "ROS x biorientation rate (ROS x k_bi)",
+    "ROS x SAC slippage (ROS x tau_sac)",
+    "MT turnover under ROS (ros x cata / nuc)"
+   ]
+  },
+  {
+   "gen": 2,
+   "best_dev_fitness": 0.9508159343928119,
+   "best_dev_score": 0.9588159343928119,
+   "best_dev_split_score": 0.9647485097056379,
+   "n_genes": 8,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "ros x cohesin",
+    "ros x k_corr",
+    "syntelic error rate x ROS",
+    "SAC slippage time curvature square[tau_sac]",
+    "ROS x MT reserve (ROS x mt0)",
+    "ROS x biorientation rate (ROS x k_bi)",
+    "ROS x SAC slippage (ROS x tau_sac)",
+    "MT turnover under ROS (ros x cata / nuc)"
+   ]
+  },
+  {
+   "gen": 3,
+   "best_dev_fitness": 0.9508159343928119,
+   "best_dev_score": 0.9588159343928119,
+   "best_dev_split_score": 0.9647485097056379,
+   "n_genes": 8,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "ros x cohesin",
+    "ros x k_corr",
+    "syntelic error rate x ROS",
+    "SAC slippage time curvature square[tau_sac]",
+    "ROS x MT reserve (ROS x mt0)",
+    "ROS x biorientation rate (ROS x k_bi)",
+    "ROS x SAC slippage (ROS x tau_sac)",
+    "MT turnover under ROS (ros x cata / nuc)"
+   ]
+  },
+  {
+   "gen": 4,
+   "best_dev_fitness": 0.9508159343928119,
+   "best_dev_score": 0.9588159343928119,
+   "best_dev_split_score": 0.9647485097056379,
+   "n_genes": 8,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "ros x cohesin",
+    "ros x k_corr",
+    "syntelic error rate x ROS",
+    "SAC slippage time curvature square[tau_sac]",
+    "ROS x MT reserve (ROS x mt0)",
+    "ROS x biorientation rate (ROS x k_bi)",
+    "ROS x SAC slippage (ROS x tau_sac)",
+    "MT turnover under ROS (ros x cata / nuc)"
+   ]
+  },
+  {
+   "gen": 5,
+   "best_dev_fitness": 0.9508159343928119,
+   "best_dev_score": 0.9588159343928119,
+   "best_dev_split_score": 0.9647485097056379,
+   "n_genes": 8,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "ros x cohesin",
+    "ros x k_corr",
+    "syntelic error rate x ROS",
+    "SAC slippage time curvature square[tau_sac]",
+    "ROS x MT reserve (ROS x mt0)",
+    "ROS x biorientation rate (ROS x k_bi)",
+    "ROS x SAC slippage (ROS x tau_sac)",
+    "MT turnover under ROS (ros x cata / nuc)"
+   ]
+  },
+  {
+   "gen": 6,
+   "best_dev_fitness": 0.9508159343928119,
+   "best_dev_score": 0.9588159343928119,
+   "best_dev_split_score": 0.9647485097056379,
+   "n_genes": 8,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "ros x cohesin",
+    "ros x k_corr",
+    "syntelic error rate x ROS",
+    "SAC slippage time curvature square[tau_sac]",
+    "ROS x MT reserve (ROS x mt0)",
+    "ROS x biorientation rate (ROS x k_bi)",
+    "ROS x SAC slippage (ROS x tau_sac)",
+    "MT turnover under ROS (ros x cata / nuc)"
+   ]
+  },
+  {
+   "gen": 7,
+   "best_dev_fitness": 0.9508159343928119,
+   "best_dev_score": 0.9588159343928119,
+   "best_dev_split_score": 0.9647485097056379,
+   "n_genes": 8,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "ros x cohesin",
+    "ros x k_corr",
+    "syntelic error rate x ROS",
+    "SAC slippage time curvature square[tau_sac]",
+    "ROS x MT reserve (ROS x mt0)",
+    "ROS x biorientation rate (ROS x k_bi)",
     "ROS x SAC slippage (ROS x tau_sac)",
     "MT turnover under ROS (ros x cata / nuc)"
    ]
@@ -241,10 +269,10 @@
    "best_dev_score": 0.9588159343928119,
    "best_dev_split_score": 0.9647485097056379,
    "n_genes": 8,
-   "accepted": 1,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -265,7 +293,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -286,7 +314,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -307,7 +335,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -328,7 +356,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -349,7 +377,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -370,7 +398,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -391,7 +419,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -412,7 +440,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -433,7 +461,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -454,7 +482,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -475,7 +503,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -496,7 +524,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -517,7 +545,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -538,7 +566,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -559,7 +587,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -580,7 +608,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -601,7 +629,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -622,7 +650,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -643,7 +671,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -664,7 +692,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -685,7 +713,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -706,7 +734,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -727,7 +755,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -748,7 +776,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -769,7 +797,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -790,7 +818,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -811,7 +839,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -832,7 +860,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -853,7 +881,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -874,7 +902,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -895,7 +923,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -916,7 +944,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -937,7 +965,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -958,7 +986,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -979,7 +1007,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1000,7 +1028,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1021,7 +1049,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1042,7 +1070,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1063,7 +1091,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1084,7 +1112,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1105,7 +1133,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1126,7 +1154,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1147,7 +1175,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1168,7 +1196,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1189,7 +1217,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1210,7 +1238,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1231,7 +1259,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1252,7 +1280,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1273,7 +1301,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1294,7 +1322,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1315,7 +1343,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1336,7 +1364,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1357,7 +1385,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1378,7 +1406,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1399,7 +1427,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1420,7 +1448,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1441,7 +1469,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1462,7 +1490,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1483,7 +1511,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1504,7 +1532,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1525,7 +1553,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1546,7 +1574,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1567,7 +1595,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1588,7 +1616,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1609,7 +1637,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1630,7 +1658,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1651,7 +1679,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1672,7 +1700,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1693,7 +1721,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1714,7 +1742,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1735,7 +1763,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1756,7 +1784,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1777,7 +1805,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1798,7 +1826,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1819,7 +1847,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1840,7 +1868,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1861,7 +1889,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1882,7 +1910,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1903,7 +1931,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1924,7 +1952,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1945,7 +1973,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1966,7 +1994,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -1987,7 +2015,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2008,7 +2036,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2029,7 +2057,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2050,7 +2078,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2071,7 +2099,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2092,7 +2120,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2113,7 +2141,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2134,7 +2162,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2155,7 +2183,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2176,7 +2204,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2197,7 +2225,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2218,7 +2246,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2239,7 +2267,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2260,7 +2288,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2281,7 +2309,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2302,7 +2330,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2323,7 +2351,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2344,7 +2372,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2365,7 +2393,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2386,7 +2414,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2407,7 +2435,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2428,7 +2456,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2449,7 +2477,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2470,7 +2498,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2491,7 +2519,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2512,7 +2540,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2533,7 +2561,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2554,7 +2582,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2575,7 +2603,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",
@@ -2596,7 +2624,7 @@
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)",
+   "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
     "ros x cohesin",
     "ros x k_corr",

@@ -1,0 +1,294 @@
+{
+ "query": "out of distribution generalization scientific machine learning",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "35914036",
+   "doi": "10.1109/TPAMI.2022.3195549",
+   "title": "Domain Generalization: A Survey.",
+   "year": 2023,
+   "journal": "IEEE transactions on pattern analysis and machine intelligence",
+   "iso": "IEEE Trans Pattern Anal Mach Intell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhou K",
+    "Liu Z",
+    "Qiao Y",
+    "Xiang T"
+   ],
+   "abstract": "Generalization to out-of-distribution (OOD) data is a capability natural to humans yet challenging for machines to reproduce. This is because most learning algorithms strongly rely on the i.i.d. assumption on source/target data, which is often violated in practice due to domain shift. Domain generalization (DG) aims to achieve OOD generalization by using only source data for model learning. Over the last ten years, research in DG has made great progress, leading to a broad spectrum of methodologies, e.g., those based on domain alignment, meta-learning, data augmentation, or ensemble learning, to name a few; DG has also been studied in various application areas including computer vision, speech recognition, natural language processing, medical imaging, and reinforcement learning. In this paper, for the first time a comprehensive literature review in DG is provided to summarize the developments over the past decade. Specifically, we first cover the background by formally defining DG and relating it to other relevant fields like domain adaptation and transfer learning. Then, we conduct a thorough review into existing methods and theories. Finally, we conclude this survey with insights and discussions on future research directions.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 217,
+   "rcr": 28.92368184969684,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32059133",
+   "doi": "10.1016/j.cogpsych.2019.101261",
+   "title": "Finding structure in multi-armed bandits.",
+   "year": 2020,
+   "journal": "Cognitive psychology",
+   "iso": "Cogn Psychol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Schulz E",
+    "Franklin NT",
+    "Gershman SJ"
+   ],
+   "abstract": "How do humans search for rewards? This question is commonly studied using multi-armed bandit tasks, which require participants to trade off exploration and exploitation. Standard multi-armed bandits assume that each option has an independent reward distribution. However, learning about options independently is unrealistic, since in the real world options often share an underlying structure. We study a class of structured bandit tasks, which we use to probe how generalization guides exploration. In a structured multi-armed bandit, options have a correlation structure dictated by a latent function. We focus on bandits in which rewards are linear functions of an option's spatial position. Across 5 experiments, we find evidence that participants utilize functional structure to guide their exploration, and also exhibit a learning-to-learn effect across rounds, becoming progressively faster at identifying the latent function. Our experiments rule out several heuristic explanations and show that the same findings obtain with non-linear functions. Comparing several models of learning and decision making, we find that the best model of human behavior in our tasks combines three computational mechanisms: (1) function learning, (2) clustering of reward distributions across rounds, and (3) uncertainty-guided exploration. Our results suggest that human reinforcement learning can utilize latent structure in sophisticated ways to improve efficiency.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 1.2896573930815738,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41136774",
+   "doi": "10.1038/s41587-025-02814-6",
+   "title": "Deep-learning-based virtual screening of antibacterial compounds.",
+   "year": 2026,
+   "journal": "Nature biotechnology",
+   "iso": "Nat Biotechnol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Scalia G",
+    "Rutherford ST",
+    "Lu Z",
+    "Buchholz KR"
+   ],
+   "abstract": "The increase in multidrug-resistant bacteria underscores an urgent need for additional antibiotics. Here, we integrate small-molecule high-throughput screening with a deep-learning-based virtual screening approach to uncover new antibacterial compounds. We screen ~2 million small molecules against a sensitized Escherichia coli strain, yielding thousands of hits. We use these data to train a deep learning model, GNEprop, to predict antibacterial activity, retrospectively validating robustness with respect to out-of-distribution generalization and activity cliff prediction. Virtual screening of over 1.4 billion synthetically accessible compounds identifies potential candidates, of which 82 exhibit antibacterial activity on the same strain, illustrating a 90-fold improved hit rate over the high-throughput screening experiment used for training. Many newly identified compounds exhibit high dissimilarity to known antibiotics, potency beyond the training bacterial strain and selectivity. Biological characterization identifies specific, validated targets, indicating promising avenues for further exploration in antibiotic discovery.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 20,
+   "rcr": 10.247705291528714,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38217134",
+   "doi": "10.1038/s43588-021-00132-w",
+   "title": "Explainable neural networks that simulate reasoning.",
+   "year": 2021,
+   "journal": "Nature computational science",
+   "iso": "Nat Comput Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Blazek PJ",
+    "Lin MM"
+   ],
+   "abstract": "The success of deep neural networks suggests that cognition may emerge from indecipherable patterns of distributed neural activity. Yet these networks are pattern-matching black boxes that cannot simulate higher cognitive functions and lack numerous neurobiological features. Accordingly, they are currently insufficient computational models for understanding neural information processing. Here, we show how neural circuits can directly encode cognitive processes via simple neurobiological principles. To illustrate, we implemented this model in a non-gradient-based machine learning algorithm to train deep neural networks called essence neural networks (ENNs). Neural information processing in ENNs is intrinsically explainable, even on benchmark computer vision tasks. ENNs can also simulate higher cognitive functions such as deliberation, symbolic reasoning and out-of-distribution generalization. ENNs display network properties associated with the brain, such as modularity, distributed and localist firing, and adversarial robustness. ENNs establish a broad computational framework to decipher the neural basis of cognition and pursue artificial general intelligence.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 16,
+   "rcr": 0.905687345093106,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37022219",
+   "doi": "10.1109/TPAMI.2023.3240337",
+   "title": "General Greedy De-Bias Learning.",
+   "year": 2023,
+   "journal": "IEEE transactions on pattern analysis and machine intelligence",
+   "iso": "IEEE Trans Pattern Anal Mach Intell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Han X",
+    "Wang S",
+    "Su C",
+    "Huang Q"
+   ],
+   "abstract": "Neural networks often make predictions relying on the spurious correlations from the datasets rather than the intrinsic properties of the task of interest, facing with sharp degradation on out-of-distribution (OOD) test data. Existing de-bias learning frameworks try to capture specific dataset bias by annotations but they fail to handle complicated OOD scenarios. Others implicitly identify the dataset bias by special design low capability biased models or losses, but they degrade when the training and testing data are from the same distribution. In this paper, we propose a General Greedy De-bias learning framework (GGD), which greedily trains the biased models and base model. The base model is encouraged to focus on examples that are hard to solve with biased models, thus remaining robust against spurious correlations in the test stage. GGD largely improves models' OOD generalization ability on various tasks, but sometimes over-estimates the bias level and degrades on the in-distribution test. We further re-analyze the ensemble process of GGD and introduce the Curriculum Regularization inspired by curriculum learning, which achieves a good trade-off between in-distribution (ID) and out-of-distribution performance. Extensive experiments on image classification, adversarial question answering, and visual question answering demonstrate the effectiveness of our method. GGD can learn a more robust base model under the settings of both task-specific biased models with prior knowledge and self-ensemble biased model without prior knowledge. Codes are available at https://github.com",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 3,
+   "rcr": 0.7937022267136149,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40463688",
+   "doi": "10.1016/j.neuron.2019.08.034",
+   "title": "Brain-like variational inference.",
+   "year": 2025,
+   "journal": "ArXiv",
+   "iso": "ArXiv",
+   "type": "preprint",
+   "preprint": true,
+   "authors": [
+    "Vafaii H",
+    "Galor D",
+    "Yates JL"
+   ],
+   "abstract": "Inference in both brains and machines can be formalized by optimizing a shared objective: maximizing the evidence lower bound (ELBO) in machine learning, or minimizing variational free energy ( F )  in neuroscience ( ELBO = - F  ). While this equivalence suggests a unifying framework, it leaves open how inference is implemented in neural systems. Here, we show that online natural gradient descent on F , under Poisson assumptions, leads to a recurrent spiking neural network that performs variational inference via membrane potential dynamics. The resulting model-the iterative Poisson variational autoencoder ( i P -VAE)- replaces the encoder network with local updates derived from natural gradient descent on F . Theoretically, i P -VAE yields a number of desirable features such as emergent normalization via lateral competition, and hardware-efficient integer spike count representations. Empirically, i P -VAE outperforms both standard VAEs and Gaussian-based predictive coding models in sparsity, reconstruction, and biological plausibility. i P -VAE also exhibits strong generalization to out-of-distribution inputs, exceeding hybrid iterative-amortized VAEs. These results demonstrate how deriving inference algorithms from first principles can yield concrete architectures that are simultaneously biologically plausible and empirically effective.",
+   "ptypes": [
+    "Journal Article",
+    "Preprint"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.3588945560409997,
+   "quality": "preprint",
+   "quality_reasons": [
+    "preprint"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33286768",
+   "doi": "10.3390/e22090999",
+   "title": "The Conditional Entropy Bottleneck.",
+   "year": 2020,
+   "journal": "Entropy (Basel, Switzerland)",
+   "iso": "Entropy (Basel)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Fischer I"
+   ],
+   "abstract": "Much of the field of Machine Learning exhibits a prominent set of failure modes, including vulnerability to adversarial examples, poor out-of-distribution (OoD) detection, miscalibration, and willingness to memorize random labelings of datasets. We characterize these as failures of robust generalization, which extends the traditional measure of generalization as accuracy or related metrics on a held-out set. We hypothesize that these failures to robustly generalize are due to the learning systems retaining too much information about the training data. To test this hypothesis, we propose the Minimum Necessary Information (MNI) criterion for evaluating the quality of a model. In order to train models that perform well with respect to the MNI criterion, we present a new objective function, the Conditional Entropy Bottleneck (CEB), which is closely related to the Information Bottleneck (IB). We experimentally test our hypothesis by comparing the performance of CEB models with deterministic models and Variational Information Bottleneck (VIB) models on a variety of different datasets and robustness challenges. We find strong empirical evidence supporting our hypothesis that MNI models improve on these problems of robust generalization.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 20,
+   "rcr": 1.0771733456854913,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33381838",
+   "doi": "10.1093/bioinformatics/btaa842",
+   "title": "Supervised learning on phylogenetically distributed data.",
+   "year": 2020,
+   "journal": "Bioinformatics (Oxford, England)",
+   "iso": "Bioinformatics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Layne E",
+    "Dort EN",
+    "Hamelin R",
+    "Li Y"
+   ],
+   "abstract": "The ability to develop robust machine-learning (ML) models is considered imperative to the adoption of ML techniques in biology and medicine fields. This challenge is particularly acute when data available for training is not independent and identically distributed (iid), in which case trained models are vulnerable to out-of-distribution generalization problems. Of particular interest are problems where data correspond to observations made on phylogenetically related samples (e.g. antibiotic resistance data). We introduce DendroNet, a new approach to train neural networks in the context of evolutionary data. DendroNet explicitly accounts for the relatedness of the training/testing data, while allowing the model to evolve along the branches of the phylogenetic tree, hence accommodating potential changes in the rules that relate genotypes to phenotypes. Using simulated data, we demonstrate that DendroNet produces models that can be significantly better than non-phylogenetically aware approaches. DendroNet also outperforms other approaches at two biological tasks of significant practical importance: antiobiotic resistance prediction in bacteria and trophic level prediction in fungi. https://github.com/BlanchetteLab/DendroNet.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 0.23277660406671405,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41728707",
+   "doi": "10.3233/SHTI251446",
+   "title": "AI-Induced Occupational Health Assessment.",
+   "year": 2025,
+   "journal": "Studies in health technology and informatics",
+   "iso": "Stud Health Technol Inform",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Langezaal MA",
+    "Goldberg M",
+    "Rey G",
+    "Wang S"
+   ],
+   "abstract": "While work plays a crucial role in our well-being, it also exposes us to various health risks. By linking subjects' job histories to exposure assessment tools (i.e., Job-Exposure Matrices, JEMs), large-scale cohort and case-control studies assess risks associated with jobs. Before JEMs can be applied, free-text job descriptions must be standardized, using occupational classification systems. This process, usually performed manually, is time-consuming, expensive, and requires specialized knowledge. To address these limitations, (semi-)automatic coding and Decision Support Systems (DSS) have been developed. These systems utilize string-similarity-based, machine-learning or hybrid architectures. Although some fully automatic coding systems approach or even match expert performance, their classification accuracy does not generalize well: it decreases when applied to out-of-distribution data, limiting their real-world applicability. To enable expert correction, which crucially improves the coding process' reliability, DSS are used. Pre-trained on vast amounts of text data, Large Language Models (LLM) could improve the (semi-)automatic or DSS' coding process, improving accuracy and generalizability. However, LLM's application in automatic occupational coding is unexplored. This chapter provides a comprehensive overview of occupational health assessment, focusing on the development and use of JEMs, the challenges of standardizing occupational information, and the current state-of-the-art in Automatic Occupational Coding (AOC). Subsequently, we explore the background of LLM and the",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": 0.0,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37140340",
+   "doi": "10.1063/5.0139286",
+   "title": "Invariant representations in deep learning for optoacoustic imaging.",
+   "year": 2023,
+   "journal": "The Review of scientific instruments",
+   "iso": "Rev Sci Instrum",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Vera M",
+    "González MG",
+    "Vega LR"
+   ],
+   "abstract": "Image reconstruction in optoacoustic tomography (OAT) is a trending learning task highly dependent on measured physical magnitudes present at sensing time. A large number of different settings and also the presence of uncertainties or partial knowledge of parameters can lead to reconstruction algorithms that are specifically tailored and designed to a particular configuration, which could not be the one that will ultimately be faced in a final practical situation. Being able to learn reconstruction algorithms that are robust to different environments (e.g., the different OAT image reconstruction settings) or invariant to such environments is highly valuable because it allows us to focus on what truly matters for the application at hand and discard what are considered spurious features. In this work, we explore the use of deep learning algorithms based on learning invariant and robust representations for the OAT inverse problem. In particular, we consider the application of the ANDMask scheme due to its easy adaptation to the OAT problem. Numerical experiments are conducted showing that when out-of-distribution generalization (against variations in parameters such as the location of the sensors) is imposed, there is no degradation of the performance and, in some cases, it is even possible to achieve improvements with respect to standard deep learning approaches where invariance robustness is not explicitly considered.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": 0.0,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 3.5 y"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "query": "self-evolving LLM agent scientific discovery benchmark",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "39361263",
+   "doi": "10.1002/advs.202407094",
+   "title": "An AI Agent for Fully Automated Multi-Omic Analyses.",
+   "year": 2024,
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "iso": "Adv Sci (Weinh)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhou J",
+    "Zhang B",
+    "Li G",
+    "Chen X"
+   ],
+   "abstract": "With the fast-growing and evolving omics data, the demand for streamlined and adaptable tools to handle bioinformatics analysis continues to grow. In response to this need, Automated Bioinformatics Analysis (AutoBA) is introduced, an autonomous AI agent designed explicitly for fully automated multi-omic analyses based on large language models (LLMs). AutoBA simplifies the analytical process by requiring minimal user input while delivering detailed step-by-step plans for various bioinformatics tasks. AutoBA's unique capacity to self-design analysis processes based on input data variations further underscores its versatility. Compared with online bioinformatic services, AutoBA offers multiple LLM backends, with options for both online and local usage, prioritizing data security and user privacy. In comparison to ChatGPT and open-source LLMs, an automated code repair (ACR) mechanism in AutoBA is designed to improve its stability in automated end-to-end bioinformatics analysis tasks. Moreover, different from the predefined pipeline, AutoBA has adaptability in sync with emerging bioinformatics tools. Overall, AutoBA represents an advanced and convenient tool, offering robustness and adaptability for conventional multi-omic analyses.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 61,
+   "rcr": 6.987554402349573,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41438951",
+   "doi": "10.18653/v1/2024.findings-emnlp.119",
+   "title": "DALK: Dynamic Co-Augmentation of LLMs and KG to answer Alzheimer's Disease Questions with Scientific Literature.",
+   "year": 2024,
+   "journal": "Findings of ACL. EMNLP. Conference on Empirical Methods in Natural Language Processing",
+   "iso": "Find ACL EMNLP",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li D",
+    "Yang S",
+    "Tan Z",
+    "Baik JY"
+   ],
+   "abstract": "Recent advancements in large language models (LLMs) have achieved promising performances across various applications. Nonetheless, the ongoing challenge of integrating long-tail knowledge continues to impede the seamless adoption of LLMs in specialized domains. In this work, we introduce DALK, a.k.a. Dynamic Co-Augmentation of LLMs and KG, to address this limitation and demonstrate its ability on studying Alzheimer's Disease (AD), a specialized sub-field in biomedicine and a global health priority. With a synergized framework of LLM and KG mutually enhancing each other, we first leverage LLM to construct an evolving AD-specific knowledge graph (KG) sourced from AD-related scientific literature, and then we utilize a coarse-to-fine sampling method with a novel self-aware knowledge retrieval approach to select appropriate knowledge from the KG to augment LLM inference capabilities. The experimental results, conducted on our constructed AD question answering (ADQA) benchmark, underscore the efficacy of DALK. Additionally, we perform a series of detailed analyses that can offer valuable insights and guidelines for the emerging topic of mutually enhancing KG and LLM.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 14,
+   "rcr": 2.2816452564831975,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41912700",
+   "doi": "10.1038/s41551-026-01634-6",
+   "title": "Empowering AI data scientists using a multi-agent LLM framework with self-evolving capabilities for autonomous, tool-aware biomedical data analyses.",
+   "year": 2026,
+   "journal": "Nature biomedical engineering",
+   "iso": "Nat Biomed Eng",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bu D",
+    "Sun J",
+    "Li K",
+    "He Z"
+   ],
+   "abstract": "Artificial intelligence agents are emerging as powerful applications of large language models (LLMs), automating complex tasks and enabling scientific data exploration. However, their use in biomedical data analysis remains limited by the difficulty of handling specialized tools and multistep reasoning. Here we introduce BioMedAgent, a self-evolving LLM multi-agent framework, which learns to use diverse bioinformatics tools and chain them into executable workflows through interactive exploration and memory retrieval algorithms. It allows biomedical users to initiate tasks using natural language, without requiring computational expertise. Evaluated on our newly released BioMed-AQA benchmark comprising 327 biomedical data tasks, BioMedAgent achieved a 77% success rate, surpassing other LLM agents, and generalized robustly to the external BixBench dataset. Beyond benchmarks, it autonomously performs cross-omics analysis, machine-learning modelling and pathology image segmentation, highlighting its potential to advance biomedical research and extend to other scientific domains requiring complex tool integration and multistep reasoning.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 10,
+   "rcr": 4.972733189978681,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41883029",
+   "doi": "10.1093/bib/bbag110",
+   "title": "Large language model agents for biological intelligence across genomics, proteomics, spatial biology, and biomedicine.",
+   "year": 2026,
+   "journal": "Briefings in bioinformatics",
+   "iso": "Brief Bioinform",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Dip SA",
+    "Mallick D",
+    "Acharjee Shuvo U",
+    "Barua Soumma S"
+   ],
+   "abstract": "Large language models (LLMs) are evolving from passive predictors into agentic systems capable of planning, tool-use, and multimodal reasoning. This shift is especially consequential for biology, where complex, noisy, and multi-scale data require adaptive and integrative computational strategies. In this review, we provide the first systematic synthesis of LLM-based agents across genomics, molecular biology, imaging, biomedical analysis, and automated bioinformatics workflows. We analyze >60 emerging systems and organize them within a unifying framework that characterizes agentic traits, such as autonomous decision-making, external tool invocation, memory, and self-correction. Across domains, agentic LLMs show early promise in enabling multi-step analysis, linking heterogeneous evidence, and supporting exploratory scientific tasks. At the same time, our comparative assessment highlights consistent challenges, including unstable reasoning, limited biological grounding, retrieval misalignment, and barriers to reproducibility and biosafety. We conclude by outlining opportunities for trustworthy and collaborative biological agents, including multimodal integration, closed-loop experimental design, and robust evaluation practices. This survey aims to clarify the emerging landscape and chart a path toward reliable agentic systems for biological discovery.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 10,
+   "rcr": 4.964555964097686,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 5.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41348775",
+   "doi": "10.1109/TVCG.2025.3634655",
+   "title": "VizGenie: Toward Self-Refining, Domain-Aware Workflows for Next-Generation Scientific Visualization.",
+   "year": 2026,
+   "journal": "IEEE transactions on visualization and computer graphics",
+   "iso": "IEEE Trans Vis Comput Graph",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Biswas A",
+    "Turton TL",
+    "Ranasinghe NR",
+    "Jones S"
+   ],
+   "abstract": "We present VizGenie, a self-improving, agentic framework that advances scientific visualization through large language model (LLM) by orchestrating of a collection of domain-specific and dynamically generated modules. Users initially access core functionalities-such as threshold-based filtering, slice extraction, and statistical analysis-through pre-existing tools. For tasks beyond this baseline, VizGenie autonomously employs LLMs to generate new visualization scripts (e.g., VTK Python code), expanding its capabilities on-demand. Each generated script undergoes automated backend validation and is seamlessly integrated upon successful testing, continuously enhancing the system's adaptability and robustness. A distinctive feature of VizGenie is its intuitive natural language interface, allowing users to issue high-level feature-based queries (e.g., \"visualize the skull\" or \"highlight tissue boundaries\"). The system leverages image-based analysis and visual question answering (VQA) via fine-tuned vision models to interpret these queries precisely, bridging domain expertise and technical implementation. Additionally, users can interactively query generated visualizations through VQA, facilitating deeper exploration. Reliability and reproducibility are further strengthened by Retrieval-Augmented Generation (RAG), providing context-driven responses while maintaining comprehensive provenance records. Evaluations on complex volumetric datasets demonstrate significant reductions in cognitive overhead for iterative visualization tasks. By integrating curated domain-specific tools wit",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "43067886",
+   "doi": "10.64898/2026.06.10.26355420",
+   "title": "Disentangling Confounders from Pathology in Long-COVID Trajectory Prediction for Women: An Interpretable Large-Language-Model Approach.",
+   "year": 2026,
+   "journal": "medRxiv : the preprint server for health sciences",
+   "iso": "medRxiv",
+   "type": "preprint",
+   "preprint": true,
+   "authors": [
+    "Wang J",
+    "Galis Z",
+    "Zhang T",
+    "Luo Y"
+   ],
+   "abstract": "Post-acute sequelae of SARS-CoV-2 infection (PASC, \"Long COVID\") disproportionately affects women, in whom hallmark symptoms-insomnia, fatigue, palpitations, cognitive difficulty-overlap with comorbidities and hormonal transitions such as menopause. This diagnostic overlap is a confounding problem: models that forecast future symptom severity risk attributing baseline physiological noise to viral pathology. We ask whether an interpretable, causally disentangled language model can separate true pathological signal from such confounders while remaining competitive with strong predictors of future PASC severity. Retrospective cohort of 1,155 adult women (median age 61) from the NIH RECOVER program, combining static clinical profiles, longitudinal symptom surveys, and four weeks of mean-aggregated consumer-wearable physiology (heart rate, sleep, activity). We render each patient as a natural-language clinical narrative and fine-tune a small open-weight language model (Qwen2.5-0.5B, LoRA) with an attention-based disentanglement layer that gates the latent state into a causal and a confounder component, trained with an environment-mixing InfoNCE objective. We predict the PASC index at 3-, 6-, and 9-month horizons and benchmark against last-value carry-forward, Lasso, Ridge, gradient-boosted trees (XGBoost), a deep MLP, a tabular ResNet, and a self-attention network, over 20 stratified resamples with paired significance tests. We further stratify by trajectory phenotype (Protected / Responder / Refractory). Long-COVID severity is strongly autocorrelated, so last-value carry-forwar",
+   "ptypes": [
+    "Journal Article",
+    "Preprint"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "preprint",
+   "quality_reasons": [
+    "preprint"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42280868",
+   "doi": "10.3390/s26113348",
+   "title": "Self-Evolving Multi-Agent Fuzzing for Industrial IoT with Knowledge-Driven Cognitive Reasoning.",
+   "year": 2026,
+   "journal": "Sensors (Basel, Switzerland)",
+   "iso": "Sensors (Basel)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ning B",
+    "Zong X",
+    "He K",
+    "Wang G"
+   ],
+   "abstract": "Securing the Industrial Internet of Things (IIoT) is paramount, yet proprietary protocols remain vulnerable to deep-state logic flaws that traditional fuzzers often fail to reach. We propose MALF, a Multi-Agent LLM Fuzzing Framework that couples a dynamic Industrial Security Knowledge Graph (ISKG) with collaborative cognitive agents for effective, efficient, and trustworthy IIoT security testing. A self-evolving knowledge loop mitigates LLM hallucinations by grounding the generation in verifiable graph constraints; QLoRA-tuned models aligned with hexadecimal features enable low-latency mutation; and Chain-of-Thought reasoning reconstructs protocol states for intent-driven attacks. On a heterogeneous testbed spanning five industrial protocols and ten vendors, MALF achieves an average Test Case Acceptance Rate of 88.3% (peak 91.2% on Modbus/TCP) and 91.2% ISKG-defined state coverage, outperforming rule-based, RL-based, and LLM baselines. On a 15-vulnerability N-Day benchmark, MALF detects all known cases, against 60%, 47%, 40%, and 27% for NCMFuzzer, MARLFuzz, BooFuzz, and Fuzz4All, respectively. In a separate real-world campaign, MALF further identifies 14 previously unknown vulnerability candidates, of which four have been assigned CNVD identifiers (CNVD-2024-16009, CNVD-2025-22875, CNVD-2025-29811, CNVD-2026-06041) and 10 remain under vendor review. These results provide controlled-testbed evidence that knowledge-grounded AI agents can systematically expose deep-state vulnerabilities in opaque IIoT environments.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39169321",
+   "doi": "10.1186/s12859-024-05903-6",
+   "title": "VAIV bio-discovery service using transformer model and retrieval augmented generation.",
+   "year": 2024,
+   "journal": "BMC bioinformatics",
+   "iso": "BMC Bioinformatics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kim S",
+    "Yoon J"
+   ],
+   "abstract": "There has been a considerable advancement in AI technologies like LLM and machine learning to support biomedical knowledge discovery. We propose a novel biomedical neural search service called 'VAIV Bio-Discovery', which supports enhanced knowledge discovery and document search on unstructured text such as PubMed. It mainly handles with information related to chemical compound/drugs, gene/proteins, diseases, and their interactions (chemical compounds/drugs-proteins/gene including drugs-targets, drug-drug, and drug-disease). To provide comprehensive knowledge, the system offers four search options: basic search, entity and interaction search, and natural language search. We employ T5slim_dec, which adapts the autoregressive generation task of the T5 (text-to-text transfer transformer) to the interaction extraction task by removing the self-attention layer in the decoder block. It also assists in interpreting research findings by summarizing the retrieved search results for a given natural language query with Retrieval Augmented Generation (RAG). The search engine is built with a hybrid method that combines neural search with the probabilistic search, BM25. As a result, our system can better understand the context, semantics and relationships between terms within the document, enhancing search accuracy. This research contributes to the rapidly evolving biomedical field by introducing a new service to access and discover relevant knowledge.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.357626504454613,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 2.5 y"
+   ]
+  }
+ ]
+}

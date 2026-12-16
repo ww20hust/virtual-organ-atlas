@@ -1,0 +1,304 @@
+{
+ "query": "alcohol liver steatosis NADH lipogenesis",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32029510",
+   "doi": "10.1194/jlr.R119000547",
+   "title": "Alcohol effects on hepatic lipid metabolism.",
+   "year": 2020,
+   "journal": "Journal of lipid research",
+   "iso": "J Lipid Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jeon S",
+    "Carr R"
+   ],
+   "abstract": "Alcoholic liver disease (ALD) is the most prevalent type of chronic liver disease with significant morbidity and mortality worldwide. ALD begins with simple hepatic steatosis and progresses to alcoholic steatohepatitis, fibrosis, and cirrhosis. The severity of hepatic steatosis is highly associated with the development of later stages of ALD. This review explores the disturbances of alcohol-induced hepatic lipid metabolism through altered hepatic lipid uptake, de novo lipid synthesis, fatty acid oxidation, hepatic lipid export, and lipid droplet formation and catabolism. In addition, we review emerging data on the contributions of genetics and bioactive lipid metabolism in alcohol-induced hepatic lipid accumulation.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 266,
+   "rcr": 14.021946797784425,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 14.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36745935",
+   "doi": "10.1097/HEP.0000000000000303",
+   "title": "The outcome of boosting mitochondrial activity in alcohol-associated liver disease is organ-dependent.",
+   "year": 2023,
+   "journal": "Hepatology (Baltimore, Md.)",
+   "iso": "Hepatology",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Goikoetxea-Usandizaga N",
+    "Bravo M",
+    "Egia-Mendikute L",
+    "Abecia L"
+   ],
+   "abstract": "Alcohol-associated liver disease (ALD) accounts for 70% of liver-related deaths in Europe, with no effective approved therapies. Although mitochondrial dysfunction is one of the earliest manifestations of alcohol-induced injury, restoring mitochondrial activity remains a problematic strategy due to oxidative stress. Here, we identify methylation-controlled J protein (MCJ) as a mediator for ALD progression and hypothesize that targeting MCJ may help in recovering mitochondrial fitness without collateral oxidative damage. C57BL/6 mice [wild-type (Wt)] Mcj knockout and Mcj liver-specific silencing (MCJ-LSS) underwent the NIAAA dietary protocol (Lieber-DeCarli diet containing 5% (vol/vol) ethanol for 10 days, plus a single binge ethanol feeding at day 11). To evaluate the impact of a restored mitochondrial activity in ALD, the liver, gut, and pancreas were characterized, focusing on lipid metabolism, glucose homeostasis, intestinal permeability, and microbiota composition. MCJ, a protein acting as an endogenous negative regulator of mitochondrial respiration, is downregulated in the early stages of ALD and increases with the severity of the disease. Whole-body deficiency of MCJ is detrimental during ALD because it exacerbates the systemic effects of alcohol abuse through altered intestinal permeability, increased endotoxemia, and dysregulation of pancreatic function, which overall worsens liver injury. On the other hand, liver-specific Mcj silencing prevents main ALD hallmarks, that is, mitochondrial dysfunction, steatosis, inflammation, and oxidative stress, as it restores the",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 25,
+   "rcr": 2.4685366517947536,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39928502",
+   "doi": "10.1146/annurev-physiol-022724-105515",
+   "title": "At the Crossroads of Health and Disease: Consequences of Fat in the Liver.",
+   "year": 2025,
+   "journal": "Annual review of physiology",
+   "iso": "Annu Rev Physiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Dukewich M",
+    "Yuan L",
+    "Terrault NA"
+   ],
+   "abstract": "The liver plays a central role in regulating lipid and glucose metabolism, particularly in transitioning between energy storage and provision in fed and fasting states. Loss of metabolic flexibility, characterized by the impaired capacity to shift between different energy substrates, sets the stage for accumulation of hepatic triglyceride as lipid droplets and further metabolic perturbations. Cross talk between the liver and other organs, including adipose tissue, pancreas, and muscle, is relevant in this transition. In addition to the metabolic consequences of steatosis, there are significant liver risks related to triggered inflammatory and fibrotic processes. Steatotic liver diseases affect an estimated one in three adults globally and contribute to substantial morbidity and mortality. This review focuses on the liver's role in lipid metabolism, defining metabolic health and unhealth, the pathogenic underpinnings that lead to steatohepatitis and hepatic fibrosis, and the clinical features and therapies for the most common forms of steatotic liver diseases.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 24,
+   "rcr": 5.6824525984034375,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40618957",
+   "doi": "10.1016/j.jhep.2025.06.021",
+   "title": "Somatic loss-of-function mutations in CIDEB reduce hepatic steatosis by increasing lipolysis and fatty acid oxidation.",
+   "year": 2026,
+   "journal": "Journal of hepatology",
+   "iso": "J Hepatol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zeng Q",
+    "Patel S",
+    "Wang X",
+    "Hsieh MH"
+   ],
+   "abstract": "Somatic and germline CIDEB mutations are associated with protection from chronic liver diseases. The mechanistic basis and whether CIDEB suppression would be an effective therapy against fatty liver disease remain unclear. Twenty-one CIDEB somatic mutations were introduced into cells to assess functionality. In vivo screening was used to trace Cideb mutant clones in mice fed normal chow, western diet (WD), and choline-deficient, L-amino acid-defined, high-fat diet (CDA-HFD). Constitutive and conditional Cideb knockout mice were generated to study Cideb in liver disease. Isotope tracing was used to evaluate fatty acid oxidation and de novo lipogenesis. Transcriptomics, lipidomics, and metabolic analyses were utilized to explore molecular mechanisms. Double knockout models (Cideb/Atgl and Cideb/Pparα) tested mechanisms underlying Cideb loss. Most CIDEB mutations impaired function, and loss-of-function clones were positively selected under CDA-HFD but not all steatogenic diets. Cideb knockout mice were protected from WD-, CDA-HFD-, and alcohol-induced liver disease, with the strongest effect in CDA-HFD models. Hepatocyte-specific Cideb deletion ameliorated disease after MASLD (metabolic dysfunction-associated steatotic liver disease) establishment, modeling the impact of therapeutic small-interfering RNAs. Cideb loss protected livers via increased β-oxidation, specifically through ATGL and PPARα activation. Cideb deletion is more protective in some types of fatty liver disease. β-oxidation is an important component of the Cideb protective mechanism. CIDEB inhibition represents",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 12,
+   "rcr": 5.824042193660471,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40035998",
+   "doi": "10.1007/s12272-025-01537-1",
+   "title": "Impact of binge drinking on alcoholic liver disease.",
+   "year": 2025,
+   "journal": "Archives of pharmacal research",
+   "iso": "Arch Pharm Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kang J",
+    "Park SH",
+    "Khanam M",
+    "Park SB"
+   ],
+   "abstract": "Numerous studies have examined the pathophysiological changes induced by chronic alcohol (ethanol) consumption and the underlying mechanisms, while much less attention has been devoted to understanding the health impacts of binge drinking. Binge drinking is defined as the excessive consumption of alcohol within a single drinking episode, and is the typical consumption pattern among young people in Western countries. While most young binge drinkers are not clinically alcohol dependent, binge drinking has emerged as a significant social and public health concern. The circulating alcohol consumed during binge episodes permeates cellular membranes throughout the body, exerting profound effects on multiple organs, and signaling pathways. Regular binge drinking eventually induces hepatic steatosis (fatty liver), initiates acute inflammation, and accelerates neutrophil infiltration, de novo lipogenesis, adipocyte death/lipolysis, and the production of nonoxidative alcohol metabolites, processes that synergize to damage liver tissue and impair liver function. Metabolic abnormalities such as diabetes and obesity can also exacerbate the progression of alcohol-related liver disease among binge drinkers. Several animal models have been developed to evaluate the pathophysiological changes resulting from binge drinking; however, the pathogenesis of binge drinking is not fully understood due to differences in alcohol metabolism between animal models and humans. Thus, given the high prevalence and severe health implications of binge drinking, there is an urgent need for comprehensive exper",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 12,
+   "rcr": 3.1398105605730997,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.1"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37933091",
+   "doi": "10.1111/liv.15775",
+   "title": "Perilipin 5 protects the mitochondrial oxidative functions and improves the alcoholic liver injury in mice.",
+   "year": 2024,
+   "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+   "iso": "Liver Int",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gao X",
+    "Jian L",
+    "Zhang L",
+    "Xu Y"
+   ],
+   "abstract": "Alcohol consumption is a well-established risk factor for the onset and progression of hepatic steatosis. Perilipin 5 (Plin5), a lipid droplet protein, is an important protective factor against hepatic lipotoxicity induced by excessive lipolysis, but its role and molecular mechanism in alcoholic liver disease (ALD) are not fully elucidated. The optimized National Institute on Alcohol Abuse and Alcoholism model was used to construct ALD model mice. Automatic biochemical analyser was used for Biochemical Parameters. The primary hepatocytes and Plin5-overexpressed HepG2 cells (including full-length Plin5 and Plin5 deleting 444-464 aa) were used for in vitro experiment. Haematoxylin and Eosin staining, Oil Red O staining, Bodipy 493/503 staining, Periodic Acid-Schiff staining, immunohistochemistry and JC-1 staining were used to evaluate cell morphology, lipids, glycogen, inflammation and membrane potential. Commercially kits are used to detect glycolipid metabolites, such as triglycerides, glycogen, glucose, reactive oxygen species, lactic acids, ketone bodies. Fluorescently labelled deoxyglucose, NBDG, was used for glucose intake. An XF96 extracellular flux analyser was used to determinate oxygen consumption rate in hepatocytes. The morphological and structural damage of mitochondria was evaluated by electron microscopy. Classical ultracentrifugation is used to separate the subcellular organelles of tissues and cells. Immunoblotting and qPCR were used to detect changes in mRNA and protein levels of related genes. Our results showed that the expression of Plin5 in mouse livers ",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 2.0195280985933253,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41525571",
+   "doi": "10.1097/HEP.0000000000001675",
+   "title": "Repurposing Resmetirom suppresses MASH-associated hepatocellular carcinoma, with mechanistic implications of MDK/LRP1-mediated metabolic reprogramming and immunosuppression.",
+   "year": 2026,
+   "journal": "Hepatology (Baltimore, Md.)",
+   "iso": "Hepatology",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang VX",
+    "Suoangbaji T",
+    "Tsui YM",
+    "Sze KM"
+   ],
+   "abstract": "The mechanisms underlying metabolic dysfunction-associated steatohepatitis (MASH)-associated hepatocellular carcinoma (HCC) are poorly understood, and effective treatments are lacking. This study explored the translational potential of Resmetirom, a clinically approved thyroid hormone receptor beta (Thrb) agonist, and investigated the mechanistic basis of MASH-associated hepatocarcinogenesis. Repurposing Resmetirom for MASH-HCC treatment demonstrated significant tumor-suppressive effects across multiple preclinical models. To further investigate its mechanisms, we employed a Western diet plus CCl 4 -induced murine MASH-HCC model, complemented by single-cell RNA sequencing (scRNA-seq) analyses of liver and tumor tissues. These analyses revealed active cell-cell communication within the tumor microenvironment, particularly involving hepatic stellate cells (HSCs) and dysplastic hepatocytes (dys-Heps). These cells showed marked upregulation of midkine (MDK), which in human HCC correlated with shorter relapse-free survival, specifically in non-viral, non-alcohol-associated cases. In mouse models, MDK facilitated M2-like macrophage polarization via interaction with the receptor LRP1, contributing to disease progression from MASH to fibrosis and eventual HCC. Silencing LRP1 in macrophages abolished MDK-driven M2 polarization and increased cytotoxic cytokine secretion, while LRP1-positive macrophages contributed to T cell exhaustion through the CXCL16-CXCR6 axis. MDK expression negatively correlated with Thrb and lipolytic genes, but positively with lipogenesis genes. Resmetirom tr",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 3.9175207817134807,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40199859",
+   "doi": "10.1038/s41392-025-02202-1",
+   "title": "The AKAP12-PKA axis regulates lipid homeostasis during alcohol-associated liver disease.",
+   "year": 2025,
+   "journal": "Signal transduction and targeted therapy",
+   "iso": "Signal Transduct Target Ther",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Thimme Gowda C",
+    "Siraganahalli Eshwaraiah M",
+    "Wang J",
+    "Lim Y"
+   ],
+   "abstract": "Disrupted lipogenic signaling and steatosis are key features of alcohol-associated liver disease (ALD). A-kinase anchoring protein 12 (AKAP12) is a scaffolding partner of the cAMP-dependent protein kinase, PKA that controls its spatiotemporal localization. Activation of PKA by cAMP inhibits lipogenesis and facilitates fatty acid oxidation (FAO). The goal of this work is to examine how AKAP12's PKA-anchoring ability regulates outcomes of alcohol-associated steatosis. Crosslinking proteomics identified PKA and its lipogenic substrates as interacting partners of AKAP12. Alcohol exposure diminished AKAP12's interaction with PKA regulatory subunits and PKA substrates, acetyl CoA carboxylase (ACC1), pyruvate dehydrogenase (PDHA) and adipose triglyceride lipase (ATGL). Alcohol inhibited PKA activity and increased triglyceride content in human hepatocytes. Forced expression of AKAP12 restored alcohol suppressed PKA activation and inhibited lipid accumulation, whereas silencing had the reverse effect. Since AKAP12 sustained PKA activity, we evaluated whether the AKAP12-PKA scaffold was important in lipid homeostasis. Inhibition of AKAP12-PKA interaction by CRISPR deletion of AKAP12's PKA binding domain in cultured hepatocytes or in mouse models of ALD dramatically suppressed PKA activity, enhanced ACC1 activity demonstrated by reduced inhibitory phosphorylation, increased lipid accumulation and reduced FAO in hepatocytes. Overexpression of AKAP12 in mouse livers sustained PKA activation, diminished basal and alcohol potentiated triglyceride content, and regulated inflammatory signal",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.6528417763796099,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41070032",
+   "doi": "10.3389/fnut.2025.1668430",
+   "title": "Folic acid supplementation ameliorates alcohol-induced hepatic steatosis by inhibiting SREBP-1c-mediated lipogenesis.",
+   "year": 2025,
+   "journal": "Frontiers in nutrition",
+   "iso": "Front Nutr",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liang C",
+    "Sun H",
+    "Lan T",
+    "Yin J"
+   ],
+   "abstract": "Alcoholic fatty liver disease (AFLD), a prevalent yet reversible stage of alcoholic liver pathology, is often associated with folate deficiency. This study investigated the association between folate status and AFLD risk and explored the underlying mechanisms. Data from NHANES 2011-2020 (n = 10,452; 259 with AFLD) were analyzed. Associations between dietary folate equivalent (DFE), serum folate, 5-methyltetrahydrofolate (5-MTHF), red blood cell (RBC) folate, and AFLD were evaluated using multivariable logistic regression, adjusting for demographic and clinical variables. In parallel, ethanol-fed C57BL/6J mice, with or without folic acid supplementation, and L02 hepatocyte models were used to assess biochemical markers, hepatic histology, and lipogenesis-related protein expression. Higher serum folate levels were significantly associated with reduced AFLD risk across all adjusted models (Model 3 Q4 vs. Q1, OR = 0.35, 95% CI: 0.22-0.54). Serum 5-MTHF levels were inversely associated with the severity of steatosis (p < 0.01). In contrast, elevated RBC folate was a risk factor in specific subgroups. Folic acid intervention in vivo/in vitro reduced ethanol-induced increases in hepatic enzymes, TG, hepatic lipid accumulation, and expression of lipogenic proteins (SREBP-1c, FASN, ACC1; p < 0.05), but not SCD-1. Serum folate and 5-MTHF are protective factors against AFLD. Furthermore, folic acid can ameliorate hepatic steatosis by inhibiting SREBP-1c-mediated lipogenesis, highlighting its potential in AFLD prevention and therapy.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.7576119933853913,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41183512",
+   "doi": "10.1093/function/zqaf049",
+   "title": "Alcohol and Metabolic Stress Synergize to Dysregulate Mitochondrial Health and Lipid Metabolism; Evidence from a Hepatocyte Spheroid Model.",
+   "year": 2025,
+   "journal": "Function (Oxford, England)",
+   "iso": "Function (Oxf)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gallegos EM",
+    "Couvillion K",
+    "Darden D",
+    "Rodriguez-Graciani K"
+   ],
+   "abstract": "Metabolic dysfunction-associated steatotic liver disease and alcohol-associated liver disease frequently co-occur, manifesting as MetALD. Understanding the hepatocyte-specific effects of alcohol and metabolic stressors is critical to uncovering mechanisms of synergistic injury. This study evaluated the individual and combined effects of ethanol, sugars, and saturated/monounsaturated fats on hepatocyte lipid metabolism, oxidative stress, and mitochondrial function using a 3D human HepaRG spheroid model. HepaRG spheroids were treated with ethanol (50 mm), sugar (glucose and fructose), and fatty acids alone or in combination for 10 d. The combination of ethanol (E) and metabolic (sugar and fat, SF) stressors (ESF) synergistically increased triglyceride content and lipid droplet accumulation. ESF increased gene expression of lipid handling targets including perilipins 1 and 2, fatty acid binding protein 1, and hepatic lipase compared to controls. ESF also induced the highest rate of ROS production compared to E and SF and dysregulated antioxidant gene expression. E and SF additively impaired ATP content and ATP production linked mitochondrial respiration. Ethanol and metabolic stressors synergize to dysregulate hepatocyte lipid homeostasis and oxidative stress while additively impairing mitochondrial bioenergetics. Gene expression results suggest that lipid accumulation may be driven by altered expression of triglyceride storage and lipid handling markers rather than de novo lipogenesis. These findings highlight the importance of metabolic contributions in alcohol-induced hepat",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.23142691168291535,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

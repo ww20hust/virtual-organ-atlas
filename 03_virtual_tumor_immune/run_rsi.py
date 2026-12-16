@@ -170,7 +170,7 @@ def twin_spec():
         "stem-like fraction x exhaustion",
         "mesenchymal fraction x TGF-beta",
         "kill rate x (1 - imm fraction)",
-        # --- round 3 (literature: T-cell exhaustion dynamics, MHC-I loss / antigen heterogeneity,
+        # --- literature pass (literature: T-cell exhaustion dynamics, MHC-I loss / antigen heterogeneity,
         # adaptive IFN-gamma -> PD-L1 resistance, saturating killing at high E:T) ---
         # Residual diagnosis on the calibration pool: antigen heterogeneity (ag_present x frac_agdown),
         # avidity x frac_agdown, T-cell density x PD-1 blockade, and a low-escape floor nonlinearity.
@@ -188,6 +188,14 @@ def twin_spec():
         "suppressive stroma x exclusion (tgfb x (1 - T/(T+40)))",
         "stem-like escape reservoir (frac_stem x (1 - kill_rate))",
         "escape-prone composition x low kill (imm+agdown+mes x (1 - kill_rate))",
+
+        # ---- pass: PubMed/iCite literature candidates ----
+        "T-cell pressure x antigen heterogeneity (T x ag x frac_agdown)",
+        "avidity x antigen heterogeneity x T (escape pressure)",
+        "checkpoint blockade activation hinge[blk > 0.2] x T",
+        "antigen-loss escape of T-cell control (fa x T^2/(T^2+40^2))",
+        "exhaustion x low antigen (exh x (1 - ag_present))",
+        "metabolic stress x tumour burden (stress x tumour_n)",
     ]
     special = ["log_T", "lowT", "avid_noag", "block_exh", "block_noag", "tgfb_imm", "pdl1_mhc"]
 
@@ -235,7 +243,7 @@ def twin_spec():
             fm * tgfb,
             kr * (1.0 - fi),
         ]
-        # ---- round-3 candidates ----
+        # ---- later-pass candidates ----
         cols += [
             ag * fa,
             av * fa,
@@ -252,6 +260,16 @@ def twin_spec():
             fs * (1.0 - kr),
             (fi + fa + fm) * (1.0 - kr),
         ]
+
+        # ---- pass: literature (antigen-density threshold for CAR/TCR killing; transient rest restores exhausted T cells; metabolic stress)
+        cols += [
+            T * ag * fa,
+            av * fa * T / (T + 20.0),
+            np.maximum(0.0, blk - 0.2) * T,
+            fa * T ** 2 / (T ** 2 + 1600.0),
+            exh * (1.0 - ag),
+            X[:, idx_map["stress"]] * X[:, idx_map["tumor_n"]],
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -259,8 +277,7 @@ def twin_spec():
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
         base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
-        notes="Rule-based agent-based co-culture of tumour cell states and CD8+ T cells (72 h). "
-              "Hypothesis space v3 adds kill/birth flux groups, checkpoint-brake ratios, escape-composition and antigen-heterogeneity terms.",
+        notes="Hypothesis space adds kill/birth flux groups, checkpoint-brake ratios, escape-composition, antigen-heterogeneity and antigen-density terms.",
     )
 
 def main(quick=False):
@@ -287,11 +304,22 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
+    # ---- successive pass: resume from the architecture kept by the previous pass ----
+    import json as _json
+    _prev_path = os.path.join(out_dir, "prev_architecture.json")
+    prev_genes = None
+    if os.path.exists(_prev_path):
+        try:
+            prev_genes = _json.load(open(_prev_path)).get("genes")
+        except Exception:
+            prev_genes = None
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261217, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
                     milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90,
+                    sign_audit=True, dedupe_candidates=True,
+                    init_genes=prev_genes)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Tumour–immune co-culture RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

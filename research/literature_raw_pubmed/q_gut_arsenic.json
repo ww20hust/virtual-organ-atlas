@@ -1,0 +1,301 @@
+{
+ "query": "cadmium arsenic intestinal epithelial barrier",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "39135557",
+   "doi": "10.3389/fnut.2024.1448388",
+   "title": "Toxic and essential metals: metabolic interactions with the gut microbiota and health implications.",
+   "year": 2024,
+   "journal": "Frontiers in nutrition",
+   "iso": "Front Nutr",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhu Q",
+    "Chen B",
+    "Zhang F",
+    "Zhang B"
+   ],
+   "abstract": "Human exposure to heavy metals, which encompasses both essential and toxic varieties, is widespread. The intestine functions as a critical organ for absorption and metabolism of heavy metals. Gut microbiota plays a crucial role in heavy metal absorption, metabolism, and related processes. Toxic heavy metals (THMs), such as arsenic (As), mercury (Hg), lead (Pb), and cadmium (Cd), can cause damage to multiple organs even at low levels of exposure, and it is crucial to emphasize their potential high toxicity. Nevertheless, certain essential trace elements, including iron (Fe), copper (Cu), and manganese (Mn), play vital roles in the biochemical and physiological functions of organisms at low concentrations but can exert toxic effects on the gut microbiota at higher levels. Some potentially essential micronutrients, such as chromium (Cr), silicon (Si), and nickel (Ni), which were considered to be intermediate in terms of their essentiality and toxicity, had different effects on the gut microbiota and their metabolites. Bidirectional relationships between heavy metals and gut microbiota have been found. Heavy metal exposure disrupts gut microbiota and influences its metabolism and physiological functions, potentially contributing to metabolic and other disorders. Furthermore, gut microbiota influences the absorption and metabolism of heavy metals by serving as a physical barrier against heavy metal absorption and modulating the pH, oxidative balance, and concentrations of detoxification enzymes or proteins involved in heavy metal metabolism. The interactions between heavy metals",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 71,
+   "rcr": 15.019352514177054,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 15.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34282255",
+   "doi": "10.1038/s41598-021-94174-9",
+   "title": "Bioavailability of arsenic, cadmium, lead and mercury as measured by intestinal permeability.",
+   "year": 2021,
+   "journal": "Scientific reports",
+   "iso": "Sci Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bolan S",
+    "Seshadri B",
+    "Keely S",
+    "Kunhikrishnan A"
+   ],
+   "abstract": "In this study, the intestinal permeability of metal(loid)s (MLs) such as arsenic (As), cadmium (Cd), lead (Pb) and mercury (Hg) was examined, as influenced by gut microbes and chelating agents using an in vitro gastrointestinal/Caco-2 cell intestinal epithelium model. The results showed that in the presence of gut microbes or chelating agents, there was a significant decrease in the permeability of MLs (As-7.5%, Cd-6.3%, Pb-7.9% and Hg-8.2%) as measured by apparent permeability coefficient value (Papp), with differences in ML retention and complexation amongst the chelants and the gut microbes. The decrease in ML permeability varied amongst the MLs. Chelating agents reduce intestinal absorption of MLs by forming complexes thereby making them less permeable. In the case of gut bacteria, the decrease in the intestinal permeability of MLs may be associated to a direct protection of the intestinal barrier against the MLs or indirect intestinal ML sequestration by the gut bacteria through adsorption on bacterial surface. Thus, both gut microbes and chelating agents can be used to decrease the intestinal permeability of MLs, thereby mitigating their toxicity.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 37,
+   "rcr": 3.050972837133532,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.1"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34669122",
+   "doi": "10.1007/s11064-021-03467-y",
+   "title": "An Alternative Explanation for Alzheimer's Disease and Parkinson's Disease Initiation from Specific Antibiotics, Gut Microbiota Dysbiosis and Neurotoxins.",
+   "year": 2022,
+   "journal": "Neurochemical research",
+   "iso": "Neurochem Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Roe K"
+   ],
+   "abstract": "The late onset neuropathologies, including Alzheimer's disease and Parkinson's disease, have become increasingly prevalent. Their causation has been linked to genetics, gut microbiota dysbiosis (gut dysbiosis), autoimmune diseases, pathogens and exposures to neurotoxins. An alternative explanatory hypothesis is provided for their pathogenesis. Virtually everyone has pervasive daily exposures to neurotoxins, through inhalation, skin contact, direct blood transmission and through the gastrointestinal tract by ingestion. As a result, every individual has substantial and fluctuating neurotoxin blood levels. Two major barriers to neurotoxin entry into the central nervous system are the blood-brain barrier and the intestinal wall, in the absence of gut dysbiosis. Inflammation from gut dysbiosis, induced by antibiotic usage, can increase the intestinal wall permeability for neurotoxins to reach the bloodstream, and also increase the blood-brain barrier permeability to neurotoxins. Gut dysbiosis, including gut dysbiosis caused by antibiotic treatments, is an especially high risk for neurotoxin entry into the brain to cause late onset neuropathologies. Gut dysbiosis has far-reaching immune system and central nervous system effects, and even a transient gut dysbiosis can act in combination with neurotoxins, such as aluminum, mercury, lead, arsenic, cadmium, selenium, manganese, organophosphate pesticides and organochlorines, to reach neurotoxin blood levels that can initiate a late onset neuropathology, depending on an individual's age and genetic vulnerability.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 36,
+   "rcr": 3.3307854598806745,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39945512",
+   "doi": "10.1021/acs.est.5c00817",
+   "title": "Gut Dysbiosis Exacerbates Intestinal Absorption of Cadmium and Arsenic from Cocontaminated Rice in Mice Due to Impaired Intestinal Barrier Functions.",
+   "year": 2025,
+   "journal": "Environmental science & technology",
+   "iso": "Environ Sci Technol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhou L",
+    "Chen SZ",
+    "Li YY",
+    "Xue RY"
+   ],
+   "abstract": "Globally, humans face gut microbiota dysbiosis; however, its impact on the bioavailability of cadmium (Cd) and arsenic (As) from rice consumption─a major source of human exposure to these metals─remains unclear. In this study, we compared Cd and As accumulation in the liver and kidneys of mice with disrupted gut microbiota (administered cefoperazone sodium), restored microbiota (administered probiotics and prebiotics following antibiotic exposure), and normal microbiota, all after consuming cocontaminated rice. Compared to normal mice, microbiota-disrupted mice exhibited 30.9-119% and 30.0-100% (p < 0.05) higher Cd and As levels in tissues after a 3 week exposure period. The increased Cd and As bioavailability was not due to changes in the duodenal expression of Cd-related transporters or As speciation biotransformation in the intestine. Instead, it was primarily attributed to a damaged mucus layer and depleted tight junctions associated with gut dysbiosis, which increased intestinal permeability. These mechanisms were confirmed by observing 34.3-74.3% and 25.0-75.0% (p < 0.05) lower Cd and As levels in the tissues of microbiota-restored mice with rebuilt intestinal barrier functions. This study enhances our understanding of the increased risk of dietary metal(loid) exposure in individuals with gut microbiota dysbiosis due to impaired intestinal barrier functions.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 21,
+   "rcr": 8.12217980328269,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38340599",
+   "doi": "10.1016/j.ecoenv.2024.116064",
+   "title": "Copper exposure causes alteration in the intestinal microbiota and metabolites in Takifugu rubripes.",
+   "year": 2024,
+   "journal": "Ecotoxicology and environmental safety",
+   "iso": "Ecotoxicol Environ Saf",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu P",
+    "Liu Y",
+    "Cheng J",
+    "Xia Y"
+   ],
+   "abstract": "Copper is an environmental pollutant, and copper in aquatic environments mainly comes from soil and water. It enters the environment through atmospheric deposition, sewage discharge, and industrial production, and enters aquatic organisms, causing toxicity. Takifugu rubripes (T. rubripes) is a marine fish with high economic value. Due to the toxic effects of heavy metals on aquatic organisms such as fish, it can affect the gut community and metabolites of fish. The gut is an important channel for fish to communicate with the outside world and a necessary pathway for the metabolism of nutrients and toxic substances in the fish body. Studies have shown that due to changes in global water emissions and the high sensitivity of aquatic organisms to the environment, copper may pose greater potential hazards to aquatic organisms. Copper poses a greater risk to aquatic species than other heavy metals and metal/metal like pollutants (such as cadmium, lead, mercury, arsenic, etc.) . In order to elucidate the effects of copper exposure on the gut of T. rubripes. In this study, we exposed T. rubripes to 0, 50, 100, or 500 μg/L of copper for three days, the effects of copper exposure on the gut microbiota structure and metabolites of the T. rubripes were investigated using 16 S rRNA gene and metabolomics techniques. The research results indicate that with the increase copper concentration, the intestinal tissue of T. rubripes undergoes significant damage. 16 S rRNA sequencing results show that copper exposure alters the structure and metabolites of intestinal microbiota. Copper exposure",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 19,
+   "rcr": 4.303656095888427,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 4.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32775138",
+   "doi": "10.12938/bmfh.2019-049",
+   "title": "Protection of human intestinal epithelial cells from oxidative stress caused by mercury using lactic acid bacteria.",
+   "year": 2020,
+   "journal": "Bioscience of microbiota, food and health",
+   "iso": "Biosci Microbiota Food Health",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kinoshita H",
+    "Jumonji M",
+    "Yasuda S",
+    "Igoshi K"
+   ],
+   "abstract": "Heavy metals are harmful to human health. Therefore, we investigated the biosorption of heavy metals by lactic acid bacteria (LAB). Of all the tested heavy metals, biosorption by LAB was highest for mercury, followed by lead, cadmium, and finally arsenic. The viability of HCT-116 cells was reduced by half in the presence of 7.5 µg/mL mercury but recovered after the addition of selected LAB strains. HCT-116 cells showed increased superoxide dismutase and catalase activities, whereas glutathione peroxidase activities decreased significantly. Addition of Lactobacillus sakei TOKAI 57m recovered all antioxidant enzyme activities. Our results suggest that this strain can be used for cellular detoxification.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 0.5770230738805672,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36806895",
+   "doi": "10.1007/s00204-023-03451-1",
+   "title": "Morphological alterations in C57BL/6 mouse intestinal organoids as a tool for predicting chemical-induced toxicity.",
+   "year": 2023,
+   "journal": "Archives of toxicology",
+   "iso": "Arch Toxicol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang Z",
+    "Chen S",
+    "Pang Y",
+    "Ye L"
+   ],
+   "abstract": "Intestinal organoid may serve as an alternative model for toxicity testing. However, the linkage between specific morphological alterations in organoids and chemical-induced toxicity has yet to be defined. Here, we generated C57BL/6 mouse intestinal organoids and conducted a morphology-based analysis on chemical-induced toxicity. Alterations in morphology were characterized by large spheroids, hyperplastic organoids, small spheroids, and protrusion-loss organoids, which responded in a concentration-dependent manner to the treatment of four metal(loid)s including cadmium (Cd), lead (Pb), hexavalent chromium (Cr-VI), and inorganic trivalent arsenic (iAs-III). Notably, alterations in organoid morphology characterized by abnormal morphology rate were correlated with specific intestinal toxic effects, including reduction in cell viability and differentiation, induction of apoptosis, dysfunction of mucus production, and damage to epithelial barrier upon repeated administration. The benchmark dose (BMDL10) values of morphological alterations (0.007-0.195 μM) were lower than those of conventional bioassays (0.010-0.907 μM). We also established that the morphologic features of organoids upon Cd, Pb, Cr-VI, or iAs-III treatment were metal specific, and mediated by Wnt, bone morphogenetic protein, apoptosis induction, and Notch signaling pathways, respectively. Collectively, these findings provide novel insights into the relevance of morphological alterations in organoids to specific toxic endpoints and identify specific morphological alterations as potential indicators of enterotoxic",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 10,
+   "rcr": 1.1141908327654808,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42862482",
+   "doi": "10.1007/s12012-026-10211-x",
+   "title": "Toxic Metals and Metalloids Exposure and the Gut-Cardiometabolic Axis: A Narrative Review of Microbiome Dysbiosis, Gut Barrier Dysfunction, and Metabolic Inflammation.",
+   "year": 2026,
+   "journal": "Cardiovascular toxicology",
+   "iso": "Cardiovasc Toxicol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gadelmawla AF",
+    "El-Farargy SH",
+    "Alsubaiei AA",
+    "AlSejari NY"
+   ],
+   "abstract": "Toxic elements and metalloids exposure is an important environmental contributor to cardiometabolic disease, yet the gut-mediated mechanisms linking toxic elements to systemic metabolic and vascular injury remain incompletely understood. Lead, cadmium, arsenic, and mercury can enter the gastrointestinal tract through contaminated food, water, dust, smoking, seafood, and occupational sources, allowing direct interaction with the intestinal lumen, epithelial barrier, immune system, and gut microbiome. This narrative review examines the gut-cardiometabolic axis as a mechanistic framework connecting toxic metal exposure to microbiome dysbiosis, barrier dysfunction, endotoxemia, microbial metabolite imbalance, and chronic metabolic inflammation. Available evidence, derived from human, animal, and in-vitro studies of varying quality, suggests that toxic elements may alter microbial diversity and function, affect tight-junction integrity, and increase intestinal permeability; however, a consistent metal-specific signature and a complete causal chain have not been established. These changes may promote lipopolysaccharide passage through the intestinal barrier, activate innate immune pathways, and maintain systemic inflammatory signaling. At the same time, disruption of microbial metabolite profiles, including lower short-chain fatty acid production and altered trimethylamine N-oxide, bile acid and uremic toxin pathways, may promote insulin resistance, dyslipidemia, endothelial dysfunction, hypertension, atherosclerosis and overall cardiometabolic vulnerability. Viewing toxic-metal ",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "43033382",
+   "doi": "10.1007/s12602-026-11289-z",
+   "title": "Probiotic-Mediated Mitigation of Metal(loid)-Induced Toxicity: Mechanisms, Preclinical Evidence, and Clinical Translation.",
+   "year": 2026,
+   "journal": "Probiotics and antimicrobial proteins",
+   "iso": "Probiotics Antimicrob Proteins",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Loganathan P",
+    "Singaravel V",
+    "Rajappan Chandra SK",
+    "Seralathan KK"
+   ],
+   "abstract": "Heavy metal(loid)s contamination remains a major environmental and public health concern because toxic metal(loid)s such as lead, cadmium, mercury, arsenic, and chromium are persistent, non-biodegradable, and bioaccumulative. Chronic exposure disrupts cellular homeostasis through oxidative stress, enzyme inhibition, genotoxicity, inflammatory signalling, and gut microbiota dysbiosis, thereby contributing to multi organ injury and chronic disease. Conventional detoxification approaches, particularly chelation therapy, are constrained by limited specificity, adverse effects, and poor suitability for long-term low-dose exposure. In this context, probiotics have emerged as promising biological agents for mitigating metal(loid)s-induced toxicity. This review summarises current evidence from mechanistic studies, in vitro experiments, animal models, and human trials regarding the protective role of probiotics against metal(loid)s toxicity. Probiotics reduce metal(loid)s bioavailability through biosorption, bioaccumulation, and biotransformation, while also strengthening intestinal barrier integrity, restoring microbial balance, suppressing inflammation, and enhancing antioxidant defence pathways, especially Nrf2-mediated responses. Selected preclinical studies report reductions in tissue metal(loid) accumulation and attenuation of oxidative, inflammatory, and histopathological injury; however, these effects are strain- and exposure-dependent, and the limited human evidence does not establish consistent clinical detoxification efficacy. Nevertheless, clinical translation remains li",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42180467",
+   "doi": "10.3389/fpubh.2026.1794373",
+   "title": "Chronic heavy metal exposure in Yunnan Province disrupts intestinal defenses and increases susceptibility to pathogens: an integrative review.",
+   "year": 2026,
+   "journal": "Frontiers in public health",
+   "iso": "Front Public Health",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li X",
+    "Zhao X",
+    "Yang Y",
+    "Zhao K"
+   ],
+   "abstract": "Chronic exposure to low levels of multiple heavy metals has emerged as a major public health concern in regions with complex geochemical backgrounds such as Yunnan Province, China. This study aimed to systematically elucidate the relationship between chronic composite heavy metal exposure and increased susceptibility to intestinal infection. To achieve this, we conducted a multidisciplinary synthesis integrating environmental monitoring data with evidence from cellular, immunological, and microbiological studies. Our analysis demonstrates that long-term exposure to lead, cadmium, and arsenic is associated with intestinal barrier dysfunction, gut microbiota dysbiosis, and altered immune responses, which together contribute to enhanced susceptibility to opportunistic pathogens, particularly Pseudomonas aeruginosa. Based on this integrated evidence, we propose a coherent causal framework linking multi-metal exposure to host vulnerability. Furthermore, this study provides strategic recommendations, including biological monitoring, environmental and nutritional interventions, and clinical management approaches, and highlights future research directions such as multi-omics investigations and model development. Importantly, this study has proposed a comprehensive interdisciplinary causal framework that links environmental exposure to the host-pathogen interactions within the specific regional geochemical background.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

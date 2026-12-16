@@ -1,0 +1,156 @@
+{
+ "query": "ubiquitin proteasome oocyte meiosis chromosome segregation",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "34229552",
+   "doi": "10.1080/15548627.2021.1946739",
+   "title": "RAB7 activity is required for the regulation of mitophagy in oocyte meiosis and oocyte quality control during ovarian aging.",
+   "year": 2022,
+   "journal": "Autophagy",
+   "iso": "Autophagy",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jin X",
+    "Wang K",
+    "Wang L",
+    "Liu W"
+   ],
+   "abstract": "There is increasing evidence that mitophagy, a specialized form of autophagy to degrade and clear long-lived or damaged mitochondria, is impaired in aging and age-related disease. Previous study has demonstrated the obesity-exposed oocytes accumulate and transmit damaged mitochondria due to an inability to activate mitophagy. However, it remains unknown whether mitophagy functions in oocyte and what's the regulatory mechanism in oocyte aging. In the study, when fully grown oocytes were treated with CCCP, an uncoupling agent to induce mitophagy, we found the activation of the PRKN-mediated mitophagy pathway accompanied the blockage of meiosis at metaphase I stage. Our result then demonstrated its association with the decreased activity of RAB7 and all the observed defects in CCCP treated oocytes could be effectively rescued by microinjection of mRNA encoding active RAB7Q67L or treatment with the RAB7 activator ML098. Further study indicated PRKN protein level as a rate-limiting factor to facilitate degradation of RAB7 and its GEF (guanine nucleotide exchange factor) complex CCZ1-MON1 through the ubiquitin-proteasome system. In GV oocytes collected during ovarian aging, we found the age-related increase of PINK1 and PRKN proteins and a significant decrease of RAB7 which resulted in defects of mitophagosome formation and the accumulation of damaged mitochondria. The age-related retardation of female fertility was improved after in vivo treatment of ML098. Thus, RAB7 activity is required to maintain the balance between mitophagy and chromosome stability and RAB7 activator is a ",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 100,
+   "rcr": 7.609479746118047,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35053348",
+   "doi": "10.3390/cells11020234",
+   "title": "SCF Ligases and Their Functions in Oogenesis and Embryogenesis-Summary of the Most Important Findings throughout the Animal Kingdom.",
+   "year": 2022,
+   "journal": "Cells",
+   "iso": "Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kinterová V",
+    "Kaňka J",
+    "Bartková A",
+    "Toralová T"
+   ],
+   "abstract": "SCF-dependent proteolysis was first discovered via genetic screening of budding yeast almost 25 years ago. In recent years, more and more functions of SCF (Skp1-Cullin 1-F-box) ligases have been described, and we can expect the number of studies on this topic to increase. SCF ligases, which are E3 ubiquitin multi-protein enzymes, catalyse protein ubiquitination and thus allow protein degradation mediated by the 26S proteasome. They play a crucial role in the degradation of cell cycle regulators, regulation of the DNA repair and centrosome cycle and play an important role in several diseases. SCF ligases seem to be needed during all phases of development, from oocyte formation through fertilization, activation of the embryonic genome to embryo implantation. In this review, we summarize known data on SCF ligase-mediated degradation during oogenesis and embryogenesis. In particular, SCFβTrCP and SCFSEL-10/FBXW7 are among the most important and best researched ligases during early development. SCFβTrCP is crucial for the oogenesis of Xenopus and mouse and also in Xenopus and Drosophila embryogenesis. SCFSEL-10/FBXW7 participates in the degradation of several RNA-binding proteins and thereby affects the regulation of gene expression during the meiosis of C. elegans. Nevertheless, a large number of SCF ligases that are primarily involved in embryogenesis remain to be elucidated.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 0.8335133796101473,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38546043",
+   "doi": "10.1242/dev.202285",
+   "title": "Loss of UBE2S causes meiosis I arrest with normal spindle assembly checkpoint dynamics in mouse oocytes.",
+   "year": 2024,
+   "journal": "Development (Cambridge, England)",
+   "iso": "Development",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sun SM",
+    "Zhao BW",
+    "Li YY",
+    "Liu HY"
+   ],
+   "abstract": "The timely degradation of proteins that regulate the cell cycle is essential for oocyte maturation. Oocytes are equipped to degrade proteins via the ubiquitin-proteasome system. In meiosis, anaphase promoting complex/cyclosome (APC/C), an E3 ubiquitin-ligase, is responsible for the degradation of proteins. Ubiquitin-conjugating enzyme E2 S (UBE2S), an E2 ubiquitin-conjugating enzyme, delivers ubiquitin to APC/C. APC/C has been extensively studied, but the functions of UBE2S in oocyte maturation and mouse fertility are not clear. In this study, we used Ube2s knockout mice to explore the role of UBE2S in mouse oocytes. Ube2s-deleted oocytes were characterized by meiosis I arrest with normal spindle assembly and spindle assembly checkpoint dynamics. However, the absence of UBE2S affected the activity of APC/C. Cyclin B1 and securin are two substrates of APC/C, and their levels were consistently high, resulting in the failure of homologous chromosome separation. Unexpectedly, the oocytes arrested in meiosis I could be fertilized and the embryos could become implanted normally, but died before embryonic day 10.5. In conclusion, our findings reveal an indispensable regulatory role of UBE2S in mouse oocyte meiosis and female fertility.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 10,
+   "rcr": 1.278675410493166,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32690584",
+   "doi": "10.1534/g3.120.401415",
+   "title": "Identification of New Regulators of the Oocyte-to-Embryo Transition in Drosophila.",
+   "year": 2020,
+   "journal": "G3 (Bethesda, Md.)",
+   "iso": "G3 (Bethesda)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Avilés-Pagán EE",
+    "Kang ASW",
+    "Orr-Weaver TL"
+   ],
+   "abstract": "At the oocyte-to-embryo transition the highly differentiated oocyte arrested in meiosis becomes a totipotent embryo capable of embryogenesis. Oocyte maturation (release of the prophase I primary arrest) and egg activation (release from the secondary meiotic arrest and the trigger for the oocyte-to-embryo transition) serve as prerequisites for this transition, both events being controlled posttranscriptionally. Recently, we obtained a comprehensive list of proteins whose levels are developmentally regulated during these events via a high-throughput quantitative proteomic analysis of Drosophila melanogaster oocyte maturation and egg activation. We conducted a targeted screen for potential novel regulators of the oocyte-to-embryo transition, selecting 53 candidates from these proteins. We reduced the function of each candidate gene using transposable element insertion alleles and RNAi, and screened for defects in oocyte maturation or early embryogenesis. Deletion of the aquaporin gene CG7777 did not affect female fertility. However, we identified CG5003 and nebu (CG10960) as new regulators of the transition from oocyte to embryo. Mutations in CG5003, which encodes an F-box protein associated with SCF-proteasome degradation function, cause a decrease in female fertility and early embryonic arrest. Mutations in nebu, encoding a putative glucose transporter, result in defects during the early embryonic divisions, as well as a developmental delay and arrest. nebu mutants also exhibit a defect in glycogen accumulation during late oogenesis. Our findings highlight potential previous",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 0.3507817667277356,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37462473",
+   "doi": "10.1096/fj.202300244RR",
+   "title": "Role of FBXL5 in redox homeostasis and spindle assembly during oocyte maturation in mice.",
+   "year": 2023,
+   "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+   "iso": "FASEB J",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang S",
+    "Wu X",
+    "Wang H",
+    "Song S"
+   ],
+   "abstract": "As an E3 ubiquitin ligase, F-box and leucine-rich repeat protein 5 (FBXL5) participates in diverse biologic processes. However, the role of Fbxl5 in mouse oocyte meiotic maturation has not yet been fully elucidated. The present study revealed that mouse oocytes depleted of Fbxl5 were unable to complete meiosis, as Fbxl5 silencing led to oocyte meiotic failure with reduced rates of GVBD and polar body extrusion. In addition, Fbxl5 depletion induced aberrant mitochondrial dynamics as we noted the overproduction of reactive oxygen species (ROS) and the accumulation of phosphorylated γH2AX with Fbxl5 knockdown. We also found that Fbxl5-KD led to the abnormal accumulation of CITED2 proteins in mouse oocytes. Our in vitro ubiquitination assay showed that FBXL5 interacted with CITED2 and that it mediated the degradation of CITED2 protein through the ubiquitination-proteasome pathway. Collectively, our data revealed critical functions of FBXL5 in redox hemostasis and spindle assembly during mouse oocyte maturation.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.11535671994194566,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 3.5 y"
+   ]
+  }
+ ]
+}

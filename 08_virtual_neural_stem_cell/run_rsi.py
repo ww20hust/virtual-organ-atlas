@@ -153,7 +153,7 @@ def twin_spec():
         "Wnt x BMP (dorsal-ventral antagonism)",
         "tf_neuro x tf_prog",
         "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
-        # --- round 3 (literature: brain-organoid cell-fate regulomes; Notch/ERK/SHH control of
+        # --- literature pass (literature: brain-organoid cell-fate regulomes; Notch/ERK/SHH control of
         # cortical glia vs neurons; Wnt-Notch interactions in neural/astroglial patterning) ---
         # Residual diagnosis on the calibration pool: tf_neuro x inh_n_to_a dominates the remaining
         # error (the neurogenic TF dosage interacts with the N->A repression weight), and the
@@ -174,6 +174,14 @@ def twin_spec():
         "neurogenic TF x Wnt (tf_neuro x wnt)",
         "Sox2/Neurog2 mutual antagonism (tf_prog x tf_neuro)",
         "cross-inhibition load from astrocyte lineage (inh_a_to_n x exp(tf_astro))",
+
+        # ---- pass: PubMed/iCite literature candidates ----
+        "Notch^2 x neurogenic TF (Hes1 repression)",
+        "Notch threshold hinge[notch > 0.6] x tf_neuro",
+        "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis",
+        "FGF x SHH caudalising (fgf x shh x tf_oligo)",
+        "neurogenic TF x Notch antagonism hinge (exp(tf_neuro)/(1+notch))",
+        "inflammatory IL-6 shift (il6 x tf_astro)",
     ]
 
     def base_fn(X):
@@ -227,7 +235,7 @@ def twin_spec():
             X[:, idx_map["tf_neuro"]] * X[:, idx_map["tf_prog"]],
             tfa * notch,
         ]
-        # ---- round-3 candidates ----
+        # ---- later-pass candidates ----
         a2n = X[:, idx_map["inh_n_to_a"]]; o2n = X[:, idx_map["inh_o_to_n"]]
         n2a = X[:, idx_map["inh_a_to_n"]]; n2o = X[:, idx_map["inh_n_to_o"]]
         cols += [
@@ -248,6 +256,16 @@ def twin_spec():
             tfp * tfn,
             n2a * tfa,
         ]
+
+        # ---- pass: literature (Notch/Hes1 oscillatory repression of neurogenic TFs; SHH/FGF caudalising oligodendrogenesis; IL-6 astrogliogenesis)
+        cols += [
+            notch ** 2 * X[:, idx_map["tf_neuro"]],
+            np.maximum(0.0, notch - 0.6) * X[:, idx_map["tf_neuro"]],
+            shh * tfo * (1.0 - notch),
+            fgf * shh * tfo,
+            tfn / (1.0 + notch),
+            il6 * tfa,
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -255,8 +273,7 @@ def twin_spec():
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
         base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
-        notes="Four-module GRN (progenitor / neuronal / astrocytic / oligodendroglial) with cross-inhibition and morphogen inputs. "
-              "Hypothesis space v2 adds module-priming drives, lineage-drive differences and TF-dosage switches.",
+        notes="Hypothesis space adds module-priming drives, lineage-drive differences, TF-dosage switches and Notch/Hes1/HH signalling terms.",
     )
 
 def main(quick=False):
@@ -283,11 +300,22 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
+    # ---- successive pass: resume from the architecture kept by the previous pass ----
+    import json as _json
+    _prev_path = os.path.join(out_dir, "prev_architecture.json")
+    prev_genes = None
+    if os.path.exists(_prev_path):
+        try:
+            prev_genes = _json.load(open(_prev_path)).get("genes")
+        except Exception:
+            prev_genes = None
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261222, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
                     milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90,
+                    sign_audit=True, dedupe_candidates=True,
+                    init_genes=prev_genes)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Neural stem cell RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

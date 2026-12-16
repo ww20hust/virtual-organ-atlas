@@ -1,0 +1,313 @@
+{
+ "query": "T cell metabolic exhaustion tumour microenvironment",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32958939",
+   "doi": "10.1038/s42255-020-00280-9",
+   "title": "Metabolic and epigenetic regulation of T-cell exhaustion.",
+   "year": 2020,
+   "journal": "Nature metabolism",
+   "iso": "Nat Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Franco F",
+    "Jaccard A",
+    "Romero P",
+    "Yu YR"
+   ],
+   "abstract": "Current immunotherapies yield remarkable clinical outcomes by boosting the power of host immunity in cancer cell elimination and viral clearance. However, after prolonged antigen exposure, CD8+ T cells differentiate into a special differentiation state known as T-cell exhaustion, which poses one of the major hurdles to antiviral and antitumor immunity during chronic viral infection and tumour development. Growing evidence indicates that exhausted T cells undergo metabolic insufficiency with altered signalling cascades and epigenetic landscapes, which dampen effector immunity and cause poor responsiveness to immune-checkpoint-blockade therapies. How metabolic stress affects T-cell exhaustion remains unclear; therefore, in this Review, we summarize current knowledge of how T-cell exhaustion occurs, and discuss how metabolic insufficiency and prolonged stress responses may affect signalling cascades and epigenetic reprogramming, thus locking T cells into an exhausted state via specialized differentiation programming.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 425,
+   "rcr": 14.973920552145499,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38168996",
+   "doi": "10.1038/s41587-023-02060-8",
+   "title": "IL-10-expressing CAR T cells resist dysfunction and mediate durable clearance of solid tumors and metastases.",
+   "year": 2024,
+   "journal": "Nature biotechnology",
+   "iso": "Nat Biotechnol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhao Y",
+    "Chen J",
+    "Andreatta M",
+    "Feng B"
+   ],
+   "abstract": "The success of chimeric antigen receptor (CAR) T cell therapy in treating several hematopoietic malignancies has been difficult to replicate in solid tumors, in part because of T cell exhaustion and eventually dysfunction. To counter T cell dysfunction in the tumor microenvironment, we metabolically armored CAR T cells by engineering them to secrete interleukin-10 (IL-10). We show that IL-10 CAR T cells preserve intact mitochondrial structure and function in the tumor microenvironment and increase oxidative phosphorylation in a mitochondrial pyruvate carrier-dependent manner. IL-10 secretion promoted proliferation and effector function of CAR T cells, leading to complete regression of established solid tumors and metastatic cancers across several cancer types in syngeneic and xenograft mouse models, including colon cancer, breast cancer, melanoma and pancreatic cancer. IL-10 CAR T cells also induced stem cell-like memory responses in lymphoid organs that imparted durable protection against tumor rechallenge. Our results establish a generalizable approach to counter CAR T cell dysfunction through metabolic armoring, leading to solid tumor eradication and long-lasting immune protection.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 272,
+   "rcr": 27.671808942045953,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37244259",
+   "doi": "10.1016/j.ccell.2023.04.016",
+   "title": "Exhaustion-associated cholesterol deficiency dampens the cytotoxic arm of antitumor immunity.",
+   "year": 2023,
+   "journal": "Cancer cell",
+   "iso": "Cancer Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yan C",
+    "Zheng L",
+    "Jiang S",
+    "Yang H"
+   ],
+   "abstract": "The concept of targeting cholesterol metabolism to treat cancer has been widely tested in clinics, but the benefits are modest, calling for a complete understanding of cholesterol metabolism in intratumoral cells. We analyze the cholesterol atlas in the tumor microenvironment and find that intratumoral T cells have cholesterol deficiency, while immunosuppressive myeloid cells and tumor cells display cholesterol abundance. Low cholesterol levels inhibit T cell proliferation and cause autophagy-mediated apoptosis, particularly for cytotoxic T cells. In the tumor microenvironment, oxysterols mediate reciprocal alterations in the LXR and SREBP2 pathways to cause cholesterol deficiency of T cells, subsequently leading to aberrant metabolic and signaling pathways that drive T cell exhaustion/dysfunction. LXRβ depletion in chimeric antigen receptor T (CAR-T) cells leads to improved antitumor function against solid tumors. Since T cell cholesterol metabolism and oxysterols are generally linked to other diseases, the new mechanism and cholesterol-normalization strategy might have potential applications elsewhere.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 211,
+   "rcr": 15.33206231931271,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39516648",
+   "doi": "10.1038/s41590-024-01999-3",
+   "title": "Dysfunction of exhausted T cells is enforced by MCT11-mediated lactate metabolism.",
+   "year": 2024,
+   "journal": "Nature immunology",
+   "iso": "Nat Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Peralta RM",
+    "Xie B",
+    "Lontos K",
+    "Nieves-Rosado H"
+   ],
+   "abstract": "CD8+ T cells are critical mediators of antitumor immunity but differentiate into a dysfunctional state, known as T cell exhaustion, after persistent T cell receptor stimulation in the tumor microenvironment (TME). Exhausted T (Tex) cells are characterized by upregulation of coinhibitory molecules and reduced polyfunctionality. T cells in the TME experience an immunosuppressive metabolic environment via reduced levels of nutrients and oxygen and a buildup of lactic acid. Here we show that terminally Tex cells uniquely upregulate Slc16a11, which encodes monocarboxylate transporter 11 (MCT11). Conditional deletion of MCT11 in T cells reduced lactic acid uptake by Tex cells and improved their effector function. Targeting MCT11 with an antibody reduced lactate uptake specifically in Tex cells, which, when used therapeutically in tumor-bearing mice, resulted in reduced tumor growth. These data support a model in which Tex cells upregulate MCT11, rendering them sensitive to lactic acid present at high levels in the TME.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 194,
+   "rcr": 20.67303804938528,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39478210",
+   "doi": "10.1038/s41586-024-08087-4",
+   "title": "Tumour evolution and microenvironment interactions in 2D and 3D space.",
+   "year": 2024,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Mo CK",
+    "Liu J",
+    "Chen S",
+    "Storrs E"
+   ],
+   "abstract": "To study the spatial interactions among cancer and non-cancer cells1, we here examined a cohort of 131 tumour sections from 78 cases across 6 cancer types by Visium spatial transcriptomics (ST). This was combined with 48 matched single-nucleus RNA sequencing samples and 22 matched co-detection by indexing (CODEX) samples. To describe tumour structures and habitats, we defined 'tumour microregions' as spatially distinct cancer cell clusters separated by stromal components. They varied in size and density among cancer types, with the largest microregions observed in metastatic samples. We further grouped microregions with shared genetic alterations into 'spatial subclones'. Thirty five tumour sections exhibited subclonal structures. Spatial subclones with distinct copy number variations and mutations displayed differential oncogenic activities. We identified increased metabolic activity at the centre and increased antigen presentation along the leading edges of microregions. We also observed variable T cell infiltrations within microregions and macrophages predominantly residing at tumour boundaries. We reconstructed 3D tumour structures by co-registering 48 serial ST sections from 16 samples, which provided insights into the spatial organization and heterogeneity of tumours. Additionally, using an unsupervised deep-learning algorithm and integrating ST and CODEX data, we identified both immune hot and cold neighbourhoods and enhanced immune exhaustion markers surrounding the 3D subclones. These findings contribute to the understanding of spatial tumour evolution through inte",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 190,
+   "rcr": 16.966711929284962,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36528023",
+   "doi": "10.1016/j.cmet.2022.11.013",
+   "title": "Microenvironmental ammonia enhances T cell exhaustion in colorectal cancer.",
+   "year": 2023,
+   "journal": "Cell metabolism",
+   "iso": "Cell Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bell HN",
+    "Huber AK",
+    "Singhal R",
+    "Korimerla N"
+   ],
+   "abstract": "Effective therapies are lacking for patients with advanced colorectal cancer (CRC). The CRC tumor microenvironment has elevated metabolic waste products due to altered metabolism and proximity to the microbiota. The role of metabolite waste in tumor development, progression, and treatment resistance is unclear. We generated an autochthonous metastatic mouse model of CRC and used unbiased multi-omic analyses to reveal a robust accumulation of tumoral ammonia. The high ammonia levels induce T cell metabolic reprogramming, increase exhaustion, and decrease proliferation. CRC patients have increased serum ammonia, and the ammonia-related gene signature correlates with altered T cell response, adverse patient outcomes, and lack of response to immune checkpoint blockade. We demonstrate that enhancing ammonia clearance reactivates T cells, decreases tumor growth, and extends survival. Moreover, decreasing tumor-associated ammonia enhances anti-PD-L1 efficacy. These findings indicate that enhancing ammonia detoxification can reactivate T cells, highlighting a new approach to enhance the efficacy of immunotherapies.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 184,
+   "rcr": 14.3541882278393,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38200551",
+   "doi": "10.1186/s12943-023-01924-6",
+   "title": "Aberrant R-loop-mediated immune evasion, cellular communication, and metabolic reprogramming affect cancer progression: a single-cell analysis.",
+   "year": 2024,
+   "journal": "Molecular cancer",
+   "iso": "Mol Cancer",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang S",
+    "Liu Y",
+    "Sun Y",
+    "Liu Q"
+   ],
+   "abstract": "Dysregulation of R-loop homeostasis is closely related to various human diseases, including cancer. However, the causality of aberrant R-loops in tumor progression remains unclear. In this study, using single-cell RNA-sequencing datasets from lung adenocarcinoma (LUAD), we constructed an R-loop scoring model to characterize the R-loop state according to the identified R-loop regulators related to EGFR mutations, tissue origins, and TNM stage. We then evaluated the relationships of the R-loop score with the tumor microenvironment (TME) and treatment response. Furthermore, the potential roles of FANCI-mediated R-loops in LUAD were explored using a series of in vitro experiments. Results showed that malignant cells with low R-loop scores displayed glycolysis and epithelial-mesenchymal transition pathway activation and immune escape promotion, thereby hampering the antitumor therapeutic effects. Cell communication analysis suggested that low R-loop scores contributed to T cell exhaustion. We subsequently validated the prognostic value of R-loop scores by using bulk transcriptome datasets across 33 tumor types. The R-loop scoring model well predicted patients' therapeutic response to targeted therapy, chemotherapy, or immunotherapy in 32 independent cohorts. Remarkably, changes in R-loop distribution mediated by FANCI deficiency blocked the activity of Ras signaling pathway, suppressing tumor-cell proliferation and dissemination. In conclusion, this study reveals the underlying molecular mechanism of metabolic reprogramming and T cell exhaustion under R-loop score patterns, and ",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 68,
+   "rcr": 6.812921408526201,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 6.8"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41005293",
+   "doi": "10.1016/j.immuni.2025.09.003",
+   "title": "Intra-tumoral hypoxia promotes CD8+ T cell dysfunction via chronic activation of integrated stress response transcription factor ATF4.",
+   "year": 2025,
+   "journal": "Immunity",
+   "iso": "Immunity",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Alicea Pauneto CDM",
+    "Riesenberg BP",
+    "Gandy EJ",
+    "Kennedy AS"
+   ],
+   "abstract": "Metabolic stress in the tumor microenvironment (TME) promotes T cell dysfunction and immune checkpoint inhibitor (ICI) resistance. We examined the contribution of activating transcription factor 4 (ATF4), the central node of the integrated stress response (ISR), to T cell dysfunction in tumors. CD8+ tumor-infiltrating lymphocytes (TILs) in patient samples exhibited chronic ATF4 activity, which was reflected across various tumor models. Hypoxia in the TME imposed chronic ATF4 activity via the ISR kinases. ATF4 overexpression in CD8+ T cells induced metabolic polarity, mitochondrial oxidative stress, and cell death, impairing antitumor immunity. Chronic ATF4 transcriptional activity replicated the terminal exhaustion CD8+ T cell state independent of T cell receptor (TCR) stimulation. Genetic or pharmacologic attenuation of ATF4 reduced mitochondrial oxidative stress and promoted CD8+ TIL viability, enabling response to programmed cell death protein-1 (PD-1) inhibitor therapy and conferring protection from re-emergent disease. Thus, the ISR converges on chronic ATF4 activity in CD8+ TILs as a barrier to ICI response, positioning ISR therapeutics as candidates for immunotherapy.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 63,
+   "rcr": 11.316126073569693,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40846970",
+   "doi": "10.1186/s13045-025-01735-w",
+   "title": "Immunosenescence and cancer: molecular hallmarks, tumor microenvironment remodeling, and age-specific immunotherapy challenges.",
+   "year": 2025,
+   "journal": "Journal of hematology & oncology",
+   "iso": "J Hematol Oncol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu Q",
+    "Li J",
+    "Sun X",
+    "Lin J"
+   ],
+   "abstract": "Immunosenescence, the age-related decline in immune function, profoundly impacts cancer progression and therapeutic outcomes by fostering a tumor-promoting microenvironment and impairing immune surveillance. This review delineates eleven molecular hallmarks of immunosenescence, including genomic instability, telomere attrition, epigenetic dysregulation, mitochondrial dysfunction, and chronic inflammation, which collectively drive immune cell dysfunction and systemic immunosuppression. Aging reshapes the tumor microenvironment (TME) through recruitment of immunosuppressive cells, senescence-associated secretory phenotypes (SASP), and metabolic reprogramming, contributing to therapy resistance and poor prognosis in elderly patients. While immunotherapies such as immune checkpoint inhibitors (ICIs) and chimeric antigen receptor T-cell immunotherapy (CAR-T) cells show promise, their efficacy in aging populations is limited by T cell exhaustion, myeloid bias, and altered intercellular communication. Emerging strategies-including senolytics, epigenetic modulators (e.g., histone deacetylase (HDAC) inhibitor), and metabolic interventions (e.g., spermidine, nicotinamide mononucleotide (NMN))-highlight potential avenues to rejuvenate aged immunity. Single-cell multi-omics (single cell RNA-seq, single cell ATAC-seq) further unravel immune cell heterogeneity, revealing tissue-specific chromatin accessibility dynamics and novel targets like interleukin-34 (IL-34) for microglia-mediated neuroinflammation. However, challenges persist in translating preclinical findings to clinical practic",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 57,
+   "rcr": 11.991895093031943,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 12.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40614770",
+   "doi": "10.1055/a-2637-2549",
+   "title": "Aging and Aging-Related Senescence in Liver.",
+   "year": 2025,
+   "journal": "Seminars in liver disease",
+   "iso": "Semin Liver Dis",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ganguly S",
+    "Sakane S",
+    "Hokutan K",
+    "Zhang V"
+   ],
+   "abstract": "Aging is characterized by the progressive deterioration of cell and tissue functions. The liver, which regulates metabolic homeostasis, detoxification, and immune responses, undergoes structural and functional changes with age. These include increasing genomic instability, telomere attrition, epigenetic alterations, loss of proteostasis, deregulated nutrient-sensing and intracellular communication, mitochondrial dysfunction, cell senescence, stem cell exhaustion, chronic inflammation, disabled macroautophagy, and dysbiosis. These alterations contribute to hepatocyte dysfunction, impaired regenerative responses, and fibrosis risk, which all exacerbate existing liver diseases. Senescence involves irreversible cell cycle arrest resulting in an inflammatory, senescence-associated secretory cell phenotype. Senescent hepatocytes, liver sinusoidal endothelial cells, hepatic stellate cells, and Kupffer cells accumulate in the aged liver, creating an inflammatory and fibrotic microenvironment that promotes tumorigenesis. As the burden of aging-related liver disease increases, therapeutic strategies targeting hepatic senescence have gained attention. We review these, along with the mechanisms and pathogenic effects of liver aging.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 1.895607146962199,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "query": "hERG QTc drug cardiac safety simulation",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32866317",
+   "doi": "10.1002/cpt.2029",
+   "title": "Time for a Fully Integrated Nonclinical-Clinical Risk Assessment to Streamline QT Prolongation Liability Determinations: A Pharma Industry Perspective.",
+   "year": 2021,
+   "journal": "Clinical pharmacology and therapeutics",
+   "iso": "Clin Pharmacol Ther",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Vargas HM",
+    "Rolf MG",
+    "Wisialowski TA",
+    "Achanzar W"
+   ],
+   "abstract": "Defining an appropriate and efficient assessment of drug-induced corrected QT interval (QTc) prolongation (a surrogate marker of torsades de pointes arrhythmia) remains a concern of drug developers and regulators worldwide. In use for over 15 years, the nonclinical International Council for Harmonization of Technical Requirements for Pharmaceuticals for Human Use (ICH) S7B and clinical ICH E14 guidances describe three core assays (S7B: in vitro hERG current & in vivo QTc studies; E14: thorough QT study) that are used to assess the potential of drugs to cause delayed ventricular repolarization. Incorporating these assays during nonclinical or human testing of novel compounds has led to a low prevalence of QTc-prolonging drugs in clinical trials and no new drugs having been removed from the marketplace due to unexpected QTc prolongation. Despite this success, nonclinical evaluations of delayed repolarization still minimally influence ICH E14-based strategies for assessing clinical QTc prolongation and defining proarrhythmic risk. In particular, the value of ICH S7B-based \"double-negative\" nonclinical findings (low risk for hERG block and in vivo QTc prolongation at relevant clinical exposures) is underappreciated. These nonclinical data have additional value in assessing the risk of clinical QTc prolongation when clinical evaluations are limited by heart rate changes, low drug exposures, or high-dose safety considerations. The time has come to meaningfully merge nonclinical and clinical data to enable a more comprehensive, but flexible, clinical risk assessment strategy for Q",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 73,
+   "rcr": 5.69539749486337,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 5.7"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32768644",
+   "doi": "10.1016/j.vascn.2020.106900",
+   "title": "Revisiting the hERG safety margin after 20 years of routine hERG screening.",
+   "year": 2020,
+   "journal": "Journal of pharmacological and toxicological methods",
+   "iso": "J Pharmacol Toxicol Methods",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Leishman DJ",
+    "Abernathy MM",
+    "Wang EB"
+   ],
+   "abstract": "It has been two decades since screening new molecules and potential clinical drug candidates against the hERG potassium channel became a routine part of safety pharmacology. The earliest heuristic for what was an adequate safety margin to separate molecules with a potential liability to cause the arrhythmia torsade de pointes (TdP) from those with no such liability emerged in 2002 and was determined to be a hERG IC50 value 30-fold above the therapeutic free plasma concentration (Webster, Leishman, & Walker, 2002). In the intervening years nonclinical and clinical ICH guidance has been introduced and intense scrutiny has been applied to the QT interval of the electrocardiogram in animals and man. Has the 30-fold heuristic stood the test of time? The hERG margins between the IC50 value and the therapeutic unbound plasma concentrations were examined for 367 compounds. These margins were compared against the categories used by www.CredibleMeds.com to classify a drug's TdP risk. A subset of 336 of these drugs were compared against their US product labels with respect to black box warnings on QTc prolongation or TdP, warnings and precautions on QTc or TdP, and QTc language in the clinical pharmacology section. Against the CredibleMeds classification the means of the margins for Known, Conditional, or Possible Risk of TdP, and Not Listed (presumably no TdP liability) were 4.8, 28, 71 and 339, respectively. Against the US label language the means of margins for black boxes and warnings were 3.1 and 26, respectively. The average margins associated with, positive QTc outcome, negativ",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 33,
+   "rcr": 1.8196859881606429,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36515735",
+   "doi": "10.1007/s00213-022-06293-4",
+   "title": "Antipsychotics and risk of QT prolongation: a pharmacovigilance study.",
+   "year": 2023,
+   "journal": "Psychopharmacology",
+   "iso": "Psychopharmacology (Berl)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bordet C",
+    "Garcia P",
+    "Salvo F",
+    "Touafchia A"
+   ],
+   "abstract": "While meta-analyses of clinical trials found that lurasidone and partial dopamine agonists (brexpiprazole and aripiprazole) were the antipsychotics less likely to cause QTc prolongation, and sertindole, amisulpride, and ziprasidone were the most frequently associated with this adverse drug reaction; no real-world studies have investigated this risk between the different antipsychotics. Using data recorded from 1967 to 2019 in VigiBase®, the World Health Organization's Global Individual Case Safety Reports database, we performed disproportionality analysis to investigate the risk of reporting QT prolongation between 20 antipsychotics. Sertindole had the highest risk of reporting QT prolongation, followed by ziprasidone and amisulpride. Lurasidone was associated with the lowest risk. First-generation antipsychotics were associated with a greater QT prolongation reporting risk (ROR, 1.21; 95%CI, 1.10-1.33) than second-generation antipsychotics. A positive correlation was found between the risk of reporting QT prolongation and affinity for hERG channel (R2 = 0.14, slope = Pearson coefficient = 0.41, p value = 0.1945). This large study in a real-world setting suggests that sertindole and ziprasidone were the antipsychotics drugs associated with the highest risk of QT prolongation reporting. Our results suggest that lurasidone is less associated with QT interval prolongation reports. Our study also suggests that antipsychotics with the higher hERG affinity are more associated with to QT prolongations reports.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 31,
+   "rcr": 5.448280983371357,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 5.4"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33939251",
+   "doi": "10.1111/jcmm.16292",
+   "title": "Rutaecarpine targets hERG channels and participates in regulating electrophysiological properties leading to ventricular arrhythmia.",
+   "year": 2021,
+   "journal": "Journal of cellular and molecular medicine",
+   "iso": "J Cell Mol Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhan G",
+    "Wang F",
+    "Ding YQ",
+    "Li XH"
+   ],
+   "abstract": "Drug-mediated or medical condition-mediated disruption of hERG function accounts for the main cause of acquired long-QT syndrome (acLQTs), which predisposes affected individuals to ventricular arrhythmias (VA) and sudden death. Many Chinese herbal medicines, especially alkaloids, have risks of arrhythmia in clinical application. The characterized mechanisms behind this adverse effect are frequently associated with inhibition of cardiac hERG channels. The present study aimed to assess the potent effect of Rutaecarpine (Rut) on hERG channels. hERG-HEK293 cell was applied for evaluating the effect of Rut on hERG channels and the underlying mechanism. hERG current (IhERG ) was measured by patch-clamp technique. Protein levels were analysed by Western blot, and the phosphorylation of Sp1 was determined by immunoprecipitation. Optical mapping and programmed electrical stimulation were used to evaluate cardiac electrophysiological activities, such as APD, QT/QTc, occurrence of arrhythmia, phase singularities (PSs), and dominant frequency (DF). Our results demonstrated that Rut reduced the IhERG by binding to F656 and Y652 amino acid residues of hERG channel instantaneously, subsequently accelerating the channel inactivation, and being trapped in the channel. The level of hERG channels was reduced by incubating with Rut for 24 hours, and Sp1 in nucleus was inhibited simultaneously. Mechanismly, Rut reduced threonine (Thr)/ tyrosine (Tyr) phosphorylation of Sp1 through PI3K/Akt pathway to regulate hERG channels expression. Cell-based model unables to fully reveal the pathological pr",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 18,
+   "rcr": 1.363938051641387,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40896250",
+   "doi": "10.1016/j.jmccpl.2025.100479",
+   "title": "Sex-specific human electromechanical multiscale in-silico models for virtual therapy evaluation.",
+   "year": 2025,
+   "journal": "Journal of molecular and cellular cardiology plus",
+   "iso": "J Mol Cell Cardiol Plus",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Holmes M",
+    "Wang ZJ",
+    "Doste R",
+    "Camps J"
+   ],
+   "abstract": "Women are under-represented in cardiovascular research, leading to poorer outcomes. Investigating sex-differences in electromechanical function is essential for improving therapy evaluation. This study presents sex-specific human cellular and biventricular electromechanical models for mechanistic investigation of sex-differences in therapeutic response. Protein genomic expression data from healthy human myocytes calibrated sex-specific electrophysiological models, integrated into biventricular models with male and female anatomies. Multi-scale validation utilised sex-specific clinical and experimental datasets, including responses to drug action. Ionic mechanisms underlying sex-differences in drug response were explored. Simulations showed agreement with clinical ECGs, including QTc intervals (Male: 312 ms; Female: 339 ms), and T-wave amplitude (6-9 % difference). Mechanical biomarkers (LVEF, Female: 68 %; Male: 50 %) matched sex-stratified UK Biobank data (n = 806; 46 % Male). ECG sex-characteristics were driven by ionic differences, while mechanical differences stemmed from anatomical and ionic differences. Simulations predicted exacerbated QTc prolongation under Dofetilide in women (54-78 % higher than males) and T-wave amplitude reduction in men (max: -0.25 mV). Verapamil increased T-wave amplitude in females and decreased it in males, without affecting QTc. Simulations demonstrated reduced repolarisation reserve and increased QTc susceptibility in women via hERG inhibition, while enhanced calcium buffering protected against T-wave amplitude loss. LVEF changes in respon",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 3.3776389022250073,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33942574",
+   "doi": "10.1002/cpdd.935",
+   "title": "A Phase 1 Study to Investigate the Effects of Cortexolone 17α-Propionate, Also Known as Clascoterone, on the QT Interval Using the Meal Effect to Demonstrate ECG Assay Sensitivity.",
+   "year": 2021,
+   "journal": "Clinical pharmacology in drug development",
+   "iso": "Clin Pharmacol Drug Dev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Täubel J",
+    "Mazzetti A",
+    "Ferber G",
+    "Burch W"
+   ],
+   "abstract": "Cortexolone 17α-propionate, also known as clascoterone, is a potent androgen receptor inhibitor intended for the topical treatment of skin diseases associated with androgenic pathway alterations. In nonclinical studies, cortexolone 17α-propionate was found to have a weak inhibitory effect on human Ether-à-go-go-Related Gene (hERG) potassium channels, which are vital for normal electrical activity in the heart. When used in a cream formulation, little cortexolone 17α-propionate is absorbed. However, the solution formulation developed for the treatment of androgenetic alopecia leads to a measurable systemic concentration and accumulation of the antiandrogen. This phase 1 study assessed the effect of cortexolone 17α-propionate on the QTc interval using concentration-effect analysis and the effect of a meal on QTc to confirm assay sensitivity. Thirty-two volunteers were randomly assigned to receive the active drug or a matching vehicle as placebo. Participants were dosed twice daily on days 1 to 3 (225 mg applied topically as a 7.5% solution 12 hours apart) and once on day 4. Pharmacokinetic and electrocardiogram assessments were performed after supratherapeutic doses. Assay sensitivity was successfully confirmed by using the food effect on the QTc interval. The results of this concentration-QTc analysis demonstrate that cortexolone 17α-propionate and its metabolite/degradation product had no effect on the QTc interval in the concentration range tested.",
+   "ptypes": [
+    "Clinical Trial, Phase I",
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 0.8925016298703844,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35682699",
+   "doi": "10.3390/ijms23116021",
+   "title": "Metformin Reduces Potassium Currents and Prolongs Repolarization in Non-Diabetic Heart.",
+   "year": 2022,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Malagueta-Vieira L",
+    "Fernández-Ruocco J",
+    "Hortigón-Vinagre MP",
+    "Zamora V"
+   ],
+   "abstract": "Metformin is the first choice drug for the treatment of type 2 diabetes due to positive results in reducing hyperglycaemia and insulin resistance. However, diabetic patients have higher risk of ventricular arrhythmia and sudden cardiac death, and metformin failed to reduce ventricular arrhythmia in clinical trials. In order to explore the mechanisms responsible for the lack of protective effect, we investigated in vivo the effect of metformin on cardiac electrical activity in non-diabetic rats; and in vitro in isolated ventricular myocytes, HEK293 cells expressing the hERG channel and human induced pluripotent stem cells derived cardiomyocytes (hIPS-CMs). Surface electrocardiograms showed that long-term metformin treatment (7 weeks) at therapeutic doses prolonged cardiac repolarization, reflected as QT and QTc interval duration, and increased ventricular arrhythmia during the caffeine/dobutamine challenge. Patch-clamp recordings in ventricular myocytes isolated from treated animals showed that the cellular mechanism is a reduction in the cardiac transient outward potassium current (Ito). In vitro, incubation with metformin for 24 h also reduced Ito, prolonged action potential duration, and increased spontaneous contractions in ventricular myocytes isolated from control rats. Metformin incubation also reduced IhERG in HEK293 cells. Finally, metformin incubation prolonged action potential duration at 30% and 90% of repolarization in hIPS-CMs, which is compatible with the reduction of Ito and IhERG. Our results show that metformin directly modifies the electrical behavior of t",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 0.5490826057224546,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39980062",
+   "doi": "10.1111/cts.70169",
+   "title": "Low Proarrhythmic Risk of Imetelstat, a Novel Oligonucleotide Telomerase Inhibitor: A Translational Analysis.",
+   "year": 2025,
+   "journal": "Clinical and translational science",
+   "iso": "Clin Transl Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lennox AL",
+    "Sun L",
+    "Huang F",
+    "Behrs MK"
+   ],
+   "abstract": "Evaluation of the proarrhythmic potential of imetelstat, a novel oligonucleotide telomerase inhibitor, in nonclinical and clinical studies is presented. In vitro, imetelstat sodium ≤ 750 μg/mL and negative (vehicle) and positive (cisapride) controls were evaluated for hERG channel current inhibition. In vivo, cynomolgus monkeys received a single vehicle control or imetelstat sodium (5 mg/kg [2-h infusion], 10 mg/kg [6-h infusion], or 15 mg/kg [6- or 24-h infusion]); cardiovascular parameters were collected before and after drug administration. A ventricular repolarization substudy of the IMerge phase III study evaluated patients with lower-risk myelodysplastic syndromes administered imetelstat 7.1 mg/kg active dose every 4 weeks; intensive electrocardiograms and pharmacokinetic samples were collected for concentration-QTc and by-time point analyses after a single dose. In vitro, imetelstat did not inhibit the hERG channel (IC50 > 750 μg/mL). In monkeys, imetelstat demonstrated no treatment-related changes in cardiac parameters, including QTc using Fridericia correction (QTcF). In the IMerge QTc substudy, 45 patients received imetelstat (n = 29) or placebo (n = 16). The concentration-QTc relationship was described by a linear mixed-effects model; at the geometric mean maximum plasma concentration (Cmax) for imetelstat 7.1 mg/kg of 89.5 μg/mL, the predicted effect on placebo-corrected change from baseline QTcF was 2.36 ms (90% confidence interval, -3.04 to 7.76), supporting no evidence of QTcF prolongation. By-time point analysis demonstrated no clinically significant effect ",
+   "ptypes": [
+    "Journal Article",
+    "Clinical Trial, Phase III",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 0.9833726691258139,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32406289",
+   "doi": "10.1177/1091581820921338",
+   "title": "An Industry Survey With Focus on Cardiovascular Safety Pharmacology Study Design and Data Interpretation.",
+   "year": 2020,
+   "journal": "International journal of toxicology",
+   "iso": "Int J Toxicol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Authier S",
+    "Abernathy MM",
+    "Correll K",
+    "Chui RW"
+   ],
+   "abstract": "The Safety Pharmacology Society (SPS) conducted a membership survey to examine industry practices related mainly to cardiovascular (CV) safety pharmacology (SP). Questions addressed nonclinical study design, data analysis methods, drug-induced effects, and conventional and novel CV assays. The most frequent therapeutic area targeted by drugs developed by the companies/institutions that employ survey responders was oncology. The most frequently observed drug-mediated effects included an increased heart rate, increased arterial blood pressure, hERG (IKr) block, decreased arterial blood pressure, decreased heart rate, QTc prolongation, and changes in body temperature. Broadly implemented study practices included Latin square crossover study design with n = 4 for nonrodent CV studies, statistical analysis of data (eg, analysis of variance), use of arrhythmia detection software, and the inclusion of data from all study animals when integrating SP studies into toxicology studies. Most responders frequently used individual animal housing conditions. Responders commonly evaluated drug effects on multiple ion channels, but in silico modeling methods were used much less frequently. Most responders rarely measured the J-Tpeak interval in CV studies. Uncertainties relative to Standard for Exchange of Nonclinical Data applications for data derived from CV SP studies were common. Although available, the use of human induced pluripotent stem cell cardiomyocytes remains rare. The respiratory SP study was rarely involved with identifying drug-induced functional issues. Responders indicated ",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 0.5338890304900975,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35391783",
+   "doi": "10.1016/j.ijcha.2022.101001",
+   "title": "Oxytocin exerts harmful cardiac repolarization prolonging effects in drug-induced LQTS.",
+   "year": 2022,
+   "journal": "International journal of cardiology. Heart & vasculature",
+   "iso": "Int J Cardiol Heart Vasc",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kreifels P",
+    "Bodi I",
+    "Hornyik T",
+    "Franke G"
+   ],
+   "abstract": "Oxytocin is used therapeutically in psychiatric patients. Many of these also receive anti-depressant or anti-psychotic drugs causing acquired long-QT-syndrome (LQTS) by blocking HERG/IKr. We previously identified an oxytocin-induced QT-prolongation in LQT2 rabbits, indicating potential harmful effects of combined therapy. We thus aimed to analyze the effects of dual therapy with oxytocin and fluoxetine/risperidone on cardiac repolarization. Effects of risperidone, fluoxetine and oxytocin on QT/QTc, short-term variability (STV) of QT, and APD were assessed in rabbits using in vivo ECG and ex vivo monophasic AP recordings in Langendorff-perfused hearts. Underlying mechanisms were assessed using patch clamp in isolated cardiomyocytes. Oxytocin, fluoxetine and risperidone prolonged QTc and APD in whole hearts. The combination of fluoxetine + oxytocin resulted in further QTc- and APD-prolongation, risperidone + oxytocin tended to increase QTc and APD compared to monotherapy. Temporal QT instability, STVQTc was increased by oxytocin, fluoxetine / fluoxetine + oxytocin and risperidone / risperidone + oxytocin. Similar APD-prolonging effects were confirmed in isolated cardiomyocytes due to differential effects of the compounds on repolarizing ion currents: Oxytocin reduced IKs, fluoxetine and risperidone reduced IKr, resulting in additive effects on IKtotal-tail. In addition, oxytocin reduced IK1, further reducing the repolarization reserve. Oxytocin, risperidone and fluoxetine prolong QTc / APD. Combined treatment further prolongs QTc/APD due to differential effects on IKs and IK1",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.260708910197552,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 4.5 y"
+   ]
+  }
+ ]
+}

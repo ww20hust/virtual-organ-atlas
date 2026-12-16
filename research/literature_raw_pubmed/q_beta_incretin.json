@@ -1,0 +1,302 @@
+{
+ "query": "incretin GLP-1 GIP insulin secretion model",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "36372278",
+   "doi": "10.1016/j.phrs.2022.106550",
+   "title": "Glucagon-like peptide-1 (GLP-1) receptor agonists and neuroinflammation: Implications for neurodegenerative disease treatment.",
+   "year": 2022,
+   "journal": "Pharmacological research",
+   "iso": "Pharmacol Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kopp KO",
+    "Glotfelty EJ",
+    "Li Y",
+    "Greig NH"
+   ],
+   "abstract": "Chronic, excessive neuroinflammation is a key feature of neurodegenerative diseases such as Alzheimer's disease (AD) and Parkinson's disease (PD). However, neuroinflammatory pathways have yet to be effectively targeted in clinical treatments for such diseases. Interestingly, increased inflammation and neurodegenerative disease risk have been associated with type 2 diabetes mellitus (T2DM) and insulin resistance (IR), suggesting that treatments that mitigate T2DM pathology may be successful in treating neuroinflammatory and neurodegenerative pathology as well. Glucagon-like peptide-1 (GLP-1) is an incretin hormone that promotes healthy insulin signaling, regulates blood sugar levels, and suppresses appetite. Consequently, numerous GLP-1 receptor (GLP-1R) stimulating drugs have been developed and approved by the US Food and Drug Administration (FDA) and related global regulatory authorities for the treatment of T2DM. Furthermore, GLP-1R stimulating drugs have been associated with anti-inflammatory, neurotrophic, and neuroprotective properties in neurodegenerative disorder preclinical models, and hence hold promise for repurposing as a treatment for neurodegenerative diseases. In this review, we discuss incretin signaling, neuroinflammatory pathways, and the intersections between neuroinflammation, brain IR, and neurodegenerative diseases, with a focus on AD and PD. We additionally overview current FDA-approved incretin receptor stimulating drugs and agents in development, including unimolecular single, dual, and triple receptor agonists, and highlight those in clinical trials",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, N.I.H., Intramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 261,
+   "rcr": 21.25245511048146,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 21.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39114288",
+   "doi": "10.3389/fendo.2024.1431292",
+   "title": "Mechanisms of action and therapeutic applications of GLP-1 and dual GIP/GLP-1 receptor agonists.",
+   "year": 2024,
+   "journal": "Frontiers in endocrinology",
+   "iso": "Front Endocrinol (Lausanne)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu QK"
+   ],
+   "abstract": "Glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) are two incretins that bind to their respective receptors and activate the downstream signaling in various tissues and organs. Both GIP and GLP-1 play roles in regulating food intake by stimulating neurons in the brain's satiety center. They also stimulate insulin secretion in pancreatic β-cells, but their effects on glucagon production in pancreatic α-cells differ, with GIP having a glucagonotropic effect during hypoglycemia and GLP-1 exhibiting glucagonostatic effect during hyperglycemia. Additionally, GIP directly stimulates lipogenesis, while GLP-1 indirectly promotes lipolysis, collectively maintaining healthy adipocytes, reducing ectopic fat distribution, and increasing the production and secretion of adiponectin from adipocytes. Together, these two incretins contribute to metabolic homeostasis, preventing both hyperglycemia and hypoglycemia, mitigating dyslipidemia, and reducing the risk of cardiovascular diseases in individuals with type 2 diabetes and obesity. Several GLP-1 and dual GIP/GLP-1 receptor agonists have been developed to harness these pharmacological effects in the treatment of type 2 diabetes, with some demonstrating robust effectiveness in weight management and prevention of cardiovascular diseases. Elucidating the underlying cellular and molecular mechanisms could potentially usher in the development of new generations of incretin mimetics with enhanced efficacy and fewer adverse effects. The treatment guidelines are evolving based on clinical trial outcomes, shapi",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 238,
+   "rcr": 41.835595524231195,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 41.8"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36976349",
+   "doi": "10.1007/s00125-023-05906-7",
+   "title": "The expanding incretin universe: from basic biology to clinical translation.",
+   "year": 2023,
+   "journal": "Diabetologia",
+   "iso": "Diabetologia",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Drucker DJ",
+    "Holst JJ"
+   ],
+   "abstract": "Incretin hormones, principally glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1(GLP-1), potentiate meal-stimulated insulin secretion through direct (GIP + GLP-1) and indirect (GLP-1) actions on islet β-cells. GIP and GLP-1 also regulate glucagon secretion, through direct and indirect pathways. The incretin hormone receptors (GIPR and GLP-1R) are widely distributed beyond the pancreas, principally in the brain, cardiovascular and immune systems, gut and kidney, consistent with a broad array of extrapancreatic incretin actions. Notably, the glucoregulatory and anorectic activities of GIP and GLP-1 have supported development of incretin-based therapies for the treatment of type 2 diabetes and obesity. Here we review evolving concepts of incretin action, focusing predominantly on GLP-1, from discovery, to clinical proof of concept, to therapeutic outcomes. We identify established vs uncertain mechanisms of action, highlighting biology conserved across species, while illuminating areas of active investigation and uncertainty that require additional clarification.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 212,
+   "rcr": 22.21079592822928,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37430117",
+   "doi": "10.1007/s00125-023-05956-x",
+   "title": "Incretin hormones and type 2 diabetes.",
+   "year": 2023,
+   "journal": "Diabetologia",
+   "iso": "Diabetologia",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Nauck MA",
+    "Müller TD"
+   ],
+   "abstract": "Incretin hormones (glucose-dependent insulinotropic polypeptide [GIP] and glucagon-like peptide-1 [GLP-1]) play a role in the pathophysiology of type 2 diabetes. Along with their derivatives they have shown therapeutic success in type 2 diabetes, with the potential for further improvements in glycaemic, cardiorenal and body weight-related outcomes. In type 2 diabetes, the incretin effect (greater insulin secretory response after oral glucose than with 'isoglycaemic' i.v. glucose, i.e. with an identical glycaemic stimulus) is markedly reduced or absent. This appears to be because of a reduced ability of GIP to stimulate insulin secretion, related either to an overall impairment of beta cell function or to specific defects in the GIP signalling pathway. It is likely that a reduced incretin effect impacts on postprandial glycaemic excursions and, thus, may play a role in the deterioration of glycaemic control. In contrast, the insulinotropic potency of GLP-1 appears to be much less impaired, such that exogenous GLP-1 can stimulate insulin secretion, suppress glucagon secretion and reduce plasma glucose concentrations in the fasting and postprandial states. This has led to the development of incretin-based glucose-lowering medications (selective GLP-1 receptor agonists or, more recently, co-agonists, e.g. that stimulate GIP and GLP-1 receptors). Tirzepatide (a GIP/GLP-1 receptor co-agonist), for example, reduces HbA1c and body weight in individuals with type 2 diabetes more effectively than selective GLP-1 receptor agonists (e.g. semaglutide). The mechanisms by which GIP recept",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 152,
+   "rcr": 16.442476842635156,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38687506",
+   "doi": "10.2337/dci23-0100",
+   "title": "Incretin-Based Weight Loss Pharmacotherapy: Can Resistance Exercise Optimize Changes in Body Composition?",
+   "year": 2024,
+   "journal": "Diabetes care",
+   "iso": "Diabetes Care",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Locatelli JC",
+    "Costa JG",
+    "Haynes A",
+    "Naylor LH"
+   ],
+   "abstract": "This narrative review highlights the degree to which new antiobesity medications based on gut-derived nutrient-stimulated hormones (incretins) cause loss of lean mass, and the importance of resistance exercise to preserve muscle. Glucagon-like peptide 1 receptor agonists (GLP-1RA) induce substantial weight loss in randomized trials, effects that may be enhanced in combination with glucose-dependent insulinotropic polypeptide (GIP) receptor agonists. Liraglutide and semaglutide (GLP-1RA), tirzepatide (GLP-1 and GIP receptor dual agonist), and retatrutide (GLP-1, GIP, and glucagon receptor triple agonist) are peptides with incretin agonist activity that induce ∼15-24% weight loss in adults with overweight and obesity, alongside beneficial impacts on blood pressure, cholesterol, blood glucose, and insulin. However, these agents also cause rapid and significant loss of lean mass (∼10% or ∼6 kg), comparable to a decade or more of aging. Maintaining muscle mass and function as humans age is crucial to avoiding sarcopenia and frailty, which are strongly linked to morbidity and mortality. Studies indicate that supervised resistance exercise training interventions with a duration >10 weeks can elicit large increases in lean mass (∼3 kg) and strength (∼25%) in men and women. After a low-calorie diet, combining aerobic exercise with liraglutide improved weight loss maintenance compared with either alone. Retaining lean mass during incretin therapy could blunt body weight (and fat) regain on cessation of weight loss pharmacotherapy. We propose that tailored resistance exercise training",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 147,
+   "rcr": 24.056848240426334,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36498958",
+   "doi": "10.3390/ijms232314631",
+   "title": "Tirzepatide: A Systematic Update.",
+   "year": 2022,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Forzano I",
+    "Varzideh F",
+    "Avvisato R",
+    "Jankauskas SS"
+   ],
+   "abstract": "Tirzepatide is a new molecule capable of controlling glucose blood levels by combining the dual agonism of Glucose-Dependent Insulinotropic Polypeptide (GIP) and Glucagon-Like Peptide-1 (GLP-1) receptors. GIP and GLP1 are incretin hormones: they are released in the intestine in response to nutrient intake and stimulate pancreatic beta cell activity secreting insulin. GIP and GLP1 also have other metabolic functions. GLP1, in particular, reduces food intake and delays gastric emptying. Moreover, Tirzepatide has been shown to improve blood pressure and to reduce Low-Density Lipoprotein (LDL) cholesterol and triglycerides. Tirzepatide efficacy and safety were assessed in a phase III SURPASS 1-5 clinical trial program. Recently, the Food and Drug Administration approved Tirzepatide subcutaneous injections as monotherapy or combination therapy, with diet and physical exercise, to achieve better glycemic blood levels in patients with diabetes. Other clinical trials are currently underway to evaluate its use in other diseases. The scientific interest toward this novel, first-in-class medication is rapidly increasing. In this comprehensive and systematic review, we summarize the main results of the clinical trials investigating Tirzepatide and the currently available meta-analyses, emphasizing novel insights into its adoption in clinical practice for diabetes and its future potential applications in cardiovascular medicine.",
+   "ptypes": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 94,
+   "rcr": 7.25942513987884,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40076938",
+   "doi": "10.3390/ijms26052320",
+   "title": "Unveiling Gestational Diabetes: An Overview of Pathophysiology and Management.",
+   "year": 2025,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Mittal R",
+    "Prasad K",
+    "Lemos JRN",
+    "Arevalo G"
+   ],
+   "abstract": "Gestational diabetes mellitus (GDM) is characterized by an inadequate pancreatic β-cell response to pregnancy-induced insulin resistance, resulting in hyperglycemia. The pathophysiology involves reduced incretin hormone secretion and signaling, specifically decreased glucagon-like peptide-1 (GLP-1) and glucose-dependent insulinotropic polypeptide (GIP), impairing insulinotropic effects. Pro-inflammatory cytokines, including tumor necrosis factor-alpha (TNF-α) and interleukin-6 (IL-6), impair insulin receptor substrate-1 (IRS-1) phosphorylation, disrupting insulin-mediated glucose uptake. β-cell dysfunction in GDM is associated with decreased pancreatic duodenal homeobox 1 (PDX1) expression, increased endoplasmic reticulum stress markers (CHOP, GRP78), and mitochondrial dysfunction leading to impaired ATP production and reduced glucose-stimulated insulin secretion. Excessive gestational weight gain exacerbates insulin resistance through hyperleptinemia, which downregulates insulin receptor expression via JAK/STAT signaling. Additionally, hypoadiponectinemia decreases AMP-activated protein kinase (AMPK) activation in skeletal muscle, impairing GLUT4 translocation. Placental hormones such as human placental lactogen (hPL) induce lipolysis, increasing circulating free fatty acids which activate protein kinase C, inhibiting insulin signaling. Placental 11β-hydroxysteroid dehydrogenase type 1 (11β-HSD1) overactivity elevates cortisol levels, which activate glucocorticoid receptors to further reduce insulin sensitivity. GDM diagnostic thresholds (≥92 mg/dL fasting, ≥153 mg/dL post",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 87,
+   "rcr": 36.108553268929015,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40024571",
+   "doi": "10.1016/j.molmet.2025.102118",
+   "title": "Glucose-dependent insulinotropic polypeptide (GIP).",
+   "year": 2025,
+   "journal": "Molecular metabolism",
+   "iso": "Mol Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Müller TD",
+    "Adriaenssens A",
+    "Ahrén B",
+    "Blüher M"
+   ],
+   "abstract": "Glucose-dependent insulinotropic polypeptide (GIP) was the first incretin identified and plays an essential role in the maintenance of glucose tolerance in healthy humans. Until recently GIP had not been developed as a therapeutic and thus has been overshadowed by the other incretin, glucagon-like peptide 1 (GLP-1), which is the basis for several successful drugs to treat diabetes and obesity. However, there has been a rekindling of interest in GIP biology in recent years, in great part due to pharmacology demonstrating that both GIPR agonism and antagonism may be beneficial in treating obesity and diabetes. This apparent paradox has reinvigorated the field, led to new lines of investigation, and deeper understanding of GIP. In this review, we provide a detailed overview on the multifaceted nature of GIP biology and discuss the therapeutic implications of GIPR signal modification on various diseases. Following its classification as an incretin hormone, GIP has emerged as a pleiotropic hormone with a variety of metabolic effects outside the endocrine pancreas. The numerous beneficial effects of GIPR signal modification render the peptide an interesting candidate for the development of pharmacotherapies to treat obesity, diabetes, drug-induced nausea and both bone and neurodegenerative disorders.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 80,
+   "rcr": 21.464455511728833,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38388874",
+   "doi": "10.1007/s40265-023-01992-4",
+   "title": "Tirzepatide: A Review in Type 2 Diabetes.",
+   "year": 2024,
+   "journal": "Drugs",
+   "iso": "Drugs",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "France NL",
+    "Syed YY"
+   ],
+   "abstract": "Tirzepatide (Mounjaro®), a first-in-class dual incretin agonist of the glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptors, is approved for use as an adjunct to diet and exercise to improve glycaemic control in adults with type 2 diabetes mellitus (T2DM) in the USA, EU, Japan and other countries. It comes as single-dose prefilled pens and single-dose vials. In phase III SURPASS trials, once-weekly subcutaneous tirzepatide, as monotherapy or add-on-therapy to oral glucose-lowering medications and insulin, was superior to the GLP-1 receptor agonists (RAs) dulaglutide 0.75 mg and semaglutide 1 mg as well as basal and prandial insulin for glycaemic control and weight loss in adults with inadequately controlled T2DM. Tirzepatide was generally well tolerated, with a safety profile consistent with that of GLP-1 RAs. Tirzepatide was associated with a low risk of clinically significant or severe hypoglycaemia and no increased risk of major adverse cardiovascular events. Adverse events were mostly mild to moderate in severity, with the most common being gastrointestinal events including nausea, diarrhoea, decreased appetite and vomiting. In conclusion, tirzepatide is a valuable addition to the treatment options for T2DM.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 47,
+   "rcr": 6.113676486955025,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 6.1"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39576749",
+   "doi": "10.1113/JP286293",
+   "title": "Incretin hormones and obesity.",
+   "year": 2025,
+   "journal": "The Journal of physiology",
+   "iso": "J Physiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Alcaino C",
+    "Reimann F",
+    "Gribble FM"
+   ],
+   "abstract": "The incretin hormones glucagon-like peptide-1 (GLP-1) and glucose-dependent insulinotropic polypeptide (GIP) play critical roles in co-ordinating postprandial metabolism, including modulation of insulin secretion and food intake. They are secreted from enteroendocrine cells in the intestinal epithelium following food ingestion, and act at multiple target sites including pancreatic islets and the brain. With the recent development of agonists targeting GLP-1 and GIP receptors for the treatment of type 2 diabetes and obesity, and the ongoing development of new incretin-based drugs with improved efficacy, there is great interest in understanding the physiology and pharmacology of these hormones.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 1.1280192761009906,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

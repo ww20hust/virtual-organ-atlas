@@ -1,0 +1,299 @@
+{
+ "query": "stability selection machine learning feature selection",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "31985777",
+   "doi": "10.1093/bioinformatics/btaa046",
+   "title": "Consensus features nested cross-validation.",
+   "year": 2020,
+   "journal": "Bioinformatics (Oxford, England)",
+   "iso": "Bioinformatics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Parvandeh S",
+    "Yeh HW",
+    "Paulus MP",
+    "McKinney BA"
+   ],
+   "abstract": "Feature selection can improve the accuracy of machine-learning models, but appropriate steps must be taken to avoid overfitting. Nested cross-validation (nCV) is a common approach that chooses the classification model and features to represent a given outer fold based on features that give the maximum inner-fold accuracy. Differential privacy is a related technique to avoid overfitting that uses a privacy-preserving noise mechanism to identify features that are stable between training and holdout sets.We develop consensus nested cross-validation (cnCV) that combines the idea of feature stability from differential privacy with nCV. Feature selection is applied in each inner fold and the consensus of top features across folds is used as a measure of feature stability or reliability instead of classification accuracy, which is used in standard nCV. We use simulated data with main effects, correlation and interactions to compare the classification accuracy and feature selection performance of the new cnCV with standard nCV, Elastic Net optimized by cross-validation, differential privacy and private evaporative cooling (pEC). We also compare these methods using real RNA-seq data from a study of major depressive disorder.The cnCV method has similar training and validation accuracy to nCV, but cnCV has much shorter run times because it does not construct classifiers in the inner folds. The cnCV method chooses a more parsimonious set of features with fewer false positives than nCV. The cnCV method has similar accuracy to pEC and cnCV selects stable features between folds without th",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 152,
+   "rcr": 8.760590984652678,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 8.8"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33808496",
+   "doi": "10.3390/ijms22073605",
+   "title": "Artificial Intelligence in Aptamer-Target Binding Prediction.",
+   "year": 2021,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chen Z",
+    "Hu L",
+    "Zhang BT",
+    "Lu A"
+   ],
+   "abstract": "Aptamers are short single-stranded DNA, RNA, or synthetic Xeno nucleic acids (XNA) molecules that can interact with corresponding targets with high affinity. Owing to their unique features, including low cost of production, easy chemical modification, high thermal stability, reproducibility, as well as low levels of immunogenicity and toxicity, aptamers can be used as an alternative to antibodies in diagnostics and therapeutics. Systematic evolution of ligands by exponential enrichment (SELEX), an experimental approach for aptamer screening, allows the selection and identification of in vitro aptamers with high affinity and specificity. However, the SELEX process is time consuming and characterization of the representative aptamer candidates from SELEX is rather laborious. Artificial intelligence (AI) could help to rapidly identify the potential aptamer candidates from a vast number of sequences. This review discusses the advancements of AI pipelines/methods, including structure-based and machine/deep learning-based methods, for predicting the binding ability of aptamers to targets. Structure-based methods are the most used in computer-aided drug design. For this part, we review the secondary and tertiary structure prediction methods for aptamers, molecular docking, as well as molecular dynamic simulation methods for aptamer-target binding. We also performed analysis to compare the accuracy of different secondary and tertiary structure prediction methods for aptamers. On the other hand, advanced machine-/deep-learning models have witnessed successes in predicting the bindin",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 97,
+   "rcr": 6.546693434207218,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34959282",
+   "doi": "10.3390/pharmaceutics13122001",
+   "title": "Machine Learning Predicts Drug Metabolism and Bioaccumulation by Intestinal Microbiota.",
+   "year": 2021,
+   "journal": "Pharmaceutics",
+   "iso": "Pharmaceutics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "McCoubrey LE",
+    "Thomaidou S",
+    "Elbadawi M",
+    "Gaisford S"
+   ],
+   "abstract": "Over 150 drugs are currently recognised as being susceptible to metabolism or bioaccumulation (together described as depletion) by gastrointestinal microorganisms; however, the true number is likely higher. Microbial drug depletion is often variable between and within individuals, depending on their unique composition of gut microbiota. Such variability can lead to significant differences in pharmacokinetics, which may be associated with dosing difficulties and lack of medication response. In this study, literature mining and unsupervised learning were used to curate a dataset of 455 drug-microbiota interactions. From this, 11 supervised learning models were developed that could predict drugs' susceptibility to depletion by gut microbiota. The best model, a tuned extremely randomised trees classifier, achieved performance metrics of AUROC: 75.1% ± 6.8; weighted recall: 79.2% ± 3.9; balanced accuracy: 69.0% ± 4.6; and weighted precision: 80.2% ± 3.7 when validated on 91 drugs. This machine learning model is the first of its kind and provides a rapid, reliable, and resource-friendly tool for researchers and industry professionals to screen drugs for susceptibility to depletion by gut microbiota. The recognition of drug-microbiome interactions can support successful drug development and promote better formulations and dosage regimens for patients.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 1.6701126689156416,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34382813",
+   "doi": "10.1021/acs.jpclett.1c01961",
+   "title": "Machine Learning Roadmap for Perovskite Photovoltaics.",
+   "year": 2021,
+   "journal": "The journal of physical chemistry letters",
+   "iso": "J Phys Chem Lett",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Srivastava M",
+    "Howard JM",
+    "Gong T",
+    "Rebello Sousa Dias M"
+   ],
+   "abstract": "Perovskite solar cells (PSC) are a favorable candidate for next-generation solar systems with efficiencies comparable to Si photovoltaics, but their long-term stability must be proven prior to commercialization. However, traditional trial-and-error approaches to PSC screening, development, and stability testing are slow and labor-intensive. In this Perspective, we present a survey of how machine learning (ML) and autonomous experimentation provide additional toolkits to gain physical understanding while accelerating practical device advancement. We propose a roadmap for applying ML to PSC research at all stages of design (compositional selection, perovskite material synthesis and testing, and full device evaluation). We also provide an overview of relevant concepts and baseline models that apply ML to diverse materials problems, demonstrating its broad relevance while highlighting promising research directions and associated challenges. Finally, we discuss our outlook for an integrated pipeline that encompasses all design stages and presents a path to commercialization.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 23,
+   "rcr": 1.301195966281088,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39344712",
+   "doi": "10.1093/bib/bbae484",
+   "title": "DeepPBI-KG: a deep learning method for the prediction of phage-bacteria interactions based on key genes.",
+   "year": 2024,
+   "journal": "Briefings in bioinformatics",
+   "iso": "Brief Bioinform",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wei T",
+    "Lu C",
+    "Du H",
+    "Yang Q"
+   ],
+   "abstract": "Phages, the natural predators of bacteria, were discovered more than 100 years ago. However, increasing antimicrobial resistance rates have revitalized phage research. Methods that are more time-consuming and efficient than wet-laboratory experiments are needed to help screen phages quickly for therapeutic use. Traditional computational methods usually ignore the fact that phage-bacteria interactions are achieved by key genes and proteins. Methods for intraspecific prediction are rare since almost all existing methods consider only interactions at the species and genus levels. Moreover, most strains in existing databases contain only partial genome information because whole-genome information for species is difficult to obtain. Here, we propose a new approach for interaction prediction by constructing new features from key genes and proteins via the application of K-means sampling to select high-quality negative samples for prediction. Finally, we develop DeepPBI-KG, a corresponding prediction tool based on feature selection and a deep neural network. The results show that the average area under the curve for prediction reached 0.93 for each strain, and the overall AUC and area under the precision-recall curve reached 0.89 and 0.92, respectively, on the independent test set; these values are greater than those of other existing prediction tools. The forward and reverse validation results indicate that key genes and key proteins regulate and influence the interaction, which supports the reliability of the model. In addition, intraspecific prediction experiments based on Kleb",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 1.604351621971781,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40573590",
+   "doi": "10.3390/s25123704",
+   "title": "LightGBM-Based Human Action Recognition Using Sensors.",
+   "year": 2025,
+   "journal": "Sensors (Basel, Switzerland)",
+   "iso": "Sensors (Basel)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu Y",
+    "Chen Z"
+   ],
+   "abstract": "In recent years, research on human activity recognition (HAR) on smartphones has received extensive attention due to its portability. However, the discrimination issues between similar activities such as leaning forward and walking forward, as well as going up and down stairs, are hard to deal with. This paper conducts HAR based on the sensors of smartphones, i.e., accelerometers and gyroscopes. First, a feature extraction method for sensor data from both the time domain and frequency domain is designed to obtain more than 300 features, aiming to enhance the accuracy and stability of recognition. Then, the LightGBM (version 4.5.0) algorithm is utilized to comprehensively analyze the above-mentioned extracted features, with the goal of improving the accuracy of similar activity recognition. Through simulation experiments, it is demonstrated that the feature extraction method proposed in this paper has improved the accuracy of HAR. Compared with classical machine learning algorithms such as random forest (version 1.5.2) and XGBoost (version 2.1.3), the LightGBM algorithm shows improved performance in terms of the accuracy rate, which reaches 94.98%. Moreover, after searching for the model parameters using grid search, the prediction accuracy of LightGBM can be increased to 95.35%. Finally, using feature selection and dimensionality reduction, the efficiency of the model is further improved, achieving a 70.14% increase in time efficiency without reducing the accuracy rate.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 1.7006164872259286,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32623137",
+   "doi": "10.1016/j.nicl.2020.102316",
+   "title": "Stable biomarker identification for predicting schizophrenia in the human connectome.",
+   "year": 2020,
+   "journal": "NeuroImage. Clinical",
+   "iso": "Neuroimage Clin",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gutiérrez-Gómez L",
+    "Vohryzek J",
+    "Chiêm B",
+    "Baumann PS"
+   ],
+   "abstract": "Schizophrenia, as a psychiatric disorder, has recognized brain alterations both at the structural and at the functional magnetic resonance imaging level. The developing field of connectomics has attracted much attention as it allows researchers to take advantage of powerful tools of network analysis in order to study structural and functional connectivity abnormalities in schizophrenia. Many methods have been proposed to identify biomarkers in schizophrenia, focusing mainly on improving the classification performance or performing statistical comparisons between groups. However, the stability of biomarkers selection has been for long overlooked in the connectomics field. In this study, we follow a machine learning approach where the identification of biomarkers is addressed as a feature selection problem for a classification task. We perform a recursive feature elimination and support vector machines (RFE-SVM) approach to identify the most meaningful biomarkers from the structural, functional, and multi-modal connectomes of healthy controls and patients. Furthermore, the stability of the retrieved biomarkers is assessed across different subsamplings of the dataset, allowing us to identify the affected core of the pathology. Considering our technique altogether, it demonstrates a principled way to achieve both accurate and stable biomarkers while highlighting the importance of multi-modal approaches to brain pathology as they tend to reveal complementary information.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 19,
+   "rcr": 1.0912779865714441,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33375936",
+   "doi": "10.1186/s12859-020-03825-7",
+   "title": "Evolution of drug resistance in HIV protease.",
+   "year": 2020,
+   "journal": "BMC bioinformatics",
+   "iso": "BMC Bioinformatics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Shah D",
+    "Freas C",
+    "Weber IT",
+    "Harrison RW"
+   ],
+   "abstract": "Drug resistance is a critical problem limiting effective antiviral therapy for HIV/AIDS. Computational techniques for predicting drug resistance profiles from genomic data can accelerate the appropriate choice of therapy. These techniques can also be used to identify protease mutants for experimental studies of resistance and thereby assist in the development of next-generation therapies. Few studies, however, have assessed the evolution of resistance from genotype-phenotype data. The machine learning produced highly accurate and robust classification of resistance to HIV protease inhibitors. Genotype data were mapped to the enzyme structure and encoded using Delaunay triangulation. Estimates of evolutionary relationships, based on this encoding, and using Minimum Spanning Trees, showed clusters of mutations that closely resemble the wild type. These clusters appear to evolve uniquely to more resistant phenotypes. Using the triangulation metric and spanning trees results in paths that are consistent with evolutionary theory. The majority of the paths show bifurcation, namely they switch once from non-resistant to resistant or from resistant to non-resistant. Paths that lose resistance almost uniformly have far lower levels of resistance than those which either gain resistance or are stable. This strongly suggests that selection for stability in the face of a rapid rate of mutation is as important as selection for resistance in retroviral systems.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 15,
+   "rcr": 0.7459983239766284,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35214161",
+   "doi": "10.3390/pharmaceutics14020429",
+   "title": "Novel Cocrystals of Vonoprazan: Machine Learning-Assisted Discovery.",
+   "year": 2022,
+   "journal": "Pharmaceutics",
+   "iso": "Pharmaceutics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lee MJ",
+    "Kim JY",
+    "Kim P",
+    "Lee IS"
+   ],
+   "abstract": "Vonoprazan (VPZ) is the first-in-class potassium-competitive acid blocker (P-CAB), and has many advantages over proton pump inhibitors (PPIs). It is administered as a fumarate salt for the treatment of acid-related diseases, including reflux esophagitis, gastric ulcer, and duodenal ulcer, and for eradication of Helicobacter pylori. To discover novel cocrystals of VPZ, we adopted an artificial neural network (ANN)-based machine learning model as a virtual screening tool that can guide selection of the most promising coformers for VPZ cocrystals. Experimental screening by liquid-assisted grinding (LAG) confirmed that 8 of 19 coformers selected by the ANN model were likely to create new solid forms with VPZ. Structurally similar benzenediols and benzenetriols, i.e., catechol (CAT), resorcinol (RES), hydroquinone (HYQ), and pyrogallol (GAL), were used as coformers to obtain phase pure cocrystals with VPZ by reaction crystallization. We successfully prepared and characterized three novel cocrystals: VPZ-RES, VPZ-CAT, and VPZ-GAL. VPZ-RES had the highest solubility among the novel cocrystals studied here, and was even more soluble than the commercially available fumarate salt of VPZ in solution at pH 6.8. In addition, novel VPZ cocrystals had superior stability in aqueous media than VPZ fumarates, demonstrating their potential for improved pharmaceutical performance.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 0.9321374302976602,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35457561",
+   "doi": "10.3390/ijerph19084695",
+   "title": "Ability of Wearable Accelerometers-Based Measures to Assess the Stability of Working Postures.",
+   "year": 2022,
+   "journal": "International journal of environmental research and public health",
+   "iso": "Int J Environ Res Public Health",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Guo L",
+    "Kou J",
+    "Wu M"
+   ],
+   "abstract": "With the rapid development and widespread application of wearable inertial sensors in the field of human motion capture, the low-cost and non-invasive accelerometer (ACC) based measures have been widely used for working postural stability assessment. This study systematically investigated the abilities of ACC-based measures to assess the stability of working postures in terms of the ability to detect the effects of work-related factors and the ability to classify stable and unstable working postures. Thirty young males participated in this study and performed twenty-four load-holding tasks (six working postures × two standing surfaces × two holding loads), and forty-three ACC-based measures were derived from the ACC data obtained by using a 17 inertial sensors-based motion capture system. ANOVAs, t-tests and machine learning (ML) methods were adopted to study the factors’ effects detection ability and the postural stability classification ability. The results show that almost all forty-three ACC-based measures could (p < 0.05) detect the main effects of Working Posture and Load Carriage, and their interaction effects. However, most of them failed in (p ≥ 0.05) detecting Standing Surface’s main or interaction effects. Five measures could detect both main and interaction effects of all the three factors, which are recommended for working postural stability assessment. The performance in postural stability classification based on ML was also good, and the feature set exerted a greater influence on the classification accuracy than sensor configuration (i.e., sensor placement lo",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 1.1425425262904,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

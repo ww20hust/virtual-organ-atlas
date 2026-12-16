@@ -9,20 +9,20 @@
   "n_test": 960
  },
  "evolved": {
-  "score": 0.6321972680547076,
-  "r2": 0.6321972680547076,
-  "rmse": 2.395859228073508,
-  "mae": 1.9850759775019347,
-  "n_genes": 7,
-  "origin": "gen7:verifier_sweep:tf_astro x tf_oligo"
+  "score": 0.642936393450877,
+  "r2": 0.642936393450877,
+  "rmse": 2.3606228965357303,
+  "mae": 1.95058637225669,
+  "n_genes": 8,
+  "origin": "gen36:refit+swap_gene"
  },
  "gate": {
-  "delta_mean": 0.6029594254337162,
-  "delta_median": 0.2177495379436506,
-  "ci_low": 0.35713303356988507,
-  "ci_high": 0.8461359707483914,
+  "delta_mean": 0.7705604065299597,
+  "delta_median": 0.28092840321244356,
+  "ci_low": 0.5332087947603428,
+  "ci_high": 1.008070760511269,
   "p_one_sided": 0.0,
-  "frac_improved": 0.5635416666666667,
+  "frac_improved": 0.6072916666666667,
   "significant": true,
   "n": 960
  },
@@ -30,7 +30,7 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.4460527752185669,
+  "leakage_delta": -0.41776506482904285,
   "leakage_flag": false
  },
  "active_interactions": [
@@ -40,10 +40,11 @@
   "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
   "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
   "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-  "fate switch: tanh[neurogenic priming - astrocytic priming]"
+  "Notch^2 x neurogenic TF (Hes1 repression)",
+  "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
  ],
- "brier": 0.05281527934921952,
- "ece": 0.049558925924542974,
+ "brier": 0.04963626232369771,
+ "ece": 0.06281096957457252,
  "screen": [
   {
    "perturbation": "Neurog2 knockdown",

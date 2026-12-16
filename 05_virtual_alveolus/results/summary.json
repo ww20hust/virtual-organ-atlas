@@ -14,7 +14,7 @@
   "rmse": 0.7853676117990208,
   "mae": 0.6427887910882817,
   "n_genes": 4,
-  "origin": "gen3:verifier_sweep:TGF drive x MMP inhibition"
+  "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
   "delta_mean": 0.08431378482412176,
@@ -30,7 +30,7 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.5189145729305391,
+  "leakage_delta": -0.595434929498847,
   "leakage_flag": false
  },
  "active_interactions": [
@@ -39,7 +39,7 @@
   "loop gain / damping ratio",
   "TGF drive x MMP inhibition"
  ],
- "self_sustaining_auroc": 0.9582782979219773,
+ "self_sustaining_auroc": 0.9581101897563804,
  "breakpoints": [
   {
    "target": "Block autocrine latent-TGF-β activation",

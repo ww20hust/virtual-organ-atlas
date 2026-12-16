@@ -1,0 +1,302 @@
+{
+ "query": "mitochondrial dynamics neural stem cell differentiation",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32792401",
+   "doi": "10.1126/science.aba9760",
+   "title": "Mitochondrial dynamics in postmitotic cells regulate neurogenesis.",
+   "year": 2020,
+   "journal": "Science (New York, N.Y.)",
+   "iso": "Science",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Iwata R",
+    "Casimir P",
+    "Vanderhaeghen P"
+   ],
+   "abstract": "The conversion of neural stem cells into neurons is associated with the remodeling of organelles, but whether and how this is causally linked to fate change is poorly understood. We examined and manipulated mitochondrial dynamics during mouse and human cortical neurogenesis. We reveal that shortly after cortical stem cells have divided, daughter cells destined to self-renew undergo mitochondrial fusion, whereas those that retain high levels of mitochondria fission become neurons. Increased mitochondria fission promotes neuronal fate, whereas induction of mitochondria fusion after mitosis redirects daughter cells toward self-renewal. This occurs during a restricted time window that is doubled in human cells, in line with their increased self-renewal capacity. Our data reveal a postmitotic period of fate plasticity in which mitochondrial dynamics are linked with cell fate.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 244,
+   "rcr": 10.231004226017266,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33826607",
+   "doi": "10.1371/journal.pbio.3001166",
+   "title": "Neural stem cells traffic functional mitochondria via extracellular vesicles.",
+   "year": 2021,
+   "journal": "PLoS biology",
+   "iso": "PLoS Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Peruzzotti-Jametti L",
+    "Bernstock JD",
+    "Willis CM",
+    "Manferrari G"
+   ],
+   "abstract": "Neural stem cell (NSC) transplantation induces recovery in animal models of central nervous system (CNS) diseases. Although the replacement of lost endogenous cells was originally proposed as the primary healing mechanism of NSC grafts, it is now clear that transplanted NSCs operate via multiple mechanisms, including the horizontal exchange of therapeutic cargoes to host cells via extracellular vesicles (EVs). EVs are membrane particles trafficking nucleic acids, proteins, metabolites and metabolic enzymes, lipids, and entire organelles. However, the function and the contribution of these cargoes to the broad therapeutic effects of NSCs are yet to be fully understood. Mitochondrial dysfunction is an established feature of several inflammatory and degenerative CNS disorders, most of which are potentially treatable with exogenous stem cell therapeutics. Herein, we investigated the hypothesis that NSCs release and traffic functional mitochondria via EVs to restore mitochondrial function in target cells. Untargeted proteomics revealed a significant enrichment of mitochondrial proteins spontaneously released by NSCs in EVs. Morphological and functional analyses confirmed the presence of ultrastructurally intact mitochondria within EVs with conserved membrane potential and respiration. We found that the transfer of these mitochondria from EVs to mtDNA-deficient L929 Rho0 cells rescued mitochondrial function and increased Rho0 cell survival. Furthermore, the incorporation of mitochondria from EVs into inflammatory mononuclear phagocytes restored normal mitochondrial dynamics and c",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 214,
+   "rcr": 12.493002431683347,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38615367",
+   "doi": "10.1111/cns.14725",
+   "title": "Astragaloside IV combined with ligustrazine ameliorates abnormal mitochondrial dynamics via Drp1 SUMO/deSUMOylation in cerebral ischemia-reperfusion injury.",
+   "year": 2024,
+   "journal": "CNS neuroscience & therapeutics",
+   "iso": "CNS Neurosci Ther",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chen X",
+    "Yang T",
+    "Zhou Y",
+    "Mei Z"
+   ],
+   "abstract": "Astragaloside IV (AST IV) and ligustrazine (Lig), the main ingredients of Astragali Radix and Chuanxiong Rhizoma respectively, have demonstrated significant benefits in treatment of cerebral ischemia -reperfusion injury (CIRI); however, the mechanisms underlying its benificial effects remain unclear. SUMO-1ylation and deSUMO-2/3ylation of dynamin-related protein 1 (Drp1) results in mitochondrial homeostasis imbalance following CIRI, which subsequently aggravates cell damage. This study investigates the mechanisms by which AST IV combined with Lig protects against CIRI, focusing on the involvement of SUMOylation in mitochondrial dynamics. Rats were administrated AST IV and Lig for 7 days, and middle cerebral artery occlusion was established to mimic CIRI. Neural function, cerebral infarction volume, cerebral blood flow, cognitive function, cortical pathological lesions, and mitochondrial morphology were measured. SH-SY5Y cells were subjected to oxygen-glucose deprivation/reoxygenation (OGD/R) injury. Mitochondrial membrane potential and lactic dehydrogenase (LDH), reactive oxygen species (ROS), and adenosine triphosphate (ATP) levels were assessed with commercial kits. Moreover, co-immunoprecipitation (Co-IP) was used to detect the binding of SUMO1 and SUMO2/3 to Drp1. The protein expressions of Drp1, Fis1, MFF, OPA1, Mfn1, Mfn2, SUMO1, SUMO2/3, SENP1, SENP2, SENP3, SENP5, and SENP6 were measured using western blot. In rats with CIRI, AST IV and Lig improved neurological and cognitive functions, restored CBF, reduced brain infarct volume, and alleviated cortical neuron and m",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 42,
+   "rcr": 6.533925254441018,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37463926",
+   "doi": "10.1038/s41392-023-01487-4",
+   "title": "Cancer cell employs a microenvironmental neural signal trans-activating nucleus-mitochondria coordination to acquire stemness.",
+   "year": 2023,
+   "journal": "Signal transduction and targeted therapy",
+   "iso": "Signal Transduct Target Ther",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "He B",
+    "Gao R",
+    "Lv S",
+    "Chen A"
+   ],
+   "abstract": "Cancer cell receives extracellular signal inputs to obtain a stem-like status, yet how tumor microenvironmental (TME) neural signals steer cancer stemness to establish the hierarchical tumor architectures remains elusive. Here, a pan-cancer transcriptomic screening for 10852 samples of 33 TCGA cancer types reveals that cAMP-responsive element (CRE) transcription factors are convergent activators for cancer stemness. Deconvolution of transcriptomic profiles, specification of neural markers and illustration of norepinephrine dynamics uncover a bond between TME neural signals and cancer-cell CRE activity. Specifically, neural signal norepinephrine potentiates the stemness of proximal cancer cells by activating cAMP-CRE axis, where ATF1 serves as a conserved hub. Upon activation by norepinephrine, ATF1 potentiates cancer stemness by coordinated trans-activation of both nuclear pluripotency factors MYC/NANOG and mitochondrial biogenesis regulators NRF1/TFAM, thereby orchestrating nuclear reprograming and mitochondrial rejuvenating. Accordingly, single-cell transcriptomes confirm the coordinated activation of nuclear pluripotency with mitochondrial biogenesis in cancer stem-like cells. These findings elucidate that cancer cell acquires stemness via a norepinephrine-ATF1 driven nucleus-mitochondria collaborated program, suggesting a spatialized stemness acquisition by hijacking microenvironmental neural signals.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 39,
+   "rcr": 3.004654444444558,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39174523",
+   "doi": "10.1038/s41467-024-51216-w",
+   "title": "Mutant huntingtin impairs neurodevelopment in human brain organoids through CHCHD2-mediated neurometabolic failure.",
+   "year": 2024,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lisowski P",
+    "Lickfett S",
+    "Rybak-Wolf A",
+    "Menacho C"
+   ],
+   "abstract": "Expansion of the glutamine tract (poly-Q) in the protein huntingtin (HTT) causes the neurodegenerative disorder Huntington's disease (HD). Emerging evidence suggests that mutant HTT (mHTT) disrupts brain development. To gain mechanistic insights into the neurodevelopmental impact of human mHTT, we engineered male induced pluripotent stem cells to introduce a biallelic or monoallelic mutant 70Q expansion or to remove the poly-Q tract of HTT. The introduction of a 70Q mutation caused aberrant development of cerebral organoids with loss of neural progenitor organization. The early neurodevelopmental signature of mHTT highlighted the dysregulation of the protein coiled-coil-helix-coiled-coil-helix domain containing 2 (CHCHD2), a transcription factor involved in mitochondrial integrated stress response. CHCHD2 repression was associated with abnormal mitochondrial morpho-dynamics that was reverted upon overexpression of CHCHD2. Removing the poly-Q tract from HTT normalized CHCHD2 levels and corrected key mitochondrial defects. Hence, mHTT-mediated disruption of human neurodevelopment is paralleled by aberrant neurometabolic programming mediated by dysregulation of CHCHD2, which could then serve as an early interventional target for HD.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 37,
+   "rcr": 4.966014400170743,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38994021",
+   "doi": "10.7150/thno.96516",
+   "title": "Osteoporotic osseointegration: therapeutic hallmarks and engineering strategies.",
+   "year": 2024,
+   "journal": "Theranostics",
+   "iso": "Theranostics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chen J",
+    "Hao Z",
+    "Li H",
+    "Wang J"
+   ],
+   "abstract": "Osteoporosis is a systemic skeletal disease caused by an imbalance between bone resorption and formation. Current treatments primarily involve systemic medication and hormone therapy. However, these systemic treatments lack directionality and are often ineffective for locally severe osteoporosis, with the potential for complex adverse reactions. Consequently, treatment strategies using bioactive materials or external interventions have emerged as the most promising approaches. This review proposes twelve microenvironmental treatment targets for osteoporosis-related pathological changes, including local accumulation of inflammatory factors and reactive oxygen species (ROS), imbalance of mitochondrial dynamics, insulin resistance, disruption of bone cell autophagy, imbalance of bone cell apoptosis, changes in neural secretions, aging of bone cells, increased local bone tissue vascular destruction, and decreased regeneration. Additionally, this review examines the current research status of effective or potential biophysical and biochemical stimuli based on these microenvironmental treatment targets and summarizes the advantages and optimal parameters of different bioengineering stimuli to support preclinical and clinical research on osteoporosis treatment and bone regeneration. Finally, the review addresses ongoing challenges and future research prospects.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 33,
+   "rcr": 6.4957392699630665,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40537021",
+   "doi": "10.4103/NRR.NRR-D-24-01422",
+   "title": "Mitochondrial dynamics dysfunction and neurodevelopmental disorders: From pathological mechanisms to clinical translation.",
+   "year": 2026,
+   "journal": "Neural regeneration research",
+   "iso": "Neural Regen Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yang Z",
+    "Luo Y",
+    "Yang Z",
+    "Liu Z"
+   ],
+   "abstract": "Mitochondrial dysfunction has emerged as a critical factor in the etiology of various neurodevelopmental disorders, including autism spectrum disorders, attention-deficit/hyperactivity disorder, and Rett syndrome. Although these conditions differ in clinical presentation, they share fundamental pathological features that may stem from abnormal mitochondrial dynamics and impaired autophagic clearance, which contribute to redox imbalance and oxidative stress in neurons. This review aimed to elucidate the relationship between mitochondrial dynamics dysfunction and neurodevelopmental disorders. Mitochondria are highly dynamic organelles that undergo continuous fusion and fission to meet the substantial energy demands of neural cells. Dysregulation of these processes, as observed in certain neurodevelopmental disorders, causes accumulation of damaged mitochondria, exacerbating oxidative damage and impairing neuronal function. The phosphatase and tensin homolog-induced putative kinase 1/E3 ubiquitin-protein ligase pathway is crucial for mitophagy, the process of selectively removing malfunctioning mitochondria. Mutations in genes encoding mitochondrial fusion proteins have been identified in autism spectrum disorders, linking disruptions in the fusion-fission equilibrium to neurodevelopmental impairments. Additionally, animal models of Rett syndrome have shown pronounced defects in mitophagy, reinforcing the notion that mitochondrial quality control is indispensable for neuronal health. Clinical studies have highlighted the importance of mitochondrial disturbances in neurodevelop",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 19,
+   "rcr": 9.979086555370197,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 10.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40931065",
+   "doi": "10.1038/s41586-025-09520-y",
+   "title": "ABCA7 variants impact phosphatidylcholine and mitochondria in neurons.",
+   "year": 2025,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "von Maydell D",
+    "Wright SE",
+    "Pao PC",
+    "Staab C"
+   ],
+   "abstract": "Loss-of-function variants in the lipid transporter ABCA7 substantially increase the risk of Alzheimer's disease1,2, yet how they impact cellular states to drive disease remains unclear. Here, using single-nucleus RNA-sequencing analysis of human brain samples, we identified widespread gene expression changes across multiple neural cell types associated with rare ABCA7 loss-of-function variants. Excitatory neurons, which expressed the highest levels of ABCA7, showed disrupted lipid metabolism, mitochondrial function, DNA repair and synaptic signalling pathways. Similar transcriptional disruptions occurred in neurons carrying the common Alzheimer's-associated variant ABCA7 p.Ala1527Gly3, predicted by molecular dynamics simulations to alter the ABCA7 structure. Induced pluripotent stem (iPS)-cell-derived neurons with ABCA7 loss-of-function variants recapitulated these transcriptional changes, displaying impaired mitochondrial function, increased oxidative stress and disrupted phosphatidylcholine metabolism. Supplementation with CDP-choline increased phosphatidylcholine synthesis, reversed these abnormalities and normalized amyloid-β secretion and neuronal hyperexcitability-key Alzheimer's features that are exacerbated by ABCA7 dysfunction. Our results implicate disrupted phosphatidylcholine metabolism in ABCA7-related Alzheimer's risk and highlight a possible therapeutic approach.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Intramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 16,
+   "rcr": 3.146931570651275,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39327600",
+   "doi": "10.1186/s12964-024-01825-1",
+   "title": "Mitochondria facilitate neuronal differentiation by metabolising nuclear-encoded RNA.",
+   "year": 2024,
+   "journal": "Cell communication and signaling : CCS",
+   "iso": "Cell Commun Signal",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Vujovic F",
+    "Simonian M",
+    "Hughes WE",
+    "Shepherd CE"
+   ],
+   "abstract": "Mitochondrial activity directs neuronal differentiation dynamics during brain development. In this context, the long-established metabolic coupling of mitochondria and the eukaryotic host falls short of a satisfactory mechanistic explanation, hinting at an undisclosed facet of mitochondrial function. Here, we reveal an RNA-based inter-organellar communication mode that complements metabolic coupling of host-mitochondria and underpins neuronal differentiation. We show that within minutes of exposure to differentiation cues and activation of the electron transport chain, the mitochondrial outer membrane transiently fuses with the nuclear membrane of neural progenitors, leading to efflux of nuclear-encoded RNAs (neRNA) into the positively charged mitochondrial intermembrane space. Subsequent degradation of mitochondrial neRNAs by Polynucleotide phosphorylase 1 (PNPase) located in the intermembrane space curbs the transcriptomic memory of progenitor cells. Further, acquisition of neRNA by mitochondria leads to a collapse of proton motive force, suppression of ATP production, and a resultant amplification of autophagic flux that attenuates proteomic memory. Collectively, these events force the progenitor cells towards a \"tipping point\" characterised by emergence of a competing neuronal differentiation program. It appears that neuronal differentiation is a consequence of reprogrammed coupling of metabolomic and transcriptomic landscapes of progenitor cells, with mitochondria emerging as key \"reprogrammers\" that operate by acquiring and metabolising neRNAs. However, the documented",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 1.6974061118679886,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38556424",
+   "doi": "10.1016/bs.ctdb.2024.01.005",
+   "title": "The role of metabolism in cardiac development.",
+   "year": 2024,
+   "journal": "Current topics in developmental biology",
+   "iso": "Curr Top Dev Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Nakano H",
+    "Nakano A"
+   ],
+   "abstract": "Metabolism is the fundamental process that sustains life. The heart, in particular, is an organ of high energy demand, and its energy substrates have been studied for more than a century. In recent years, there has been a growing interest in understanding the role of metabolism in the early differentiation of pluripotent stem cells and in cancer research. Studies have revealed that metabolic intermediates from glycolysis and the tricarboxylic acid cycle act as co-factors for intracellular signal transduction, playing crucial roles in regulating cell behaviors. Mitochondria, as the central hub of metabolism, are also under intensive investigation regarding the regulation of their dynamics. The metabolic environment of the fetus is intricately linked to the maternal metabolic status, and the impact of the mother's nutrition and metabolic health on fetal development is significant. For instance, it is well known that maternal diabetes increases the risk of cardiac and nervous system malformations in the fetus. Another notable example is the decrease in the risk of neural tube defects when pregnant women are supplemented with folic acid. These examples highlight the profound influence of the maternal metabolic environment on the fetal organ development program. Therefore, gaining insights into the metabolic environment within developing fetal organs is critical for deepening our understanding of normal organ development. This review aims to summarize recent findings that build upon the historical recognition of the environmental and metabolic factors involved in the developing ",
+   "ptypes": [
+    "Review",
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 1.0591708981964463,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

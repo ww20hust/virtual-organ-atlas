@@ -1,0 +1,281 @@
+{
+ "query": "atrial fibrillation electrical remodeling refractory period",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "37634148",
+   "doi": "10.1056/NEJMoa2307291",
+   "title": "Pulsed Field or Conventional Thermal Ablation for Paroxysmal Atrial Fibrillation.",
+   "year": 2023,
+   "journal": "The New England journal of medicine",
+   "iso": "N Engl J Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Reddy VY",
+    "Gerstenfeld EP",
+    "Natale A",
+    "Whang W"
+   ],
+   "abstract": "Catheter-based pulmonary vein isolation is an effective treatment for paroxysmal atrial fibrillation. Pulsed field ablation, which delivers microsecond high-voltage electrical fields, may limit damage to tissues outside the myocardium. The efficacy and safety of pulsed field ablation as compared with conventional thermal ablation are not known. In this randomized, single-blind, noninferiority trial, we assigned patients with drug-refractory paroxysmal atrial fibrillation in a 1:1 ratio to undergo pulsed field ablation or conventional radiofrequency or cryoballoon ablation. The primary efficacy end point was freedom from a composite of initial procedural failure, documented atrial tachyarrhythmia after a 3-month blanking period, antiarrhythmic drug use, cardioversion, or repeat ablation. The primary safety end point included acute and chronic device- and procedure-related serious adverse events. A total of 305 patients were assigned to undergo pulsed field ablation, and 302 were assigned to undergo thermal ablation. At 1 year, the primary efficacy end point was met (i.e., no events occurred) in 204 patients (estimated probability, 73.3%) who underwent pulsed field ablation and 194 patients (estimated probability, 71.3%) who underwent thermal ablation (between-group difference, 2.0 percentage points; 95% Bayesian credible interval, -5.2 to 9.2; posterior probability of noninferiority, >0.999). Primary safety end-point events occurred in 6 patients (estimated incidence, 2.1%) who underwent pulsed field ablation and 4 patients (estimated incidence, 1.5%) who underwent thermal a",
+   "ptypes": [
+    "Comparative Study",
+    "Equivalence Trial",
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 915,
+   "rcr": 132.69363120481722,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35008432",
+   "doi": "10.3390/ijms23010006",
+   "title": "Atrial Fibrillation: Pathogenesis, Predisposing Factors, and Genetics.",
+   "year": 2021,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sagris M",
+    "Vardas EP",
+    "Theofilis P",
+    "Antonopoulos AS"
+   ],
+   "abstract": "Atrial fibrillation (AF) is the most frequent arrhythmia managed in clinical practice, and it is linked to an increased risk of death, stroke, and peripheral embolism. The Global Burden of Disease shows that the estimated prevalence of AF is up to 33.5 million patients. So far, successful therapeutic techniques have been implemented, with a high health-care cost burden. As a result, identifying modifiable risk factors for AF and suitable preventive measures may play a significant role in enhancing community health and lowering health-care system expenditures. Several mechanisms, including electrical and structural remodeling of atrial tissue, have been proposed to contribute to the development of AF. This review article discusses the predisposing factors in AF including the different pathogenic mechanisms, sedentary lifestyle, and dietary habits, as well as the potential genetic burden.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 315,
+   "rcr": 22.34020757575636,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38156451",
+   "doi": "10.1161/JAHA.123.032277",
+   "title": "Impact of Obesity on Atrial Fibrillation Pathogenesis and Treatment Options.",
+   "year": 2024,
+   "journal": "Journal of the American Heart Association",
+   "iso": "J Am Heart Assoc",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sha R",
+    "Baines O",
+    "Hayes A",
+    "Tompkins K"
+   ],
+   "abstract": "Atrial fibrillation (AF) is the most common cardiac arrhythmia. AF increases the risk of stroke, heart failure, dementia, and hospitalization. Obesity significantly increases AF risk, both directly and indirectly, through related conditions, like hypertension, diabetes, and heart failure. Obesity-driven structural and electrical remodeling contribute to AF via several reported mechanisms, including adiposity, inflammation, fibrosis, oxidative stress, ion channel alterations, and autonomic dysfunction. In particular, expanding epicardial adipose tissue during obesity has been suggested as a key driver of AF via paracrine signaling and direct infiltration. Weight loss has been shown to reverse these changes and reduce AF risk and recurrence after ablation. However, studies on how obesity affects pharmacologic or interventional AF treatments are limited. In this review, we discuss mechanisms by which obesity mediates AF and treatment outcomes, aiming to provide insight into obesity-drug interactions and guide personalized treatment for this patient subgroup.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 127,
+   "rcr": 20.308315109669085,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 20.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36434795",
+   "doi": "10.1111/jce.15759",
+   "title": "Atrial fibrillation: Epidemiology, pathophysiology, and clinical complications (literature review).",
+   "year": 2023,
+   "journal": "Journal of cardiovascular electrophysiology",
+   "iso": "J Cardiovasc Electrophysiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bizhanov KA",
+    "Аbzaliyev KB",
+    "Baimbetov AK",
+    "Sarsenbayeva AB"
+   ],
+   "abstract": "The last three decades have been characterized by an exponential increase in knowledge and advances in the clinical management of atrial fibrillation. The purpose of the study is to provide an overview of the pathogenesis of nonvalvular atrial fibrillation and a comprehensive investigation of the epidemiological data associated with various risk factors for atrial fibrillation. The leading research methods are analysis and synthesis, comparison, observation, induction and deduction, and grouping method. Research has shown that old age, male gender, and European descent are important risk factors for developing atrial fibrillation. Other modifiable risk factors include a sedentary lifestyle, smoking, obesity, diabetes mellitus, obstructive sleep apnea, and high blood pressure predisposing to atrial fibrillation, and each has been shown to induce structural and electrical atrial remodeling. Both heart failure and myocardial infarction increase the risk of developing atrial fibrillation and vice versa creating feedback that increases mortality. The review is a comprehensive study of the epidemiological data linking nonmodifiable and modifiable risk factors for atrial fibrillation, and the pathophysiological data supporting the relationship between each risk factor and the occurrence of atrial fibrillation. This may be necessary for the practice of the treatment of the cardiac system.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 125,
+   "rcr": 16.170862991387448,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 16.2"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32101812",
+   "doi": "10.1253/circj.CJ-19-0705",
+   "title": "Cardiac Arrhythmias in Autoimmune Diseases.",
+   "year": 2020,
+   "journal": "Circulation journal : official journal of the Japanese Circulation Society",
+   "iso": "Circ J",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gawałko M",
+    "Balsam P",
+    "Lodziński P",
+    "Grabowski M"
+   ],
+   "abstract": "Autoimmune diseases (ADs) affect approximately 10% of the world's population. Because ADs are frequently systemic disorders, cardiac involvement is common. In this review we focus on typical arrhythmias and their pathogenesis, arrhythmia-associated mortality, and possible treatment options among selected ADs (sarcoidosis, systemic lupus erythematosus, scleroderma, type 1 diabetes, Graves' disease, rheumatoid arthritis, ankylosing spondylitis [AS], psoriasis, celiac disease [CD], and inflammatory bowel disease [IBD]). Rhythm disorders have different underlying pathophysiologies; myocardial inflammation and fibrosis seem to be the most important factors. Inflammatory processes and oxidative stress lead to cardiomyocyte necrosis, with subsequent electrical and structural remodeling. Furthermore, chronic inflammation is the pathophysiological basis linking AD to autonomic dysfunction, including sympathetic overactivation and a decline in parasympathetic function. Autoantibody-mediated inhibitory effects of cellular events (i.e., potassium or L-type calcium currents, M2muscarinic cholinergic or β1-adrenergic receptor signaling) can also lead to cardiac arrhythmia. Drug-induced arrhythmias, caused, for example, by corticosteroids, methotrexate, chloroquine, are also observed among AD patients. The most common arrhythmia in most AD presentations is atrial arrhythmia (primarily atrial fibrillation), expect for sarcoidosis and scleroderma, which are characterized by a higher burden of ventricular arrhythmia. Arrhythmia-associated mortality is highest among patients with sarcoidosis ",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 91,
+   "rcr": 4.9650477529822865,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36075838",
+   "doi": "10.1016/j.jacc.2022.07.014",
+   "title": "The Athlete's Heart-Challenges and Controversies: JACC Focus Seminar 4/4.",
+   "year": 2022,
+   "journal": "Journal of the American College of Cardiology",
+   "iso": "J Am Coll Cardiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "La Gerche A",
+    "Wasfy MM",
+    "Brosnan MJ",
+    "Claessen G"
+   ],
+   "abstract": "Regular exercise promotes structural, functional, and electrical remodeling of the heart, often referred to as the \"athlete's heart,\" with intense endurance sports being associated with the greatest degree of cardiac remodeling. However, the extremes of exercise-induced cardiac remodeling are potentially associated with uncommon side effects. Atrial fibrillation is more common among endurance athletes and there is speculation that other arrhythmias may also be more prevalent. It is yet to be determined whether this arrhythmic susceptibility is a result of extreme exercise remodeling, genetic predisposition, or other factors. Gender may have the greatest influence on the cardiac response to exercise, but there has been far too little research directed at understanding differences in the sportsman's vs sportswoman's heart. Here in part 4 of a 4-part seminar series, the controversies and ambiguities regarding the athlete's heart, and in particular, its arrhythmic predisposition, genetic, and gender influences are reviewed in depth.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 87,
+   "rcr": 8.350337303885345,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41151577",
+   "doi": "10.1016/j.stem.2025.09.011",
+   "title": "Human heart-macrophage assembloids mimic immune-cardiac interactions and enable arrhythmia disease modeling.",
+   "year": 2025,
+   "journal": "Cell stem cell",
+   "iso": "Cell Stem Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "O'Hern C",
+    "Caywood S",
+    "Aminova S",
+    "Kiselev A"
+   ],
+   "abstract": "Yolk-sac-derived embryonic cardiac tissue-resident macrophages (TRMPs) colonize the heart early in development and are essential for proper heart development, supporting tissue remodeling, angiogenesis, electrical conduction, efferocytosis, and immune regulation. We present here a human heart-macrophage assembloid (hHMA) model by integrating autologous human pluripotent stem cell (hPSC)-derived embryonic monocytes into heart organoids to generate physiologically relevant TRMPs that persist long-term and contribute to cardiogenesis. Using single-cell transcriptomics, live imaging, and proteomics, we demonstrate that TRMPs modulate cardiac paracrine signaling, perform efferocytosis, and regulate extracellular matrix remodeling and electrical conduction. In a proof-of-concept maturated hHMA model of chronic inflammation, TRMPs adopt pro-inflammatory phenotypes that promote arrhythmogenic activity, consistent with atrial fibrillation through activation of the NOD-like receptor pyrin domain-containing 3 (NLRP3) inflammasome. This system enables detailed mechanistic studies of immune-cardiac interactions and provides a powerful in vitro platform for modeling human heart development and inflammation-driven arrhythmias.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 27,
+   "rcr": 5.812217503606341,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41062615",
+   "doi": "10.1038/s44161-025-00724-z",
+   "title": "B cells promote atrial fibrillation via autoantibodies.",
+   "year": 2025,
+   "journal": "Nature cardiovascular research",
+   "iso": "Nat Cardiovasc Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yamazoe M",
+    "Ting KKY",
+    "Lee IH",
+    "Bapat A"
+   ],
+   "abstract": "Atrial fibrillation, the most frequent cardiac arrhythmia, causes heart failure and stroke. Here we describe that combining the typical risk factors of atrial fibrillation (hypertension, obesity and mitral valve regurgitation (HOMER)) activates adaptive immunity in wild-type mice, ultimately causing electrical remodeling of cardiomyocytes. In HOMER mice, dendritic cells expanded in the left atria and heart-draining lymph nodes, where we detected cardiomyocyte-derived proteins. Systemically expanding B cells, while exposed to interferon-α, produced autoantibodies that disrupted calcium handling in cardiomyocytes. Depleting B cells by using μMT HOMER mice or plasma cells by using Mb1cre/+ Prdm1fl/fl HOMER mice reduced atrial fibrillation while mitigating the prolonged action potential duration we observed in the left atria of HOMER mice. CD20 antibody B cell depletion, a clinical tool in treating lymphoma and autoimmune disease, reduced atrial fibrillation fivefold in HOMER mice. Targeting humoral immunity may provide therapeutic avenues for patients with autoantibody-induced atrial fibrillation.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 1.6308403031153402,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38191102",
+   "doi": "10.1016/j.cpcardiol.2024.102381",
+   "title": "Atrial myopathy.",
+   "year": 2024,
+   "journal": "Current problems in cardiology",
+   "iso": "Curr Probl Cardiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gondal MUR",
+    "Mehmood RS",
+    "Khan RP",
+    "Malik J"
+   ],
+   "abstract": "This paper delves into the progressive concept of atrial myopathy, shedding light on its development and its impact on atrial characteristics. It extensively explores the intricate connections between atrial myopathy, atrial fibrillation (AF), and strokes. Researchers have sought additional contributors to AF-related strokes due to the absence of a clear timing correlation between paroxysmal AF episodes and strokes in patients with cardiac implantable electronic devices. Through various animal models and human investigations, a close interrelation among aging, inflammation, oxidative stress, and stretching mechanisms has been identified. These mechanisms contribute to fibrosis, alterations in electrical properties, autonomic remodeling, and a heightened pro-thrombotic state. These interconnected factors establish a detrimental cycle, exacerbating atrial myopathy and elevating the risk of sustained AF and strokes. By emphasizing the significance of atrial myopathy and the risk of strokes that are distinct from AF, the paper also discusses methods for identifying patients with atrial myopathy. Moreover, it proposes an approach to incorporate the concept of atrial myopathy into clinical practice to guide anticoagulation decisions in individuals with AF.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 1.3007464217080102,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

@@ -132,7 +132,7 @@ def build_features(tasks, results):
     # Target = log(1 + hazard).  The raw hazard index is heavy-tailed (a few hazard≈20 "failures"
     # carry most of the squared error); the underlying biophysics is multiplicative
     # (APD ∝ Q / G_repol, hazard grows with 1/reserve and with ectopic failure), so a log link
-    # is the natural scale.  Round 2 changed the target from raw hazard to log1p(hazard).
+    # is the natural scale.  The target was changed from raw hazard to log1p(hazard) after the first pass.
     y_reg = np.log1p(np.asarray([r["hazard"] for r in results], float))
     return X, y_cls, y_reg
 
@@ -213,7 +213,7 @@ def twin_spec():
         "1/reserve x M-cell x I_NaL gain",
         "1/reserve x M-cell x I_CaL gain",
         "1/I_K1 x M-cell x I_NaL gain",
-        # --- added after the round-2 residual diagnosis: the repolarisation-failure (ectopic) tail
+        # --- added after a residual diagnosis: the repolarisation-failure (ectopic) tail
         # is a THRESHOLD event in M-cells (M-cell failure 94% at gkr<-2.5 vs 0% in endocardium).
         # Terms: steep M-cell x hERG-loss hinges, M-cell x hERG-loss slope, M-cell x hERG-loss x ICaL.
         "M-cell x severe hERG loss hinge[gkr < -2.5 log2]",
@@ -224,7 +224,7 @@ def twin_spec():
         "M-cell x hERG loss hinge x low total reserve",
         "M-cell x hERG loss hinge x I_CaL gain (pca)",
         "log(1 + 1/I_Kr) x M-cell",
-        # --- round 3 (literature: late-I_Na + CaMKII / Ca-handling synergy; EAD as a threshold
+        # --- literature pass (literature: late-I_Na + CaMKII / Ca-handling synergy; EAD as a threshold
         # bifurcation in repolarisation reserve; transmural dispersion) ---
         # Residual diagnosis on the calibration pool: the remaining error is heteroscedastic
         # (it grows with the predicted log-hazard) and correlates with 1/I_Kr x endocardium.
@@ -240,6 +240,11 @@ def twin_spec():
         "late-Na gain x bradycardia x 1/reserve",
         "M-cell x hinge[1/reserve > 1.2]",
         "M-cell x square[late-Na gain]",
+
+        # ---- pass: PubMed/iCite literature candidates ----
+        "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+        "M-cell x late-Na x 1/reserve (EAD trigger, gnal x mcell / reserve)",
+        "endocardial 1/I_Kr hinge[gkr < -1.0] (hERG reserve loss in endocardium)",
     ]
 
     def base_fn(X):
@@ -307,7 +312,7 @@ def twin_spec():
             mcell / np.maximum(repol, 1e-3) * (1.0 + np.maximum(0.0, X[:, 1])),
             mcell / np.maximum(repol, 1e-3) * (1.0 + np.maximum(0.0, X[:, 3])),
             mcell / np.maximum(gk1, 1e-3) * (1.0 + np.maximum(0.0, X[:, 1])),
-            # round-2 M-cell threshold terms
+            # M-cell threshold terms (earlier pass)
             mcell * np.maximum(0.0, -2.5 - X[:, 4]),
             mcell * np.maximum(0.0, -1.5 - X[:, 4]),
             mcell * X[:, 4],
@@ -317,7 +322,7 @@ def twin_spec():
             mcell * np.maximum(0.0, -1.5 - X[:, 4]) * (1.0 + np.maximum(0.0, X[:, 3])),
             np.log1p(1.0 / np.maximum(gkr, 1e-3)) * mcell,
         ]
-        # ---- round-3 candidates ----
+        # ---- later-pass candidates ----
         ryr = 2.0 ** X[:, 13]; serca = np.maximum(2.0 ** X[:, 14], 1e-3)
         inv_res = 1.0 / np.maximum(repol, 1e-3)
         inal_gain = np.maximum(0.0, X[:, 1]); ical_gain = np.maximum(0.0, X[:, 3])
@@ -335,6 +340,13 @@ def twin_spec():
             mcell * np.maximum(0.0, inv_res - 1.2),
             mcell * inal_gain ** 2,
         ]
+
+        # ---- pass: PubMed/iCite literature (alternans parabola in M-cell hERG loss; INaL-calcium EAD trigger)
+        cols += [
+            mcell * np.maximum(0.0, -1.0 - X[:, 4]) ** 2,
+            mcell * np.maximum(0.0, X[:, 1]) / np.maximum(repol, 1e-3),
+            endo / np.maximum(gkr, 1e-3) * (X[:, 4] < -1.0).astype(float),
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -344,8 +356,7 @@ def twin_spec():
         base_sign=sign, task="regression", prior_w=prior, prior_b=0.6,
         max_active_genes=8,
         raw_feature_names=["log2_mult_" + c for c in CHANNELS] + ["rate_log", "endo", "mcell"],
-        notes="ORd (O'Hara 2011) human ventricular myocyte; mutation library over 15 conductances. "
-              "Hypothesis space v3 adds charge-balance, reserve-composition, Ca-handling and late-Na/CaMKII synergy terms.",
+        notes="Hypothesis space adds charge-balance, reserve-composition, Ca-handling, late-Na/CaMKII synergy and literature-derived EAD-window terms.",
     )
 
 def main(quick=False):
@@ -380,11 +391,22 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y_reg[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y_reg[idx_dev]).items()})
+    # ---- successive pass: resume from the architecture kept by the previous pass ----
+    import json as _json
+    _prev_path = os.path.join(out_dir, "prev_architecture.json")
+    prev_genes = None
+    if os.path.exists(_prev_path):
+        try:
+            prev_genes = _json.load(open(_prev_path)).get("genes")
+        except Exception:
+            prev_genes = None
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261215, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
                     milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90,
+                    sign_audit=True, dedupe_candidates=True,
+                    init_genes=prev_genes)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Cardiomyocyte RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4),

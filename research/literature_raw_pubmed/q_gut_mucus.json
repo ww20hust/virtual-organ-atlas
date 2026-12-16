@@ -1,0 +1,270 @@
+{
+ "query": "mucus layer goblet cell intestinal barrier",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "36097076",
+   "doi": "10.1038/s41575-022-00675-x",
+   "title": "The role of goblet cells and mucus in intestinal homeostasis.",
+   "year": 2022,
+   "journal": "Nature reviews. Gastroenterology & hepatology",
+   "iso": "Nat Rev Gastroenterol Hepatol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gustafsson JK",
+    "Johansson MEV"
+   ],
+   "abstract": "The intestinal tract faces numerous challenges that require several layers of defence. The tight epithelium forms a physical barrier that is further protected by a mucus layer, which provides various site-specific protective functions. Mucus is produced by goblet cells, and as a result of single-cell RNA sequencing identifying novel goblet cell subpopulations, our understanding of their various contributions to intestinal homeostasis has improved. Goblet cells not only produce mucus but also are intimately linked to the immune system. Mucus and goblet cell development is tightly regulated during early life and synchronized with microbial colonization. Dysregulation of the developing mucus systems and goblet cells has been associated with infectious and inflammatory conditions and predisposition to chronic disease later in life. Dysfunctional mucus and altered goblet cell profiles are associated with inflammatory conditions in which some mucus system impairments precede inflammation, indicating a role in pathogenesis. In this Review, we present an overview of the current understanding of the role of goblet cells and the mucus layer in maintaining intestinal health during steady-state and how alterations to these systems contribute to inflammatory and infectious disease.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 583,
+   "rcr": 46.44421851952379,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33859001",
+   "doi": "10.1126/science.abb1590",
+   "title": "An intercrypt subpopulation of goblet cells is essential for colonic mucus barrier function.",
+   "year": 2021,
+   "journal": "Science (New York, N.Y.)",
+   "iso": "Science",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Nyström EEL",
+    "Martinez-Abad B",
+    "Arike L",
+    "Birchenough GMH"
+   ],
+   "abstract": "The intestinal mucus layer, an important element of epithelial protection, is produced by goblet cells. Intestinal goblet cells are assumed to be a homogeneous cell type. In this study, however, we delineated their specific gene and protein expression profiles and identified several distinct goblet cell populations that form two differentiation trajectories. One distinct subtype, the intercrypt goblet cells (icGCs), located at the colonic luminal surface, produced mucus with properties that differed from the mucus secreted by crypt-residing goblet cells. Mice with defective icGCs had increased sensitivity to chemically induced colitis and manifested spontaneous colitis with age. Furthermore, alterations in mucus and reduced numbers of icGCs were observed in patients with both active and remissive ulcerative colitis, which highlights the importance of icGCs in maintaining functional protection of the epithelium.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 310,
+   "rcr": 17.693196416973656,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37442097",
+   "doi": "10.1016/j.chom.2023.05.026",
+   "title": "Intestinal mucus and their glycans: A habitat for thriving microbiota.",
+   "year": 2023,
+   "journal": "Cell host & microbe",
+   "iso": "Cell Host Microbe",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Luis AS",
+    "Hansson GC"
+   ],
+   "abstract": "The colon mucus layer is organized with an inner colon mucus layer that is impenetrable to bacteria and an outer mucus layer that is expanded to allow microbiota colonization. A major component of mucus is MUC2, a glycoprotein that is extensively decorated, especially with O-glycans. In the intestine, goblet cells are specialized in controlling glycosylation and making mucus. Some microbiota members are known to encode multiple proteins that are predicted to bind and/or cleave mucin glycans. The interactions between commensal microbiota and host mucins drive intestinal colonization, while at the same time, the microbiota can utilize the glycans on mucins and affect the colonic mucus properties. This review will examine this interaction between commensal microbes and intestinal mucins and discuss how this interplay affects health and disease.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 258,
+   "rcr": 26.282400630354,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36738733",
+   "doi": "10.1016/j.chom.2023.01.006",
+   "title": "Autophagy controls mucus secretion from intestinal goblet cells by alleviating ER stress.",
+   "year": 2023,
+   "journal": "Cell host & microbe",
+   "iso": "Cell Host Microbe",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Naama M",
+    "Telpaz S",
+    "Awad A",
+    "Ben-Simon S"
+   ],
+   "abstract": "Colonic goblet cells are specialized epithelial cells that secrete mucus to physically separate the host and its microbiota, thus preventing bacterial invasion and inflammation. How goblet cells control the amount of mucus they secrete is unclear. We found that constitutive activation of autophagy in mice via Beclin 1 enables the production of a thicker and less penetrable mucus layer by reducing endoplasmic reticulum (ER) stress. Accordingly, genetically inhibiting Beclin 1-induced autophagy impairs mucus secretion, while pharmacologically alleviating ER stress results in excessive mucus production. This ER-stress-mediated regulation of mucus secretion is microbiota dependent and requires the Crohn's-disease-risk gene Nod2. Overproduction of mucus alters the gut microbiome, specifically expanding mucus-utilizing bacteria, such as Akkermansia muciniphila, and protects against chemical and microbial-driven intestinal inflammation. Thus, ER stress is a cell-intrinsic switch that limits mucus secretion, whereas autophagy maintains intestinal homeostasis by relieving ER stress.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 163,
+   "rcr": 15.355846352301546,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35119941",
+   "doi": "10.1126/sciimmunol.abk2092",
+   "title": "Epithelial Gasdermin D shapes the host-microbial interface by driving mucus layer formation.",
+   "year": 2022,
+   "journal": "Science immunology",
+   "iso": "Sci Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang J",
+    "Yu Q",
+    "Jiang D",
+    "Yu K"
+   ],
+   "abstract": "Goblet cells and their main secretory product, mucus, play crucial roles in orchestrating the colonic host-microbe interactions that help maintain gut homeostasis. However, the precise intracellular machinery underlying this goblet cell-induced mucus secretion remains poorly understood. Gasdermin D (GSDMD) is a recently identified pore-forming effector protein that causes pyroptosis, a lytic proinflammatory type of cell death occurring during various pathophysiological conditions. Here, we reveal an unexpected function of GSDMD in goblet cell mucin secretion and mucus layer formation. Specific deletion of Gsdmd in intestinal epithelial cells (ΔIEC) led to abrogated mucus secretion with a concomitant loss of the mucus layer. This impaired colonic mucus layer in GsdmdΔIEC mice featured a disturbed host-microbial interface and inefficient clearance of enteric pathogens from the mucosal surface. Mechanistically, stimulation of goblet cells activates caspases to process GSDMD via reactive oxygen species production; in turn, this activated GSDMD drives mucin secretion through calcium ion-dependent scinderin-mediated cortical F-actin disassembly, which is a key step in granule exocytosis. This study links epithelial GSDMD to the secretory granule exocytotic pathway and highlights its physiological nonpyroptotic role in shaping mucosal homeostasis in the gut.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 111,
+   "rcr": 7.134198739491702,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39662652",
+   "doi": "10.1016/j.autrev.2024.103717",
+   "title": "Intestinal mucus barrier: A potential therapeutic target for IBD.",
+   "year": 2025,
+   "journal": "Autoimmunity reviews",
+   "iso": "Autoimmun Rev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Qiao Y",
+    "He C",
+    "Xia Y",
+    "Ocansey DKW"
+   ],
+   "abstract": "Intestinal mucus, a viscoelastic medium with mucin2 (MUC2) as its main component, covers the surface of intestinal epithelial cells and protects the intestine from invasion, forming the first barrier of the intestinal tract. Unlike the small intestine, where the mucus layer is a single layer, the colonic mucus layer can be divided into a sterile inner layer and an outer layer with bacterial colonization. Many of the substances in the mucus layer have beneficial effects on the intestinal epithelium, but the mucus layer is often affected by a variety of factors, mainly microbiological, dietary, and immunological. Inflammatory bowel disease (IBD) is a disease of increasing morbidity worldwide, with a complex etiology and a high relapse rate. In recent years, the mucus barrier in IBD has received increasing attention and is considered a key factor in the pathogenesis of IBD. Loss of goblet cells (GCs) and changes in the composition and properties of the mucus layer material are commonly found in the colon of IBD patients. Damage to the mucus layer may make it easier for microorganisms to access the intestinal epithelium and cause inflammation. There are currently a number of herbs and other therapies that can be used to treat IBD and repair the damaged mucus barrier. This review highlights the important role of the mucus layer in IBD and the therapies that target the mucus layer in IBD.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 64,
+   "rcr": 18.31751296647061,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36047499",
+   "doi": "10.1172/JCI162030",
+   "title": "Goblet cells need some stress.",
+   "year": 2022,
+   "journal": "The Journal of clinical investigation",
+   "iso": "J Clin Invest",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Johansson ME",
+    "Hansson GC"
+   ],
+   "abstract": "The intestinal tract is protected by epithelium-covering mucus, which is constantly renewed by goblet cells, a specialized type of epithelial cell. Mucus is largely composed of MUC2 mucin, an enormous molecule that poses a high demand on the endoplasmic reticulum (ER) for proper folding and protein assembly, creating a challenge for the secretory machinery in goblet cells. In this issue of the JCI, Grey et al. reveal that the ER resident protein and folding sensor ERN2 (also known as IRE1β) was instrumental for goblet cells to produce sufficient amounts of mucus to form a protective mucus layer. In the absence of ERN2, mucus production was reduced, impairing the mucus barrier, which allowed bacteria to penetrate and cause an epithelial cell stress response. This study emphasizes the importance of a controlled unfolded protein response (UPR) for goblet cell secretion.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Comment"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 1.858413893294391,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41187059",
+   "doi": "10.1016/j.celrep.2025.116502",
+   "title": "Goblet cell-expressed microprotein FXYD3 determines gut homeostasis by maintaining mucus barrier integrity.",
+   "year": 2025,
+   "journal": "Cell reports",
+   "iso": "Cell Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yang W",
+    "Xue Y",
+    "Zhu P",
+    "Jiang Z"
+   ],
+   "abstract": "The intestinal mucus layer produced by goblet cells is a critical component of innate immunity. The key host factors and regulatory mechanisms controlling goblet cell function in mucus layer formation remain poorly understood. This study identifies a function for the microprotein FXYD domain-containing transport regulator 3 (FXYD3) in goblet cells in regulating mucus layer formation to maintain intestinal homeostasis. Deficiency of FXYD3 in mouse intestinal epithelial cells results in a damaged mucus barrier, leading to dysbiosis and increased susceptibility to colitis. Mechanistically, FXYD3 interacts with endoplasmic reticulum Ca2+-ATPase SERCA2 to enhance its pump activity. FXYD3 deficiency causes defects in ER Ca2+ homeostasis and mucin glycosylation, impairing mucus layer integrity. Furthermore, metabolites of gut microbiota, propionate, and butyrate promote FXYD3 expression. In ulcerative colitis patients, FXYD3 expression is significantly downregulated and correlates with disease severity. These findings indicate FXYD3 is a key mediator of host-microbiota interactions for intestinal health.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 1.152004159354583,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33855117",
+   "doi": "10.21769/BioProtoc.3956",
+   "title": "Quantitative Measurement of Mucolytic Enzymes in Fecal Samples.",
+   "year": 2021,
+   "journal": "Bio-protocol",
+   "iso": "Bio Protoc",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Khan S",
+    "Zaki H"
+   ],
+   "abstract": "The mucus layer in the gastrointestinal tract covers the apical surface of intestinal epithelial cells, protecting the mucosal tissue from enteric pathogen and commensal microorganisms. The mucus is primarily composed of glycosylated protein called mucins, which are produced by goblet cells, a type of columnar epithelial cells in the intestinal tract. Defective mucin barrier facilitates infection caused by enteric pathogen and triggers inflammation due to invasion of commensal or opportunistic pathogens into the intestinal epithelial mucosa. Several bacterial species in the gut produce enzymes that are capable of degradation of the mucus. Defective mucin production or increased abundance of mucolytic bacteria are clinically linked to inflammatory bowel disease. Measurement of mucolytic enzymes in the feces, therefore, can be implicated in clinical and experimental research on intestinal disorders. Here, we describe a step-by-step procedure for the measurement of the mucolytic enzyme activity in fecal samples.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 0.25045962091244384,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

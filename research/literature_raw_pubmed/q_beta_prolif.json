@@ -1,0 +1,307 @@
+{
+ "query": "beta cell proliferation regeneration capacity",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32078387",
+   "doi": "10.1161/CIRCULATIONAHA.119.043067",
+   "title": "Pkm2 Regulates Cardiomyocyte Cell Cycle and Promotes Cardiac Regeneration.",
+   "year": 2020,
+   "journal": "Circulation",
+   "iso": "Circulation",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Magadum A",
+    "Singh N",
+    "Kurian AA",
+    "Munir I"
+   ],
+   "abstract": "The adult mammalian heart has limited regenerative capacity, mostly attributable to postnatal cardiomyocyte cell cycle arrest. In the last 2 decades, numerous studies have explored cardiomyocyte cell cycle regulatory mechanisms to enhance myocardial regeneration after myocardial infarction. Pkm2 (Pyruvate kinase muscle isoenzyme 2) is an isoenzyme of the glycolytic enzyme pyruvate kinase. The role of Pkm2 in cardiomyocyte proliferation, heart development, and cardiac regeneration is unknown. We investigated the effect of Pkm2 in cardiomyocytes through models of loss (cardiomyocyte-specific Pkm2 deletion during cardiac development) or gain using cardiomyocyte-specific Pkm2 modified mRNA to evaluate Pkm2 function and regenerative affects after acute or chronic myocardial infarction in mice. Here, we identify Pkm2 as an important regulator of the cardiomyocyte cell cycle. We show that Pkm2 is expressed in cardiomyocytes during development and immediately after birth but not during adulthood. Loss of function studies show that cardiomyocyte-specific Pkm2 deletion during cardiac development resulted in significantly reduced cardiomyocyte cell cycle, cardiomyocyte numbers, and myocardial size. In addition, using cardiomyocyte-specific Pkm2 modified RNA, our novel cardiomyocyte-targeted strategy, after acute or chronic myocardial infarction, resulted in increased cardiomyocyte cell division, enhanced cardiac function, and improved long-term survival. We mechanistically show that Pkm2 regulates the cardiomyocyte cell cycle and reduces oxidative stress damage through anabolic pathwa",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 261,
+   "rcr": 10.826559876270021,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32617517",
+   "doi": "10.1021/ac060545x",
+   "title": "Mitochondrial Substrate Utilization Regulates Cardiomyocyte Cell Cycle Progression.",
+   "year": 2020,
+   "journal": "Nature metabolism",
+   "iso": "Nat Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cardoso AC",
+    "Lam NT",
+    "Savla JJ",
+    "Nakada Y"
+   ],
+   "abstract": "The neonatal mammalian heart is capable of regeneration for a brief window of time after birth. However, this regenerative capacity is lost within the first week of life, which coincides with a postnatal shift from anaerobic glycolysis to mitochondrial oxidative phosphorylation, particularly towards fatty-acid utilization. Despite the energy advantage of fatty-acid beta-oxidation, cardiac mitochondria produce elevated rates of reactive oxygen species when utilizing fatty acids, which is thought to play a role in cardiomyocyte cell-cycle arrest through induction of DNA damage and activation of DNA-damage response (DDR) pathway. Here we show that inhibiting fatty-acid utilization promotes cardiomyocyte proliferation in the postnatatal heart. First, neonatal mice fed fatty-acid deficient milk showed prolongation of the postnatal cardiomyocyte proliferative window, however cell cycle arrest eventually ensued. Next, we generated a tamoxifen-inducible cardiomyocyte-specific, pyruvate dehydrogenase kinase 4 (PDK4) knockout mouse model to selectively enhance oxidation of glycolytically derived pyruvate in cardiomyocytes. Conditional PDK4 deletion resulted in an increase in pyruvate dehydrogenase activity and consequently an increase in glucose relative to fatty-acid oxidation. Loss of PDK4 also resulted in decreased cardiomyocyte size, decreased DNA damage and expression of DDR markers and an increase in cardiomyocyte proliferation. Following myocardial infarction, inducible deletion of PDK4 improved left ventricular function and decreased remodelling. Collectively, inhibition of f",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 208,
+   "rcr": 9.098175758889301,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33995680",
+   "doi": "10.7150/thno.57701",
+   "title": "TGF-β loaded exosome enhances ischemic wound healing in vitro and in vivo.",
+   "year": 2021,
+   "journal": "Theranostics",
+   "iso": "Theranostics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Shi A",
+    "Li J",
+    "Qiu X",
+    "Sabbah M"
+   ],
+   "abstract": "Rationale: With over seven million infections and $25 billion treatment cost, chronic ischemic wounds are one of the most serious complications in the United States. The controlled release of bioactive factor enriched exosome from finbrin gel was a promising strategy to promote wound healing. Methods: To address this unsolved problem, we developed clinical-grade platelets exosome product (PEP), which was incorporate with injectable surgical fibrin sealant (TISSEEL), to promote chronic wound healing and complete skin regeneration. The PEP characterization stimulated cellular activities and in vivo rabbit ischemic wound healing capacity of TISSEEL-PEP were performed and analyzed. Results: PEP, enriched with transforming growth factor beta (TGF-β), possessed exosomal characteristics including exosome size, morphology, and typical markers including CD63, CD9, and ALG-2-interacting protein X (Alix). In vitro, PEP significantly promoted cell proliferation, migration, tube formation, as well as skin organoid formation. Topical treatment of ischemic wounds with TISSEEL-PEP promoted full-thickness healing with the reacquisition of hair follicles and sebaceous glands. Superior to untreated and TISSEEL-only treated controls, TISSEEL-PEP drove cutaneous healing associated with collagen synthesis and restoration of dermal architecture. Furthermore, PEP promoted epithelial and vascular cell activity enhancing angiogenesis to restore blood flow and mature skin function. Transcriptome deconvolution of TISSEEL-PEP versus TISSEEL-only treated wounds prioritized regenerative pathways encompas",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 109,
+   "rcr": 7.354954617886688,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38627598",
+   "doi": "10.1038/s41588-024-01709-7",
+   "title": "A spatiotemporal atlas of mouse liver homeostasis and regeneration.",
+   "year": 2024,
+   "journal": "Nature genetics",
+   "iso": "Nat Genet",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Xu J",
+    "Guo P",
+    "Hao S",
+    "Shangguan S"
+   ],
+   "abstract": "The mechanism by which mammalian liver cell responses are coordinated during tissue homeostasis and perturbation is poorly understood, representing a major obstacle in our understanding of many diseases. This knowledge gap is caused by the difficulty involved with studying multiple cell types in different states and locations, particularly when these are transient. We have combined Stereo-seq (spatiotemporal enhanced resolution omics-sequencing) with single-cell transcriptomic profiling of 473,290 cells to generate a high-definition spatiotemporal atlas of mouse liver homeostasis and regeneration at the whole-lobe scale. Our integrative study dissects in detail the molecular gradients controlling liver cell function, systematically defining how gene networks are dynamically modulated through intercellular communication to promote regeneration. Among other important regulators, we identified the transcriptional cofactor TBL1XR1 as a rheostat linking inflammation to Wnt/β-catenin signaling for facilitating hepatocyte proliferation. Our data and analytical pipelines lay the foundation for future high-definition tissue-scale atlases of organ physiology and malfunction.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 79,
+   "rcr": 7.986818486209634,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40518544",
+   "doi": "10.1186/s13287-025-04420-4",
+   "title": "Pathophysiological mechanisms of hair follicle regeneration and potential therapeutic strategies.",
+   "year": 2025,
+   "journal": "Stem cell research & therapy",
+   "iso": "Stem Cell Res Ther",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bellani D",
+    "Patil R",
+    "Prabhughate A",
+    "Shahare R"
+   ],
+   "abstract": "Androgenetic alopecia (AGA) is a chronic and progressive hair loss disorder marked by follicular miniaturization and a shortened anagen phase. While androgenic and genetic factors contribute to its pathogenesis, increasing evidence highlights the importance of dysregulated molecular signaling in impaired hair follicle (HF) regeneration.This review explores the interconnected signaling pathways that govern HF cycling and regeneration-Wnt/β-catenin, Sonic Hedgehog (Shh), Bone Morphogenetic Protein (BMP), and Notch. Wnt/β-catenin activation initiates anagen by stimulating stem cell proliferation and follicle formation, while Shh supports follicular proliferation and morphogenesis. Notch regulates HF stem cell (HFSC) fate, and BMP enforces quiescence and catagen onset. Crucially, crosstalk between Wnt-BMP and Shh-Notch pathways ensures follicular homeostasis, highlighting the need to view these pathways as an integrated regulatory network.Recent therapeutic innovations focus on modulating these signaling cascades. Small molecules such as valproic acid and CHIR99021 activate Wnt signaling; smoothened agonists target Shh; and Noggin mimetics or BMP-neutralizing antibodies inhibit BMP activity. These approaches have shown promising outcomes in preclinical models, including mouse studies, in vitro HFSC systems, etc. Additionally, emerging gene editing technologies (e.g., CRISPR-Cas9) and stem cell-biomaterial integration offer regenerative strategies that move beyond symptomatic treatments like minoxidil or hair transplantation.Given that AGA is associated with androgen-mediated Wn",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 45,
+   "rcr": 17.13667778365827,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38402618",
+   "doi": "10.1016/j.stem.2024.01.013",
+   "title": "Region-specific cellular and molecular basis of liver regeneration after acute pericentral injury.",
+   "year": 2024,
+   "journal": "Cell stem cell",
+   "iso": "Cell Stem Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang S",
+    "Wang X",
+    "Shan Y",
+    "Tan Z"
+   ],
+   "abstract": "Liver injuries often occur in a zonated manner. However, detailed regenerative responses to such zonal injuries at cellular and molecular levels remain largely elusive. By using a fate-mapping strain, Cyp2e1-DreER, to elucidate liver regeneration after acute pericentral injury, we found that pericentral regeneration is primarily compensated by the expansion of remaining pericentral hepatocytes, and secondarily by expansion of periportal hepatocytes. Employing single-cell RNA sequencing, spatial transcriptomics, immunostaining, and in vivo functional assays, we demonstrated that the upregulated expression of the mTOR/4E-BP1 axis and lactate dehydrogenase A in hepatocytes contributes to pericentral regeneration, while activation of transforming growth factor β (TGF-β1) signaling in the damaged area mediates fibrotic responses and inhibits hepatocyte proliferation. Inhibiting the pericentral accumulation of monocytes and monocyte-derived macrophages through an Arg-Gly-Asp (RGD) peptide-based strategy attenuates these cell-derived TGF-β1 signalings, thus improving pericentral regeneration. Our study provides integrated and high-resolution spatiotemporal insights into the cellular and molecular basis of pericentral regeneration.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 38,
+   "rcr": 4.0020625071430365,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32894220",
+   "doi": "10.7554/eLife.54868",
+   "title": "Pattern regulation in a regenerating jellyfish.",
+   "year": 2020,
+   "journal": "eLife",
+   "iso": "Elife",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sinigaglia C",
+    "Peron S",
+    "Eichelbrenner J",
+    "Chevalier S"
+   ],
+   "abstract": "Jellyfish, with their tetraradial symmetry, offer a novel paradigm for addressing patterning mechanisms during regeneration. Here we show that an interplay between mechanical forces, cell migration and proliferation allows jellyfish fragments to regain shape and functionality rapidly, notably by efficient restoration of the central feeding organ (manubrium). Fragmentation first triggers actomyosin-powered remodeling that restores body umbrella shape, causing radial smooth muscle fibers to converge around 'hubs' which serve as positional landmarks. Stabilization of these hubs, and associated expression of Wnt6, depends on the configuration of the adjoining muscle fiber 'spokes'. Stabilized hubs presage the site of the manubrium blastema, whose growth is Wnt/β-catenin dependent and fueled by both cell proliferation and long-range cell recruitment. Manubrium morphogenesis is modulated by its connections with the gastrovascular canal system. We conclude that body patterning in regenerating jellyfish emerges mainly from local interactions, triggered and directed by the remodeling process.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 36,
+   "rcr": 1.7519052347386783,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38678558",
+   "doi": "10.1016/j.celrep.2024.114162",
+   "title": "BMP7 promotes cardiomyocyte regeneration in zebrafish and adult mice.",
+   "year": 2024,
+   "journal": "Cell reports",
+   "iso": "Cell Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bongiovanni C",
+    "Bueno-Levy H",
+    "Posadas Pena D",
+    "Del Bono I"
+   ],
+   "abstract": "Zebrafish have a lifelong cardiac regenerative ability after damage, whereas mammals lose this capacity during early postnatal development. This study investigated whether the declining expression of growth factors during postnatal mammalian development contributes to the decrease of cardiomyocyte regenerative potential. Besides confirming the proliferative ability of neuregulin 1 (NRG1), interleukin (IL)1b, receptor activator of nuclear factor kappa-Β ligand (RANKL), insulin growth factor (IGF)2, and IL6, we identified other potential pro-regenerative factors, with BMP7 exhibiting the most pronounced efficacy. Bmp7 knockdown in neonatal mouse cardiomyocytes and loss-of-function in adult zebrafish during cardiac regeneration reduced cardiomyocyte proliferation, indicating that Bmp7 is crucial in the regenerative stages of mouse and zebrafish hearts. Conversely, bmp7 overexpression in regenerating zebrafish or administration at post-mitotic juvenile and adult mouse stages, in vitro and in vivo following myocardial infarction, enhanced cardiomyocyte cycling. Mechanistically, BMP7 stimulated proliferation through BMPR1A/ACVR1 and ACVR2A/BMPR2 receptors and downstream SMAD5, ERK, and AKT signaling. Overall, BMP7 administration is a promising strategy for heart regeneration.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 32,
+   "rcr": 4.1823070385964565,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40370533",
+   "doi": "10.1016/j.apsb.2025.01.024",
+   "title": "Parabacteroides distasonis promotes liver regeneration by increasing β-hydroxybutyric acid (BHB) production and BHB-driven STAT3 signals.",
+   "year": 2025,
+   "journal": "Acta pharmaceutica Sinica. B",
+   "iso": "Acta Pharm Sin B",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Guo M",
+    "Jiang X",
+    "Ouyang H",
+    "Zhang X"
+   ],
+   "abstract": "The liver regenerative capacity is crucial for patients with end-stage liver disease following partial hepatectomy (PHx). The specific bacteria and mechanisms regulating liver regeneration post-PHx remain unclear. This study demonstrated dynamic changes in the abundance of Parabacteroides distasonis (P. distasonis) post-PHx, correlating with hepatocyte proliferation. Treatment with live P. distasonis significantly promoted hepatocyte proliferation and liver regeneration after PHx. Targeted metabolomics revealed a significant positive correlation between P. distasonis and β-hydroxybutyric acid (BHB), as well as hyodeoxycholic acid and 3-hydroxyphenylacetic acid in the gut after PHx. Notably, treatment with BHB, but not hyodeoxycholic acid or 3-hydroxyphenylacetic acid, significantly promoted hepatocyte proliferation and liver regeneration in mice after PHx. Moreover, STAT3 inhibitor Stattic attenuated the promotive effects of BHB on cell proliferation and liver regeneration both in vitro and in vivo. Mechanistically, P. distasonis upregulated the expression of fatty acid oxidation-related proteins, and increased BHB levels in the liver, and then BHB activated the STAT3 signaling pathway to promote liver regeneration. This study, for the first time, identifies the involvement of P. distasonis and its associated metabolite BHB in promoting liver regeneration after PHx, providing new insights for considering P. distasonis and BHB as potential strategies for promoting hepatic regeneration.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 20,
+   "rcr": 5.530096985257838,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33121103",
+   "doi": "10.3390/cells9112363",
+   "title": "Editorial Special Issue TGF-beta/BMP Signaling Pathway.",
+   "year": 2020,
+   "journal": "Cells",
+   "iso": "Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Fabregat I",
+    "Herrera B",
+    "Sánchez A"
+   ],
+   "abstract": "The transforming growth factor β (TGF-β) superfamily plays key roles in development and tissue homeostasis, controlling the maintenance and regeneration of mature tissues. Cytokines belonging to this family can be multifunctional (TGF-β and bone morphogenetic proteins, BMPs) or develop highly specialized functions (anti-Müllerian hormone, AMH, or growth differentiation factor 8, myostatin, GDF8) and they control a variety of cellular processes such as proliferation, differentiation, cell death, adhesion and movement, metabolism, pluripotency and stemness. (...).",
+   "ptypes": [
+    "Editorial",
+    "Introductory Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 0.5645525736717527,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "query": "post viral alveolar damage fibrosis model",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "39232171",
+   "doi": "10.1038/s41586-024-07926-8",
+   "title": "An aberrant immune-epithelial progenitor niche drives viral lung sequelae.",
+   "year": 2024,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Narasimhan H",
+    "Cheon IS",
+    "Qian W",
+    "Hu SS"
+   ],
+   "abstract": "The long-term physiological consequences of respiratory viral infections, particularly in the aftermath of the COVID-19 pandemic-termed post-acute sequelae of SARS-CoV-2 (PASC)-are rapidly evolving into a major public health concern1-3. While the cellular and molecular aetiologies of these sequelae are poorly defined, increasing evidence implicates abnormal immune responses3-6 and/or impaired organ recovery7-9 after infection. However, the precise mechanisms that link these processes in the context of PASC remain unclear. Here, with insights from three cohorts of patients with respiratory PASC, we established a mouse model of post-viral lung disease and identified an aberrant immune-epithelial progenitor niche unique to fibroproliferation in respiratory PASC. Using spatial transcriptomics and imaging, we found a central role for lung-resident CD8+ T cell-macrophage interactions in impairing alveolar regeneration and driving fibrotic sequelae after acute viral pneumonia. Specifically, IFNγ and TNF derived from CD8+ T cells stimulated local macrophages to chronically release IL-1β, resulting in the long-term maintenance of dysplastic epithelial progenitors and lung fibrosis. Notably, therapeutic neutralization of IFNγ + TNF or IL-1β markedly improved alveolar regeneration and pulmonary function. In contrast to other approaches, which require early intervention10, we highlight therapeutic strategies to rescue fibrotic disease after the resolution of acute disease, addressing a current unmet need in the clinical management of PASC and post-viral disease.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 92,
+   "rcr": 9.570595479317479,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39353439",
+   "doi": "10.1016/j.immuni.2024.08.018",
+   "title": "Antiviral innate immune memory in alveolar macrophages following SARS-CoV-2 infection ameliorates secondary influenza A virus disease.",
+   "year": 2024,
+   "journal": "Immunity",
+   "iso": "Immunity",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lercher A",
+    "Cheong JG",
+    "Bale MJ",
+    "Jiang C"
+   ],
+   "abstract": "Pathogen encounter can result in epigenetic remodeling that shapes disease caused by heterologous pathogens. Here, we examined innate immune memory in the context of commonly circulating respiratory viruses. Single-cell analyses of airway-resident immune cells in a disease-relevant murine model of SARS-CoV-2 recovery revealed epigenetic reprogramming in alveolar macrophages following infection. Post-COVID-19 human monocytes exhibited similar epigenetic signatures. In airway-resident macrophages, past SARS-CoV-2 infection increased activity of type I interferon (IFN-I)-related transcription factors and epigenetic poising of antiviral genes. Viral pattern recognition and canonical IFN-I signaling were required for the establishment of this innate immune memory and augmented secondary antiviral responses. Antiviral innate immune memory mounted by airway-resident macrophages post-SARS-CoV-2 was necessary and sufficient to ameliorate secondary disease caused by influenza A virus and curtailed hyperinflammatory dysregulation and mortality. Our findings provide insights into antiviral innate immune memory in the airway that may facilitate the development of broadly effective therapeutic strategies.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 65,
+   "rcr": 6.815251409007912,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32701249",
+   "doi": "10.24272/j.issn.2095-8137.2020.053",
+   "title": "COVID-19-like symptoms observed in Chinese tree shrews infected with SARS-CoV-2.",
+   "year": 2020,
+   "journal": "Zoological research",
+   "iso": "Zool Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Xu L",
+    "Yu DD",
+    "Ma YH",
+    "Yao YL"
+   ],
+   "abstract": "The coronavirus disease 2019 (COVID-19) pandemic continues to pose a global threat to the human population. Identifying animal species susceptible to infection with the SARS-CoV-2/ HCoV-19 pathogen is essential for controlling the outbreak and for testing valid prophylactics or therapeutics based on animal model studies. Here, different aged Chinese tree shrews (adult group, 1 year old; old group, 5-6 years old), which are close relatives to primates, were infected with SARS-CoV-2. X-ray, viral shedding, laboratory, and histological analyses were performed on different days post-inoculation (dpi). Results showed that Chinese tree shrews could be infected by SARS-CoV-2. Lung infiltrates were visible in X-ray radiographs in most infected animals. Viral RNA was consistently detected in lung tissues from infected animals at 3, 5, and 7 dpi, along with alterations in related parameters from routine blood tests and serum biochemistry, including increased levels of aspartate aminotransferase (AST) and blood urea nitrogen (BUN). Histological analysis of lung tissues from animals at 3 dpi (adult group) and 7 dpi (old group) showed thickened alveolar septa and interstitial hemorrhage. Several differences were found between the two different aged groups in regard to viral shedding peak. Our results indicate that Chinese tree shrews have the potential to be used as animal models for SARS-CoV-2 infection.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 61,
+   "rcr": 2.1242645638487643,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.1"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32930394",
+   "doi": "10.1002/path.5549",
+   "title": "Pathological post-mortem findings in lungs infected with SARS-CoV-2.",
+   "year": 2021,
+   "journal": "The Journal of pathology",
+   "iso": "J Pathol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Damiani S",
+    "Fiorentino M",
+    "De Palma A",
+    "Foschini MP"
+   ],
+   "abstract": "Italy was the first European nation to be massively infected by SARS-CoV-2. Up to the end of May 2020, more than 33,000 deaths had been recorded in Italy, with a large prevalence among males, those over 75 years of age, and in association with co-morbidities. We describe the lung pathological and immunohistochemical post-mortem findings at the autopsy of nine patients who died of SARS-CoV-2-associated disease. We found in the lung tissues of all patients histological changes consistent with diffuse alveolar damage in various evolution phases ranging from acute exudative to acute proliferative to fibrotic phase. Alveolar damage was associated with prominent involvement of the vascular component in both the interstitial capillaries and the mid-size vessels, with capillary fibrin micro-thrombi, as well as organized thrombi even in medium-sized arteries, in most cases not related to sources of embolism. Eosinophilic infiltrate was also seen, probably reactive to pharmacological treatment. Viral RNA of SARS-CoV-2 was detected from the lung tissues of all the nine patients. Immunohistochemistry for the receptor of the SARS-CoV-2, ACE2, and its priming activator TMPRSS2 revealed that both proteins co-localize in airway cells. In particular, the ACE2 protein was expressed in both endothelial cells and alveolar type I and II pneumocytes in the areas of histological diffuse alveolar damage (DAD). Pneumocytes, but not endothelial cells, also expressed TMPRSS2. There are no distinctive histological features of SARS-CoV-2 infection with respect to SARS-CoV-1 and other DAD with different",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 58,
+   "rcr": 3.3143999261280697,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40048515",
+   "doi": "10.1126/science.adq2509",
+   "title": "Macrophage peroxisomes guide alveolar regeneration and limit SARS-CoV-2 tissue sequelae.",
+   "year": 2025,
+   "journal": "Science (New York, N.Y.)",
+   "iso": "Science",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wei X",
+    "Qian W",
+    "Narasimhan H",
+    "Chan T"
+   ],
+   "abstract": "Peroxisomes are vital but often overlooked metabolic organelles. We found that excessive interferon signaling remodeled macrophage peroxisomes. This loss of peroxisomes impaired inflammation resolution and lung repair during severe respiratory viral infections. Peroxisomes were found to modulate lipid metabolism and mitochondrial health in a macrophage type-specific manner and enhanced alveolar macrophage-mediated tissue repair and alveolar regeneration after viral infection. Peroxisomes also prevented excessive macrophage inflammasome activation and IL-1β release, limiting accumulation of KRT8high dysplastic epithelial progenitors following viral injury. Pharmacologically enhancing peroxisome biogenesis mitigated both acute symptoms and post-acute sequelae of COVID-19 (PASC) in animal models. Thus, macrophage peroxisome dysfunction contributes to chronic lung pathology and fibrosis after severe acute respiratory syndrome coronavirus 2 infection.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 52,
+   "rcr": 10.661839526662359,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34671353",
+   "doi": "10.3389/fimmu.2021.735922",
+   "title": "COVID-19 Lung Pathogenesis in SARS-CoV-2 Autopsy Cases.",
+   "year": 2021,
+   "journal": "Frontiers in immunology",
+   "iso": "Front Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Valdebenito S",
+    "Bessis S",
+    "Annane D",
+    "Lorin de la Grandmaison G"
+   ],
+   "abstract": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) is a major public health issue. COVID-19 is considered an airway/multi-systemic disease, and demise has been associated with an uncontrolled immune response and a cytokine storm in response to the virus. However, the lung pathology, immune response, and tissue damage associated with COVID-19 demise are poorly described and understood due to safety concerns. Using post-mortem lung tissues from uninfected and COVID-19 deadly cases as well as an unbiased combined analysis of histology, multi-viral and host markers staining, correlative microscopy, confocal, and image analysis, we identified three distinct phenotypes of COVID-19-induced lung damage. First, a COVID-19-induced hemorrhage characterized by minimal immune infiltration and large thrombus; Second, a COVID-19-induced immune infiltration with excessive immune cell infiltration but no hemorrhagic events. The third phenotype correspond to the combination of the two previous ones. We observed the loss of alveolar wall integrity, detachment of lung tissue pieces, fibroblast proliferation, and extensive fibrosis in all three phenotypes. Although lung tissues studied were from lethal COVID-19, a strong immune response was observed in all cases analyzed with significant B cell and poor T cell infiltrations, suggesting an exhausted or compromised immune cellular response in these patients. Overall, our data show that SARS-CoV-2-induced lung damage is highly heterogeneous. These individual differences need to be considered to understand the acute and long-term COVID-19",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 52,
+   "rcr": 2.6720520647792974,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.7"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41443194",
+   "doi": "10.1016/j.stem.2025.12.005",
+   "title": "Dysplastic epithelial repair promotes the tissue residence of lymphocytes to inhibit alveolar regeneration post viral infection.",
+   "year": 2026,
+   "journal": "Cell stem cell",
+   "iso": "Cell Stem Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lu T",
+    "Liu L",
+    "Wang P",
+    "Chen Z"
+   ],
+   "abstract": "Severe respiratory viral infections lead to extensive damage to the alveolar epithelium and also induce a robust immune response. How the immune microenvironment interacts with lung stem/progenitor cells and impacts alveolar regeneration is poorly understood. Here, we found that dysplastic KRT5+ basal-like cells, which emerge after severe viral infections, contribute to the recruitment and sequestration of CD4+ effector and CD8+ T cells in the lung after viral clearance in a CXCR3- and integrin α4β7-dependent manner. Persistent CD4+ effector and CD8+ T cells impair alveolar regeneration mediated via airway secretory cells by secreting IFNγ, thereby inhibiting lung functional repair. Importantly, anti-IFNγ treatment improves alveolar regeneration and lung function in vivo. Overall, our study reveals the pathogenetic role of dysplastic KRT5+ cells in alveolar regeneration, serving as a niche for tissue-resident lymphocytes that specifically inhibit alveolar regeneration. Additionally, our findings provide a potential therapeutic strategy to improve alveolar regeneration after viral pneumonia.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 3.9130182596159506,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40120834",
+   "doi": "10.1016/j.bbi.2025.03.022",
+   "title": "Neuropsychiatric sequelae in an experimental model of post-COVID syndrome in mice.",
+   "year": 2025,
+   "journal": "Brain, behavior, and immunity",
+   "iso": "Brain Behav Immun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Pimenta JC",
+    "Beltrami VA",
+    "Oliveira BDS",
+    "Queiroz-Junior CM"
+   ],
+   "abstract": "The global impact of the COVID-19 pandemic has been unprecedented, and presently, the world is facing a new challenge known as post-COVID syndrome (PCS). Current estimates suggest that more than 100 million people are grappling with PCS, encompassing several manifestations, including pulmonary, musculoskeletal, metabolic, and neuropsychiatric sequelae (cognitive and behavioral). The mechanisms underlying PCS remain unclear. The present study aimed to: (i) comprehensively characterize the acute effects of pulmonary inoculation of the betacoronavirus MHV-A59 in immunocompetent mice at clinical, cellular, and molecular levels; (ii) examine potential acute and long-term pulmonary, musculoskeletal, and neuropsychiatric sequelae induced by the betacoronavirus MHV-A59; and to (iii) assess sex-specific differences. Male and female C57Bl/6 mice were initially inoculated with varying viral titers (3x103 to 3x105 PFU/30 μL) of the betacoronavirus MHV-A59 via the intranasal route to define the highest inoculum capable of inducing disease without causing mortality. Further experiments were conducted with the 3x104 PFU inoculum. Mice exhibited an altered neutrophil/lymphocyte ratio in the blood in the 2nd and 5th day post-infection (dpi). Marked lung lesions were characterized by hyperplasia of the alveolar walls, infiltration of polymorphonuclear leukocytes (PMN) and mononuclear leukocytes, hemorrhage, increased concentrations of CCL2, CCL3, CCL5, and CXCL1 chemokines, as well as high viral titers until the 5th dpi. While these lung inflammatory signs resolved, other manifestations were",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 1.4233687406102316,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41980941",
+   "doi": "10.1038/s41467-026-71728-x",
+   "title": "Mitophagy promotes lung repair and regeneration by restoring epithelial metabolic fitness.",
+   "year": 2026,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wu P",
+    "Chen J",
+    "Liu L",
+    "Wang P"
+   ],
+   "abstract": "Alveolar Type II cells (AT2s) are the stem cells responsible for both lung homeostasis and regeneration. Mitochondrial dysfunction in AT2 cells has been implicated in both chronic and acute injury-induced alveolar diseases, including idiopathic pulmonary fibrosis (IPF) and viral pneumonia. However, the role of mitochondrial homeostasis in post-injury lung repair and regeneration remains elusive. Here we demonstrate that genetic depletion of Ubiquitin Specific Peptidase 30 (USP30), a negative regulator of mitophagy, boosts mitophagy and restores mitochondrial function in AT2 cells, leading to protection from injury-induced apoptosis and enhanced stem cell activity. Both global and AT2-specific Usp30 knockout (KO) promote alveolar regeneration, protecting the mice from bleomycin-induced lung fibrosis and influenza pneumonia. Moreover, pharmacological inhibition of USP30 effectively alleviates these conditions. Together, our findings reveal a previously underappreciated role for mitophagy in lung injury and repair and highlight USP30 inhibition as a promising therapeutic strategy for treating alveolar diseases.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 3,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41019839",
+   "doi": "10.26599/NR.2025.94907695",
+   "title": "Single-dose cathepsin L CRISPR nanotherapy mitigates PASC-like lung damage in hamsters.",
+   "year": 2025,
+   "journal": "Nano research",
+   "iso": "Nano Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cui Z",
+    "Liu T",
+    "Bacon R",
+    "Zhao Y"
+   ],
+   "abstract": "Respiratory post-acute sequelae of COVID-19 (PASC) persists in many SARS-CoV-2 survivors, yet no therapies specifically address its long-term pulmonary damage. We demonstrate that a single-dose CRISPR-CasRx nanotherapy targeting the host enzyme cathepsin L (SCNC) effectively reduces acute SARS-CoV-2 infection in Syrian hamsters, with antiviral efficacy comparable to Paxlovid. Importantly, SCNC outperforms Paxlovid in alleviating alveolar epithelial hyperplasia and lung inflammation at 31 days post-infection, a recognized PASC time point. Single-cell RNA sequencing reveals that SCNC enhances alveolar repair by promoting the differentiation of alveolar type 2 cells into alveolar type 1 cells and by reducing inflammatory infiltration through multiple signaling pathways. Thus, SCNC exerts a dual mechanism: host-directed viral inhibition and promotion of epithelial repair with reduced inflammation. This distinguishes it from therapies focused solely on viral suppression or symptom relief. These findings support SCNC as a promising therapeutic candidate for acute infection and, particularly, for PASC-related lung injury, where options remain limited.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": 0.0,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

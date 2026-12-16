@@ -1,0 +1,307 @@
+{
+ "query": "PD-1 blockade dose response saturation occupancy",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "36706735",
+   "doi": "10.1200/JCO.22.02270",
+   "title": "Phase I Study of Single-Agent Anti-Programmed Death-1 (MDX-1106) in Refractory Solid Tumors: Safety, Clinical Activity, Pharmacodynamics, and Immunologic Correlates.",
+   "year": 2023,
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "iso": "J Clin Oncol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Brahmer JR",
+    "Drake CG",
+    "Wollner I",
+    "Powderly JD"
+   ],
+   "abstract": "Programmed death-1 (PD-1), an inhibitory receptor expressed on activated T cells, may suppress antitumor immunity. This phase I study sought to determine the safety and tolerability of anti-PD-1 blockade in patients with treatment-refractory solid tumors and to preliminarily assess antitumor activity, pharmacodynamics, and immunologic correlates. Thirty-nine patients with advanced metastatic melanoma, colorectal cancer (CRC), castrate-resistant prostate cancer, non-small-cell lung cancer (NSCLC), or renal cell carcinoma (RCC) received a single intravenous infusion of anti-PD-1 (MDX-1106) in dose-escalating six-patient cohorts at 0.3, 1, 3, or 10 mg/kg, followed by a 15-patient expansion cohort at 10 mg/kg. Patients with evidence of clinical benefit at 3 months were eligible for repeated therapy. Anti-PD-1 was well tolerated: one serious adverse event, inflammatory colitis, was observed in a patient with melanoma who received five doses at 1 mg/kg. One durable complete response (CRC) and two partial responses (PRs; melanoma, RCC) were seen. Two additional patients (melanoma, NSCLC) had significant lesional tumor regressions not meeting PR criteria. The serum half-life of anti-PD-1 was 12 to 20 days. However, pharmacodynamics indicated a sustained mean occupancy of > 70% of PD-1 molecules on circulating T cells ≥ 2 months following infusion, regardless of dose. In nine patients examined, tumor cell surface B7-H1 expression appeared to correlate with the likelihood of response to treatment. Blocking the PD-1 immune checkpoint with intermittent antibody dosing is well tolerated",
+   "ptypes": [
+    "Journal Article",
+    "Clinical Trial, Phase I",
+    "Research Support, Non-U.S. Gov't",
+    "Multicenter Study"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 40,
+   "rcr": 2.7070467500262474,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34477818",
+   "doi": "10.1182/bloodadvances.2021004511",
+   "title": "Avelumab in relapsed/refractory classical Hodgkin lymphoma: phase 1b results from the JAVELIN Hodgkins trial.",
+   "year": 2021,
+   "journal": "Blood advances",
+   "iso": "Blood Adv",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Herrera AF",
+    "Burton C",
+    "Radford J",
+    "Miall F"
+   ],
+   "abstract": "The 9p24.1 chromosomal alteration in classical Hodgkin lymphoma (cHL) is associated with increased expression of programmed death ligand 1 (PD-L1)/PD-L2 and an immunosuppressive tumor microenvironment. Blockade of PD-L1/PD-1 interactions with avelumab (anti-PD-L1) is hypothesized to restore antitumor immunity. JAVELIN Hodgkins was a phase 1b, multiple-dose, open-label, randomized, parallel-arm trial of avelumab in patients with relapsed/refractory (R/R) cHL. Primary end points included avelumab target occupancy by dose/schedule in peripheral blood immune cells and pharmacokinetic parameters. Secondary end points included safety and antitumor activity. Four dose levels and 2 dosing schedules were investigated: 70, 350, and 500 mg administered every 2 weeks; 500 mg every 3 weeks; and 10 mg/kg every 2 weeks. Thirty-one patients with R/R cHL were randomized; 9 (29.0%) and 20 (64.5%) had received 3 or ≥4 prior anticancer treatments, respectively. Target occupancy of >90% was observed across all treatment arms, throughout the dosing interval. Avelumab pharmacokinetic data were similar to those previously reported. The most common treatment-related adverse events of any grade were infusion-related reaction (30.0%), nausea (20.0%), increased alanine aminotransferase and rash (16.7% each), and fatigue (13.3%). The objective response rate (ORR) in all randomized patients was 41.9%, with a complete response rate of 19.4%; ORR in those with prior allogeneic hematopoietic stem cell transplant (allo-HSCT) was 55.6%. Due to decreased use of allo-HSCT in patients with R/R cHL, the expansio",
+   "ptypes": [
+    "Clinical Trial, Phase I",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 25,
+   "rcr": 1.1854795068746702,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33004656",
+   "doi": "10.1136/rapm-2020-101728",
+   "title": "Dose-response relationship between local anesthetic volume and hemidiaphragmatic paresis following ultrasound-guided supraclavicular brachial plexus blockade.",
+   "year": 2020,
+   "journal": "Regional anesthesia and pain medicine",
+   "iso": "Reg Anesth Pain Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Tedore TR",
+    "Lin HX",
+    "Pryor KO",
+    "Tangel VE"
+   ],
+   "abstract": "There is no consensus regarding what volume of local anesthetic should be used to achieve successful supraclavicular block while minimizing hemidiaphragmatic paresis (HDP). This study investigated the dose-response relationship between local anesthetic volume and HDP after ultrasound-guided supraclavicular brachial plexus block. A dose escalation design was used to define the dose response curve for local anesthetic volume and incidence of HDP in subjects undergoing upper extremity surgery with supraclavicular block as the primary anesthetic. Dosing levels of 5, 10, 15, 20, 25, 30, 35 and 40 mL of local anesthetic were administered in cohorts of three subjects per dose. Diaphragm function was assessed with M-mode ultrasound before and after block. Secondary objectives included assessment of negative inspiratory force (NIF), oxygen saturation, subjective dyspnea and extent of sensory and motor blockade. Twenty-one subjects completed the study. HDP was present at all doses, with an incidence of 33% at 5 mL to 100% at 30-35 mL. There was a significant decrease in NIF (7.5 cmH2O, IQR (22,0); p=0.01) and oxygen saturation on room air (1%, IQR (2,0); p=0.01) 30 min postblock in subjects experiencing HDP but not in those without HDP. There was no increase in dyspnea in subjects with or without HDP. No subject required respiratory intervention. Motor and sensory block improved with increasing dose, and subjects with HDP exhibited denser blocks than those without (p<0.01). There is no clinically relevant volume of local anesthetic at which HDP can be avoided when performing a suprac",
+   "ptypes": [
+    "Clinical Trial, Phase I",
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 24,
+   "rcr": 2.5955965363370392,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38501978",
+   "doi": "10.1158/0008-5472.CAN-23-2701",
+   "title": "ATG-101 Is a Tetravalent PD-L1×4-1BB Bispecific Antibody That Stimulates Antitumor Immunity through PD-L1 Blockade and PD-L1-Directed 4-1BB Activation.",
+   "year": 2024,
+   "journal": "Cancer research",
+   "iso": "Cancer Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yuwen H",
+    "Wang H",
+    "Li T",
+    "Ren Y"
+   ],
+   "abstract": "Immune checkpoint inhibitors (ICI) have transformed cancer treatment. However, only a minority of patients achieve a profound response. Many patients are innately resistant while others acquire resistance to ICIs. Furthermore, hepatotoxicity and suboptimal efficacy have hampered the clinical development of agonists of 4-1BB, a promising immune-stimulating target. To effectively target 4-1BB and treat diseases resistant to ICIs, we engineered ATG-101, a tetravalent \"2+2″ PD-L1×4-1BB bispecific antibody. ATG-101 bound PD-L1 and 4-1BB concurrently, with a greater affinity for PD-L1, and potently activated 4-1BB+ T cells when cross-linked with PD-L1-positive cells. ATG-101 activated exhausted T cells upon PD-L1 binding, indicating a possible role in reversing T-cell dysfunction. ATG-101 displayed potent antitumor activity in numerous in vivo tumor models, including those resistant or refractory to ICIs. ATG-101 greatly increased the proliferation of CD8+ T cells, the infiltration of effector memory T cells, and the ratio of CD8+ T/regulatory T cells in the tumor microenvironment (TME), rendering an immunologically \"cold\" tumor \"hot.\" Comprehensive characterization of the TME after ATG-101 treatment using single-cell RNA sequencing further revealed an altered immune landscape that reflected increased antitumor immunity. ATG-101 was well tolerated and did not induce hepatotoxicity in non-human primates. According to computational semimechanistic pharmacology modeling, 4-1BB/ATG-101/PD-L1 trimer formation and PD-L1 receptor occupancy were both maximized at around 2 mg/kg of ATG-10",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 20,
+   "rcr": 1.7581905845256929,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38456603",
+   "doi": "10.1002/eat.24181",
+   "title": "Evaluating the efficacy of the selective orexin 1 receptor antagonist nivasorexant in an animal model of binge-eating disorder.",
+   "year": 2024,
+   "journal": "The International journal of eating disorders",
+   "iso": "Int J Eat Disord",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Steiner MA",
+    "Botticelli L",
+    "Bergamini G",
+    "Micioni Di Bonaventura E"
+   ],
+   "abstract": "Test the efficacy of the selective orexin 1 receptor (OX1R) antagonist (SO1RA) nivasorexant in an animal model of binge-eating disorder (BED) and study its dose-response relationship considering free brain concentrations and calculated OX1R occupancy. Compare nivasorexant's profile to that of other, structurally diverse SO1RAs. Gain understanding of potential changes in orexin-A (OXA) neuropeptide and deltaFosB (ΔFosB) protein expression possibly underlying the development of the binge-eating phenotype in the rat model used. Binge-like eating of highly palatable food (HPF) in rats was induced through priming by intermittent, repeated periods of dieting and access to HPF, followed by an additional challenge with acute stress. Effects of nivasorexant were compared to the SO1RAs ACT-335827 and IDOR-1104-2408. OXA expression in neurons and neuronal fibers as well as ΔFosB and OXA-ΔFosB co-expression was studied in relevant brain regions using immuno- or immunofluorescent histochemistry. All SO1RAs dose-dependently reduced binge-like eating with effect sizes comparable to the positive control topiramate, at unbound drug concentrations selectively blocking brain OX1Rs. Nivasorexant's efficacy was maintained upon chronic dosing and under conditions involving more frequent stress exposure. Priming for binge-like eating or nivasorexant treatment resulted in only minor changes in OXA or ΔFosB expression in few brain areas. Selective OX1R blockade reduced binge-like eating in rats. Neither ΔFosB nor OXA expression proved to be a useful classifier for their binge-eating phenotype. The ",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 10,
+   "rcr": 2.3820131966396185,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.4"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33302661",
+   "doi": "10.21037/apm-20-1955",
+   "title": "Effect of different volumes of 0.375% ropivacaine on diaphragmatic paralysis by supraclavicular brachial plexus block under ultrasound guidance.",
+   "year": 2020,
+   "journal": "Annals of palliative medicine",
+   "iso": "Ann Palliat Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang L",
+    "Pang R",
+    "Zhang L"
+   ],
+   "abstract": "Supraclavicular brachial plexus block (SCBPB) is a traditional anesthesia technique widely used in upper limb surgery. Ultrasound-guided SCBPB shows the peripheral structure and dynamic local anesthetic diffusion and can greatly shorten the anesthesia operation time, increase the success rate of anesthesia, and reduce the incidence of complications. However, it can still block the phrenic nerve and paralyze the diaphragm, which can be difficult to avoid. This study investigated two different volumes of the same concentration of ropivacaine used in ultrasound-guided SCBPB, and compared the effects on the incidence of diaphragmatic paralysis, pulse oxygen saturation (SpO2) and lung function in patients. The study group comprised 103 patients who were to undergo surgery on the right forearm or right hand. They were randomly divided into two groups: group A were given 20 mL 0.375% ropivacaine, and group B were given 30 mL 0.375% ropivacaine. We recorded the SpO2, forced vital capacity (FVC), and forced expiratory volume in 1 s (FEV1) before and 30 min after the block, and evaluated whether the patient had combined respiratory dysfunction according to the lung function indicators. We also recorded the maintenance time of anesthesia, the recovery time of motor block, and evaluated the effect of anesthesia. The time to onset of motor block in group B was significantly shorter than in group A (P<0.05). After 30 min of blockade, the rate of diaphragmatic paralysis in group B under different breathing states was significantly higher than that of group A (P<0.05); after 30 min of bloc",
+   "ptypes": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 0.8670097180399761,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32973514",
+   "doi": "10.3389/fphar.2020.01283",
+   "title": "Interplay Between Angiotensin II Type 1 Receptor and Thrombin Receptor Revealed by Bioluminescence Resonance Energy Transfer Assay.",
+   "year": 2020,
+   "journal": "Frontiers in pharmacology",
+   "iso": "Front Pharmacol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zamel IA",
+    "Palakkott A",
+    "Ashraf A",
+    "Iratni R"
+   ],
+   "abstract": "The key hormone of the renin-angiotensin system (RAS), angiotensin II (AngII), and thrombin are known to play major roles in the vascular system and its related disorders. Previous studies reported connections between AngII and thrombin in both physiological and pathophysiological models. However, the molecular mechanisms controlling such interplay at the level of their receptors belonging to the family of G protein-coupled receptors (GPCRs) are not fully understood. In this study, we investigated the functional interaction between the AngII type 1 receptor (AT1R) and the thrombin receptor [or protease-activated receptor 1 (PAR1)] in human embryonic kidney 293 (HEK293) cells. For this, we used various bioluminescence resonance energy transfer (BRET) proximity-based assays to profile the coupling to the heterotrimeric Gαq protein, β-arrestin recruitment, and receptor internalization and trafficking in intact cells. The overall dose-response and real-time kinetic BRET data demonstrated the specific molecular proximity between AT1R and PAR1 resulting in their functional interaction. This was characterized by thrombin inducing BRET increase within AT1R/Gαq and AT1R/β-arrestin pairs and synergistic effects observed upon the concomitant activation of both receptors suggesting a positive allosteric interaction. The BRET data corroborated with the data on the downstream Gαq/inositol phosphate pathway. Moreover, the selective pharmacological blockade of the receptors revealed the implication of both AT1R and PAR1 protomers in such a synergistic interaction and the possible transacti",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 0.40201662293155754,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42726505",
+   "doi": "10.1002/jcph.70259",
+   "title": "Nipocalimab Phase 3 Dose Selection for Severe Hemolytic Disease of the Fetus and Newborn.",
+   "year": 2026,
+   "journal": "Journal of clinical pharmacology",
+   "iso": "J Clin Pharmacol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhou J",
+    "Xiong Y",
+    "Lam E",
+    "Ling LE"
+   ],
+   "abstract": "Nipocalimab, a neonatal Fc receptor (FcRn) blocker, is under evaluation for severe hemolytic disease of the fetus and newborn (HDFN). In the Phase 2 UNITY trial, weekly intravenous antenatal treatment with nipocalimab at dose regimens of 30 and 45 mg/kg prevented fetal anemia requiring intrauterine transfusion (IUT) in 54% of high-risk pregnancies and delayed the need for IUTs versus their previous pregnancies in the remaining 46% of pregnancies. This analysis aimed to select a weekly dose regimen of nipocalimab for the Phase 3 study in severe HDFN (NCT05912517) that maintains FcRn blockade throughout antenatal treatment, including with an unplanned dosing delay of up to 3 days. Observed pharmacokinetic/pharmacodynamic (PK/PD) data from UNITY (i.e., nipocalimab concentrations, FcRn occupancy, and serum IgG) were analyzed using a model-based approach. A PK/PD model originally developed in nonpregnant participants was updated to incorporate gestational weight gain. Nipocalimab PK and FcRn occupancy were described by a two-compartment model with nonlinear, dose-dependent PK, which captured longitudinal PK, FcRn occupancy, and IgG profiles during dosing and return toward baseline postpartum after discontinuation. Both 30 and 45 mg/kg achieved ∼80%-85% reductions in maternal IgG; however, 30 mg/kg showed greater variability in predose trough concentrations, increasing the risk of falling below concentrations required for full FcRn occupancy across antenatal treatment. Simulations incorporating PK/PD variability indicated that 45 mg/kg weekly per current weight maintained full Fc",
+   "ptypes": [
+    "Journal Article",
+    "Clinical Trial, Phase III",
+    "Randomized Controlled Trial"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37984257",
+   "doi": "10.1016/j.autneu.2023.103131",
+   "title": "Dynamic changes in renal sodium handling during sympathetic stimulation in healthy human males.",
+   "year": 2023,
+   "journal": "Autonomic neuroscience : basic & clinical",
+   "iso": "Auton Neurosci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Petersen JCG",
+    "Jonassen TEN",
+    "Holstein-Rathlou NH",
+    "Petersen LG"
+   ],
+   "abstract": "The temporal response of changes in renal sodium reabsorption during increased renal sympathetic nerve activity has not been investigated. Central hypovolemia by application of lower-body negative-pressure (LBNP) elicits baroreceptor mediated sympathetic reflexes to maintain arterial blood pressure. We hypothesized, that during 90 min LBNP, the renal sodium retention would increase rapidly, remain increased during intervention, and return to baseline immediately after end of intervention. 30 young, healthy, sodium loaded, non-obese males were exposed to -15 mmHg LBNP, -30 mmHg LBNP, -15 mmHg LBNP + renin blockade or time-control (0 mmHg LBNP) for 90 min. Urine was collected every 15 min during 90 min of intervention and 60 min of recovery to identify a possible relation between time of intervention and renal response. All intervention groups exhibited a comparable reduction in distal sodium excretion at the end of the intervention (P = 0.46 between groups; -15 mmHg: -3.1 ± 0.9 %, -30 mmHg: -2.9 ± 0.6 %, -15 mmHg + aslikiren: -1.8 ± 0.6 %). -15 mmHg+Aliskiren resulted in a slower onset, but all groups exhibited a continued reduction in sodium excretion after 1 h of recovery despite return to baseline of renin, aldosterone, diuresis and cardiovascular parameters. Sympathetic stimulation for 90 min via LBNP at -30 mmHg LBNP compared to -15 mmHg did not result in a greater response in fractional Na+ excretion, suggesting that additional baroreceptor unloading did not cause further increases in renal sodium reabsorption. Changes in distal Na+ excretion were linear with respect t",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.33759373925241426,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 3.5 y"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37070920",
+   "doi": "10.26355/eurrev_202304_31951",
+   "title": "Botulinum toxin infusion into the mesenteric artery has selective action on peristalsis in a rat model: experimental research.",
+   "year": 2023,
+   "journal": "European review for medical and pharmacological sciences",
+   "iso": "Eur Rev Med Pharmacol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Borrello A",
+    "Agnes A",
+    "Panunzi S",
+    "Piergentili I"
+   ],
+   "abstract": "Botulinum toxin type A (BoNT/A) reversibly blocks neurotransmission at voluntary and autonomic cholinergic nerve terminals, inducing paralysis. The aim of this study was to block panenteric peristalsis in rats through BoNT/A administration into the superior mesenteric artery (SMA) and to understand whether the toxin's action is selectively restricted to the perfused territory. Rats were infused through a 0.25-mm surgically inserted SMA catheter with different doses of BoNT/A (10 U, 20 U, 40 U BOTOX®, Allergan Inc.) or with saline for 24 h. Animals were free to move on an unrestricted diet. As a sign of bowel peristalsis impairment, body weight and oral/water intake were collected for 15 days. Statistical analysis was conducted with nonlinear mixed effects models to study the variation over time of the response variables. In three 40 U-treated rats, the selectivity of the intra-arterial delivered toxin action was studied by examining bowel and voluntary muscle samples and checking the presence of BoNT/A-cleaved SNAP-25 (the smoking gun of the toxin action) using the Immunofluorescence (IF) method through a specific antibody recognition. While control rats exhibited an increasing body weight, treated rats showed an initial dose-dependent weight reduction (p<0.001 control vs. treated) with recovery after Day 11 for 10 and 20 U-treated rats. Food and water intake over time showed significantly different half-saturation constants with rats treated with higher doses who reached half of the maximum achievable in a greater number of days (p<0.0001 control vs. treated rats). BoNT/A-",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.2527713478967129,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 3.5 y"
+   ]
+  }
+ ]
+}

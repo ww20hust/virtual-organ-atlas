@@ -1,0 +1,300 @@
+{
+ "query": "glutamine intestinal epithelial barrier oxidative stress",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32902315",
+   "doi": "10.1152/ajpgi.00245.2020",
+   "title": "Effects of dietary components on intestinal permeability in health and disease.",
+   "year": 2020,
+   "journal": "American journal of physiology. Gastrointestinal and liver physiology",
+   "iso": "Am J Physiol Gastrointest Liver Physiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Khoshbin K",
+    "Camilleri M"
+   ],
+   "abstract": "Altered intestinal permeability plays a role in many pathological conditions. Intestinal permeability is a component of the intestinal barrier. This barrier is a dynamic interface between the body and the food and pathogens that enter the gastrointestinal tract. Therefore, dietary components can directly affect this interface, and many metabolites produced by the host enzymes or the gut microbiota can act as signaling molecules or exert direct effects on this barrier. Our aim was to examine the effects of diet components on the intestinal barrier in health and disease states. Herein, we conducted an in-depth PubMed search based on specific key words (diet, permeability, barrier, health, disease, and disorder), as well as cross references from those articles. The normal intestinal barrier consists of multiple components in the lumen, epithelial cell layer and the lamina propria. Diverse methods are available to measure intestinal permeability. We focus predominantly on human in vivo studies, and the literature is reviewed to identify dietary factors that decrease (e.g., emulsifiers, surfactants, and alcohol) or increase (e.g., fiber, short-chain fatty acids, glutamine, and vitamin D) barrier integrity. Effects of these dietary items in disease states, such as metabolic syndrome, liver disease, or colitis are documented as examples of barrier dysfunction in the multifactorial diseases. Effects of diet on intestinal barrier function are associated with precise mechanisms in some instances; further research of those mechanisms has potential to clarify the role of dietary interv",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 161,
+   "rcr": 9.32080955051165,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40208464",
+   "doi": "10.1007/s13679-025-00624-0",
+   "title": "A Cascade of Microbiota-Leaky Gut-Inflammation- Is it a Key Player in Metabolic Disorders?",
+   "year": 2025,
+   "journal": "Current obesity reports",
+   "iso": "Curr Obes Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Mishra S",
+    "Jain S",
+    "Agadzi B",
+    "Yadav H"
+   ],
+   "abstract": "This review addresses critical gaps in knowledge and provides a literature overview of the molecular pathways connecting gut microbiota dysbiosis to increased intestinal permeability (commonly referred to as \"leaky gut\") and its contribution to metabolic disorders. Restoring a healthy gut microbiota holds significant potential for enhancing intestinal barrier function and metabolic health. These interventions offer promising therapeutic avenues for addressing leaky gut and its associated pathologies in metabolic syndrome. In metabolic disorders such as obesity and type 2 diabetes (T2D), beneficial microbes such as those producing short-chain fatty acids (SCFAs) and other key metabolites like taurine, spermidine, glutamine, and indole derivatives are reduced. Concurrently, microbes that degrade toxic metabolites such as ethanolamine also decline, while proinflammatory, lipopolysaccharide (LPS)-enriched microbes increase. These microbial shifts place a higher burden on intestinal epithelial cells, which are in closest proximity to the gut lumen, inducing detrimental changes that compromise the structural and functional integrity of the intestinal barrier. Such changes include exacerbation of tight junction protein (TJP)s dysfunction, particularly through mechanisms such as destabilization of zona occludens (Zo)-1 mRNA or post-translational modifications. Emerging therapeutic strategies including ketogenic and Mediterranean diets, as well as probiotics, prebiotics, synbiotics, and postbiotics have demonstrated efficacy in restoring beneficial microbial populations, enhancing T",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 55,
+   "rcr": 15.484761195439589,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 15.5"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39427662",
+   "doi": "10.1016/j.cell.2024.08.012",
+   "title": "A two-front nutrient supply environment fuels small intestinal physiology through differential regulation of nutrient absorption and host defense.",
+   "year": 2024,
+   "journal": "Cell",
+   "iso": "Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang J",
+    "Tian R",
+    "Liu J",
+    "Yuan J"
+   ],
+   "abstract": "The small intestine contains a two-front nutrient supply environment created by luminal dietary and microbial metabolites (enteral side) and systemic metabolites from the host (serosal side). Yet, it is unknown how each side contributes differentially to the small intestinal physiology. Here, we generated a comprehensive, high-resolution map of the small intestinal two-front nutrient supply environment. Using in vivo tracing of macronutrients and spatial metabolomics, we visualized the spatiotemporal dynamics and cell-type tropism in nutrient absorption and the region-specific metabolic heterogeneity within the villi. Specifically, glutamine from the enteral side fuels goblet cells to support mucus production, and the serosal side loosens the epithelial barrier by calibrating fungal metabolites. Disorganized feeding patterns, akin to the human lifestyle of skipping breakfast, increase the risk of metabolic diseases by inducing epithelial memory of lipid absorption. This study improves our understanding of how the small intestine is spatiotemporally regulated by its unique nutritional environment.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Comment"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 44,
+   "rcr": 4.835293994362063,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34138767",
+   "doi": "10.1097/MCO.0000000000000778",
+   "title": "What is the leaky gut? Clinical considerations in humans.",
+   "year": 2021,
+   "journal": "Current opinion in clinical nutrition and metabolic care",
+   "iso": "Curr Opin Clin Nutr Metab Care",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Camilleri M"
+   ],
+   "abstract": "To review the components of the intestinal barrier, the practical measurements of intestinal permeability, and the clinical conditions associated with altered intestinal barrier function, and to summarize the effects of dietary substances that fortify or weaken the intestinal barrier. The intestinal barrier includes surface mucus, epithelial layer, and immune defense mechanisms. Transport across the epithelium may result from increased paracellular transport, apoptosis, or transcellular permeability. Assessment of the intestinal barrier requires measurements beyond the transport across the epithelial layer or the measurement of tight junction expression. Barrier function is most meaningfully tested in vivo using orally administered probe molecules; other approaches are performed in vitro using mucosal biopsies from humans, or exposing colonic mucosa from rats or mice or cell layers to extracts of colonic mucosa or stool from patients. Dietary factors can influence intestinal leakiness: fortifying the barrier with vitamins A and D, zinc, short-chain fatty acids, methionine, glutamine, and probiotics; weakening of the barrier has been reported with fat, bile acids, emulsifiers, and gliadin. Intestinal mucosal leakiness in 'stress' disorders such as major burns is reversed with enteral glutamine. Inflammatory or ulcerating intestinal diseases result in leakiness of the gut barrier; however, no such disease has been cured by simply normalizing intestinal barrier function. Similarly, it is still unproven that restoring barrier function (reversing 'leaky gut') can ameliorate clin",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 30,
+   "rcr": 2.1986910784978932,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "31533100",
+   "doi": "10.1159/000502953",
+   "title": "Glutamine Blocks Interleukin-13-Induced Intestinal Epithelial Barrier Dysfunction.",
+   "year": 2021,
+   "journal": "Digestion",
+   "iso": "Digestion",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li M",
+    "Oshima T",
+    "Ito C",
+    "Yamada M"
+   ],
+   "abstract": "Impaired intestinal epithelial barrier function is a hallmark of a variety of pathological conditions such as inflammatory bowel disease (IBD) and irritable bowel syndrome (IBS). IBD patients with IBS-like symptoms show higher interleukin-13 (IL-13) serum levels and poor psychological well-being. Supplementary glutamine reduced the daily bowel movement frequency, improved the stool form, and normalized intestinal hyperpermeability. This study was aimed at assessing the effects of IL-13 and supplementary glutamine on human intestinal epithelial function in vitro. Caco-2 cells were grown on TranswellTM inserts. -IL-13 was added to the basolateral compartment, and transepithelial electrical resistance (TEER) and fluorescein isothiocyanate (FITC) labeled-dextran permeability measured. Effects of glutamine or the phosphatidylinositol-3-kinase inhibitor LY294002 were assessed. Involvement of tight junction proteins was assessed using Western blotting and immunofluorescence staining. IL-13 significantly decreased TEER and increased FITC labeled-dextran epithelial permeability. IL-13 stimulation decreased the claudin-1 expression and increased the claudin-2 expression. Glutamine alleviated IL-13-induced decrease of TEER and increase of FITC labeled-dextran permeability. Further, the phosphatidylinositol-3-kinase inhibitor showed this alleviating effect while the signal transducer and activator of transcription 6 inhibitor did not. IL-13 induced barrier integrity impairment by decreasing claudin-1 and increasing claudin-2. Glutamine alleviated IL-13-induced barrier dysfunction by in",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 29,
+   "rcr": 1.9691067583178175,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33725198",
+   "doi": "10.1007/s00418-021-01981-2",
+   "title": "Relationship between serum concentration, functional parameters and cell bioenergetics in IPEC-J2 cell line.",
+   "year": 2021,
+   "journal": "Histochemistry and cell biology",
+   "iso": "Histochem Cell Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bernardini C",
+    "Algieri C",
+    "Mantia D",
+    "Zannoni A"
+   ],
+   "abstract": "The foetal bovine serum (FBS) concentration could influence functional parameters of IPEC-J2 cells. IPEC-J2 is a non-transformed continuous epithelial cell line that represents an established in vitro model to study porcine gut inflammation and alterations of intestinal integrity. This cell line also represents a good translational model thanks to the high similitudes between pig and human gastrointestinal tract. With the aim to assess if the FBS-dependent functional variations are linked to the bioenergetic aspects, the addition of 5% and 10% FBS in the IPEC-J2 culture medium were tested. Doubling time and TEER measurement indicated that cells cultured at higher FBS dose grow faster and as a more compact monolayer. 10% FBS increases ATP production and mitochondrial oxidative phosphorylation (OxPhos) and does not affect glycolysis. Both at 5% and 10% FBS ATP production mainly comes from OxPhos and FBS concentration does not affect the cell respiration bioenergetic parameters. Noteworthy, IPEC-J2 treated with 5% and 10% FBS have a metabolic potential since both OxPhos and glycolysis increase by > 100% and < 50%, respectively in comparison with baseline metabolism. Moreover, glucose, fatty acids and glutamine constitute the preferred metabolic fuel for mitochondrial respiration at both FBS conditions tested. Accordingly, the cells flexibility to oxidize these substrates shows that IPEC-J2 mitochondria cannot maintain the basal ATP production without oxidizing all the substrates available irrespective of FBS concentration. To sum up, in IPEC-J2 cells OxPhos increases with the ",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 18,
+   "rcr": 1.511207123910478,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39397201",
+   "doi": "10.1007/s00726-024-03420-7",
+   "title": "A systematic review and meta-analysis of clinical trials on the effects of glutamine supplementation on gut permeability in adults.",
+   "year": 2024,
+   "journal": "Amino acids",
+   "iso": "Amino Acids",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Abbasi F",
+    "Haghighat Lari MM",
+    "Khosravi GR",
+    "Mansouri E"
+   ],
+   "abstract": "The gastrointestinal tract's epithelial barrier plays a crucial role in maintaining health. This study aims to investigate the impact of glutamine supplementation on intestinal permeability, considering its importance for immune function and nutrient absorption. The study adhered to the PRISMA protocol for systematic reviews and meta-analyses. A systematic search was performed in four databases (PubMed, Scopus, Web of Science, and Google Scholar) until April 2023 to identify clinical trials on glutamine supplementation and gastrointestinal permeability. Eligibility criteria included randomized placebo-controlled trials measuring gut permeability post-glutamine supplementation. Studies were included regardless of language or publication date. Data extraction involved study characteristics, intervention details, and outcomes. Quality assessment was performed using the Cochrane tool, and statistical analysis utilized mean differences and standard deviations with a random effects model. Subgroup analysis was conducted to explore heterogeneity. The systematic review and meta-analysis included 10 studies from 1998 to 2014 with 352 participants. A total of 216 patients were enrolled in the intervention group, and 212 in the control group. The mean participant age was 46.52 years. The participants had different types of diseases in terms of their health status. Overall, glutamine supplementation did not significantly affect intestinal permeability (WMD: -0.00, 95% CI -0.04, 0.03). Subgroup analysis showed a significant reduction in intestinal permeability with doses over 30g/day (W",
+   "ptypes": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 13,
+   "rcr": 2.56705524486403,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.6"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40121360",
+   "doi": "10.1038/s42003-025-07848-9",
+   "title": "GPR35 prevents osmotic stress induced cell damage.",
+   "year": 2025,
+   "journal": "Communications biology",
+   "iso": "Commun Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Elias JE",
+    "Debela M",
+    "Sewell GW",
+    "Stopforth RJ"
+   ],
+   "abstract": "GPR35 is an orphan G-protein coupled receptor that has been implicated in the development of cancer. GPR35 regulates the Na+/K+-ATPase's pump and signalling function. Here we show GPR35's critical role in ion flux that in turn controls cellular osmotic pressure and Na+-dependent transport in HepG2 and SW480 cells. GPR35 deficiency results in increased levels of intracellular Na+, osmotic stress and changes in osmolytes leading to increased cells size and decreased glutamine import in vitro and in vivo. The GPR35-T108M risk variant, which increases risk for primary sclerosing cholangitis and inflammatory bowel disease, leads to lower intracellular Na+ levels, and enhanced glutamine uptake. High salt diet (HSD) in wildtype mice resembles the intestinal epithelial phenotype of their Gpr35-/- littermates with decreased Goblet cell size and numbers. This indicates that GPR35's regulation of the Na+/K+-ATPase controls ion homeostasis, osmosis and Na+-dependent transporters.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 2.5840824688042723,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42413530",
+   "doi": "10.1016/S2468-1253(26)00081-6",
+   "title": "Barrier restoration as a therapeutic strategy for disorders of gut-brain interaction.",
+   "year": 2026,
+   "journal": "The lancet. Gastroenterology & hepatology",
+   "iso": "Lancet Gastroenterol Hepatol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Britton TA",
+    "Grover M"
+   ],
+   "abstract": "Disorders of gut-brain interaction, such as irritable bowel syndrome and functional dyspepsia, are increasingly linked to defects in gut barrier function. Mucosal disruption, encompassing alterations in the epithelial and mucus layers, leads to enhanced intestinal permeability, microbial translocation, and aberrant immune and neuronal signalling, potentially contributing to symptom severity. Despite growing recognition of barrier dysfunction in disorders of gut-brain interaction, clinical interventions remain largely symptom-based, with few therapies designed to directly restore epithelial integrity. In this Review, we examine the cellular and molecular pathways underpinning gut barrier function and highlight evidence supporting the role of diet, microbiome-targeted interventions, stress modulation, and pharmacological agents in maintaining or restoring intestinal permeability. Mechanistic insights reveal that short-chain fatty acids, amino acids (glutamine and tryptophan), and targeted probiotics can enhance tight junction integrity and mucin secretion, whereas psychological stress, low-fibre diets, and high-fat diets disrupt these pathways. We also discuss novel therapeutics, including antihistamines, mast cell stabilisers, protease inhibitors, secretagogues, and guanylate cyclase C agonists, and emerging technologies, such as vagal nerve stimulation and barrier-protective hydrogel delivery systems. Although promising, these strategies require validation in well designed clinical trials with targeted endpoints, and patient stratification based on microbial and immune phen",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33087187",
+   "doi": "10.1017/S0007114520004195",
+   "title": "Glutamine deficiency links clindamycin-induced dysbiosis and intestinal barrier dysfunction in mice.",
+   "year": 2021,
+   "journal": "The British journal of nutrition",
+   "iso": "Br J Nutr",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Mao J",
+    "Yan Y",
+    "Li H",
+    "Shen X"
+   ],
+   "abstract": "Antibiotics rank as the most powerful weapons against bacterial infection, but their use is often limited by antibiotic-associated diarrhoea (AAD). Here, we reported that glutamine deficiency might act as a new link between clindamycin-induced dysbiosis and intestinal barrier dysfunction during AAD progression. Using a mouse model, we demonstrated that glutamine became a conditionally essential amino acid upon persistent therapeutic-dose clindamycin exposure, evidenced by a dramatic decrease in intestinal glutamine level and glutaminase expression. Mechanistically, clindamycin substantially confounded the abundance of butyrate-producing strains, leading to the deficiency of faecal butyrate which is normally a fundamental fuel for enterocytes, and in turn increased the compensatory use of glutamine. In addition to its pivotal roles in colonic epithelial cell turnover, glutamine was required for nitric oxide production in classic macrophage-driven host defence facilitating pathogen removal. Importantly, oral administration of glutamine effectively attenuated clindamycin-induced dysbiosis and restored intestinal barrier dysfunction in mice. Collectively, the present study highlighted the importance of gut microbiota in host energy homoeostasis and provided a rationale for introducing glutamine supplementation to patients receiving long-term antibiotic treatment.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 0.48282484919025376,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

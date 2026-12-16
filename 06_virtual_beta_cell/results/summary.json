@@ -1,28 +1,28 @@
 {
  "baseline": {
-  "score": 0.6584372888185516,
-  "r2": 0.6584372888185516,
-  "rmse": 0.6624778138742926,
-  "mae": 0.546795535067125,
+  "score": 0.6623671356687232,
+  "r2": 0.6623671356687232,
+  "rmse": 0.6586557218984762,
+  "mae": 0.5435832832585136,
   "n_calibration": 1320,
   "n_dev": 360,
   "n_test": 720
  },
  "evolved": {
-  "score": 0.7718431630196203,
-  "r2": 0.7718431630196203,
-  "rmse": 0.5414431406249159,
-  "mae": 0.4239319300467973,
-  "n_genes": 6,
-  "origin": "gen5:verifier_sweep:g_kca_max x ca_pump"
+  "score": 0.7738064724525097,
+  "r2": 0.7738064724525097,
+  "rmse": 0.5391085247138501,
+  "mae": 0.4188443227482605,
+  "n_genes": 7,
+  "origin": "gen1:verifier_sweep:K_ATP x KDr (residual repolarisation with K_ATP gain)"
  },
  "gate": {
-  "delta_mean": 0.1457161793458894,
-  "delta_median": 0.09768030913516283,
-  "ci_low": 0.10160687901040519,
-  "ci_high": 0.18323683941057753,
+  "delta_mean": 0.1431893585704589,
+  "delta_median": 0.09307568285293269,
+  "ci_low": 0.09820565324744952,
+  "ci_high": 0.1822217641746369,
   "p_one_sided": 0.0,
-  "frac_improved": 0.6708333333333333,
+  "frac_improved": 0.6902777777777778,
   "significant": true,
   "n": 720
  },
@@ -30,7 +30,7 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.4514143239895613,
+  "leakage_delta": -0.4525283863527092,
   "leakage_flag": false
  },
  "active_interactions": [
@@ -39,9 +39,10 @@
   "gk_atp_max x g_step",
   "g_kca_max x ca_pump",
   "K_ATP open fraction at stim glucose",
-  "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
+  "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)",
+  "K_ATP x KDr (residual repolarisation with K_ATP gain)"
  ],
- "responder_auroc": 0.901062406669985,
+ "responder_auroc": 0.9035978720756596,
  "decline": [
   {
    "name": "Healthy β-cell",

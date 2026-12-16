@@ -1,0 +1,301 @@
+{
+ "query": "calcium oocyte activation meiosis spindle",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "34229552",
+   "doi": "10.1080/15548627.2021.1946739",
+   "title": "RAB7 activity is required for the regulation of mitophagy in oocyte meiosis and oocyte quality control during ovarian aging.",
+   "year": 2022,
+   "journal": "Autophagy",
+   "iso": "Autophagy",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jin X",
+    "Wang K",
+    "Wang L",
+    "Liu W"
+   ],
+   "abstract": "There is increasing evidence that mitophagy, a specialized form of autophagy to degrade and clear long-lived or damaged mitochondria, is impaired in aging and age-related disease. Previous study has demonstrated the obesity-exposed oocytes accumulate and transmit damaged mitochondria due to an inability to activate mitophagy. However, it remains unknown whether mitophagy functions in oocyte and what's the regulatory mechanism in oocyte aging. In the study, when fully grown oocytes were treated with CCCP, an uncoupling agent to induce mitophagy, we found the activation of the PRKN-mediated mitophagy pathway accompanied the blockage of meiosis at metaphase I stage. Our result then demonstrated its association with the decreased activity of RAB7 and all the observed defects in CCCP treated oocytes could be effectively rescued by microinjection of mRNA encoding active RAB7Q67L or treatment with the RAB7 activator ML098. Further study indicated PRKN protein level as a rate-limiting factor to facilitate degradation of RAB7 and its GEF (guanine nucleotide exchange factor) complex CCZ1-MON1 through the ubiquitin-proteasome system. In GV oocytes collected during ovarian aging, we found the age-related increase of PINK1 and PRKN proteins and a significant decrease of RAB7 which resulted in defects of mitophagosome formation and the accumulation of damaged mitochondria. The age-related retardation of female fertility was improved after in vivo treatment of ML098. Thus, RAB7 activity is required to maintain the balance between mitophagy and chromosome stability and RAB7 activator is a ",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 100,
+   "rcr": 7.609479746118047,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36977357",
+   "doi": "10.1093/humupd/dmad007",
+   "title": "Total fertilization failure after ICSI: insights into pathophysiology, diagnosis, and management through artificial oocyte activation.",
+   "year": 2023,
+   "journal": "Human reproduction update",
+   "iso": "Hum Reprod Update",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Campos G",
+    "Sciorio R",
+    "Esteves SC"
+   ],
+   "abstract": "Total fertilization failure (TFF) is the failure of all metaphase II oocytes to fertilize in ART cycles. The phenomenon represents a known cause of infertility, affecting 1-3% of ICSI cycles. Oocyte activation deficiency (OAD) is the leading cause of fertilization failure, attributed to sperm- or oocyte-related issues, although until recently little attention has been given to oocyte-related deficiencies. Different strategies for overcoming TFF have been proposed in clinical settings, mainly using artificial oocyte activation (AOA) by calcium ionophores. Typically, AOA has been blindly applied with no previous diagnosis testing and, therefore, not considering the origin of the deficiency. The scarcity of data available and the heterogeneous population subjected to AOA make it challenging to draw firm conclusions about the efficacy and safety of AOA treatments. TFF leads to an unexpected, premature termination of ART, which inflicts a substantial psychological and financial burden on patients. This review aims to provide a substantial update on: the pathophysiology of fertilization failure, focusing both on sperm- and oocyte-related factors; the relevance of diagnostic testing to determine the cause of OAD; and the effectiveness and safety of AOA treatments to overcome fertilization failure. Relevant studies were identified in the English-language literature using PubMed search terms, including fertilization failure, AOA, phospholipase C zeta (PLCζ), PLCZ1 mutations, oocyte-related factors, wee1-like protein kinase 2 (WEE2) mutations, PAT1 homolog 2 (PATL2) mutations, tubuli",
+   "ptypes": [
+    "Review",
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 46,
+   "rcr": 6.962703164588924,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37493331",
+   "doi": "10.1002/advs.202301940",
+   "title": "NLRP14 Safeguards Calcium Homeostasis via Regulating the K27 Ubiquitination of Nclx in Oocyte-to-Embryo Transition.",
+   "year": 2023,
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "iso": "Adv Sci (Weinh)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Meng TG",
+    "Guo JN",
+    "Zhu L",
+    "Yin Y"
+   ],
+   "abstract": "Sperm-induced Ca2+ rise is critical for driving oocyte activation and subsequent embryonic development, but little is known about how lasting Ca2+ oscillations are regulated. Here it is shown that NLRP14, a maternal effect factor, is essential for keeping Ca2+ oscillations and early embryonic development. Few embryos lacking maternal NLRP14 can develop beyond the 2-cell stage. The impaired developmental potential of Nlrp14-deficient oocytes is mainly caused by disrupted cytoplasmic function and calcium homeostasis due to altered mitochondrial distribution, morphology, and activity since the calcium oscillations and development of Nlrp14-deficient oocytes can be rescued by substitution of whole cytoplasm by spindle transfer. Proteomics analysis reveal that cytoplasmic UHRF1 (ubiquitin-like, containing PHD and RING finger domains 1) is significantly decreased in Nlrp14-deficient oocytes, and Uhrf1-deficient oocytes also show disrupted calcium homeostasis and developmental arrest. Strikingly, it is found that the mitochondrial Na+ /Ca2+ exchanger (NCLX) encoded by Slc8b1 is significantly decreased in the Nlrp14mNull oocyte. Mechanistically, NLRP14 interacts with the NCLX intrinsically disordered regions (IDRs) domain and maintain its stability by regulating the K27-linked ubiquitination. Thus, the study reveals NLRP14 as a crucial player in calcium homeostasis that is important for early embryonic development.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 45,
+   "rcr": 4.024212041397382,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39220364",
+   "doi": "10.3389/fendo.2024.1411000",
+   "title": "Calcium signaling in oocyte quality and functionality and its application.",
+   "year": 2024,
+   "journal": "Frontiers in endocrinology",
+   "iso": "Front Endocrinol (Lausanne)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chen C",
+    "Huang Z",
+    "Dong S",
+    "Ding M"
+   ],
+   "abstract": "Calcium (Ca2+) is a second messenger for many signal pathways, and changes in intracellular Ca2+ concentration ([Ca2+]i) are an important signaling mechanism in the oocyte maturation, activation, fertilization, function regulation of granulosa and cumulus cells and offspring development. Ca2+ oscillations occur during oocyte maturation and fertilization, which are maintained by Ca2+ stores and extracellular Ca2+ ([Ca2+]e). Abnormalities in Ca2+ signaling can affect the release of the first polar body, the first meiotic division, and chromosome and spindle morphology. Well-studied aspects of Ca2+ signaling in the oocyte are oocyte activation and fertilization. Oocyte activation, driven by sperm-specific phospholipase PLCζ, is initiated by concerted intracellular patterns of Ca2+ release, termed Ca2+ oscillations. Ca2+ oscillations persist for a long time during fertilization and are coordinately engaged by a variety of Ca2+ channels, pumps, regulatory proteins and their partners. Calcium signaling also regulates granulosa and cumulus cells' function, which further affects oocyte maturation and fertilization outcome. Clinically, there are several physical and chemical options for treating fertilization failure through oocyte activation. Additionally, various exogenous compounds or drugs can cause ovarian dysfunction and female infertility by inducing abnormal Ca2+ signaling or Ca2+ dyshomeostasis in oocytes and granulosa cells. Therefore, the reproductive health risks caused by adverse stresses should arouse our attention. This review will systematically summarize the latest ",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 40,
+   "rcr": 8.733754855553322,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 8.7"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39456949",
+   "doi": "10.3390/ijms252011168",
+   "title": "Brain-Region-Specific Differences in Protein Citrullination/Deimination in a Pre-Motor Parkinson's Disease Rat Model.",
+   "year": 2024,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Mercer A",
+    "Sancandi M",
+    "Maclatchy A",
+    "Lange S"
+   ],
+   "abstract": "The detection of early molecular mechanisms and potential biomarkers in Parkinson's disease (PD) remains a challenge. Recent research has pointed to novel roles for post-translational citrullination/deimination caused by peptidylarginine deiminases (PADs), a family of calcium-activated enzymes, in the early stages of the disease. The current study assessed brain-region-specific citrullinated protein targets and their associated protein-protein interaction networks alongside PAD isozymes in the 6-hydroxydopamine (6-OHDA) induced rat model of pre-motor PD. Six brain regions (cortex, hippocampus, striatum, midbrain, cerebellum and olfactory bulb) were compared between controls/shams and the pre-motor PD model. For all brain regions, there was a significant difference in citrullinated protein IDs between the PD model and the controls. Citrullinated protein hits were most abundant in cortex and hippocampus, followed by cerebellum, midbrain, olfactory bulb and striatum. Citrullinome-associated pathway enrichment analysis showed correspondingly considerable differences between the six brain regions; some were overlapping for controls and PD, some were identified for the PD model only, and some were identified in control brains only. The KEGG (Kyoto Encyclopedia of Genes and Genomes) pathways identified in PD brains only were associated with neurological, metabolic, immune and hormonal functions and included the following: \"Axon guidance\"; \"Spinocerebellar ataxia\"; \"Hippo signalling pathway\"; \"NOD-like receptor signalling pathway\"; \"Phosphatidylinositol signalling system\"; \"Rap1 si",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 1.371257447677464,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32219949",
+   "doi": "10.1111/asj.13345",
+   "title": "Phospholipase Cζ (PLCζ) versus postacrosomal sheath WW domain-binding protein (PAWP): Which molecule will survive as a sperm factor?",
+   "year": 2020,
+   "journal": "Animal science journal = Nihon chikusan Gakkaiho",
+   "iso": "Anim Sci J",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Nakai M",
+    "Ito J",
+    "Suyama A",
+    "Kageyama A"
+   ],
+   "abstract": "During mammalian fertilization, sperm is fused with the oocyte's membrane, triggering the resumption of meiosis from the metaphase II arrest, the extrusion of the second polar body, and the exocytosis of cortical granules; these events are collectively called 'oocyte activation.' In all species studied to date, the transient rise in the cytosolic level of calcium (in particular, the repeated calcium increases called 'calcium oscillations' in mammals) is required for these events. Researchers have focused on identifying the factor(s) that can induce calcium oscillations during fertilization. Sperm-specific phospholipase C, i.e., PLC zeta (PLCζ), is a strong candidate of the factor(s), and several research groups using different species obtained evidence that PLCζ is a sperm factor that can induce calcium oscillations during fertilization. However, postacrosomal sheath Tryptophan-Tryptophan (WW)-domain-binding protein (PAWP) was recently shown to have a pivotal role in inducing calcium oscillations in some species. In this review, we focus on PLCζ and PAWP as sperm factors, and we discuss this controversy: Which of these two molecules survives as a sperm factor?",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 0.4104609501863795,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32792763",
+   "doi": "10.4103/jhrs.JHRS_122_19",
+   "title": "In vitro Activation of Mouse Oocytes through Intracellular Ca2+ Regulation.",
+   "year": 2020,
+   "journal": "Journal of human reproductive sciences",
+   "iso": "J Hum Reprod Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Handayani N",
+    "Wiweko B",
+    "Zakirah SC",
+    "Boediono A"
+   ],
+   "abstract": "Ca2+ signaling pathway is suggested to play an essential role in mediating oocyte maturation. The aim of this study was to evaluate intracellular Ca2+ of resistant immature oocytes that failed to resume meiosis following subsequent in vitro culture reach metaphase II after calcium ionophore A23187 activation. This in vitro analytical experimental study was conducted at Animal Science Laboratory of Indonesian Medical Education and Research Institute (IMERI), Human Reproductive Infertility and Family Planning of IMERI, and Electrophysiology Imaging of Terpadu Laboratory, Faculty of Medicine, University of Indonesia. A total of 308 oocytes classed as resistant immature following in vitro culture were randomly allocated to control (n = 113) and treatment groups (n = 195). The oocyte activation group was exposed to A23187 solution for 15 min and then washed extensively. Maturation was evaluated by observing the first polar body extrusion 20‒24 h after A23187 exposure. Ca2+ imaging was conducted using a confocal laser scanning microscope to identify the dynamic of Ca2+ response. SPSS 20, Chi-square, and Mann-Whitney U-test were used in this study. Activation of resistant immature oocytes with A23187 significantly increased the number of oocyte maturation compared with the control group (P < 0.001). Furthermore, fluorescent intensity measurements exhibited a significant increase in the germinal vesicle stage when activated (P = 0.005), as well as the metaphase I stage, even though differences were not significant (P = 0.146). Artificial activation of resistant immature oocyte usin",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 0.23656524217232724,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41378776",
+   "doi": "10.7554/eLife.106616",
+   "title": "The oocyte zinc transporter Slc39a10/Zip10 is a regulator of zinc sparks during fertilization in mice.",
+   "year": 2025,
+   "journal": "eLife",
+   "iso": "Elife",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kageyama A",
+    "Ogonuki N",
+    "Wakai T",
+    "Namiki T"
+   ],
+   "abstract": "In all vertebrates studied to date, a rise(s) in intracellular calcium is indispensable for successful fertilization and further embryonic development. Recent studies demonstrated that zinc is ejected to the extracellular milieu, the 'zinc spark', and follows the first few calcium rises of fertilization. However, the role of the zinc sparks in fertilization and development, as well as the supporting influx mechanism(s), remains unknown. In this study, we focused on zinc transporters Slc39a10/Zip10 which were expressed in mouse oocytes through follicular development and investigated the oocyte-specific deficient mice for Slc39a10/Zip10 (Slc39a10 cKO: Slc39a10flox/flox Gdf9Cre/+). Slc39a10 mRNA or SLC39A10/ZIP10 protein was expressed throughout folliculogenesis in the oocyte or plasma membrane, respectively. The number of ovulated oocytes was examined in Slc39a10 cKO mice, and no change from the number of oocytes was observed. Slc39a10 cKO oocytes decreased zinc level in the oocytes but did not affect maturation and metaphase II spindle formation. Fertilization-induced calcium oscillations were present in Slc39a10 cKO oocytes, but zinc sparks were not observed. Despite other events of egg activation proceeding normally in Slc39a10 cKO oocytes, embryo development into 4 cells and beyond was compromised. We show here for the first time that the zinc transporter ZIP10 contributes to zinc homeostasis in oocytes and embryos, highlighting the role of labile zinc ions in early development.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 1.2905429984439947,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34439448",
+   "doi": "10.3390/antiox10081201",
+   "title": "Intracellular Pathways of Holothuroid Oocyte Maturation Induced by the Thioredoxin Trx-REES.",
+   "year": 2021,
+   "journal": "Antioxidants (Basel, Switzerland)",
+   "iso": "Antioxidants (Basel)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Delroisse J",
+    "Léonet A",
+    "Alexandre H",
+    "Eeckhaut I"
+   ],
+   "abstract": "In holothuroids, oocyte maturation is stopped in ovaries at the prophase I stage of meiosis. In natural conditions, the blockage is removed during the spawning by an unknown mechanism. When oocytes are isolated by dissection, the meiotic release can be successfully induced by a natural inducer, the REES (i.e., Rough Extract of Echinoid Spawn) that is used in aquaculture to obtain viable larvae in mass. A thioredoxin has recently been identified in the REES as the molecule responsible for holothuroid oocyte maturation. As a redox-active protein, thioredoxin is thought to reduce target proteins within the oocyte membrane and initiate an intracellular reaction cascade that leads to the unblocking of the oocyte meiosis. Our results allow us to understand additional steps in the intracellular reaction cascade induced by the action of thioredoxin on oocytes. Pharmacological agents known to have activating or inhibiting actions on oocyte maturation have been used (Forskolin, Isobutylmethylxanthine, Hypoxanthine, 6-dimethyaminopurine, Lavendustin, Genistein, Roscovitine, Cycloheximide). The effects of these agents were analysed on oocytes of the holothuroid Holothuria tubulosa incubated with or without REES and were compared to those obtained with another reducing agent, the dithiothreitol. Our results demonstrated that, at the opposite of dithiothreitol-induced oocyte maturation, thioredoxin-induced oocyte maturation is cAMP independent, but dependent of the presence of calcium in the seawater. Both pathways of induction require the activation of protein serine/threonine kinases.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.2507775005514861,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 5.5 y"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37212062",
+   "doi": "10.1017/S0967199423000291",
+   "title": "Effects of calcium-free ageing on ethanol-induced activation and developmental potential of mouse oocytes.",
+   "year": 2023,
+   "journal": "Zygote (Cambridge, England)",
+   "iso": "Zygote",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jin CH",
+    "Chen RR",
+    "Feng XY",
+    "Zhao JG"
+   ],
+   "abstract": "Although ethanol treatment is widely used to activate oocytes, the underlying mechanisms are largely unclear. Roles of intracellular calcium stores and extracellular calcium in ethanol-induced activation (EIA) of oocytes remain to be verified, and whether calcium-sensing receptor (CaSR) is involved in EIA is unknown. This study showed that calcium-free ageing (CFA) in vitro significantly decreased intracellular stored calcium (sCa) and CaSR expression, and impaired EIA, spindle/chromosome morphology and developmental potential of mouse oocytes. Although EIA in oocytes with full sCa after ageing with calcium does not require calcium influx, calcium influx is essential for EIA of oocytes with reduced sCa after CFA. Furthermore, the extremely low EIA rate in oocytes with CFA-downregulated CaSR expression and the fact that inhibiting CaSR significantly decreased the EIA of oocytes with a full complement of CaSR suggest that CaSR played a significant role in the EIA of ageing oocytes. In conclusion, CFA impaired EIA and the developmental potential of mouse oocytes by decreasing sCa and downregulating CaSR expression. Because mouse oocytes routinely treated for activation (18 h post hCG) are equipped with a full sCa complement and CaSR, the present results suggest that, while calcium influx is not essential, CaSR is required for the EIA of oocytes.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.1512568389424629,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 3.5 y"
+   ]
+  }
+ ]
+}

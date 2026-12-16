@@ -14,7 +14,7 @@
   "rmse": 0.20497524768051958,
   "mae": 0.12042835980306758,
   "n_genes": 4,
-  "origin": "gen66:verifier_sweep:M-cell x I_Kr share"
+  "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
   "delta_mean": 0.025797995326409185,
@@ -30,7 +30,7 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.7477469165487916,
+  "leakage_delta": -0.7828853634875054,
   "leakage_flag": false
  },
  "active_interactions": [

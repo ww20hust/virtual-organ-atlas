@@ -1,0 +1,300 @@
+{
+ "query": "glucolipotoxicity beta cell dysfunction",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "31628942",
+   "doi": "10.1016/j.jmb.2019.09.016",
+   "title": "Recent Insights Into Mechanisms of β-Cell Lipo- and Glucolipotoxicity in Type 2 Diabetes.",
+   "year": 2020,
+   "journal": "Journal of molecular biology",
+   "iso": "J Mol Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lytrivi M",
+    "Castell AL",
+    "Poitout V",
+    "Cnop M"
+   ],
+   "abstract": "The deleterious effects of chronically elevated free fatty acid (FFA) levels on glucose homeostasis are referred to as lipotoxicity, and the concurrent exposure to high glucose may cause synergistic glucolipotoxicity. Lipo- and glucolipotoxicity have been studied for over 25 years. Here, we review the current evidence supporting the role of pancreatic β-cell lipo- and glucolipotoxicity in type 2 diabetes (T2D), including lipid-based interventions in humans, prospective epidemiological studies, and human genetic findings. In addition to total FFA quantity, the quality of FFAs (saturation and chain length) is a key determinant of lipotoxicity. We discuss in vitro and in vivo experimental models to investigate lipo- and glucolipotoxicity in β-cells and describe experimental pitfalls. Lipo- and glucolipotoxicity adversely affect many steps of the insulin production and secretion process. The molecular mechanisms underpinning lipo- and glucolipotoxic β-cell dysfunction and death comprise endoplasmic reticulum stress, oxidative stress and mitochondrial dysfunction, impaired autophagy, and inflammation. Crosstalk between these stress pathways exists at multiple levels and may aggravate β-cell lipo- and glucolipotoxicity. Lipo- and glucolipotoxicity are therapeutic targets as several drugs impact the underlying stress responses in β-cells, potentially contributing to their glucose-lowering effects in T2D.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 348,
+   "rcr": 17.441175159422627,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 17.4"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39998445",
+   "doi": "10.1210/endrev/bnae032",
+   "title": "Insulin Resistance in Type 1 Diabetes: Pathophysiological, Clinical, and Therapeutic Relevance.",
+   "year": 2025,
+   "journal": "Endocrine reviews",
+   "iso": "Endocr Rev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Apostolopoulou M",
+    "Lambadiari V",
+    "Roden M",
+    "Dimitriadis GD"
+   ],
+   "abstract": "People with type 1 diabetes (T1D) are usually considered to exclusively exhibit β-cell failure, but they frequently also feature insulin resistance. This review discusses the mechanisms, clinical features, and therapeutic relevance of insulin resistance by focusing mainly on human studies using gold-standard techniques (euglycemic-hyperinsulinemic clamp). In T1D, tissue-specific insulin resistance can develop early and sustain throughout disease progression. The underlying pathophysiology is complex, involving both metabolic- and autoimmune-related factors operating synergistically. Insulin treatment may play an important pathogenic role in predisposing individuals with T1D to insulin resistance. However, the established lifestyle-related risk factors and peripheral insulin administration inducing glucolipotoxicity, hyperinsulinemia, hyperglucagonemia, inflammation, mitochondrial abnormalities, and oxidative stress cannot always fully explain insulin resistance in T1D, suggesting a phenotype distinct from type 2 diabetes. The mutual interaction between insulin resistance and impaired endothelial function further contributes to diabetes-related complications. Insulin resistance should therefore be considered a treatment target in T1D. Aside from lifestyle modifications, continuous subcutaneous insulin infusion can ameliorate insulin resistance and hyperinsulinemia, thereby improving glucose toxicity compared with multiple injection insulin treatment. Among other concepts, metformin, pioglitazone, incretin-based drugs such as GLP-1 receptor agonists, sodium-glucose cotranspor",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 67,
+   "rcr": 20.158541558521325,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 20.2"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37039556",
+   "doi": "10.1080/15548627.2023.2200625",
+   "title": "NR3C1/Glucocorticoid receptor activation promotes pancreatic β-cell autophagy overload in response to glucolipotoxicity.",
+   "year": 2023,
+   "journal": "Autophagy",
+   "iso": "Autophagy",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wu T",
+    "Shao Y",
+    "Li X",
+    "Wu T"
+   ],
+   "abstract": "Diabetes is a complex and heterogeneous disorder characterized by chronic hyperglycemia. Its core cause is progressively impaired insulin secretion by pancreatic β-cell failures, usually upon a background of preexisting insulin resistance. Recent studies demonstrate that macroautophagy/autophagy is essential to maintain architecture and function of β-cells, whereas excessive autophagy is also involved in β-cell dysfunction and death. It has been poorly understood whether autophagy plays a protective or harmful role in β-cells, while we report here that it is dependent on NR3C1/glucocorticoid receptor activation. We proved that deleterious hyperactive autophagy happened only upon NR3C1 activation in β-cells under glucolipotoxic conditions, which eventually promoted diabetes. The transcriptome and the N6-methyladenosine (m6A) methylome revealed that NR3C1-enhancement upregulated the RNA demethylase FTO (fat mass and obesity associated) protein in β-cells, which caused diminished m6A modifications on mRNAs of four core Atg (autophagy related) genes (Atg12, Atg5, Atg16l2, Atg9a) and, hence, hyperactive autophagy and defective insulin output; by contrast, FTO inhibition, achieved by the specific FTO inhibitor Dac51, prevented NR3C1-instigated excessive autophagy activation. Importantly, Dac51 effectively alleviated impaired insulin secretion and glucose intolerance in hyperglycemic β-cell specific NR3C1 overexpression mice. Our results determine that the NR3C1-FTO-m6A modifications-Atg genes axis acts as a key mediator of balanced autophagic flux in pancreatic β-cells, which off",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 55,
+   "rcr": 5.276014909702386,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33143630",
+   "doi": "10.2174/1573399816666201103142102",
+   "title": "Glucolipotoxicity-induced Oxidative Stress is Related to Mitochondrial Dysfunction and Apoptosis of Pancreatic β-cell.",
+   "year": 2021,
+   "journal": "Current diabetes reviews",
+   "iso": "Curr Diabetes Rev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Vela-Guajardo JE",
+    "Garza-González S",
+    "García N"
+   ],
+   "abstract": "Glucolipotoxicity-induced oxidative stress and mitochondrial dysfunction of pancreatic β-cells are some of the mechanisms that have been related to the low insulin secretion and cell death during diabetes development. In early or non-chronic stages, the pancreatic β-cells respond to hyperglycemia or hyperlipidemia, stimulating insulin secretion. However, the chronic effect of both leads to glucolipotoxicity, which induces constant overstimulation of pancreatic β-cells, a condition that leads to cell death by apoptosis. The mechanism described, at this moment, is the accelerated mitochondrial dysfunction triggered by the high production of reactive oxygen species (ROS) due to excess nutrients. At first, mitochondria respond to over-nutrition accelerating oxygen consumption and consequently increasing the ATP synthesis. A permanent increase of ATP/ADP ratio leads to a constant inhibition of K+ ATP-channel and, therefore, a continuous insulin secretion accompanied by an increase in ROS. Finally, ROS accumulation compromises mitochondrial function due to the uncontrolled oxidation of proteins, lipids, and DNA generating functional alterations such as a drop of membrane potential, deregulation of mitochondrial dynamics, low rate of ATP synthesis and consequently the cell death. This review aims to describe the effect of glucolipotoxicity- induced oxidative stress and its relationship with mitochondrial dysfunction in β-cell during type 2 diabetes development.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 37,
+   "rcr": 2.5988320859850043,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34638652",
+   "doi": "10.3390/ijms221910311",
+   "title": "Beta-Cell Dysfunction Induced by Tacrolimus: A Way to Explain Type 2 Diabetes?",
+   "year": 2021,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rodriguez-Rodriguez AE",
+    "Porrini E",
+    "Torres A"
+   ],
+   "abstract": "The combination of insulin resistance and β-cells dysfunction leads to the onset of type-2 diabetes mellitus (T2DM). This process can last for decades, as β-cells are able to compensate the demand for insulin and maintain normoglycemia. Understanding the adaptive capacity of β-cells during this process and the causes of its failure is essential to the limit onset of diabetes. Post-transplant diabetes mellitus (PTDM) is a common and serious disease that affects 30% of renal transplant recipients. With the exception of immunosuppressive therapy, the risk factors for T2D are the same as for PTDM: obesity, dyslipidaemia, insulin resistance and metabolic syndrome. Tacrolimus (TAC) is the immunosuppressant of choice after renal transplantation but it has the highest rates of PTDM. Our group has shown that insulin resistance and glucolipotoxicity, without favouring the appearance of apoptosis, modify key nuclear factors for the maintenance of identity and functionality of β-cells. In this context, TAC accelerates or enhances these changes. Our hypothesis is that the pathways that are affected in the progression from pre-diabetes to diabetes in the general population are the same pathways that are affected by TAC. So, TAC can be considered a tool to study the pathogenesis of T2DM. Here, we review the common pathways of β-cells dysfunction on T2DM and TAC-induced diabetes.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 37,
+   "rcr": 2.715004042400076,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39287851",
+   "doi": "10.1007/978-3-031-63657-8_5",
+   "title": "Mechanism of Obesity-Related Lipotoxicity and Clinical Perspective.",
+   "year": 2024,
+   "journal": "Advances in experimental medicine and biology",
+   "iso": "Adv Exp Med Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Engin AB"
+   ],
+   "abstract": "The link between cellular exposure to fatty acid species and toxicity phenotypes remains poorly understood. However, structural characterization and functional profiling of human plasma free fatty acids (FFAs) analysis has revealed that FFAs are located either in the toxic cluster or in the cluster that is transcriptionally responsive to lipotoxic stress and creates genetic risk factors. Genome-wide short hairpin RNA screen has identified more than 350 genes modulating lipotoxicity. Hypertrophic adipocytes in obese adipose are both unable to expand further to store excess lipids in the diet and are resistant to the antilipolytic action of insulin. In addition to lipolysis, the inability of packaging the excess lipids into lipid droplets causes circulating fatty acids to reach toxic levels in non-adipose tissues. Deleterious effects of accumulated lipid in non-adipose tissues are known as lipotoxicity. Although triglycerides serve a storage function for long-chain non-esterified fatty acid and their products such as ceramide and diacylglycerols (DAGs), overloading of palmitic acid fraction of saturated fatty acids (SFAs) raises ceramide levels. The excess DAG and ceramide load create harmful effects on multiple organs and systems, inducing chronic inflammation in obesity. Thus, lipotoxic inflammation results in β cells death and pancreatic islets dysfunction. Endoplasmic reticulum stress stimuli induce lipolysis by activating cyclic adenosine monophosphate (cAMP)/protein kinase A (PKA) and extracellular signal-regulated kinase (Erk) 1/2 signaling in adipocytes. However, palm",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 33,
+   "rcr": 5.547307721509657,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37373436",
+   "doi": "10.3390/ijms241210289",
+   "title": "Denosumab Attenuates Glucolipotoxicity-Induced β-Cell Dysfunction and Apoptosis by Attenuating RANK/RANKL Signals.",
+   "year": 2023,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lin SC",
+    "Tsou SH",
+    "Kuo CY",
+    "Chen WL"
+   ],
+   "abstract": "Obesity is strongly associated with insulin sensitivity in type 2 diabetes (T2D), mainly because free fatty acids (FFAs) are released from excess fat tissue. Long-term exposure to high levels of FFAs and glucose leads to glucolipotoxicity, causing damage to pancreatic β-cells, thus accelerating the progression of T2D. Therefore, the prevention of β-cell dysfunction and apoptosis is essential to prevent the development of T2D. Unfortunately, there are currently no specific clinical strategies for protecting β-cells, highlighting the need for effective therapies or preventive approaches to improve the survival of β-cells in T2D. Interestingly, recent studies have shown that the monoclonal antibody denosumab (DMB), used in osteoporosis, displays a positive effect on blood glucose regulation in patients with T2D. DMB acts as an osteoprotegerin (OPG) by inhibiting the receptor activator of the NF-κB ligand (RANKL), preventing the maturation and function of osteoclasts. However, the exact mechanism by which the RANK/RANKL signal affects glucose homeostasis has not been fully explained. The present study used human 1.4 × 107 β-cells to simulate the T2D metabolic condition of high glucose and free fatty acids (FFAs), and it investigated the ability of DMB to protect β-cells from glucolipotoxicity. Our results show that DMB effectively attenuated the cell dysfunction and apoptosis caused by high glucose and FFAs in β-cells. This may be caused by blocking the RANK/RANKL pathway that reduced mammalian sterile 20-like kinase 1 (MST1) activation and indirectly increased pancreatic and d",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 13,
+   "rcr": 1.5777860995992683,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35563490",
+   "doi": "10.3390/ijms23095099",
+   "title": "Stem Cell-Derived Islets for Type 2 Diabetes.",
+   "year": 2022,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Salib A",
+    "Cayabyab F",
+    "Yoshihara E"
+   ],
+   "abstract": "Since the discovery of insulin a century ago, insulin injection has been a primary treatment for both type 1 (T1D) and type 2 diabetes (T2D). T2D is a complicated disea se that is triggered by the dysfunction of insulin-producing β cells and insulin resistance in peripheral tissues. Insulin injection partially compensates for the role of endogenous insulin which promotes glucose uptake, lipid synthesis and organ growth. However, lacking the continuous, rapid, and accurate glucose regulation by endogenous functional β cells, the current insulin injection therapy is unable to treat the root causes of the disease. Thus, new technologies such as human pluripotent stem cell (hPSC)-derived islets are needed for both identifying the key molecular and genetic causes of T2D and for achieving a long-term treatment. This perspective review will provide insight into the efficacy of hPSC-derived human islets for treating and understanding T2D. We discuss the evidence that β cells should be the primary target for T2D treatment, the use of stem cells for the modeling of T2D and the potential use of hPSC-derived islet transplantation for treating T2D.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 0.7886593663807596,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39054708",
+   "doi": "10.24976/Discov.Med.202436186.127",
+   "title": "Ghrelin Improves Glucolipotoxicity-Induced Pancreatic β-Cellular Dysfunction and Apoptosis by Inhibiting Endoplasmic Reticulum Stress-Induced IRE1/JNK Pathway.",
+   "year": 2024,
+   "journal": "Discovery medicine",
+   "iso": "Discov Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li XY",
+    "Zhong CR",
+    "Wu JC",
+    "Yuan CH"
+   ],
+   "abstract": "Glucose and fatty acid overload-induced glucolipid toxicity of pancreatic β-cells is associated with the development of diabetes. Endoplasmic reticulum stress (ERS) plays an essential role in this process. Ghrelin, a peptide secreted by the pancreas, negatively correlates with oxidative stress. The study aimed to investigate ghrelin's role in glycolipid-induced β-cell dysfunction and its possible mechanism. Mouse insulinoma β-cell, NIT-1 cells, were stimulated with high fat and high glucose to induce glucolipid toxicity. High fat and high glucose-induced NIT-1 cells were treated with acylated ghrelin (AG) or [d-Lys3]-growth hormone releasing peptide (GHRP)-6. Flow cytometry and Cell Counting Kit-8 (CCK-8) assay were performed to assess apoptosis and cell viability. The protein expression related to apoptosis, inositol-requiring kinase 1 (IRE1)/c-Jun N-terminal kinase (JNK) signaling, and ERS were investigated using western blot. Enzyme-linked immunosorbent assay (ELISA) was adopted to examine insulin's synthesis and secretion levels. Ghrelin treatment improved cell viability while inhibiting cell glucolipotoxicity-induced NIT-1 cell apoptosis. Ghrelin can promote the synthesis and secretion of insulin in NIT-1 cells. Mechanistically, ghrelin attenuates ERS and inhibits the IRE1/JNK signaling pathway in NIT-1 cells induced by glucolipotoxicity. Ghrelin improves β-cellular dysfunction induced by glucolipotoxicity by inhibiting the IRE1/JNK pathway induced by ERS. It could be an effective treatment for β-cellular dysfunction.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 0.8321524087450418,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40547844",
+   "doi": "10.1016/j.omtn.2025.102498",
+   "title": "miRNA-642a-3p protects β cells from glucolipotoxicity.",
+   "year": 2025,
+   "journal": "Molecular therapy. Nucleic acids",
+   "iso": "Mol Ther Nucleic Acids",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Pinhanços SS",
+    "Teixeira de Oliveira J",
+    "Alves CH",
+    "Deus CM"
+   ],
+   "abstract": "The incidence of type 2 diabetes mellitus (T2DM) is tightly linked to obesity. High levels of circulating glucose and saturated free fatty acids (FFAs), known as glucolipotoxicity (GLT), is implicated in β cell dysfunction and/or death. This study aims to identify miRNAs capable of protecting β cells from GLT-induced cell death (GICD). A library of 2,080 human miRNA mimics was transfected in β cells followed by exposure to GLT. We identified 45 miRNAs capable of protecting β cells from GICD and selected miR-642a-3p for further studies. RNA-seq revealed that miR-642a-3p restored the expression of β cell identity genes and modulated pathways associated with cell survival and lipid metabolism. Moreover, we showed that transfection of β cells with miR-642a-3p protected them from GLT-induced changes in insulin secretion. Compared with the control, hypercaloric-fed mice showed a trend toward decreased expression of GLT-protective miRNAs. Notably, we demonstrated that miR-642a-3p expression was downregulated in human islets isolated from T2DM patients compared with non-diabetic controls. Importantly, in obese patients, the expression of GLT-protective miRNAs in plasma-derived extracellular vesicles was increased in non-diabetic patients. Overall, we have identified a potential dual role for miR-642a-3p as both a biomarker and a facilitator of β cell survival and function, offering a novel theranostic tool for the management of diabetes and/or obesity.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.8880367191567046,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

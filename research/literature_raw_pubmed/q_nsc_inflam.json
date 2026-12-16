@@ -1,0 +1,271 @@
+{
+ "query": "neuroinflammation cytokine neural stem cell fate",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32393376",
+   "doi": "10.1186/s12974-020-01819-z",
+   "title": "A primary neural cell culture model to study neuron, astrocyte, and microglia interactions in neuroinflammation.",
+   "year": 2020,
+   "journal": "Journal of neuroinflammation",
+   "iso": "J Neuroinflammation",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Goshi N",
+    "Morgan RK",
+    "Lein PJ",
+    "Seker E"
+   ],
+   "abstract": "Interactions between neurons, astrocytes, and microglia critically influence neuroinflammatory responses to insult in the central nervous system. In vitro astrocyte and microglia cultures are powerful tools to study specific molecular pathways involved in neuroinflammation; however, in order to better understand the influence of cellular crosstalk on neuroinflammation, new multicellular culture models are required. Primary cortical cells taken from neonatal rats were cultured in a serum-free \"tri-culture\" medium formulated to support neurons, astrocytes, and microglia, or a \"co-culture\" medium formulated to support only neurons and astrocytes. Caspase 3/7 activity and morphological changes were used to quantify the response of the two culture types to different neuroinflammatory stimuli mimicking sterile bacterial infection (lipopolysaccharide (LPS) exposure), mechanical injury (scratch), and seizure activity (glutamate-induced excitotoxicity). The secreted cytokine profile of control and LPS-exposed co- and tri-cultures were also compared. The tri-culture maintained a physiologically relevant representation of neurons, astrocytes, and microglia for 14 days in vitro, while the co-cultures maintained a similar population of neurons and astrocytes, but lacked microglia. The continuous presence of microglia did not negatively impact the overall health of the neurons in the tri-culture, which showed reduced caspase 3/7 activity and similar neurite outgrowth as the co-cultures, along with an increase in the microglia-secreted neurotrophic factor IGF-1 and a significantly reduced",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 217,
+   "rcr": 11.05218418893992,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 11.1"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35443157",
+   "doi": "10.1016/j.immuni.2022.03.018",
+   "title": "Concerted type I interferon signaling in microglia and neural cells promotes memory impairment associated with amyloid β plaques.",
+   "year": 2022,
+   "journal": "Immunity",
+   "iso": "Immunity",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Roy ER",
+    "Chiu G",
+    "Li S",
+    "Propson NE"
+   ],
+   "abstract": "The principal signals that drive memory and cognitive impairment in Alzheimer's disease (AD) remain elusive. Here, we revealed brain-wide cellular reactions to type I interferon (IFN-I), an innate immune cytokine aberrantly elicited by amyloid β plaques, and examined their role in cognition and neuropathology relevant to AD in a murine amyloidosis model. Using a fate-mapping reporter system to track cellular responses to IFN-I, we detected robust, Aβ-pathology-dependent IFN-I activation in microglia and other cell types. Long-term blockade of IFN-I receptor (IFNAR) rescued both memory and synaptic deficits and resulted in reduced microgliosis, inflammation, and neuritic pathology. Microglia-specific Ifnar1 deletion attenuated the loss of post-synaptic terminals by selective engulfment, whereas neural Ifnar1 deletion restored pre-synaptic terminals and decreased plaque accumulation. Overall, IFN-I signaling represents a critical module within the neuroinflammatory network of AD and prompts concerted cellular states that are detrimental to memory and cognition.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 216,
+   "rcr": 14.471342912611785,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33724154",
+   "doi": "10.1080/21505594.2021.1899674",
+   "title": "Pathogenicity and virulence of Japanese encephalitis virus: Neuroinflammation and neuronal cell damage.",
+   "year": 2021,
+   "journal": "Virulence",
+   "iso": "Virulence",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ashraf U",
+    "Ding Z",
+    "Deng S",
+    "Ye J"
+   ],
+   "abstract": "Thousands of human deaths occur annually due to Japanese encephalitis (JE), caused by Japanese encephalitis virus. During the virus infection of the central nervous system, reactive gliosis, uncontrolled inflammatory response, and neuronal cell death are considered as the characteristic features of JE. To date, no specific treatment has been approved to overcome JE, indicating a need for the development of novel therapies. In this article, we focused on basic biological mechanisms in glial (microglia and astrocytes) and neuronal cells that contribute to the onset of neuroinflammation and neuronal cell damage during Japanese encephalitis virus infection. We also provided comprehensive knowledge about anti-JE therapies tested in clinical or pre-clinical settings, and discussed recent therapeutic strategies that could be employed for JE treatment. The improved understanding of JE pathogenesis might lay a foundation for the development of novel therapies to halt JE.Abbreviations AKT: a serine/threonine-specific protein kinase; AP1: activator protein 1; ASC: apoptosis-associated speck-like protein containing a CARD; ASK1: apoptosis signal-regulated kinase 1; ATF3/4/6: activating transcription factor 3/4/6; ATG5/7: autophagy-related 5/7; BBB: blood-brain barrier; Bcl-3/6: B-cell lymphoma 3/6 protein; CCL: C-C motif chemokine ligand; CCR2: C-C motif chemokine receptor 2; CHOP: C/EBP homologous protein; circRNA: circular RNA; CNS: central nervous system; CXCL: C-X-C motif chemokine ligand; dsRNA: double-stranded RNA; EDEM1: endoplasmic reticulum degradation enhancer mannosidase alp",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 112,
+   "rcr": 7.808783048534342,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 7.8"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34021557",
+   "doi": "10.1039/d1lc00030f",
+   "title": "Tubular human brain organoids to model microglia-mediated neuroinflammation.",
+   "year": 2021,
+   "journal": "Lab on a chip",
+   "iso": "Lab Chip",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ao Z",
+    "Cai H",
+    "Wu Z",
+    "Song S"
+   ],
+   "abstract": "Human brain organoids, 3D brain tissue cultures derived from human pluripotent stem cells, hold promising potential in modeling neuroinflammation for a variety of neurological diseases. However, challenges remain in generating standardized human brain organoids that can recapitulate key physiological features of a human brain. Here, we present tubular organoid-on-a-chip devices to generate better organoids and model neuroinflammation. By employing 3D printed hollow mesh scaffolds, our device can be easily incorporated into multiwell-plates for reliable, scalable, and reproducible generation of tubular organoids. By introducing rocking flows through the tubular device channel, our device can perfuse nutrients and oxygen to minimize organoid necrosis and hypoxia, and incorporate immune cells into organoids to model neuro-immune interactions. Compared with conventional protocols, our method increased neural progenitor proliferation and reduced heterogeneity of human brain organoids. As a proof-of-concept application, we applied this method to model the microglia-mediated neuroinflammation after exposure to an opioid receptor agonist. We found isogenic microglia were activated after exposure to an opioid receptor agonist (DAMGO) and transformed back to the homeostatic status with further treatment by a cannabinoid receptor 2 (CB2) agonist (LY2828360). Importantly, the activated microglia in tubular organoids had stronger cytokine responses compared to those in 2D microglial cultures. Our tubular organoid device is simple, versatile, inexpensive, easy-to-use, and compatible with",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 71,
+   "rcr": 4.105700141094828,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 4.1"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40351705",
+   "doi": "10.2147/IJN.S506793",
+   "title": "Intranasal Delivery of BACE1 siRNA and Berberine via Engineered Stem Cell Exosomes for the Treatment of Alzheimer's Disease.",
+   "year": 2025,
+   "journal": "International journal of nanomedicine",
+   "iso": "Int J Nanomedicine",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sun C",
+    "Sha S",
+    "Shan Y",
+    "Gao X"
+   ],
+   "abstract": "Alzheimer's disease (AD) is a common progressive and irreversible neurodegenerative disease. AD accounts for 60%-70% of all dementia cases, ranking as the seventh leading cause of death globally. Human umbilical cord mesenchymal stem cells (hUC-MSCs) characterized by their abundant availability and low immunogenicity, have demonstrated significant therapeutic potential for AD in both preclinical studies and clinical trials. The use of exosomes can help mitigate the issues associated with cellular therapies. However, the clinical application of hUC-MSCs remains challenging due to their inability to effectively traverse the blood-brain barrier (BBB) and reach pathological sites. Therapeutic strategies utilizing exosomes derived from hUC-MSCs (Exos) have emerged as an effective approach for AD intervention. Here, we used ultrasound to construct multifunctional Exos (MsEVB@R/siRNA) for AD therapy. We obtained small interfering RNA for β-site precursor protein lyase-1 (BACE1 siRNA) and berberine for co-delivery into the brain. Berberine, a classical anti-inflammatory agent, effectively alleviates neuroinflammation in AD pathogenesis. BACE1 serves as the pivotal cleavage enzyme in amyloid β-protein (Aβ) formation, where silencing BACE1 synthesis through BACE1 siRNA significantly reduces Aβ production. In a 5xFAD mouse model, Exos selectively targeted microglial and neuronal cells after nasal delivery under the action of neural cell-targeting peptide rabies virus glycoprotein 29 (RVG29). BACE1 siRNA and berberine (BBR) loading enhanced the effectiveness of Exos in improving cognit",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 44,
+   "rcr": 14.659185392743051,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40194993",
+   "doi": "10.1002/jev2.70066",
+   "title": "Intranasal Delivery of Brain-Derived Neurotrophic Factor (BDNF)-Loaded Small Extracellular Vesicles for Treating Acute Spinal Cord Injury in Rats and Monkeys.",
+   "year": 2025,
+   "journal": "Journal of extracellular vesicles",
+   "iso": "J Extracell Vesicles",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Huang Z",
+    "Li J",
+    "Wo J",
+    "Li CL"
+   ],
+   "abstract": "Besides surgical decompression, neuroprotection and neuroinflammation reduction are critical for acute spinal cord injury (SCI). In this study, we prepared small extracellular vesicles (sEVs) from immortalised mesenchymal stem cells overexpressing brain-derived neurotrophic factor (BDNF) and evaluated whether intranasal administration of BDNF-sEVs is a therapeutic option for acute SCI. In cultured neurons, BDNF loading enhanced neurite outgrowth promoted by sEVs. After intranasal administration, mCherry-labelled sEVs were transported to the injured spinal cords of rats and monkeys and mainly taken up by neurons. In acute SCI rats, intranasal administration of sEVs and BDNF-sEVs reduced glial responses and proinflammatory cytokine production, enhanced neuronal survival and angiogenesis in the lesion, promoted injured axon rewiring, delayed lumbar spinal motoneuron atrophy below the lesion, and improved functional performance. The rats receiving BDNF-sEV treatment showed improved neural repair and functional recovery compared to those with sEV treatment. Intranasal administration of BDNF-sEVs, but not of sEVs, increased BDNF levels and phosphorylation of downstream signals in the rat-injured spinal cord samples, indicating activation of the BDNF/TrkB signalling pathway. In acute SCI monkeys, intranasal administration of BDNF-sEVs was further confirmed to inhibit glial reactivities and proinflammatory cytokine release, increasing BDNF levels in the cerebrospinal fluid, enhancing neural network rewiring of injured spinal cords and neuronal activities of the brain, and improving",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 38,
+   "rcr": 10.460404821854889,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33907010",
+   "doi": "10.4103/1673-5374.313015",
+   "title": "Lithium beyond psychiatric indications: the reincarnation of a new old drug.",
+   "year": 2021,
+   "journal": "Neural regeneration research",
+   "iso": "Neural Regen Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Haupt M",
+    "Bähr M",
+    "Doeppner TR"
+   ],
+   "abstract": "Lithium has been used in the treatment of bipolar disorders for decades, but the exact mechanisms of action remain elusive to this day. Recent evidence suggests that lithium is critically involved in a variety of signaling pathways affecting apoptosis, inflammation, and neurogenesis, all of which contributing to the complex pathophysiology of various neurological diseases. As a matter of fact, preclinical work reports both acute and long-term neuroprotection in distinct neurological disease models such as Parkinson's disease, traumatic brain injury, Alzheimer's disease, and ischemic stroke. Lithium treatment reduces cell injury, decreases α synuclein aggregation and Tau protein phosphorylation, modulates inflammation and even stimulates neuroregeneration under experimental conditions of Parkinson's disease, traumatic brain injury, and Alzheimer's disease. The therapeutic impact of lithium under conditions of ischemic stroke was also studied in numerous preclinical in vitro and in vivo studies, giving rise to a randomized double-blind clinical stroke trial. The preclinic data revealed a lithium-induced upregulation of anti-apoptotic proteins such as B-cell lymphoma 2, heat shock protein 70, and activated protein 1, resulting in decreased neuronal cell loss. Lithium, however, does not only yield postischemic neuroprotection but also enhances endogenous neuroregeneration by stimulating neural stem cell proliferation and by regulating distinct signaling pathways such as the RE1-silencing transcription factor. In line with this, lithium treatment has been shown to modulate posti",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 28,
+   "rcr": 2.1214160289241693,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.1"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41063316",
+   "doi": "10.1186/s12974-025-03544-x",
+   "title": "A neuroimmune cerebral assembloid model to study the pathophysiology of familial Alzheimer's disease.",
+   "year": 2025,
+   "journal": "Journal of neuroinflammation",
+   "iso": "J Neuroinflammation",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Becerra-Calixto A",
+    "Banerjee A",
+    "Fan H",
+    "Tan C"
+   ],
+   "abstract": "Alzheimer's disease (AD) is the leading cause of dementia globally. The accumulation of amyloid and tau proteins, neuronal cell death and neuroinflammation are seen with AD progression, resulting in memory and cognitive impairment. Microglia are crucial for AD progression as they engage with neural cells and protein aggregates to regulate amyloid pathology and neuroinflammation. Recent studies indicate that microglia contribute to the propagation of amyloid beta (Aβ) via their immunomodulatory functions including Aβ phagocytosis and inflammatory cytokine production. Three-dimensional cell culture techniques provide the opportunity to study pathophysiological changes in AD in human-derived samples that are difficult to recapitulate in animal models (e.g., transgenic mice). However, these models often lack immune cells such as microglia, which play a critical role in AD pathophysiology. In this study, we developed a neuroimmune assembloid model by integrating cerebral organoids (COs) with induced microglia-like cells (iMGs) derived from human induced pluripotent stem cells from familial AD patient with PSEN2 mutation. After 120 days in culture, we found that iMGs were successfully integrated within the COs. Interestingly, our assembloids displayed histological, functional and transcriptional features of the pro-inflammatory environment seen in AD, including amyloid plaque-like and neurofibrillary tangle-like structures, reduced microglial phagocytic capability, and enhanced neuroinflammatory and apoptotic gene expression. In conclusion, our neuroimmune assembloid model effect",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 1.4897263845457462,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34475976",
+   "doi": "10.3892/etm.2021.10620",
+   "title": "MicroRNA-206 relieves irradiation-induced neuroinflammation by regulating connexin 43.",
+   "year": 2021,
+   "journal": "Experimental and therapeutic medicine",
+   "iso": "Exp Ther Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zeng W",
+    "Fu L",
+    "Xu H"
+   ],
+   "abstract": "Radiation therapy has been widely used for the treatment of various types of cancer; however, it may cause neuroinflammation during the pathological process of the disease. Astrocytes, the most abundant cell type in the central nervous system, have been confirmed to play vital roles in various diseases. Connexin (Cx)43, the main Cx type in astrocytes, which has been identified as a direct target gene of microRNA (miR)-206, was found to be involved in diseases pathologies in regions with astrocytes. The aim of the present study was to investigate the mechanism through which γ-radiation may cause astrocyte neuroinflammation and determine the specific mechanism underlying the effects of miR-206 in irradiation-induced HA-1800 cells. A dual-luciferase reporter system was used to predict and verify the target binding site between Cx43 and miR-206. HA-1800 cell viability and apoptosis were determined using a MTT assay and ﬂow cytometry, respectively. In addition, the HA-1800 cells were induced by γ-radiation, then the protein and mRNA expression levels of Cx43, miR-206 and cleaved-caspase-3 were determined using western blot and reverse transcription-quantitative PCR analyses, respectively. ELISA was also performed to evaluate the concentrations of different inflammatory cytokines (TNF-α, IL-β, IL-6 and IFN-γ). The dual-luciferase reporter system indicated that Cx43 was a direct target of miR-206. miR-206 mimics increased the expression level of miR-206 in the astrocytes. Irradiation suppressed cell proliferation, increased apoptotic cells and enhanced cleaved-caspase-3 expression",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 0.4452330997825134,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

@@ -176,7 +176,7 @@ def twin_spec():
         "k_tgf_myo x ecm_deposit",
         "injury_dur x ecm_deposit",
         "k_epi_regen x tgf_clear (resolution synergy)",
-        # --- round 3 (literature: AT2 senescence / regenerative failure, TGF-beta -> myofibroblast
+        # --- literature pass (literature: AT2 senescence / regenerative failure, TGF-beta -> myofibroblast
         # mechanotransduction, MMP/TIMP cross-linked ECM, multi-scale fibrosis models) ---
         # Residual diagnosis on the calibration pool: the twin misses the SHARP bistable switch
         # (the low-collagen attractor is over-predicted, the fibrotic attractor under-predicted) and
@@ -195,6 +195,14 @@ def twin_spec():
         "square[injury] (injury nonlinearity)",
         "injury x square[dose]",
         "early vs late injury duration hinge[dur > 1 d] x autocrine",
+
+        # ---- pass: PubMed/iCite literature candidates ----
+        "TGF drive x injury duration (epithelial TGF x dur)",
+        "TGF production : clearance ratio ((epi_drive + sen_drive + latent_act) / clr)",
+        "AT2 autocrine TGF positive feedback (injury x latent_act)",
+        "epithelial-autocrine loop (k_epi_tgf x latent_act x injury)",
+        "injury duration x autocrine activation (dur x latent_act)",
+        "injury x resolution failure ((1 - regen) x (1 - apop))",
     ]
 
     def base_fn(X):
@@ -250,7 +258,7 @@ def twin_spec():
             dur * dep,
             regen * clr,
         ]
-        # ---- round-3 candidates ----
+        # ---- later-pass candidates ----
         lg = np.log(loop / damping + 1e-9)
         cols += [
             np.tanh(lg - 0.5),
@@ -268,6 +276,16 @@ def twin_spec():
             inj * dose ** 2,
             np.maximum(0.0, dur - 1.0) * lat,
         ]
+
+        # ---- pass: literature (AT2 autocrine TGF-beta positive feedback; injury-duration x TGF drive; resolution failure)
+        cols += [
+            epi_drive * dur,
+            prod / np.maximum(clr, 1e-6),
+            inj * lat,
+            k_epi * lat * inj,
+            dur * lat,
+            inj * (1.0 - regen) * (1.0 - apop),
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -275,8 +293,7 @@ def twin_spec():
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
         base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
-        notes="Bistable 4-variable ODE circuit (injured epithelium, TGF-β, myofibroblasts, collagen) with stiffness and autocrine feedback. "
-              "Hypothesis space v3 adds loop-gain, damping, cumulative-dose and bistable-switch terms.",
+        notes="Hypothesis space adds loop-gain, damping, cumulative-dose, bistable-switch and autocrine-feedback terms.",
     )
 
 def main(quick=False):
@@ -304,11 +321,22 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
+    # ---- successive pass: resume from the architecture kept by the previous pass ----
+    import json as _json
+    _prev_path = os.path.join(out_dir, "prev_architecture.json")
+    prev_genes = None
+    if os.path.exists(_prev_path):
+        try:
+            prev_genes = _json.load(open(_prev_path)).get("genes")
+        except Exception:
+            prev_genes = None
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261219, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
                     milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90,
+                    sign_audit=True, dedupe_candidates=True,
+                    init_genes=prev_genes)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Alveolar niche RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

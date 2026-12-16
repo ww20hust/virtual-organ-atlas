@@ -1,0 +1,307 @@
+{
+ "query": "lung organoid fibrosis TGF-beta model",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "36163190",
+   "doi": "10.1038/s41467-022-33193-0",
+   "title": "Airway basal cells show a dedifferentiated KRT17highPhenotype and promote fibrosis in idiopathic pulmonary fibrosis.",
+   "year": 2022,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jaeger B",
+    "Schupp JC",
+    "Plappert L",
+    "Terwolbeck O"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a fatal disease with limited treatment options. In this study, we focus on the properties of airway basal cells (ABC) obtained from patients with IPF (IPF-ABC). Single cell RNA sequencing (scRNAseq) of bronchial brushes revealed extensive reprogramming of IPF-ABC towards a KRT17high PTENlow dedifferentiated cell type. In the 3D organoid model, compared to ABC obtained from healthy volunteers, IPF-ABC give rise to more bronchospheres, de novo bronchial structures resembling lung developmental processes, induce fibroblast proliferation and extracellular matrix deposition in co-culture. Intratracheal application of IPF-ABC into minimally injured lungs of Rag2-/- or NRG mice causes severe fibrosis, remodeling of the alveolar compartment, and formation of honeycomb cyst-like structures. Connectivity MAP analysis of scRNAseq of bronchial brushings suggested that gene expression changes in IPF-ABC can be reversed by SRC inhibition. After demonstrating enhanced SRC expression and activity in these cells, and in IPF lungs, we tested the effects of saracatinib, a potent SRC inhibitor previously studied in humans. We demonstrate that saracatinib modified in-vitro and in-vivo the profibrotic changes observed in our 3D culture system and novel mouse xenograft model.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 122,
+   "rcr": 8.761581742799342,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37966116",
+   "doi": "10.1172/JCI170500",
+   "title": "Recent advances in lung organoid development and applications in disease modeling.",
+   "year": 2023,
+   "journal": "The Journal of clinical investigation",
+   "iso": "J Clin Invest",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Vazquez-Armendariz AI",
+    "Tata PR"
+   ],
+   "abstract": "Over the last decade, several organoid models have evolved to acquire increasing cellular, structural, and functional complexity. Advanced lung organoid platforms derived from various sources, including adult, fetal, and induced pluripotent stem cells, have now been generated, which more closely mimic the cellular architecture found within the airways and alveoli. In this regard, the establishment of novel protocols with optimized stem cell isolation and culture conditions has given rise to an array of models able to study key cellular and molecular players involved in lung injury and repair. In addition, introduction of other nonepithelial cellular components, such as immune, mesenchymal, and endothelial cells, and employment of novel precision gene editing tools have further broadened the range of applications for these systems by providing a microenvironment and/or phenotype closer to the desired in vivo scenario. Thus, these developments in organoid technology have enhanced our ability to model various aspects of lung biology, including pathogenesis of diseases such as chronic obstructive pulmonary disease, pulmonary fibrosis, cystic fibrosis, and infectious disease and host-microbe interactions, in ways that are often difficult to undertake using only in vivo models. In this Review, we summarize the latest developments in lung organoid technology and their applicability for disease modeling and outline their strengths, drawbacks, and potential avenues for future development.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 110,
+   "rcr": 10.469283654591354,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37653024",
+   "doi": "10.1038/s41467-023-40617-y",
+   "title": "Autocrine TGF-β-positive feedback in profibrotic AT2-lineage cells plays a crucial role in non-inflammatory lung fibrogenesis.",
+   "year": 2023,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Enomoto Y",
+    "Katsura H",
+    "Fujimura T",
+    "Ogata A"
+   ],
+   "abstract": "The molecular etiology of idiopathic pulmonary fibrosis (IPF) has been extensively investigated to identify new therapeutic targets. Although anti-inflammatory treatments are not effective for patients with IPF, damaged alveolar epithelial cells play a critical role in lung fibrogenesis. Here, we establish an organoid-based lung fibrosis model using mouse and human lung tissues to assess the direct communication between damaged alveolar type II (AT2)-lineage cells and lung fibroblasts by excluding immune cells. Using this in vitro model and mouse genetics, we demonstrate that bleomycin causes DNA damage and activates p53 signaling in AT2-lineage cells, leading to AT2-to-AT1 transition-like state with a senescence-associated secretory phenotype (SASP). Among SASP-related factors, TGF-β plays an exclusive role in promoting lung fibroblast-to-myofibroblast differentiation. Moreover, the autocrine TGF-β-positive feedback loop in AT2-lineage cells is a critical cellular system in non-inflammatory lung fibrogenesis. These findings provide insights into the mechanism of IPF and potential therapeutic targets.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 109,
+   "rcr": 9.919445961419111,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34798066",
+   "doi": "10.1016/j.stemcr.2021.10.015",
+   "title": "Disease modeling of pulmonary fibrosis using human pluripotent stem cell-derived alveolar organoids.",
+   "year": 2021,
+   "journal": "Stem cell reports",
+   "iso": "Stem Cell Reports",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Suezawa T",
+    "Kanagaki S",
+    "Moriguchi K",
+    "Masui A"
+   ],
+   "abstract": "Although alveolar epithelial cells play a critical role in the pathogenesis of pulmonary fibrosis, few practical in vitro models exist to study them. Here, we established a novel in vitro pulmonary fibrosis model using alveolar organoids consisting of human pluripotent stem cell-derived alveolar epithelial cells and primary human lung fibroblasts. In this human model, bleomycin treatment induced phenotypes such as epithelial cell-mediated fibroblast activation, cellular senescence, and presence of alveolar epithelial cells in abnormal differentiation states. Chemical screening performed to target these abnormalities showed that inhibition of ALK5 or blocking of integrin αVβ6 ameliorated the fibrogenic changes in the alveolar organoids. Furthermore, organoid contraction and extracellular matrix accumulation in the model recapitulated the pathological changes observed in pulmonary fibrosis. This human model may therefore accelerate the development of highly effective therapeutic agents for otherwise incurable pulmonary fibrosis by targeting alveolar epithelial cells and epithelial-mesenchymal interactions.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 77,
+   "rcr": 4.164795564386053,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37487137",
+   "doi": "10.1165/rcmb.2022-0315OC",
+   "title": "Loss of ANT1 Increases Fibrosis and Epithelial Cell Senescence in Idiopathic Pulmonary Fibrosis.",
+   "year": 2023,
+   "journal": "American journal of respiratory cell and molecular biology",
+   "iso": "Am J Respir Cell Mol Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sui J",
+    "Boatz JC",
+    "Shi J",
+    "Hu Q"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is an interstitial lung disease characterized by progressive lung scarring and remodeling. Although treatments exist that slow disease progression, IPF is irreversible, and there is no cure. Cellular senescence, a major hallmark of aging, has been implicated in IPF pathogenesis, and mitochondrial dysfunction is increasingly recognized as a driver of senescence. Adenine nucleotide translocases (ANTs) are abundant mitochondrial ATP-ADP transporters critical for regulating cell fate and maintaining mitochondrial function. We sought to determine how alterations in ANTs influence cellular senescence in pulmonary fibrosis. We found that SLC25A4 (solute carrier family 25 member 4) (ANT1) and SLC25A5 (ANT2) expression is reduced in the lungs of patients with IPF, particularly within alveolar type II (AT2) cells, by single-cell RNA sequencing and tissue staining. Loss of ANT1 by siRNA in lung epithelial cells resulted in increased senescence markers such as β-galactosidase and p21, with a reduction in the ratio of nicotinamide adenine dinucleotide to reduced nicotinamide adenine dinucleotide. Bleomycin-treated ANT1 knockdown cells also had increased senescence markers compared with bleomycin-treated control cells. Loss of ANT1 in AT2 cells resulted in a reduction in alveolar organoid growth, with an increase in p21 by staining. Global loss of ANT1 resulted in worse lung fibrosis and increased senescence in the bleomycin- and asbestos-induced mouse models of pulmonary fibrosis. In summary, loss of ANT1 contributes to IPF pathogenesis through mitoch",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 44,
+   "rcr": 4.352604417025477,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39827460",
+   "doi": "10.1016/j.celrep.2024.115220",
+   "title": "TWEAK-Fn14 signaling protects mice from pulmonary fibrosis by inhibiting fibroblast activation and recruiting pro-regenerative macrophages.",
+   "year": 2025,
+   "journal": "Cell reports",
+   "iso": "Cell Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu L",
+    "Wu P",
+    "Wei Y",
+    "Lu M"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a fatal lung disease characterized by excess accumulation of the extracellular matrix (ECM). The role of macrophage-fibroblast crosstalk in lung fibrogenesis is incompletely understood. Here we found that fibroblast growth factor-inducible molecule 14 (Fn14), the receptor for tumor necrosis factor-like weak inducer of apoptosis (TWEAK) is highly induced in myofibroblasts in the lungs of IPF patients and the bleomycin-induced lung fibrosis model. TWEAK-Fn14 signaling inhibits fibroblast activation and ECM synthesis and induces chemokine expression to recruit monocytes/macrophages into the lung. Fn14 deficiency increases ECM production and impairs macrophage infiltration and differentiation, leading to exacerbated lung fibrosis and impaired alveolar regeneration in a bleomycin model. Interestingly, Fn14 deficiency diminishes an injury-induced SiglecF- CD11b- MHCIIlo intermediate macrophage (IntermM) subpopulation, which promotes alveolar type II (AT2) cell proliferation in organoid cultures. These results collectively demonstrate a protective role of TWEAK-Fn14 signaling in lung fibrosis, highlighting the complexities and multilayered regulation of macrophage-fibroblast crosstalk.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 31,
+   "rcr": 7.550255513027102,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37824216",
+   "doi": "10.1172/jci.insight.164380",
+   "title": "Functional Pdgfra fibroblast heterogeneity in normal and fibrotic mouse lung.",
+   "year": 2023,
+   "journal": "JCI insight",
+   "iso": "JCI Insight",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Trempus CS",
+    "Papas BN",
+    "Sifre MI",
+    "Bortner CD"
+   ],
+   "abstract": "Aberrant fibroblast function plays a key role in the pathogenesis of idiopathic pulmonary fibrosis, a devastating disease of unrelenting extracellular matrix deposition in response to lung injury. Platelet-derived growth factor α-positive (Pdgfra+) lipofibroblasts (LipoFBs) are essential for lung injury response and maintenance of a functional alveolar stem cell niche. Little is known about the effects of lung injury on LipoFB function. Here, we used single-cell RNA-Seq (scRNA-Seq) technology and PdgfraGFP lineage tracing to generate a transcriptomic profile of Pdgfra+ fibroblasts in normal and injured mouse lungs 14 days after bleomycin exposure, generating 11 unique transcriptomic clusters that segregated according to treatment. While normal and injured LipoFBs shared a common gene signature, injured LipoFBs acquired fibrogenic pathway activity with an attenuation of lipogenic pathways. In a 3D organoid model, injured Pdgfra+ fibroblast-supported organoids were morphologically distinct from those cultured with normal fibroblasts, and scRNA-Seq analysis suggested distinct transcriptomic changes in alveolar epithelia supported by injured Pdgfra+ fibroblasts. In summary, while LipoFBs in injured lung have not migrated from their niche and retain their lipogenic identity, they acquire a potentially reversible fibrogenic profile, which may alter the kinetics of epithelial regeneration and potentially contribute to dysregulated repair, leading to fibrosis.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Intramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 29,
+   "rcr": 2.9756814049323923,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38657143",
+   "doi": "10.1165/rcmb.2023-0290OC",
+   "title": "Lipid Deficiency Contributes to Impaired Alveolar Progenitor Cell Function in Aging and Idiopathic Pulmonary Fibrosis.",
+   "year": 2024,
+   "journal": "American journal of respiratory cell and molecular biology",
+   "iso": "Am J Respir Cell Mol Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liang J",
+    "Huang G",
+    "Liu X",
+    "Zhang X"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is an aging-associated interstitial lung disease resulting from repeated epithelial injury and inadequate epithelial repair. Alveolar type II cells (AEC2s) are progenitor cells that maintain epithelial homeostasis and repair the lung after injury. In the current study, we assessed lipid metabolism in AEC2s from human lungs of patients with IPF and healthy donors, as well as AEC2s from bleomycin-injured young and old mice. Through single-cell RNA sequencing, we observed that lipid metabolism-related genes were downregulated in IPF AEC2s and bleomycin-injured mouse AEC2s. Aging aggravated this decrease and hindered recovery of lipid metabolism gene expression in AEC2s after bleomycin injury. Pathway analyses revealed downregulation of genes related to lipid biosynthesis and fatty acid β-oxidation in AEC2s from IPF lungs and bleomycin-injured, old mouse lungs compared with the respective controls. We confirmed decreased cellular lipid content in AEC2s from IPF lungs and bleomycin-injured, old mouse lungs using immunofluorescence staining and flow cytometry. Futhermore, we show that lipid metabolism was associated with AEC2 progenitor function. Lipid supplementation and PPARγ (peroxisome proliferator activated receptor γ) activation promoted progenitor renewal capacity of both human and mouse AEC2s in three-dimensional organoid cultures. Lipid supplementation also increased AEC2 proliferation and expression of SFTPC in AEC2s. In summary, we identified a lipid metabolism deficiency in AEC2s from lungs of patients with IPF and bleomycin-injured",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 27,
+   "rcr": 3.9070794185675415,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38994981",
+   "doi": "10.3390/cells13131129",
+   "title": "Stimuli-Specific Senescence of Primary Human Lung Fibroblasts Modulates Alveolar Stem Cell Function.",
+   "year": 2024,
+   "journal": "Cells",
+   "iso": "Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Melo-Narváez MC",
+    "Bramey N",
+    "See F",
+    "Heinzelmann K"
+   ],
+   "abstract": "Aging is the main risk factor for chronic lung diseases (CLDs) including idiopathic pulmonary fibrosis (IPF) and chronic obstructive pulmonary disease (COPD). Accordingly, hallmarks of aging like cellular senescence are increased in these patients in different lung cell types including fibroblasts. However, little is known about the different triggers that induce a senescence phenotype in different disease backgrounds and its role in CLD pathogenesis. Therefore, we characterized senescence in primary human lung fibroblasts (phLF) from control, IPF, or COPD patients at baseline and after exposure to disease-relevant insults (H2O2, bleomycin, TGF-β1) and studied their capacity to support progenitor cell potential in a lung organoid model. Bulk-RNA sequencing revealed that phLF from IPF and COPD activate different transcriptional programs but share a similar senescence phenotype at baseline. Moreover, H2O2 and bleomycin but not TGF-β1 induced senescence in phLF from different disease origins. Exposure to different triggers resulted in distinct senescence programs in phLF characterized by different SASP profiles. Finally, co-culture with bleomycin- and H2O2-treated phLF reduced the progenitor cell potential of alveolar epithelial progenitor cells. In conclusion, phLF from COPD and IPF share a conserved senescence response that varies depending on the insult and impairs alveolar epithelial progenitor capacity ex vivo.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 19,
+   "rcr": 2.7650075816259885,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33122472",
+   "doi": "10.15283/ijsc20093",
+   "title": "Organoid Model in Idiopathic Pulmonary Fibrosis.",
+   "year": 2021,
+   "journal": "International journal of stem cells",
+   "iso": "Int J Stem Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lee J",
+    "Kim JH",
+    "Hong SH",
+    "Yang SR"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a chronic, progressive- fibrosing disease characterized by extensive deposition of extracellular matrix (ECM), scarring of the lung parenchyma. Despite increased awareness of IPF, etiology and physiological mechanism of IPF are unclear. Therefore, preclinical model will require relevant and recapitulative features of IPF. Recently, pluripotent stem cells (PSC)-based organoid studies are emerging as an alternative approach able to recapitulate tissue architecture with remarkable fidelity. Moreover, these biomimetic tissue models can be served to investigate the mechanisms of diverse disease progression. In this review, we will overview the current organoids technology for human disease modeling including lung organoids for IPF.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 17,
+   "rcr": 0.9309725237412887,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

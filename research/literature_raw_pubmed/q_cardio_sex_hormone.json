@@ -1,0 +1,302 @@
+{
+ "query": "sex differences QT interval repolarization estrogen testosterone",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32124531",
+   "doi": "10.1111/bju.15042",
+   "title": "Testosterone replacement therapy reduces biochemical recurrence after radical prostatectomy.",
+   "year": 2020,
+   "journal": "BJU international",
+   "iso": "BJU Int",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ahlering TE",
+    "My Huynh L",
+    "Towe M",
+    "See K"
+   ],
+   "abstract": "To evaluate risk of prostate cancer biochemical recurrence (BCR) after radical prostatectomy (RP) in men receiving vs not receiving testosterone replacement therapy (TRT). A total of 850 patients underwent RP by a single surgeon. All patients had preoperative testosterone and sex hormone-binding globulin levels determined; free testosterone was calculated prospectively. In all, 152 (18%) patients with low preoperative calculated free testosterone (cFT) levels and delayed postoperative sexual function recovery were placed on TRT and proportionately matched to 419 control patients by pathological Gleason Grade Group (GGG) and stage. Rates and time to BCR [two consecutive prostate-specific antigen (PSA) levels of ≥0.2 ng/mL] were compared in univariate and multivariate regression; Cox regression was used to generate a survival function at the mean of covariates. The median follow-up was 3.5 years. There were no statistically significant differences in demographics or general health complications between groups. BCR occurred in 11/152 (7.2%) and 53/419 (12.6%) patients in the TRT and control groups, respectively. In adjusted time-to-event analysis, TRT was an independent predictor of recurrence-free survival. After accounting for GGG, pathological stage, preoperative PSA level, and cFT, patients on TRT were ~54% less likely to recur (hazard ratio 0.54, 95% confidence interval 0.292-0.997). In men destined to recur, TRT delayed time to recurrence by an average of 1.5 years. In our experience, TRT after RP significantly reduced BCR and delayed time to BCR. There was no identifiab",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 33,
+   "rcr": 1.7908408336697947,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39265649",
+   "doi": "10.1016/j.fertnstert.2024.09.018",
+   "title": "Association between sleep quality and ovarian reserve in women of reproductive age: a cross-sectional study.",
+   "year": 2025,
+   "journal": "Fertility and sterility",
+   "iso": "Fertil Steril",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lin Y",
+    "Chen Y",
+    "Lin Y",
+    "Xin S"
+   ],
+   "abstract": "To evaluate the association between sleep quality and ovarian reserve among women of reproductive age. Cross-sectional study. A total of 1,070 female participants aged 20-40 years enrolled from February 2023 to January 2024. Not applicable. A questionnaire was administered to the participants to collect baseline information related to reproductive and lifestyle factors. Pittsburgh Sleep Quality Index (PSQI) was used to measure sleep quality. The assessment was conducted on ovarian reserve, including total antral follicle count (AFC), antimüllerian hormone (AMH) level, and basal sex hormone level. The study sample of 1,070 women had a mean age of 31.67 ± 4.41 years. A total of 314 participants (29.35%) were classified under the poor sleep group (PSQI score >5). Significant differences were observed in the follicle-stimulating hormone (FSH), luteinizing hormone, estradiol, testosterone, AFC, and AMH between the two groups. The poor sleep group exhibited significantly lower levels of AMH and AFC. The FSH levels in the poor sleep group were higher. After the adjustment for confounding factors, multivariate regression analysis results indicated that the per unit increase in PSQI score was associated with increased odds of diminished ovarian reserve (adjusted odds ratio [AOR] of 1.28 for AMH <1.1 ng/mL; 95% confidence interval [CI], 1.20-1.37; AFC <7; AOR, 1.34; 95% CI, 1.25-1.43; FSH ≥10 mIU/mL; AOR, 1.16; 95% CI, 1.08-1.25; AMH <1.1 ng/mL or AFC <7 or FSH ≥10 mIU/mL; AOR, 1.29; 95% CI, 1.22-1.37). Compared with the PSQI ≤5 group, subjects with PSQI >5 had increased odds of dimi",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 9.212426767068335,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 9.2"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34011557",
+   "doi": "10.1158/1078-0432.CCR-21-0480",
+   "title": "Adjuvant Low-dose Statin Use after Radical Prostatectomy: The PRO-STAT Randomized Clinical Trial.",
+   "year": 2021,
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "iso": "Clin Cancer Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jeong IG",
+    "Lim B",
+    "Yun SC",
+    "Lim JH"
+   ],
+   "abstract": "Statin use is reportedly associated with the risk of prostate cancer, outcomes after treatment, and prostate cancer-specific mortality. We sought to determine the efficacy of adjuvant atorvastatin in prostate cancer after radical prostatectomy. In this randomized, double-blind trial, we assigned patients with pathologic high-risk prostate cancer to receive either low-dose atorvastatin (20 mg/day, n = 183) or placebo (n = 181) for 1 year after radical prostatectomy. The primary endpoint was the 1-year biochemical recurrence rate. The secondary endpoints included the 5-year biochemical recurrence-free survival and changes in lipid, testosterone, and sex hormone binding globulin levels. From October 2012 through January 2019, a total of 364 patients underwent randomization. Among 59 total primary end points, 30 (16.4%) and 29 (16.0%) occurred in the atorvastatin and placebo groups, respectively. Atorvastatin did not significantly reduce the primary endpoint of 1-year biochemical recurrence [HR, 0.96; 95% confidence interval (CI), 0.58-1.60]. During a median follow-up of 24 months, 131 patients experienced biochemical recurrence (68 in the atorvastatin group and 63 in the placebo group), representing Kaplan-Meier estimated event rates of 24.0% and 25.4% in the atorvastatin and placebo groups, respectively, at 24 months (HR, 1.00; 95% CI, 0.71-1.41). We observed no significant between-group differences in the testosterone and sex hormone binding globulin levels. Among patients with high-risk pathologic features after radical prostatectomy for prostate cancer, 1-year adjuvant use",
+   "ptypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 1.4009154851387977,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34742731",
+   "doi": "10.1016/j.athoracsur.2021.09.060",
+   "title": "Lung Cancer in Women.",
+   "year": 2022,
+   "journal": "The Annals of thoracic surgery",
+   "iso": "Ann Thorac Surg",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Tsai LL",
+    "Chu NQ",
+    "Blessing WA",
+    "Moonsamy P"
+   ],
+   "abstract": "Lung cancer is the leading cause of cancer-related death for women in the United States. Clinical characteristics, histology, epidemiology, and treatment responses are unique for women with lung cancer. A literature search of Medline publications from 1989 to 2021 was conducted for lung cancer in women. Subsequent narrative review focused on identified differences in risk factors, diagnosis, and treatment of importance to the surgical care of these patients. Studies investigating lung cancer in which sex differences were explored demonstrated differences in risk factors, histology, and treatment response among women, with a significant postsurgical survival advantage over men (41.8 months vs 26.8 months, P = .007) and greater clinical benefit from anti-PD-1 combined with chemotherapy (hazard ratio, 0.44; 95% confidence interval, 0.25-0.76) compared with men (hazard ratio, 0.76; 95% confidence interval, 0.64-0.91). Smoking remains a dominant risk factor, and multiple clinical trials suggest lung cancer screening provides greater benefit for women. However young nonsmoking patients with lung cancer are 2-fold more likely to be female, advocating for broader sex-based screening criteria. Potential roles of genetic mutations, estrogen signaling, and infectious elements in sex-based differences in presentation, histology, prognosis, and treatment response are explored. Overall much remains unknown regarding how sex influences lung cancer risk, treatment decisions, and outcomes. However evidence of specific differences in presentation, environmental risk, molecular drivers, and m",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 20,
+   "rcr": 1.2675190848449867,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37082456",
+   "doi": "10.3389/fcvm.2023.1164028",
+   "title": "Sex differences in long QT syndrome.",
+   "year": 2023,
+   "journal": "Frontiers in cardiovascular medicine",
+   "iso": "Front Cardiovasc Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Díez-Escuté N",
+    "Arbelo E",
+    "Martínez-Barrios E",
+    "Cerralbo P"
+   ],
+   "abstract": "Long QT Syndrome (LQTS) is a rare, inherited channelopathy characterized by cardiac repolarization dysfunction, leading to a prolonged rate-corrected QT interval in patients who are at risk for malignant ventricular tachyarrhythmias, syncope, and even sudden cardiac death. A complex genetic origin, variable expressivity as well as incomplete penetrance make the diagnosis a clinical challenge. In the last 10 years, there has been a continuous improvement in diagnostic and personalized treatment options. Therefore, several factors such as sex, age diagnosis, QTc interval, and genetic background may contribute to risk stratification of patients, but it still currently remains as a main challenge in LQTS. It is widely accepted that sex is a risk factor itself for some arrhythmias. Female sex has been suggested as a risk factor in the development of malignant arrhythmias associated with LQTS. The existing differences between the sexes are only manifested after puberty, being the hormones the main inducers of arrhythmias. Despite the increased risk in females, no more than 10% of the available publications on LQTS include sex-related data concerning the risk of malignant arrhythmias in females. Therein, the relevance of our review data update concerning women and LQTS.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 18,
+   "rcr": 2.3147044895709588,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40058626",
+   "doi": "10.1016/j.joca.2025.02.782",
+   "title": "The association between endogenous sex hormones and knee osteoarthritis in women: A population-based cohort study.",
+   "year": 2025,
+   "journal": "Osteoarthritis and cartilage",
+   "iso": "Osteoarthritis Cartilage",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang J",
+    "Yin J",
+    "Zhang X",
+    "Wang J"
+   ],
+   "abstract": "To describe the associations of endogenous sex hormones with the prevalence and occurrence of knee osteoarthritis (KOA) in women. We included 178,280 women (mean 56.0 years) from the UK Biobank who had data on sex hormone-binding globulin (SHBG), testosterone, or estradiol at baseline. Outcomes were the prevalence of KOA at baseline and incident KOA during the follow-up. We performed logistic regression and accelerated failure time models to explore the linear and nonlinear associations between endogenous sex hormone levels (per 1 standard deviation [SD] and in quartiles) and the prevalence and occurrence of KOA. At baseline, women with higher testosterone levels were less likely to have KOA (odds ratios=0.91 per 1 SD increase in testosterone, 95% confidence interval 0.87-0.96). No evidence for disparity differences in SHBG or estradiol between women with and without KOA was found. For participants without KOA at baseline, the time to incident KOA was extended in women with higher testosterone at baseline (time ratio=1.04 per 1 SD increase in testosterone, 95% confidence interval 1.01-1.06) during a median follow-up of 13.6 years. We did not find evidence of nonlinear associations of sex hormones with the prevalence and occurrence of KOA after adjustment for multiple comparisons. In middle-aged and older women, the risk of KOA is inversely associated with endogenous testosterone but not with SHBG or estradiol.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 2.205281410072272,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33599137",
+   "doi": "10.1161/JAHA.120.020300",
+   "title": "The Role of Testosterone and Gonadotropins in Arrhythmogenesis.",
+   "year": 2021,
+   "journal": "Journal of the American Heart Association",
+   "iso": "J Am Heart Assoc",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Vink AS",
+    "Postema PG"
+   ],
+   "abstract": "",
+   "ptypes": [
+    "Editorial",
+    "Comment"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 0.5764263686869356,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34857877",
+   "doi": "10.1038/s41390-021-01877-w",
+   "title": "QTc intervals are not prolonged in former ELBW infants at pre-adolescent age.",
+   "year": 2022,
+   "journal": "Pediatric research",
+   "iso": "Pediatr Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Salaets T",
+    "Raaijmakers A",
+    "Zhang ZY",
+    "Yu YL"
+   ],
+   "abstract": "Whether preterm birth is associated with cardiac conduction or repolarization abnormalities in later life is still poorly explored, with conflicting data on QTc prolongation in former extreme low birth weight (ELBW, &lt;1000 g) infants. Twelve lead electrocardiograms (ECG) at rest, collected in the PREMATurity as predictor of children's Cardiovascular-renal Health (PREMATCH) study in former ELBW cases and term controls during pre-adolescence (8-14 years) were analyzed on corrected QT time (QTc, Bazett) and QT dispersion (QTd). ECG findings were compared between groups (Mann-Whitney), and associations with clinical and biochemical findings were explored (Spearman). In ELBW cases, associations between QTc and perinatal characteristics (at birth, neonatal stay) were explored (Mann-Whitney, Spearman). QTc and QTd were similar between 93 ELBW cases and 87 controls [409 (range 360-465) versus 409 (337-460); 40 (0-100) versus 39 (0-110)] ms. Age, height, weight, or body mass index were not associated with the QTc interval, while female sex (median difference 11.4 ms) and lower potassium (r = -0.26) were associated with longer QTc interval. We could not observe any significant association between QTc interval and perinatal characteristics. There were no differences in QTc or QTd between ELBW and term controls in ECGs at rest in pre-adolescents. This study aimed to assess the differences in QTc and QTd intervals between extreme low birth weight infants (ELBW) and term controls in electrocardiographic measurements at rest during pre-adolescence. This analysis confirmed the absence of",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Observational Study"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.20133976229505834,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 4.5 y"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33622299",
+   "doi": "10.1186/s12889-021-10446-z",
+   "title": "Testosterone and occupational burnout in professional male firefighters.",
+   "year": 2021,
+   "journal": "BMC public health",
+   "iso": "BMC Public Health",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Vinnikov D",
+    "Romanova Z",
+    "Kapanova G",
+    "Raushanova A"
+   ],
+   "abstract": "Very little is known about the biologic predictors of the occupational burnout in firefighters. The aim of this study was to characterize testosterone profile of active firefighters and quantify its association with three domains of the occupational burnout. We enrolled 100 firefighters (median age 28 (interquartile range (IQR) 9.8) years with 5 (IQR 9) years in service) of three fire departments in Almaty, Kazakhstan. Demographics, smoking status, health-related quality of life (HRQL) and burnout scores of Maslach Burnout Inventory were assessed using a questionnaire, while total blood testosterone was measured in venous blood. Logistic regression models were used to quantify the association of blood testosterone with each burnout domain in the adjusted for confounders models. The median blood testosterone level was 14 (IQR 3.5) nmol/l and was only predicted by age (beta - 0.14, p < 0.01, 79% power). There were no differences in blood testosterone levels between occupational groups (Group 1 (firefighters), 14.6 (IQR 3.4); Group 2 (fire truck drivers), 14.7 (IQR 5.6); Group 3 (shift commanders, division heads, department managers and engineers), 14 (IQR 4.1) nmol/l, Kruskal-Wallis p = 0.32) or departments. Testosterone could not predict EX or CY, but had a negative association with PE score reflecting more burnout (odds ratio 1.18 (95% confidence interval 1.01;1.38)), adjusted for age, mental component of HRQL and education. Firefighters with higher testosterone may develop burnout in PE earlier, and this should be considered for proper work placement within the rescue syst",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.2346962201910271,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 5.5 y"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32365474",
+   "doi": "10.3390/jcm9051281",
+   "title": "Luteinizing Hormone Levels Relate to the Unfavorable Pathology of Prostate Cancer.",
+   "year": 2020,
+   "journal": "Journal of clinical medicine",
+   "iso": "J Clin Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Choi SY",
+    "Chi BH",
+    "Lee W",
+    "Lim B"
+   ],
+   "abstract": "This study analyzed the association between sex hormone concentrations and stage/condition in patients with prostate cancer. The concentrations of sex hormones, including testosterone (total, free, and bioavailable), sex hormone-binding globulin (SHBG), luteinizing hormone (LH), and follicle-stimulating hormone (FSH), were measured in 415 patients diagnosed with prostate cancer. Differences in serum hormone concentrations after receiving androgen deprivation therapy (ADT) and after withdrawal from ADT were evaluated. Pathologic characteristics were assessed in the 225 patients unexposed to ADT with a history of radical prostatectomy. Logistic regression analysis was performed to identify factors predictive of unfavorable pathology (Grade ≥3, ≥T3a, or N1). Of the 415 prostate cancer patients, 130 (31.3%) were assessed before treatment, 171 (41.2%) after surgery, 35 (8.4%) after biochemical recurrence, and 59 (14.2%) during ADT, whereas 20 (4.8%) had castration-resistant prostate cancer. FSH was significantly lower after compared to before prostatectomy (3.229 ± 4.486 vs. 5.941 ± 7.044 mIU/mL, p < 0.001). LH, FSH, and testosterone decreased significantly 3 months after starting ADT, but increased 3 months after ADT withdrawal, whereas SHBG was unchanged. Multivariate analysis showed that high LH (odds ratio [OR]: 1.59, 95% confidence interval [CI]: 1.03-2.47, p = 0.0376) and prostate-specific antigen (PSA) (OR: 1.13, 95% CI: 1.03-1.24, p = 0.0133) concentrations were significantly associated with a high risk of unfavorable pathology. Sex hormones, including LH, FSH, and testo",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.05769969158754597,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 6.5 y"
+   ]
+  }
+ ]
+}

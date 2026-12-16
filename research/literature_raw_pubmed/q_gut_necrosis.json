@@ -1,0 +1,305 @@
+{
+ "query": "necroptosis apoptosis intestinal epithelial barrier",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32362323",
+   "doi": "10.1016/j.immuni.2020.04.002",
+   "title": "FADD and Caspase-8 Regulate Gut Homeostasis and Inflammation by Controlling MLKL- and GSDMD-Mediated Death of Intestinal Epithelial Cells.",
+   "year": 2020,
+   "journal": "Immunity",
+   "iso": "Immunity",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Schwarzer R",
+    "Jiao H",
+    "Wachsmuth L",
+    "Tresch A"
+   ],
+   "abstract": "Pathways controlling intestinal epithelial cell (IEC) death regulate gut immune homeostasis and contribute to the pathogenesis of inflammatory bowel diseases. Here, we show that caspase-8 and its adapter FADD act in IECs to regulate intestinal inflammation downstream of Z-DNA binding protein 1 (ZBP1)- and tumor necrosis factor receptor-1 (TNFR1)-mediated receptor interacting protein kinase 1 (RIPK1) and RIPK3 signaling. Mice with IEC-specific FADD or caspase-8 deficiency developed colitis dependent on mixed lineage kinase-like (MLKL)-mediated epithelial cell necroptosis. However, MLKL deficiency fully prevented ileitis caused by epithelial caspase-8 ablation, but only partially ameliorated ileitis in mice lacking FADD in IECs. Our genetic studies revealed that caspase-8 and gasdermin-D (GSDMD) were both required for the development of MLKL-independent ileitis in mice with epithelial FADD deficiency. Therefore, FADD prevents intestinal inflammation downstream of ZBP1 and TNFR1 by inhibiting both MLKL-induced necroptosis and caspase-8-GSDMD-dependent pyroptosis-like death of epithelial cells.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 249,
+   "rcr": 10.129966107197815,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34556638",
+   "doi": "10.1038/s41419-021-04151-3",
+   "title": "TNF-α synergises with IFN-γ to induce caspase-8-JAK1/2-STAT1-dependent death of intestinal epithelial cells.",
+   "year": 2021,
+   "journal": "Cell death & disease",
+   "iso": "Cell Death Dis",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Woznicki JA",
+    "Saini N",
+    "Flood P",
+    "Rajaram S"
+   ],
+   "abstract": "Rewiring of host cytokine networks is a key feature of inflammatory bowel diseases (IBD) such as Crohn's disease (CD). Th1-type cytokines-IFN-γ and TNF-α-occupy critical nodes within these networks and both are associated with disruption of gut epithelial barrier function. This may be due to their ability to synergistically trigger the death of intestinal epithelial cells (IECs) via largely unknown mechanisms. In this study, through unbiased kinome RNAi and drug repurposing screens we identified JAK1/2 kinases as the principal and nonredundant drivers of the synergistic killing of human IECs by IFN-γ/TNF-α. Sensitivity to IFN-γ/TNF-α-mediated synergistic IEC death was retained in primary patient-derived intestinal organoids. Dependence on JAK1/2 was confirmed using genetic loss-of-function studies and JAK inhibitors (JAKinibs). Despite the presence of biochemical features consistent with canonical TNFR1-mediated apoptosis and necroptosis, IFN-γ/TNF-α-induced IEC death was independent of RIPK1/3, ZBP1, MLKL or caspase activity. Instead, it involved sustained activation of JAK1/2-STAT1 signalling, which required a nonenzymatic scaffold function of caspase-8 (CASP8). Further modelling in gut mucosal biopsies revealed an intercorrelated induction of the lethal CASP8-JAK1/2-STAT1 module during ex vivo stimulation of T cells. Functional studies in CD-derived organoids using inhibitors of apoptosis, necroptosis and JAKinibs confirmed the causative role of JAK1/2-STAT1 in cytokine-induced death of primary IECs. Collectively, we demonstrate that TNF-α synergises with IFN-γ to kill I",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 169,
+   "rcr": 9.685802751794949,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32732131",
+   "doi": "10.1016/j.semcdb.2020.06.014",
+   "title": "RIPK protein kinase family: Atypical lives of typical kinases.",
+   "year": 2021,
+   "journal": "Seminars in cell & developmental biology",
+   "iso": "Semin Cell Dev Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cuny GD",
+    "Degterev A"
+   ],
+   "abstract": "Receptor Interacting Protein Kinases (RIPKs) are a family of Ser/Thr/Tyr kinases whose functions, regulation and pathophysiologic roles have remained an enigma for a long time. In recent years, these proteins garnered significant interest due to their roles in regulating a variety of host defense functions including control of inflammatory gene expression, different forms of cell death, and cutaneous and intestinal barrier functions. In addition, there is accumulating evidence that while these kinases seemingly follow typical kinase blueprints, their functioning in cells can take forms that are atypical for protein kinases. Lastly, while these kinases generally belong to distinct areas of innate immune regulation, there are emerging overarching themes that may unify the functions of this kinase family. Our review seeks to discuss the biology of RIPKs, and how typical and atypical features of this family informs the activity of a rapidly growing repertoire of RIPK inhibitors.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 72,
+   "rcr": 4.0562608063931505,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39643069",
+   "doi": "10.1016/j.phrs.2024.107538",
+   "title": "Epithelial mitochondrial fission-mediated PANoptosis is crucial for ulcerative colitis and its inhibition by saquinavir through Drp1.",
+   "year": 2024,
+   "journal": "Pharmacological research",
+   "iso": "Pharmacol Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ye Z",
+    "Deng M",
+    "Yang Y",
+    "Song Y"
+   ],
+   "abstract": "Ulcerative colitis (UC) is characterized by increased cell death in intestinal epithelial cell (IEC), which compromises gut barrier function and activates inflammation. Aberrant mitochondrial dynamics have been implicated in various forms of cell death, but it is currently unclear if they play a role in IEC death and colitis pathogenesis. This study aims to investigate the contribution of aberrant mitochondrial dynamics to colitis progression using cellular models, animal models, and clinical samples. The results revealed that IEC in mice with Dextran sulfate sodium salt (DSS)-induced colitis exhibited dynamin-related protein 1 (Drp1)-mediated mitochondrial fission and Z-DNA binding protein 1 (ZBP1)-dependent PANoptosis, which is a combination of apoptosis, necroptosis, and pyroptosis. However, these processes and the pathogenesis of DSS-induced colitis were significantly attenuated in IEC-specific Drp1 heterozygous knockout mice. Importantly, ZBP1-PANoptosis and Drp1-mediated mitochondrial fission were observed in IEC of UC patients, exhibiting a positive correlation with disease severity. Mechanistically, hyperactivated mitochondrial fission induced mitochondrial reactive oxygen species production leading to PANoptosis through ZBP1 sulfenylation at Cys327 independently of its Zα domain. Saquinavir, an FDA-approved drug identified through in-silico screening alongside in vivo and in vitro experiments, inhibits mitochondrial fission thereby enhancing therapeutic efficacy in mice with colitis.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 43,
+   "rcr": 5.684124306309784,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 5.7"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38503474",
+   "doi": "10.1136/ard-2023-224491",
+   "title": "Expression of HIF1α in intestinal epithelium restricts arthritis inflammation by inhibiting RIPK3-induced cell death machinery.",
+   "year": 2024,
+   "journal": "Annals of the rheumatic diseases",
+   "iso": "Ann Rheum Dis",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lyu P",
+    "Wen J",
+    "Zhang W",
+    "Liu N"
+   ],
+   "abstract": "To investigate the mechanism by which intestinal epithelial cell (IEC) death induces arthritis. IEC death was assessed by staining for necroptosis and apoptosis markers and fluorescence in situ hybridisation at different time points during collagen-induced arthritis (CIA). During the development of CIA, messenger RNA (mRNA) sequencing was performed, followed by Gene Ontology enrichment analysis of differentially expressed genes. Mice deficient for hypoxia-inducible factor 1α (Hif1a) in IECs (Hif1a ∆IEC) were generated and induced for arthritis. mRNA sequencing, chromatin immunoprecipitated (ChIP) DNA sequencing and ChIP-qualitative PCR were performed on IECs from Hif1a ∆IEC mice and littermate controls. Effects of HIF1α stabilisation by inhibition of prolyl hydroxylase domain-containing enzymes and treatment with the inhibitor of receptor-interacting protein kinase-3 (RIPK3) were tested in intestinal organoids and in CIA. IEC underwent apoptotic and necroptotic cell death at the onset of arthritis, leading to impaired gut barrier function. HIF1α was identified as one of the most upregulated genes in IECs during the onset of arthritis. Deletion of Hif1a in IEC enhanced IEC necroptosis, triggered intestinal inflammation and exacerbated arthritis. HIF1α was found to be a key transcriptional repressor for the necroptosis-inducing factor RIPK3. Enhanced RIPK3 expression, indicating necroptosis, was also found in the intestinal epithelium of patients with new-onset rheumatoid arthritis. Therapeutic stabilisation of HIF1α as well as small-molecule-based RIPK3 inhibition rescued in",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 35,
+   "rcr": 5.243298928024799,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 5.2"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39239759",
+   "doi": "10.3892/ijo.2024.5687",
+   "title": "NLRC4, inflammation and colorectal cancer (Review).",
+   "year": 2024,
+   "journal": "International journal of oncology",
+   "iso": "Int J Oncol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Tong G",
+    "Shen Y",
+    "Li H",
+    "Qian H"
+   ],
+   "abstract": "Chronic inflammation is recognized as a major risk factor for cancer and is involved in every phase of the disease. Inflammasomes are central to the inflammatory response and play a crucial role in cancer development. The present review summarizes the role of Nod‑like receptor C4 (NLRC4) in inflammation and colorectal cancer (CRC). Reviews of the literature were conducted using Web of Science, PubMed and CNKI, with search terms including 'NLRC4', 'colorectal cancer', 'auto‑inflammatory diseases' and 'prognosis'. Variants of NLRC4 can cause recessive immune dysregulation and autoinflammation or lead to ulcerative colitis as a heterozygous risk factor. Additionally, genetic mutations in inflammasome components may increase susceptibility to cancer. NLRC4 is considered a tumor suppressor in CRC. The role of NLRC4 in CRC signaling pathways is currently understood to involve five key aspects (caspase 1, NLRP3/IL‑8, IL‑1β/IL‑1, NAIP and p53). The mechanisms by which NLRC4 is involved in CRC are considered to be threefold (through pyroptosis, apoptosis, necroptosis and PANoptosis; regulating the immune response; and protecting intestinal epithelial cells to prevent CRC). However, the impact of NLRC4 mutations on CRC remains unclear. In conclusion, NLRC4 is a significant inflammasome that protects against CRC through various signaling pathways and mechanisms. The association between NLRC4 mutations and CRC warrants further investigation.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 22,
+   "rcr": 2.897456524997091,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.9"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38783091",
+   "doi": "10.1038/s41418-024-01313-6",
+   "title": "The importance of murine phospho-MLKL-S345 in situ detection for necroptosis assessment in vivo.",
+   "year": 2024,
+   "journal": "Cell death and differentiation",
+   "iso": "Cell Death Differ",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kelepouras K",
+    "Saggau J",
+    "Varanda AB",
+    "Zrilic M"
+   ],
+   "abstract": "Necroptosis is a caspase-independent modality of cell death implicated in many inflammatory pathologies. The execution of this pathway requires the formation of a cytosolic platform that comprises RIPK1 and RIPK3 which, in turn, mediates the phosphorylation of the pseudokinase MLKL (S345 in mouse). The activation of this executioner is followed by its oligomerisation and accumulation at the plasma-membrane where it leads to cell death via plasma-membrane destabilisation and consequent permeabilisation. While the biochemical and cellular characterisation of these events have been amply investigated, the study of necroptosis involvement in vivo in animal models is currently limited to the use of Mlkl-/- or Ripk3-/- mice. Yet, even in many of the models in which the involvement of necroptosis in disease aetiology has been genetically demonstrated, the fundamental in vivo characterisation regarding the question as to which tissue(s) and specific cell type(s) therein is/are affected by the pathogenic necroptotic death are missing. Here, we describe and validate an immunohistochemistry and immunofluorescence-based method to reliably detect the phosphorylation of mouse MLKL at serine 345 (pMLKL-S345). We first validate the method using tissues derived from mice in which Caspase-8 (Casp8) or FADD are specifically deleted from keratinocytes, or intestinal epithelial cells, respectively. We next demonstrate the presence of necroptotic activation in the lungs of SARS-CoV-infected mice and in the skin and spleen of mice bearing a Sharpin inactivating mutation. Finally, we exclude necro",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 19,
+   "rcr": 2.285495574344007,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37409125",
+   "doi": "10.3389/fimmu.2023.1203903",
+   "title": "Breaking bad: necroptosis in the pathogenesis of gastrointestinal diseases.",
+   "year": 2023,
+   "journal": "Frontiers in immunology",
+   "iso": "Front Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Patankar JV",
+    "Bubeck M",
+    "Acera MG",
+    "Becker C"
+   ],
+   "abstract": "A delicate balance between programmed cell death and proliferation of intestinal epithelial cells (IEC) exists in the gut to maintain homeostasis. Homeostatic cell death programs such as anoikis and apoptosis ensure the replacement of dead epithelia without overt immune activation. In infectious and chronic inflammatory diseases of the gut, this balance is invariably disturbed by increased levels of pathologic cell death. Pathological forms of cell death such as necroptosis trigger immune activation barrier dysfunction, and perpetuation of inflammation. A leaky and inflamed gut can thus become a cause of persistent low-grade inflammation and cell death in other organs of the gastrointestinal (GI) tract, such as the liver and the pancreas. In this review, we focus on the advances in the molecular and cellular understanding of programmed necrosis (necroptosis) in tissues of the GI tract. In this review, we will first introduce the reader to the basic molecular aspects of the necroptosis machinery and discuss the pathways leading to necroptosis in the GI system. We then highlight the clinical significance of the preclinical findings and finally evaluate the different therapeutic approaches that attempt to target necroptosis against various GI diseases. Finally, we review the recent advances in understanding the biological functions of the molecules involved in necroptosis and the potential side effects that may occur due to their systemic inhibition. This review is intended to introduce the reader to the core concepts of pathological necroptotic cell death, the signaling pathw",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 14,
+   "rcr": 1.3509561891245858,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41125892",
+   "doi": "10.1038/s41586-025-09645-0",
+   "title": "Enteropathogenic bacteria evade ROCK-driven epithelial cell extrusion.",
+   "year": 2025,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Luchetti G",
+    "Miner MV",
+    "Peterson RM",
+    "Scott WP"
+   ],
+   "abstract": "Diverse pathogen-encoded virulence factors disable apoptosis, pyroptosis or necroptosis, the host cell death programs that remove infected cells1. In the intestine, the extrusion of infected cells into the lumen for elimination provides an additional layer of host defence, but no virulence mechanisms that target the cytoskeletal changes required are known2. Here we show that the Escherichia coli ubiquitin ligase NleL is an inhibitor of intestinal epithelial cell (IEC) extrusion, targeting caspase-4, ROCK1 and ROCK2 for proteasomal degradation. Genetic deletion of Rock1 and Rock2 from cultured IECs diminished inflammasome-induced IEC extrusion. Moreover, mice with Rock1- and Rock2-deficient IECs were less effective than wild-type mice at constraining the numbers of Citrobacter rodentium in the colon. Notably, NleL-deficient C. rodentium triggered more IEC extrusion than did wild-type C. rodentium, resulting in diminished colonization of the colon in infected mice. Our work highlights a host-pathogen arms race focused on dynamic regulation of the host epithelial barrier.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 1.2959907054243263,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41377584",
+   "doi": "10.1016/j.mtbio.2025.102583",
+   "title": "Enhanced oral nanomedicine utilizing biomineralized oncolytic virus for synergistic gastrointestinal cancer therapy.",
+   "year": 2025,
+   "journal": "Materials today. Bio",
+   "iso": "Mater Today Bio",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hu Z",
+    "Sun Y",
+    "Yu S",
+    "Zheng F"
+   ],
+   "abstract": "Oncolytic viruses (OVs) represent a promising nanomedicine strategy for cancer therapy, yet their clinical application-particularly via oral administration-remains challenging due to degradation by digestive enzymes and neutralization by antibodies in the gastrointestinal tract. To address this, we developed a biomineralized cancer membrane-coated oncolytic adenovirus (CaCO3@CM-OA) with enhanced resistance to enzymatic and immune clearance, significantly improving tumor-targeting efficiency. In colorectal and pancreatic cancer models, this engineered virus induced potent anti-tumor effects via G2/M phase arrest, mediated by p53 phosphorylation and p21 upregulation, while suppressing epithelial-mesenchymal transition (EMT) through downregulation of N-cadherin, vimentin, and α-SMA. Furthermore, the virus triggered multimodal regulated cell death, including mitochondrial apoptosis, autophagy, and necroptosis, accompanied by immunogenic cell death (ICD) markers such as ATP release, calreticulin exposure, and HMGB1 translocation, indicating robust immune activation. Transcriptomic analysis further revealed downregulation of pro-survival genes (e.g., RHBDD2) and modulation of proliferation-related (e.g., ZMYND10, CDC27, ST7) and endocytosis-related (SNX11) genes, elucidating its multifaceted mechanism. This study highlights the potential of biomineralized OVs to overcome oral delivery barriers and enhance therapeutic efficacy in gastrointestinal cancers. By inducing synergistic cell death and immune activation, this strategy provides a foundation for clinical translation and iden",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.25870107352002325,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

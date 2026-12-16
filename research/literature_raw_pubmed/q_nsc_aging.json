@@ -1,0 +1,304 @@
+{
+ "query": "aging neural stem cell quiescence neurogenesis decline",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "35902958",
+   "doi": "10.1186/s13287-022-03054-0",
+   "title": "Clinical application of mesenchymal stem cell in regenerative medicine: a narrative review.",
+   "year": 2022,
+   "journal": "Stem cell research & therapy",
+   "iso": "Stem Cell Res Ther",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Margiana R",
+    "Markov A",
+    "Zekiy AO",
+    "Hamza MU"
+   ],
+   "abstract": "The multipotency property of mesenchymal stem cells (MSCs) has attained worldwide consideration because of their immense potential for immunomodulation and their therapeutic function in tissue regeneration. MSCs can migrate to tissue injury areas to contribute to immune modulation, secrete anti-inflammatory cytokines and hide themselves from the immune system. Certainly, various investigations have revealed anti-inflammatory, anti-aging, reconstruction, and wound healing potentials of MSCs in many in vitro and in vivo models. Moreover, current progresses in the field of MSCs biology have facilitated the progress of particular guidelines and quality control approaches, which eventually lead to clinical application of MSCs. In this literature, we provided a brief overview of immunoregulatory characteristics and immunosuppressive activities of MSCs. In addition, we discussed the enhancement, utilization, and therapeutic responses of MSCs in neural, liver, kidney, bone, heart diseases, and wound healing.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 350,
+   "rcr": 31.732934037901117,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34672693",
+   "doi": "10.1126/science.abl5163",
+   "title": "Impact of neurodegenerative diseases on human adult hippocampal neurogenesis.",
+   "year": 2021,
+   "journal": "Science (New York, N.Y.)",
+   "iso": "Science",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Terreros-Roncal J",
+    "Moreno-Jiménez EP",
+    "Flor-García M",
+    "Rodríguez-Moreno CB"
+   ],
+   "abstract": "Disrupted hippocampal performance underlies psychiatric comorbidities and cognitive impairments in patients with neurodegenerative disorders. To understand the contribution of adult hippocampal neurogenesis (AHN) to amyotrophic lateral sclerosis, Huntington’s disease, Parkinson’s disease, dementia with Lewy bodies, and frontotemporal dementia, we studied postmortem human samples. We found that adult-born dentate granule cells showed abnormal morphological development and changes in the expression of differentiation markers. The ratio of quiescent to proliferating hippocampal neural stem cells shifted, and the homeostasis of the neurogenic niche was altered. Aging and neurodegenerative diseases reduced the phagocytic capacity of microglia, triggered astrogliosis, and altered the microvasculature of the dentate gyrus. Thus, enhanced vulnerability of AHN to neurodegeneration might underlie hippocampal dysfunction during physiological and pathological aging in humans.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 248,
+   "rcr": 15.286721452530664,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35490966",
+   "doi": "10.1016/j.arr.2022.101636",
+   "title": "Neurogenesis in aging and age-related neurodegenerative diseases.",
+   "year": 2022,
+   "journal": "Ageing research reviews",
+   "iso": "Ageing Res Rev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Culig L",
+    "Chu X",
+    "Bohr VA"
+   ],
+   "abstract": "Adult neurogenesis, the process by which neurons are generated in certain areas of the adult brain, declines in an age-dependent manner and is one potential target for extending cognitive healthspan. Aging is a major risk factor for neurodegenerative diseases and, as lifespans are increasing, these health challenges are becoming more prevalent. An age-associated loss in neural stem cell number and/or activity could cause this decline in brain function, so interventions that reverse aging in stem cells might increase the human cognitive healthspan. In this review, we describe the involvement of adult neurogenesis in neurodegenerative diseases and address the molecular mechanistic aspects of neurogenesis that involve some of the key aggregation-prone proteins in the brain (i.e., tau, Aβ, α-synuclein, …). We summarize the research pertaining to interventions that increase neurogenesis and regulate known targets in aging research, such as mTOR and sirtuins. Lastly, we share our outlook on restoring the levels of neurogenesis to physiological levels in elderly individuals and those with neurodegeneration. We suggest that modulating neurogenesis represents a potential target for interventions that could help in the fight against neurodegeneration and cognitive decline.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, N.I.H., Intramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 175,
+   "rcr": 14.53147800176138,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 14.5"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40562035",
+   "doi": "10.1016/j.stem.2025.06.004",
+   "title": "Hallmarks of stem cell aging.",
+   "year": 2025,
+   "journal": "Cell stem cell",
+   "iso": "Cell Stem Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rando TA",
+    "Brunet A",
+    "Goodell MA"
+   ],
+   "abstract": "As organisms age, somatic stem cells progressively lose their ability to sustain tissue homeostasis and support regeneration. Although stem cells are relatively shielded from some cellular aging mechanisms compared with their differentiated progeny, they remain vulnerable to both intrinsic and extrinsic stressors. In this review, we delineate five cardinal features that characterize aged stem cells and examine how these alterations underlie functional decline across well-studied stem cell compartments. These hallmarks not only provide insight into the aging process but also serve as promising targets for therapeutic strategies aimed at rejuvenating stem cell function and extending tissue health span.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 48,
+   "rcr": 9.408372116518267,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40120585",
+   "doi": "10.1016/j.stem.2025.02.016",
+   "title": "Vagal pathway activation links chronic stress to decline in intestinal stem cell function.",
+   "year": 2025,
+   "journal": "Cell stem cell",
+   "iso": "Cell Stem Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang G",
+    "Lian Y",
+    "Li Q",
+    "Zhou S"
+   ],
+   "abstract": "Chronic stress adversely affects intestinal health, but the specific neural pathways linking the brain to intestinal tissue are not fully understood. Here, we show that chronic stress-induced activation of the central amygdala-dorsal motor nucleus of the vagus (CeA-DMV) pathway accelerates premature aging and impairs the stemness of intestinal stem cells (ISCs). This pathway influences ISC function independently of the microbiota, the hypothalamic-pituitary-adrenal (HPA) axis, the immune response, and the sympathetic nervous system (SNS). Under chronic stress, DMV-mediated vagal activation prompts cholinergic enteric neurons to release acetylcholine (ACh), which engages ISCs via the M3 muscarinic acetylcholine receptor (CHRM3). This interaction activates the p38 mitogen-activated protein kinase (MAPK) pathway, triggering growth arrest and mitochondrial fragmentation, thereby accelerating an aging-like decline in ISCs. Together, our findings provide insights into an alternative neural mechanism that links stress to intestinal dysfunction. Strategies targeting the DMV-associated vagal pathway represent potential therapeutic approaches for stress-induced intestinal diseases.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 38,
+   "rcr": 8.609816102353282,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38553564",
+   "doi": "10.1038/s43587-024-00594-3",
+   "title": "Restoration of neuronal progenitors by partial reprogramming in the aged neurogenic niche.",
+   "year": 2024,
+   "journal": "Nature aging",
+   "iso": "Nat Aging",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Xu L",
+    "Ramirez-Matias J",
+    "Hauptschein M",
+    "Sun ED"
+   ],
+   "abstract": "Partial reprogramming (pulsed expression of reprogramming transcription factors) improves the function of several tissues in old mice. However, it remains largely unknown how partial reprogramming impacts the old brain. Here we use single-cell transcriptomics to systematically examine how partial reprogramming influences the subventricular zone neurogenic niche in aged mouse brains. Whole-body partial reprogramming mainly improves neuroblasts (cells committed to give rise to new neurons) in the old neurogenic niche, restoring neuroblast proportion to more youthful levels. Interestingly, targeting partial reprogramming specifically to the neurogenic niche also boosts the proportion of neuroblasts and their precursors (neural stem cells) in old mice and improves several molecular signatures of aging, suggesting that the beneficial effects of reprogramming are niche intrinsic. In old neural stem cell cultures, partial reprogramming cell autonomously restores the proportion of neuroblasts during differentiation and blunts some age-related transcriptomic changes. Importantly, partial reprogramming improves the production of new neurons in vitro and in old brains. Our work suggests that partial reprogramming could be used to rejuvenate the neurogenic niche and counter brain decline in old individuals.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 35,
+   "rcr": 3.6519222725444345,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39788089",
+   "doi": "10.1016/j.neuron.2024.12.007",
+   "title": "Brain aging and rejuvenation at single-cell resolution.",
+   "year": 2025,
+   "journal": "Neuron",
+   "iso": "Neuron",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sun ED",
+    "Nagvekar R",
+    "Pogson AN",
+    "Brunet A"
+   ],
+   "abstract": "Brain aging leads to a decline in cognitive function and a concomitant increase in the susceptibility to neurodegenerative diseases such as Alzheimer's and Parkinson's diseases. A key question is how changes within individual cells of the brain give rise to age-related dysfunction. Developments in single-cell \"omics\" technologies, such as single-cell transcriptomics, have facilitated high-dimensional profiling of individual cells. These technologies have led to new and comprehensive characterizations of brain aging at single-cell resolution. Here, we review insights gleaned from single-cell omics studies of brain aging, starting with a cell-type-centric overview of age-associated changes and followed by a discussion of cell-cell interactions during aging. We highlight how single-cell omics studies provide an unbiased view of different rejuvenation interventions and comment on the promise of combinatorial rejuvenation approaches for the brain. Finally, we propose new directions, including models of brain aging and neural stem cells as a focal point for rejuvenation.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 5.406620417668467,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41007423",
+   "doi": "10.3390/biology14091279",
+   "title": "Unraveling the Bone-Brain Communication Network.",
+   "year": 2025,
+   "journal": "Biology",
+   "iso": "Biology (Basel)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hansda S",
+    "Das H"
+   ],
+   "abstract": "The bone and brain, though distinct in structure and function, share remarkable physical, molecular, and developmental similarities. Emerging evidence reveals dynamic bidirectional crosstalk between these systems mediated by hormones, cytokines, extracellular vesicles (EVs), and neural signals. Bone-derived factors such as osteocalcin (OCN), lipocalin-2, and fibroblast growth factor (FGF) 23 influence cognitive functions, mood, and neurogenesis, while brain- and nerve-derived mediators, including leptin, serotonin, and sympathetic signals, modulate bone remodeling. Inflammation and aging disrupt this communication, contributing to cognitive decline, osteoporosis, and other age-related disorders. Stem cells and EVs have also been implicated as mediators in this axis, offering insights into regenerative strategies. Molecular signaling pathways and transcriptional regulators, such as Wnt/β-catenin, leptin, receptor activator of nuclear factor kappa-B ligand (RANKL), sclerostin (SOST), and nuclear factor kappa-B (NF-κB), play critical roles in maintaining bone-brain homeostasis. Additionally, shared biomarkers and pathological links between neurodegeneration and bone loss suggest new diagnostic and therapeutic opportunities. Studies support this inter-organ communication, yet further mechanistic and translational research is needed. This review highlights the molecular basis of bone-brain crosstalk, emphasizing inflammation, aging, and regulatory pathways, with a focus on future directions in biomarker discovery and therapeutic targeting. Understanding this crosstalk may help i",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 2.339184531655362,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40810394",
+   "doi": "10.1002/jcsm.70045",
+   "title": "Human Pluripotent Stem Cell-Derived Skeletal Muscle Organoid Model of Aging-Induced Sarcopenia.",
+   "year": 2025,
+   "journal": "Journal of cachexia, sarcopenia and muscle",
+   "iso": "J Cachexia Sarcopenia Muscle",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Park S",
+    "Shin MK",
+    "Jeong DS",
+    "Yeo XY"
+   ],
+   "abstract": "Sarcopenia is defined by the age-related loss of muscle mass and function, with an impaired regenerative capacity of satellite cells (SCs). Despite their recognized importance in muscle regeneration, human model-based studies on SCs in sarcopenia are still lacking, limiting our understanding of their role in age-related muscle loss. Here, we aimed to develop a sarcopenia model using human pluripotent stem cells (hPSCs)-derived skeletal muscle organoids (hSkMOs) and prevent the sarcopenia progression by testosterone treatment. The 3D hSkMOs were generated from hPSC and exhibited structurally and functionally mature muscle fibres and spinal-derived neurons including motor neurons and interneurons. The proportion of muscle and the diameter of muscle fibres were assessed. To investigate the acute pro-inflammatory response and intrinsic regenerative capacity of hSkMOs, we induced sarcopenia-like conditions by TNF-α treatment for 2 days and analysed. To model aging-induced sarcopenia and investigate the preventive effect of testosterone, chronic TNF-α treatment was applied, followed by testosterone administration. Histological, biochemical, molecular and electrophysiological analyses were conducted in various experiments. We employed a stepwise differentiation protocol from 2D paraxial mesodermal induction to 3D myogenic specification, concluding with a maturation culture system. We observed that the majority of cells were T/BRA- and TBX6-positive (+) paraxial mesodermal progenitors (T/BRA+, 82.04%; TBX6+, 78.18%), whereas the neuromesodermal progenitors demonstrated a relatively",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 2.149110104270891,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34238467",
+   "doi": "10.1016/B978-0-12-820683-6.00023-3",
+   "title": "Hypothalamic microinflammation.",
+   "year": 2021,
+   "journal": "Handbook of clinical neurology",
+   "iso": "Handb Clin Neurol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cai D",
+    "Khor S"
+   ],
+   "abstract": "Over the past decade, hypothalamic microinflammation has been studied and appreciated as a core mechanism involved in the advancement of metabolic syndrome and aging. Accumulating evidence suggests that atypical microinflammatory insults disturb hypothalamic regulation resulting in metabolic imbalance and aging progression, establishing a common causality for these two pathophysiologic statuses. Studies have causally linked these changes to activation of key proinflammatory pathways, especially NF-κB signaling within the hypothalamus, which leads to hypothalamic neuronal dysregulation, astrogliosis, microgliosis, and loss of adult hypothalamic neural stem/progenitor cells. While hypothalamic microinflammation is a complex, multifaceted process, initial work has been done to reveal how it contributes to the pathogenesis of metabolic syndrome and aging, and studies inhibiting hypothalamic microinflammation through targeting proinflammatory signaling pathways have shown to be beneficial against these disorders and diseases. In this chapter, we provide a broad overview on hypothalamic microinflammation, focusing on its features, inducers, and shared pathogenic roles in metabolic syndrome and aging.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 13,
+   "rcr": 0.7329257683483726,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

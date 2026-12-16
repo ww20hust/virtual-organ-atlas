@@ -1,0 +1,301 @@
+{
+ "query": "metabolic reprogramming neural stem cell quiescence activation",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "38167340",
+   "doi": "10.1038/s41467-023-44121-1",
+   "title": "Histone lactylation couples cellular metabolism with developmental gene regulatory networks.",
+   "year": 2024,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Merkuri F",
+    "Rothstein M",
+    "Simoes-Costa M"
+   ],
+   "abstract": "Embryonic cells exhibit diverse metabolic states. Recent studies have demonstrated that metabolic reprogramming drives changes in cell identity by affecting gene expression. However, the connection between cellular metabolism and gene expression remains poorly understood. Here we report that glycolysis-regulated histone lactylation couples the metabolic state of embryonic cells with chromatin organization and gene regulatory network (GRN) activation. We found that lactylation marks genomic regions of glycolytic embryonic tissues, like the neural crest (NC) and pre-somitic mesoderm. Histone lactylation occurs in the loci of NC genes as these cells upregulate glycolysis. This process promotes the accessibility of active enhancers and the deployment of the NC GRN. Reducing the deposition of the mark by targeting LDHA/B leads to the downregulation of NC genes and the impairment of cell migration. The deposition of lactyl-CoA on histones at NC enhancers is supported by a mechanism that involves transcription factors SOX9 and YAP/TEAD. These findings define an epigenetic mechanism that integrates cellular metabolism with the GRNs that orchestrate embryonic development.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 161,
+   "rcr": 18.545070250452213,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37457701",
+   "doi": "10.3389/fimmu.2023.1211221",
+   "title": "Interplay between metabolic reprogramming and post-translational modifications: from glycolysis to lactylation.",
+   "year": 2023,
+   "journal": "Frontiers in immunology",
+   "iso": "Front Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wu H",
+    "Huang H",
+    "Zhao Y"
+   ],
+   "abstract": "Cellular metabolism plays a critical role in determining the fate and function of cells. Metabolic reprogramming and its byproducts have a complex impact on cellular activities. In quiescent T cells, oxidative phosphorylation (OXPHOS) is the primary pathway for survival. However, upon antigen activation, T cells undergo rapid metabolic reprogramming, characterized by an elevation in both glycolysis and OXPHOS. While both pathways are induced, the balance predominantly shifts towards glycolysis, enabling T cells to rapidly proliferate and enhance their functionality, representing the most distinctive signature during activation. Metabolic processes generate various small molecules resulting from enzyme-catalyzed reactions, which also modulate protein function and exert regulatory control. Notably, recent studies have revealed the direct modification of histones, known as lactylation, by lactate derived from glycolysis. This lactylation process influences gene transcription and adds a novel variable to the regulation of gene expression. Protein lactylation has been identified as an essential mechanism by which lactate exerts its diverse functions, contributing to crucial biological processes such as uterine remodeling, tumor proliferation, neural system regulation, and metabolic regulation. This review focuses on the metabolic reprogramming of T cells, explores the interplay between lactate and the immune system, highlights the impact of lactylation on cellular function, and elucidates the intersection of metabolic reprogramming and epigenetics.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 109,
+   "rcr": 10.207259056736335,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 10.2"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40138590",
+   "doi": "10.1158/0008-5472.CAN-24-3173",
+   "title": "Cancer-Associated Fibroblasts Foster a High-Lactate Microenvironment to Drive Perineural Invasion in Pancreatic Cancer.",
+   "year": 2025,
+   "journal": "Cancer research",
+   "iso": "Cancer Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li T",
+    "Hu C",
+    "Huang T",
+    "Zhou Y"
+   ],
+   "abstract": "Perineural invasion (PNI) is a pivotal prognostic factor in pancreatic cancer, associated with aggressive tumor behavior and adverse patient outcomes. The recognized clinical impact of PNI highlights the need to better understand the molecular mechanisms underlying PNI-induced phenotypes. In this study, we isolated PNI-associated cancer-associated fibroblasts (pCAF), which demonstrated a markedly enhanced capacity to promote neural invasion in pancreatic cancer compared with non-PNI-associated CAFs. Single-cell, high-throughput sequencing and metabolomics data showed a significant upregulation of glycolysis in pCAFs, fostering a high-lactate tumor microenvironment conducive to cancer progression. pCAF-derived lactate was absorbed by tumor cells, facilitating histone H3K18 lactylation. The lactate-induced epigenetic modification activated the transcription of neural invasion-associated genes, such as L1CAM and SLIT1, thereby driving PNI in pancreatic cancer. Further exploration of metabolic reprogramming in pCAFs revealed enhanced acetylation of the glycolytic enzyme GAPDH, which correlated with increased enzymatic activity and glycolytic flux. Targeting GAPDH and lactylation modifications significantly inhibited neural invasion in a genetically engineered mouse model. Clinical data suggested that high levels of H3K18 lactylation correlate with severe PNI and poorer patient prognosis. Together, these findings provide critical insights into the role of CAFs in promoting PNI of pancreatic cancer, highlighting glycolytic reprogramming and lactate-driven histone modifications as",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 83,
+   "rcr": 17.216169512161144,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 17.2"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36318118",
+   "doi": "10.1158/0008-5472.CAN-22-1029",
+   "title": "Mitochondrial Uncoupling Induces Epigenome Remodeling and Promotes Differentiation in Neuroblastoma.",
+   "year": 2023,
+   "journal": "Cancer research",
+   "iso": "Cancer Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jiang H",
+    "Greathouse RL",
+    "Tiche SJ",
+    "Zhao M"
+   ],
+   "abstract": "The Warburg effect is the major metabolic hallmark of cancer. According to Warburg himself, the consequence of the Warburg effect is cell dedifferentiation. Therefore, reversing the Warburg effect might be an approach to restore cell differentiation in cancer. In this study, we used a mitochondrial uncoupler, niclosamide ethanolamine (NEN), to activate mitochondrial respiration, which induced neural differentiation in neuroblastoma cells. NEN treatment increased the NAD+/NADH and pyruvate/lactate ratios and also the α-ketoglutarate/2-hydroxyglutarate (2-HG) ratio. Consequently, NEN treatment induced promoter CpG island demethylation and epigenetic landscape remodeling, activating the neural differentiation program. In addition, NEN treatment upregulated p53 but downregulated N-Myc and β-catenin signaling in neuroblastoma cells. Importantly, even under hypoxia, NEN treatment remained effective in inhibiting 2-HG generation, promoting DNA demethylation, and suppressing hypoxia-inducible factor signaling. Dietary NEN intervention reduced tumor growth rate, 2-HG levels, and expression of N-Myc and β-catenin in tumors in an orthotopic neuroblastoma mouse model. Integrative analysis indicated that NEN treatment upregulated favorable prognosis genes and downregulated unfavorable prognosis genes, which were defined using multiple neuroblastoma patient datasets. Altogether, these results suggest that mitochondrial uncoupling is an effective metabolic and epigenetic therapy for reversing the Warburg effect and inducing differentiation in neuroblastoma. Targeting cancer metabolism usi",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 49,
+   "rcr": 3.7244651273011065,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.7"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39385213",
+   "doi": "10.1186/s13046-024-03202-9",
+   "title": "Mechanisms of neural infiltration-mediated tumor metabolic reprogramming impacting immunotherapy efficacy in non-small cell lung cancer.",
+   "year": 2024,
+   "journal": "Journal of experimental & clinical cancer research : CR",
+   "iso": "J Exp Clin Cancer Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zheng Y",
+    "Li L",
+    "Shen Z",
+    "Wang L"
+   ],
+   "abstract": "Current evidence underlines the active role of neural infiltration and axonogenesis within the tumor microenvironment (TME), with implications for tumor progression. Infiltrating nerves stimulate tumor growth and dissemination by secreting neurotransmitters, whereas tumor cells influence nerve growth and differentiation through complex interactions, promoting tumor progression. However, the role of neural infiltration in the progression of non-small cell lung cancer (NSCLC) remains unclear. This study employs the techniques of immunohistochemistry, immunofluorescence, RNA sequencing, molecular biology experiments, and a murine orthotopic lung cancer model to deeply analyze the specific mechanisms behind the differential efficacy of NSCLC immunotherapy from the perspectives of neuro-tumor signal transduction, tumor metabolism, and tumor immunity. This study demonstrates that nerve growth factor (NGF) drives neural infiltration in NSCLC, and 5-hydroxytryptamine (5-HT), which is secreted by nerves, is significantly elevated in tumors with extensive neural infiltration. Transcriptome sequencing revealed that 5-HT enhanced glycolysis in NSCLC cells. Pathway analysis indicated that 5-HT activated the PI3K/Akt/mTOR pathway, promoting tumor metabolic reprogramming. This reprogramming exacerbated immunosuppression in the TME. Neutralizing 5-HT-mediated metabolic reprogramming in tumor immunity enhanced the efficacy of PD-1 monoclonal antibody treatment in mice. The findings of this study provide a novel perspective on the crosstalk between nerves and lung cancer cells and provide in",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 46,
+   "rcr": 5.23730658639277,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 5.2"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40246604",
+   "doi": "10.1016/j.molmed.2025.03.012",
+   "title": "Keratinocytes: new perspectives in inflammatory skin diseases.",
+   "year": 2025,
+   "journal": "Trends in molecular medicine",
+   "iso": "Trends Mol Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ye J",
+    "Lai Y"
+   ],
+   "abstract": "Keratinocytes, the predominant cell type in the epidermis, are indispensable for maintaining skin barrier integrity, mediating host defense, and orchestrating immune responses. Beyond these well-established functions, emerging evidence reveals their dynamic interactions with the nervous system and their capacity to retain inflammatory memory. These discoveries position keratinocytes as key drivers of the onset, progression, and relapse of inflammatory skin diseases. In this review, we delve into the mechanisms underlying keratinocyte crosstalk with immune and neural cells, the metabolic reprogramming, including lactate and other metabolites, that may drive inflammatory memory, and the broader implications for disease pathogenesis and recurrence. Finally, we discuss the challenges to, and therapeutic potential of, targeting keratinocytes for the treatment of chronic inflammatory skin conditions.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 43,
+   "rcr": 12.322924368784607,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38325338",
+   "doi": "10.1016/j.cmet.2024.01.003",
+   "title": "Region-specific transcriptomic responses to obesity and diabetes in macaque hypothalamus.",
+   "year": 2024,
+   "journal": "Cell metabolism",
+   "iso": "Cell Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lei Y",
+    "Liang X",
+    "Sun Y",
+    "Yao T"
+   ],
+   "abstract": "The hypothalamus plays a crucial role in the progression of obesity and diabetes; however, its structural complexity and cellular heterogeneity impede targeted treatments. Here, we profiled the single-cell and spatial transcriptome of the hypothalamus in obese and sporadic type 2 diabetic macaques, revealing primate-specific distributions of clusters and genes as well as spatial region, cell-type-, and gene-feature-specific changes. The infundibular (INF) and paraventricular nuclei (PVN) are most susceptible to metabolic disruption, with the PVN being more sensitive to diabetes. In the INF, obesity results in reduced synaptic plasticity and energy sensing capability, whereas diabetes involves molecular reprogramming associated with impaired tanycytic barriers, activated microglia, and neuronal inflammatory response. In the PVN, cellular metabolism and neural activity are suppressed in diabetic macaques. Spatial transcriptomic data reveal microglia's preference for the parenchyma over the third ventricle in diabetes. Our findings provide a comprehensive view of molecular changes associated with obesity and diabetes.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 37,
+   "rcr": 4.0427243303952185,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35674842",
+   "doi": "10.1007/s00018-022-04369-0",
+   "title": "Microencapsulation-based cell therapies.",
+   "year": 2022,
+   "journal": "Cellular and molecular life sciences : CMLS",
+   "iso": "Cell Mol Life Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Marikar SN",
+    "El-Osta A",
+    "Johnston A",
+    "Such G"
+   ],
+   "abstract": "Mapping a new therapeutic route can be fraught with challenges, but recent developments in the preparation and properties of small particles combined with significant improvements to tried and tested techniques offer refined cell targeting with tremendous translational potential. Regenerating new cells through the use of compounds that regulate epigenetic pathways represents an attractive approach that is gaining increased attention for the treatment of several diseases including Type 1 Diabetes and cardiomyopathy. However, cells that have been regenerated using epigenetic agents will still encounter immunological barriers as well as limitations associated with their longevity and potency during transplantation. Strategies aimed at protecting these epigenetically regenerated cells from the host immune response include microencapsulation. Microencapsulation can provide new solutions for the treatment of many diseases. In particular, it offers an advantageous method of administering therapeutic materials and molecules that cannot be substituted by pharmacological substances. Promising clinical findings have shown the potential beneficial use of microencapsulation for islet transplantation as well as for cardiac, hepatic, and neuronal repair. For the treatment of diseases such as type I diabetes that requires insulin release regulated by the patient's metabolic needs, microencapsulation may be the most effective therapeutic strategy. However, new materials need to be developed, so that transplanted encapsulated cells are able to survive for longer periods in the host. In this ",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 2.2953616881194354,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40993392",
+   "doi": "10.1038/s41586-025-09564-0",
+   "title": "Reprogramming neuroblastoma by diet-enhanced polyamine depletion.",
+   "year": 2025,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cherkaoui S",
+    "Turn CS",
+    "Yuan Y",
+    "Lu W"
+   ],
+   "abstract": "Neuroblastoma is a highly lethal childhood tumour derived from differentiation-arrested neural crest cells1,2. Like all cancers, its growth is fuelled by metabolites obtained from either circulation or local biosynthesis3,4. Neuroblastomas depend on local polyamine biosynthesis, and the inhibitor difluoromethylornithine has shown clinical activity5. Here we show that such inhibition can be augmented by dietary restriction of upstream amino acid substrates, leading to disruption of oncogenic protein translation, tumour differentiation and profound survival gains in the Th-MYCN mouse model. Specifically, an arginine- and proline-free diet decreases the amount of the polyamine precursor ornithine and enhances tumour polyamine depletion by difluoromethylornithine. This polyamine depletion causes ribosome stalling, unexpectedly specifically at codons with adenosine in the third position. Such codons are selectively enriched in cell cycle genes and low in neuronal differentiation genes. Thus, impaired translation of these codons, induced by combined dietary and pharmacological intervention, favours a pro-differentiation proteome. These results suggest that the genes of specific cellular programmes have evolved hallmark codon usage preferences that enable coherent translational rewiring in response to metabolic stresses, and that this process can be targeted to activate differentiation of paediatric cancers.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 25,
+   "rcr": 5.150078751888662,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35362871",
+   "doi": "10.1007/7854_2022_307",
+   "title": "Glucocorticoids and Aggression: A Tripartite Interaction.",
+   "year": 2022,
+   "journal": "Current topics in behavioral neurosciences",
+   "iso": "Curr Top Behav Neurosci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Haller J"
+   ],
+   "abstract": "The effects of glucocorticoids on aggression can be conceptualized based on its mechanisms of action. These hormones can affect cell function non-genomically within minutes, primarily by affecting the cell membrane. Overall, such effects are activating and promote both metabolic preparations for the fight and aggressive behavior per se. Chronic increases in glucocorticoids activate genomic mechanisms and are depressing overall, including the inhibition of aggressive behavior. Finally, excessive stressors trigger epigenetic phenomena that have a large impact on brain programming and may also induce the reprogramming of neural functions. These induce qualitative changes in aggression that are deemed abnormal in animals, and psychopathological and criminal in humans. This review aims at deciphering the roles of glucocorticoids in aggression control by taking in view the three mechanisms of action often categorized as acute, chronic, and toxic stress based on the duration and the consequences of the stress response. It is argued that the tripartite way of influencing aggression can be recognized in all three animal, psychopathological, and criminal aggression and constitute a framework of mechanisms by which aggressive behavior adapts to short-term and log-term changes in the environment.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 1.1613827890121917,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

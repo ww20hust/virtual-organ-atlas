@@ -1,0 +1,303 @@
+{
+ "query": "FGF21 lipolysis liver lipid metabolism",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "35413740",
+   "doi": "10.1055/a-1778-4159",
+   "title": "FGF21: A Novel Regulator of Glucose and Lipid Metabolism and Whole-Body Energy Balance.",
+   "year": 2022,
+   "journal": "Hormone and metabolic research = Hormon- und Stoffwechselforschung = Hormones et metabolisme",
+   "iso": "Horm Metab Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Szczepańska E",
+    "Gietka-Czernel M"
+   ],
+   "abstract": "Fibroblast growth factor (FGF) 21 is a recently recognized metabolic regulator that evokes interest due to its beneficial action of maintaining whole-body energy balance and protecting the liver from excessive triglyceride production and storage. Together with FGF19 and FGF23, FGF21 belongs to the FGF family with hormone-like activity. Serum FGF21 is generated primarily in the liver under nutritional stress stimuli like prolonged fasting or the lipotoxic diet, but also during increased mitochondrial and endoplasmic reticulum stress. FGF21 exerts its endocrine action in the central nervous system and adipose tissue. Acting in the ventromedial hypothalamus, FGF21 diminishes simple sugar intake. In adipose tissue, FGF21 promotes glucose utilization and increases energy expenditure by enhancing adipose tissue insulin sensitivity and brown adipose tissue thermogenesis. Therefore, FGF21 favors glucose consumption for heat production instead of energy storage. Furthermore, FGF21 specifically acts in the liver, where it protects hepatocytes from metabolic stress caused by lipid overload. FGF21 stimulates hepatic fatty acid oxidation and reduces lipid flux into the liver by increasing peripheral lipoprotein catabolism and reducing adipocyte lipolysis. Paradoxically, and despite its beneficial action, FGF21 is elevated in insulin resistance states, that is, fatty liver, obesity, and type 2 diabetes.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 139,
+   "rcr": 11.740212003743288,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 11.7"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35675775",
+   "doi": "10.1016/j.celrep.2022.110910",
+   "title": "ATGL-dependent white adipose tissue lipolysis controls hepatocyte PPARα activity.",
+   "year": 2022,
+   "journal": "Cell reports",
+   "iso": "Cell Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Fougerat A",
+    "Schoiswohl G",
+    "Polizzi A",
+    "Régnier M"
+   ],
+   "abstract": "In hepatocytes, peroxisome proliferator-activated receptor α (PPARα) orchestrates a genomic and metabolic response required for homeostasis during fasting. This includes the biosynthesis of ketone bodies and of fibroblast growth factor 21 (FGF21). Here we show that in the absence of adipose triglyceride lipase (ATGL) in adipocytes, ketone body and FGF21 production is impaired upon fasting. Liver gene expression analysis highlights a set of fasting-induced genes sensitive to both ATGL deletion in adipocytes and PPARα deletion in hepatocytes. Adipose tissue lipolysis induced by activation of the β3-adrenergic receptor also triggers such PPARα-dependent responses not only in the liver but also in brown adipose tissue (BAT). Intact PPARα activity in hepatocytes is required for the cross-talk between adipose tissues and the liver during fat mobilization.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 92,
+   "rcr": 7.1680097781507754,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33264641",
+   "doi": "10.1016/j.canlet.2020.11.026",
+   "title": "FGF21 in obesity and cancer: New insights.",
+   "year": 2021,
+   "journal": "Cancer letters",
+   "iso": "Cancer Lett",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lu W",
+    "Li X",
+    "Luo Y"
+   ],
+   "abstract": "The endocrine FGF21 was discovered as a novel metabolic regulator in 2005 with new functions bifurcating from the canonic heparin-binding FGFs that directly promote cell proliferation and growth independent of a co-receptor. Early studies have demonstrated that FGF21 is a stress sensor in the liver and possibly, several other endocrine and metabolic tissues. Hepatic FGF21 signals via endocrine routes to quench episodes of metabolic derangements, promoting metabolic homeostasis. The convergence of mouse and human studies shows that FGF21 promotes lipid catabolism, including lipolysis, fatty acid oxidation, mitochondrial oxidative activity, and thermogenic energy dissipation, rather than directly regulating insulin and appetite. The white and brown adipose tissues and, to some extent, the hypothalamus, all of which host a transmembrane receptor binary complex of FGFR1 and co-receptor KLB, are considered the essential tissue and molecular targets of hepatic or pharmacological FGF21. On the other hand, a growing body of work has revealed that pancreatic acinar cells form a constitutive high-production site for FGF21, which then acts in an autocrine or paracrine mode. Beyond regulation of macronutrient metabolism and physiological energy expenditure, FGF21 appears to function in forestalling the development of fatty pancreas, steato-pancreatitis, fatty liver, and steato-hepatitis, thereby preventing the development of advanced pathologies such as pancreatic ductal adenocarcinoma or hepatocellular carcinoma. This review is intended to provide updates on these new discoveries that",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 82,
+   "rcr": 4.784271703953948,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 4.8"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34060628",
+   "doi": "10.1093/gerona/glab145",
+   "title": "The Autophagy Inducer Spermidine Protects Against Metabolic Dysfunction During Overnutrition.",
+   "year": 2021,
+   "journal": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+   "iso": "J Gerontol A Biol Sci Med Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liao CY",
+    "Kummert OMP",
+    "Bair AM",
+    "Alavi N"
+   ],
+   "abstract": "Autophagy, a process catabolizing intracellular components to maintain energy homeostasis, impacts aging and metabolism. Spermidine, a natural polyamine and autophagy activator, extends life span across a variety of species, including mice. In addition to protecting cardiac and liver tissue, spermidine also affects adipose tissue through unexplored mechanisms. Here, we examined spermidine in the links between autophagy and systemic metabolism. Consistently, daily injection of spermidine delivered even at late life is sufficient to cause a trend in life-span extension in wild-type mice. We further found that spermidine has minimal metabolic effects in young and old mice under normal nutrition. However, spermidine counteracts high-fat diet (HFD)-induced obesity by increasing lipolysis in visceral fat. Mechanistically, spermidine increases the hepatokine fibroblast growth factor 21 (FGF21) expression in liver without reducing food intake. Spermidine also modulates FGF21 in adipose tissues, elevating FGF21 expression in subcutaneous fat, but reducing it in visceral fat. Despite this, FGF21 is not required for spermidine action, since Fgf21-/- mice were still protected from HFD. Furthermore, the enhanced lipolysis by spermidine was also independent of autophagy in adipose tissue, given that adipose-specific autophagy-deficient (Beclin-1flox/+Fabp4-cre) mice remained spermidine-responsive under HFD. Our results suggest that the metabolic effects of spermidine occur through systemic changes in metabolism, involving multiple mechanistic pathways.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 32,
+   "rcr": 1.8927391752352694,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40635195",
+   "doi": "10.1002/oby.24328",
+   "title": "Prepregnancy GLP-1RA use improves maternal lipid metabolism via liver-secreted FGF21 during pregnancy in HFD-fed dams.",
+   "year": 2025,
+   "journal": "Obesity (Silver Spring, Md.)",
+   "iso": "Obesity (Silver Spring)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Guo H",
+    "Jing Y",
+    "Zhang Y",
+    "Song L"
+   ],
+   "abstract": "Obesity in women of childbearing age disrupts lipid metabolism in pregnancy. This study aims to evaluate the impact of prepregnancy glucagon-like peptide-1 receptor agonist (GLP-1RA) use on lipid metabolism during pregnancy. A retrospective case-control study with 42 participants was employed to analyze the impact of prepregnancy GLP-1RA use on lipid metabolism during pregnancy in women with obesity. An animal study involved 60 virgin female Sprague Dawley rats fed a normal diet or a high-fat diet (HFD) for 8 weeks, with the latter diet divided into HFD + saline, HFD + liraglutide, and HFD + semaglutide for 4 weeks. Rats were mated and then sacrificed on gestational day 21. Clinically, prepregnancy GLP-1RA use reduced prepregnancy BMI, gestational weight gain, ratio with first-trimester metabolic dysfunction-associated steatotic liver disease, and triglyceride levels during pregnancy. In animals, GLP-1RA improved plasma fibroblast growth factor 21 (FGF21), adiponectin, triglyceride levels, and leptin in midgestation. During late gestation, compared with the HFD group, the GLP-1RA groups exhibited improved liver lipid deposition, increased fatty acid oxidation and lipolysis genes, decreased lipogenesis genes, and increased extracellular signal-regulated kinase (ERK)/peroxisome proliferator-activated receptor γ (PPAR-γ) and AMP-activated protein kinase (AMPK)/NAD-dependent protein deacetylase sirtuin-1 (SIRT1) pathways in liver; in the visceral adipose, the GLP-1RA groups showed increased lipolysis genes, decreased lipogenesis genes, and increased phosphorylated to total fibr",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 1.5296282464090802,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42045447",
+   "doi": "10.1038/s44319-026-00790-9",
+   "title": "Hepatic FGF21 is not required for fasting metabolism but guides protein appetite post energy depletion.",
+   "year": 2026,
+   "journal": "EMBO reports",
+   "iso": "EMBO Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bruse J",
+    "Marbach C",
+    "Polizzi A",
+    "Landre T"
+   ],
+   "abstract": "Fasting initiates a coordinated metabolic response to preserve energy balance. As glycogen stores are depleted, the body transitions to mobilizing fatty acids from adipose tissue and generating ketone bodies in the liver to sustain the function of vital organs. A network of hormonal signals and transcriptional programs coordinate these adaptations. Among these, the hepatokine fibroblast growth factor 21 (FGF21) is strongly upregulated during fasting and has been proposed as a key mediator of the fasting response. To investigate the physiological functions of FGF21, we study mice with hepatocyte-specific deletion of Fgf21. Although the liver is the primary source of circulating FGF21 during fasting, its absence in hepatocytes does not alter typical fasting-induced gene expression or key metabolic pathways such as hepatic gluconeogenesis, adipose tissue lipolysis, or ketone production. Instead, we uncover a distinct role for FGF21 in promoting protein appetite following a fast. These findings challenge the conventional view of hepatocyte-produced FGF21 as a fasting-acting hormone and reveal a more specialized function in guiding nutrient selection after energy depletion.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37124481",
+   "doi": "10.1016/j.livres.2022.11.006",
+   "title": "Liver-adipose tissue crosstalk in alcohol-associated liver disease: The role of mTOR.",
+   "year": 2022,
+   "journal": "Liver research (Beijing, China)",
+   "iso": "Liver Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rodriguez Y",
+    "Dunfield J",
+    "Roderique T",
+    "Ni HM"
+   ],
+   "abstract": "Alcohol-associated liver disease (ALD) is a major chronic liver disease around the world without successful treatment. Acute alcoholic hepatitis is one of the most severe forms of ALD with high mortality, which is often associated with binge drinking. Alcohol drinking dysregulates lipid metabolism, increases adipose tissue lipolysis, and induces liver steatosis and adipose tissue atrophy. Increasing evidence implicates that crosstalk of liver and adipose tissue in the pathogenesis of ALD. Mechanistic target of rapamycin (mTOR) is a phosphatidylinositol 3-kinase (PI3K)-like serine/threonine protein kinase that regulates lipid metabolism, cell proliferation and autophagy. However, the role of mTOR in regulating adipose-liver crosstalk in binge drinking-induced organ damage remains unclear. We generated liver-specific and adipocyte-specific regulatory-associated protein of mTOR (Rptor) knockout (Rptor LKO and Rptor AKO) as well as Mtor knockout (Mtor LKO and Mtor AKO) mice, by crossing Rptor flox and Mtor flox mice with albumin Cre or adiponectin Cre mice, respectively. In addition, we generated liver and adipocyte double deletion of Rptor or Mtor (Mtor LAKO and Rptor LAKO) mice. The knockout mice with their matched wild-type littermates (Rptor WT and Mtor WT) were subjected to acute gavage of 7 g/kg ethanol. Mice with adipocyte deletion of Rptor or Mtor developed hepatomegaly and adipose tissue atrophy. Alcohol gavage increased liver injury, hepatic steatosis and inflammation in mouse livers as demonstrated by elevated serum alanine aminotransferase activities, increased hepa",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 16,
+   "rcr": 1.368291128704568,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32445754",
+   "doi": "10.1016/j.taap.2020.115068",
+   "title": "Adipose tissue-liver crosstalk during pathologic changes caused by vinyl chloride metabolites in mice.",
+   "year": 2020,
+   "journal": "Toxicology and applied pharmacology",
+   "iso": "Toxicol Appl Pharmacol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kaelin BR",
+    "McKenzie CM",
+    "Hempel KW",
+    "Lang AL"
+   ],
+   "abstract": "Volatile organic compounds (VOCs), such as vinyl chloride (VC), can be directly toxic at high concentrations. However, we have shown that 'nontoxic' exposures to VC and its metabolite chloroethanol (CE) enhances experimental non-alcoholic fatty liver disease (NAFLD), suggesting an unpredicted interaction. Importantly, VOC exposure has been identified as a potential risk factor for the development of obesity and its sequelae in humans. As there is a known axis between adipose and hepatic tissue in NAFLD, the impact of CE on white adipose tissue (WAT) inflammation and lipolysis was investigated. Mice were administered CE (or vehicle) once, after 10 weeks of being fed high-fat or low-fat diet (LFD). CE significantly enhanced hepatic steatosis and inflammation caused by HFD. HFD significantly increased the size of epididymal fat pads, which was enhanced by CE. The relative size of adipocyte lipid droplets increased by HFD + CE, which was also correlated with increased expression of lipid-associated proteins (e.g., PLINs). CE also enhanced HFD-induced indices of WAT inflammation, and ER stress. Hepatic-derived circulating FGF21, a major modulator of WAT lipolysis, which is hypothesized to thereby regulate hepatic steatosis, was significantly increased by CE in animals fed HFD. Taken together these data support the hypothesis that environmental toxicant exposure can exacerbate the severity of NAFLD/NASH, involving the liver-adipose axis in this process. Specifically, CE enhances local inflammation and alters lipid metabolism and WAT-mediated hepatic steatosis due to changes in WA",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 0.5639122732538389,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32480000",
+   "doi": "10.1016/j.phrs.2020.104956",
+   "title": "Green tea improves the metabolism of peripheral tissues in β3-adrenergic receptor-knockout mice.",
+   "year": 2020,
+   "journal": "Pharmacological research",
+   "iso": "Pharmacol Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sousa-Filho CPB",
+    "Faria HOF",
+    "Esposito JC",
+    "Melo A"
+   ],
+   "abstract": "Our goal was to establish the requirement of β3 adrenoceptor (β3Adr) for green tea (GT) effects on the energy metabolism of obese mice. This study was carried out in wild-type (WT) and β3Adr knockout (KO) male mice fed with a standard diet or a high-fat diet (HFD/16 weeks) treated or not with GT (0.5 g/kg of body weight (BW)/12 weeks). GT-treatment attenuated final BW, BW gain, and adiposity index increased by HFD, improving insulin resistance (IR) and FGF21 level, without changing the food intake of WT mice. GT-treatment of β3AdrKO mice attenuated only IR, denoting GT-effects independent of β3Adr. We observed increased lipolysis accompanied by decreased adipocyte size in white adipose tissue (WAT) as well as browning of the subcutaneous WAT induced by GT in a way dependent on β3Adr. In brown adipose tissue (BAT) mRNA levels of lipolytic/oxidative genes, including β3Adr/Ucp1 and energy expenditure (EE) was increased by GT dependent on β3Adr. GT-treatment increased adiponectin independent of β3Adr. Also, independent of β3Adr pathway GT promoted an increase in β2Adr/Ucp1 mRNA levels and EE in BAT whereas; in the liver, GT has a dual role in increasing lipid synthesis and oxidation. These data lead us to suggest that GT uses β3Adr pathway activation to achieve some of its beneficial health effects.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 0.4242249759331618,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39823439",
+   "doi": "10.1210/endocr/bqaf007",
+   "title": "Hepatic and Pancreatic Cellular Response to Early Life Nutritional Mismatch.",
+   "year": 2025,
+   "journal": "Endocrinology",
+   "iso": "Endocrinology",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ghosh S",
+    "Ganguly A",
+    "Habib M",
+    "Shin BC"
+   ],
+   "abstract": "To determine the basis for perinatal nutritional mismatch causing metabolic dysfunction-associated steatotic liver disease and diabetes mellitus, we examined adult phenotype, hepatic transcriptome, and pancreatic β-islet function. In prenatal caloric-restricted rats with intrauterine growth restriction (IUGR) and postnatal exposure to high fat with fructose (HFhf) or high carbohydrate, we investigated male and female IUGR-HFhf and IUGR-high carbohydrate, vs HFhf and control offspring. Males more than females displayed adiposity, glucose intolerance, insulin resistance, hyperlipidemia, and hepatomegaly with hepatic steatosis. Male hepatic triglyceride synthesis, de novo lipogenesis genes increased, while female lipolysis, β-oxidation, fatty acid efflux, and FGF21 genes increased. IUGR-HFhf males demonstrated reduced β-islet insulin and humanin, and type 1 diabetes mellitus human amniotic fluid increased humanin. Humanin suppression disabled glucose stimulated insulin, ATP production, with apoptotic diminished β-islet viability. Humanin and FGF21 may reverse perinatal nutritional mismatched phenotype by restoring functional β islets and preventing metabolic dysfunction-associated steatotic liver disease and diabetes mellitus.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 3,
+   "rcr": 1.3077932059731374,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

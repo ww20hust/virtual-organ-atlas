@@ -1,0 +1,275 @@
+{
+ "query": "hepatic glycogen metabolism glucose production model",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "38308003",
+   "doi": "10.1038/s41575-023-00888-8",
+   "title": "Hepatic glucose metabolism in the steatotic liver.",
+   "year": 2024,
+   "journal": "Nature reviews. Gastroenterology & hepatology",
+   "iso": "Nat Rev Gastroenterol Hepatol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Scoditti E",
+    "Sabatini S",
+    "Carli F",
+    "Gastaldelli A"
+   ],
+   "abstract": "The liver is central in regulating glucose homeostasis, being the major contributor to endogenous glucose production and the greatest reserve of glucose as glycogen. It is both a target and regulator of the action of glucoregulatory hormones. Hepatic metabolic functions are altered in and contribute to the highly prevalent steatotic liver disease (SLD), including metabolic dysfunction-associated SLD (MASLD) and metabolic dysfunction-associated steatohepatitis (MASH). In this Review, we describe the dysregulation of hepatic glucose metabolism in MASLD and MASH and associated metabolic comorbidities, and how advances in techniques and models for the assessment of hepatic glucose fluxes in vivo have led to the identification of the mechanisms related to the alterations in glucose metabolism in MASLD and comorbidities. These fluxes can ultimately increase hepatic glucose production concomitantly with fat accumulation and alterations in the secretion and action of glucoregulatory hormones. No pharmacological treatment has yet been approved for MASLD or MASH, but some antihyperglycaemic drugs approved for treating type 2 diabetes have shown positive effects on hepatic glucose metabolism and hepatosteatosis. A deep understanding of how MASLD affects glucose metabolic fluxes and glucoregulatory hormones might assist in the early identification of at-risk individuals and the use or development of targeted therapies.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 118,
+   "rcr": 16.427384869440573,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38359126",
+   "doi": "10.1126/science.adi3332",
+   "title": "Hepatic glycogenesis antagonizes lipogenesis by blocking S1P via UDPG.",
+   "year": 2024,
+   "journal": "Science (New York, N.Y.)",
+   "iso": "Science",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chen J",
+    "Zhou Y",
+    "Liu Z",
+    "Lu Y"
+   ],
+   "abstract": "The identification of mechanisms to store glucose carbon in the form of glycogen rather than fat in hepatocytes has important implications for the prevention of nonalcoholic fatty liver disease (NAFLD) and other chronic metabolic diseases. In this work, we show that glycogenesis uses its intermediate metabolite uridine diphosphate glucose (UDPG) to antagonize lipogenesis, thus steering both mouse and human hepatocytes toward storing glucose carbon as glycogen. The underlying mechanism involves transport of UDPG to the Golgi apparatus, where it binds to site-1 protease (S1P) and inhibits S1P-mediated cleavage of sterol regulatory element-binding proteins (SREBPs), thereby inhibiting lipogenesis in hepatocytes. Consistent with this mechanism, UDPG administration is effective at treating NAFLD in a mouse model and human organoids. These findings indicate a potential opportunity to ameliorate disordered fat metabolism in the liver.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 62,
+   "rcr": 7.826127520970547,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40738110",
+   "doi": "10.1016/j.cmet.2025.07.001",
+   "title": "Gut substrate trap of D-lactate from microbiota improves blood glucose and fatty liver disease in obese mice.",
+   "year": 2025,
+   "journal": "Cell metabolism",
+   "iso": "Cell Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Fang H",
+    "Anhê FF",
+    "Zada DK",
+    "Barra NG"
+   ],
+   "abstract": "L-lactate participates in metabolism, including the Cori cycle, but less is known about D-lactate. We found that circulating D-lactate was higher in humans and mice with obesity. D-lactate increased hepatic glycogen, triglycerides, and blood glucose more than equimolar L-lactate in mice. Stable isotope analyses showed that D-lactate is metabolized in mice and in hepatocytes to pyruvate, TCA intermediates, lipids, and glucose. The gut microbiota is the main source of blood D-lactate. Colonization of mice with a bacterial strain that produced D-lactate elevated blood glucose more than an L-lactate producer. Oral delivery of a biocompatible polymer that traps gut D-lactate, forcing fecal excretion, lowered blood glucose and insulin resistance in obese mice in a polymer length- and dose-dependent manner. This D-lactate trap lowered hepatic inflammation and fibrosis in mice with metabolic dysfunction-associated fatty liver disease (MAFLD)/metabolic dysfunction-associated steatohepatitis (MASH). Therefore, microbial-derived D-lactate contributes to host glucose and lipid metabolism and can be trapped to improve metabolic disease during obesity.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 40,
+   "rcr": 10.469727359201693,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37421310",
+   "doi": "10.1002/jimd.12654",
+   "title": "Gene therapy for glycogen storage diseases.",
+   "year": 2024,
+   "journal": "Journal of inherited metabolic disease",
+   "iso": "J Inherit Metab Dis",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Koeberl DD",
+    "Koch RL",
+    "Lim JA",
+    "Brooks ED"
+   ],
+   "abstract": "Glycogen storage disorders (GSDs) are inherited disorders of metabolism resulting from the deficiency of individual enzymes involved in the synthesis, transport, and degradation of glycogen. This literature review summarizes the development of gene therapy for the GSDs. The abnormal accumulation of glycogen and deficiency of glucose production in GSDs lead to unique symptoms based upon the enzyme step and tissues involved, such as liver and kidney involvement associated with severe hypoglycemia during fasting and the risk of long-term complications including hepatic adenoma/carcinoma and end stage kidney disease in GSD Ia from glucose-6-phosphatase deficiency, and cardiac/skeletal/smooth muscle involvement associated with myopathy +/- cardiomyopathy and the risk for cardiorespiratory failure in Pompe disease. These symptoms are present to a variable degree in animal models for the GSDs, which have been utilized to evaluate new therapies including gene therapy and genome editing. Gene therapy for Pompe disease and GSD Ia has progressed to Phase I and Phase III clinical trials, respectively, and are evaluating the safety and bioactivity of adeno-associated virus vectors. Clinical research to understand the natural history and progression of the GSDs provides invaluable outcome measures that serve as endpoints to evaluate benefits in clinical trials. While promising, gene therapy and genome editing face challenges with regard to clinical implementation, including immune responses and toxicities that have been revealed during clinical trials of gene therapy that are underway. G",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 3.939993450872772,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.9"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33922238",
+   "doi": "10.3390/ijms22094381",
+   "title": "Biomarkers in Glycogen Storage Diseases: An Update.",
+   "year": 2021,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Molares-Vila A",
+    "Corbalán-Rivas A",
+    "Carnero-Gregorio M",
+    "González-Cespón JL"
+   ],
+   "abstract": "Glycogen storage diseases (GSDs) are a group of 19 hereditary diseases caused by a lack of one or more enzymes involved in the synthesis or degradation of glycogen and are characterized by deposits or abnormal types of glycogen in tissues. Their frequency is very low and they are considered rare diseases. Except for X-linked type IX, the different types are inherited in an autosomal recessive pattern. In this study we reviewed the literature from 1977 to 2020 concerning GSDs, biomarkers, and metabolic imbalances in the symptoms of some GSDs. Most of the reported studies were performed with very few patients. Classification of emerging biomarkers between different types of diseases (hepatics GSDs, McArdle and PDs and other possible biomarkers) was done for better understanding. Calprotectin for hepatics GSDs and urinary glucose tetrasaccharide for Pompe disease have been approved for clinical use, and most of the markers mentioned in this review only need clinical validation, as a final step for their routine use. Most of the possible biomarkers are implied in hepatocellular adenomas, cardiomyopathies, in malfunction of skeletal muscle, in growth retardation, neutropenia, osteopenia and bowel inflammation. However, a few markers have lost interest due to a great variability of results, which is the case of biotinidase, actin alpha 2, smooth muscle, aorta and fibroblast growth factor receptor 4. This is the first review published on emerging biomarkers with a potential application to GSDs.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 2.0424406812205187,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39413791",
+   "doi": "10.1016/j.cmet.2024.09.010",
+   "title": "Quantification of nutrient fluxes during acute exercise in mice.",
+   "year": 2024,
+   "journal": "Cell metabolism",
+   "iso": "Cell Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Axsom J",
+    "TeSlaa T",
+    "Lee WD",
+    "Chu Q"
+   ],
+   "abstract": "Despite the known metabolic benefits of exercise, an integrated metabolic understanding of exercise is lacking. Here, we use in vivo steady-state isotope-labeled infusions to quantify fuel flux and oxidation during exercise in fasted, fed, and exhausted female mice, revealing several novel findings. Exercise strongly promoted glucose fluxes from liver glycogen, lactate, and glycerol, distinct from humans. Several organs spared glucose, a process that broke down in exhausted mice despite concomitant hypoglycemia. Proteolysis increased markedly, also divergent from humans. Fatty acid oxidation dominated during fasted exercise. Ketone production and oxidation rose rapidly, seemingly driven by a hepatic bottleneck caused by gluconeogenesis-induced cataplerotic stress. Altered fuel consumption was observed in organs not directly involved in muscle contraction, including the pancreas and brown fat. Several futile cycles surprisingly persisted during exercise, despite their energy cost. In sum, we provide a comprehensive, integrated, holistic, and quantitative accounting of metabolism during exercise in an intact organism.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 18,
+   "rcr": 2.3111224125918004,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40454488",
+   "doi": "10.1172/JCI188363",
+   "title": "Hepatic glycogen directly regulates gluconeogenesis through an AMPK/CRTC2 axis in mice.",
+   "year": 2025,
+   "journal": "The Journal of clinical investigation",
+   "iso": "J Clin Invest",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang B",
+    "Johnson MM",
+    "Yuan T",
+    "Nguyen TN"
+   ],
+   "abstract": "Glycogenolysis and gluconeogenesis ensure sufficient hepatic glucose production during energy shortages. Here, we report that hepatic glycogen levels control the phosphorylation of a transcriptional coactivator to determine the amplitude of gluconeogenesis. Decreased liver glycogen during fasting promotes gluconeogenic gene expression, while feeding-induced glycogen accumulation suppresses it. Liver-specific deletion of the glycogen scaffolding protein, protein targeting to glycogen (PTG), reduces glycogen levels, increases the expression of gluconeogenic genes, and promotes glucose production in primary hepatocytes. In contrast, liver glycogen phosphorylase (PYGL) knockdown or inhibition increases glycogen levels and represses gluconeogenic gene expression. These changes in hepatic glycogen levels are sensed by AMP-activated protein kinase (AMPK). AMPK activity is increased when glycogen levels decline, resulting in the phosphorylation and stabilization of CREB-regulated transcriptional coactivator 2 (CRTC2), which is crucial for the full activation of the cAMP-responsive transcriptional factor CREB. High glycogen allosterically inhibits AMPK, leading to CRTC2 degradation and reduced CREB transcriptional activity. Hepatocytes with low glycogen levels or high AMPK activity show higher CRTC2 protein levels, priming the cell for gluconeogenesis through transcriptional regulation. Thus, glycogen plays a regulatory role in controlling hepatic glucose metabolism through the glycogen/AMPK/CRTC2 signaling axis, safeguarding efficient glucose output during fasting and suppressing i",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 16,
+   "rcr": 4.094013632033622,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33779306",
+   "doi": "10.1152/ajpendo.00501.2020",
+   "title": "Liver glycogen-induced enhancements in hypoglycemic counterregulation require neuroglucopenia.",
+   "year": 2021,
+   "journal": "American journal of physiology. Endocrinology and metabolism",
+   "iso": "Am J Physiol Endocrinol Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Warner SO",
+    "Wadian AM",
+    "Smith M",
+    "Farmer B"
+   ],
+   "abstract": "Iatrogenic hypoglycemia is a prominent barrier to achieving optimal glycemic control in patients with diabetes, in part due to dampened counterregulatory hormone responses. It has been demonstrated that elevated liver glycogen content can enhance these hormonal responses through signaling to the brain via afferent nerves, but the role that hypoglycemia in the brain plays in this liver glycogen effect remains unclear. During the first 4 h of each study, the liver glycogen content of dogs was increased by using an intraportal infusion of fructose to stimulate hepatic glucose uptake (HG; n = 13), or glycogen was maintained near fasting levels with a saline infusion (NG; n = 6). After a 2-h control period, during which the fructose/saline infusion was discontinued, insulin was infused intravenously for an additional 2 h to bring about systemic hypoglycemia in all animals, whereas brain euglycemia was maintained in a subset of the HG group by infusing glucose bilaterally into the carotid and vertebral arteries (HG-HeadEu; n = 7). Liver glycogen content was markedly elevated in the two HG groups (43 ± 4, 73 ± 3, and 75 ± 7 mg/g in NG, HG, and HG-HeadEu, respectively). During the hypoglycemic period, arterial plasma glucose levels were indistinguishable between groups (53 ± 2, 52 ± 1, and 51 ± 1 mg/dL, respectively), but jugular vein glucose levels were kept euglycemic (88 ± 5 mg/dL) only in the HG-HeadEu group. Glucagon and epinephrine responses to hypoglycemia were higher in HG compared with NG, whereas despite the increase in liver glycogen, neither increased above basal in HG-",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 13,
+   "rcr": 0.9272969170477678,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41562187",
+   "doi": "10.1210/endrev/bnaf038",
+   "title": "Carbohydrate Ingestion on Exercise Metabolism and Physical Performance.",
+   "year": 2026,
+   "journal": "Endocrine reviews",
+   "iso": "Endocr Rev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Noakes TD",
+    "Prins PJ",
+    "Buga A",
+    "D'Agostino DP"
+   ],
+   "abstract": "Carbohydrate (CHO) ingestion during exercise has long been associated with improved performance. Early Scandinavian research proposed that CHO ingestion mitigates exercise-induced hypoglycemia (EIH) through a central neural mechanism, preventing glycopenic brain damage. Subsequent studies linked muscle glycogen depletion to fatigue during prolonged exercise, suggesting an obligatory reliance on glycogen, while overlooking the simultaneous presence of profound EIH at exhaustion. However, emerging evidence challenges this paradigm highlighting EIH role in fatigue. We comprehensively review more than 100 years of evidence from more than 160 studies looking at CHO ingestion, exercise metabolism, and physical performance that demonstrates the following key findings: (1) EIH correlates strongly with exercise termination, while muscle glycogen depletion alone does not induce rigor or whole-body fatigue; (2) CHO ingestion reduces liver glycogenolysis, preserves blood glucose, and paradoxically accelerates muscle glycogen breakdown through conserved neuroendocrine mechanisms; (3) high-fat-adapted athletes demonstrate exceptional fat oxidation, equivalent exercise performance, despite lower glycogen and CHO oxidation, challenging the belief that glycogen and CHO oxidation are central to exercise performance or that CHO is an obligatory fuel; and (4) CHO ingestion during exercise significantly enhances performance, even in glycogen-depleted states, by eliminating EIH. These data demonstrate that the main benefit of CHO ingestion before or during exercise is to prevent EIH, highlighted",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 2.7900676503190023,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

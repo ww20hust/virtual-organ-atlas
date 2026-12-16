@@ -1,0 +1,308 @@
+{
+ "query": "microbiota short chain fatty acids intestinal barrier",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "33076307",
+   "doi": "10.3390/microorganisms8101587",
+   "title": "Gut Microbiota and Immune System Interactions.",
+   "year": 2020,
+   "journal": "Microorganisms",
+   "iso": "Microorganisms",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yoo JY",
+    "Groer M",
+    "Dutra SVO",
+    "Sarkar A"
+   ],
+   "abstract": "Dynamic interactions between gut microbiota and a host's innate and adaptive immune systems play key roles in maintaining intestinal homeostasis and inhibiting inflammation. The gut microbiota metabolizes proteins and complex carbohydrates, synthesize vitamins, and produce an enormous number of metabolic products that can mediate cross-talk between gut epithelial and immune cells. As a defense mechanism, gut epithelial cells produce a mucosal barrier to segregate microbiota from host immune cells and reduce intestinal permeability. An impaired interaction between gut microbiota and the mucosal immune system can lead to an increased abundance of potentially pathogenic gram-negative bacteria and their associated metabolic changes, disrupting the epithelial barrier and increasing susceptibility to infections. Gut dysbiosis, or negative alterations in gut microbial composition, can also dysregulate immune responses, causing inflammation, oxidative stress, and insulin resistance. Over time, chronic dysbiosis and the translocation of bacteria and their metabolic products across the mucosal barrier may increase prevalence of type 2 diabetes, cardiovascular disease, inflammatory bowel disease, autoimmune disease, and a variety of cancers. In this paper, we highlight the pivotal role gut microbiota and their metabolites (short-chain fatty acids (SCFAs)) play in mucosal immunity.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 791,
+   "rcr": 45.03202038842158,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 45.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37596634",
+   "doi": "10.1186/s12964-023-01219-9",
+   "title": "Short-chain fatty acids in diseases.",
+   "year": 2023,
+   "journal": "Cell communication and signaling : CCS",
+   "iso": "Cell Commun Signal",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang D",
+    "Jian YP",
+    "Zhang YN",
+    "Li Y"
+   ],
+   "abstract": "Short-chain fatty acids (SCFAs) are the main metabolites produced by bacterial fermentation of dietary fibre in the gastrointestinal tract. The absorption of SCFAs is mediated by substrate transporters, such as monocarboxylate transporter 1 and sodium-coupled monocarboxylate transporter 1, which promote cellular metabolism. An increasing number of studies have implicated metabolites produced by microorganisms as crucial executors of diet-based microbial influence on the host. SCFAs are important fuels for intestinal epithelial cells (IECs) and represent a major carbon flux from the diet, that is decomposed by the gut microbiota. SCFAs play a vital role in multiple molecular biological processes, such as promoting the secretion of glucagon-like peptide-1 by IECs to inhibit the elevation of blood glucose, increasing the expression of G protein-coupled receptors such as GPR41 and GPR43, and inhibiting histone deacetylases, which participate in the regulation of the proliferation, differentiation, and function of IECs. SCFAs affect intestinal motility, barrier function, and host metabolism. Furthermore, SCFAs play important regulatory roles in local, intermediate, and peripheral metabolisms. Acetate, propionate, and butyrate are the major SCFAs, they are involved in the regulation of immunity, apoptosis, inflammation, and lipid metabolism. Herein, we review the diverse functional roles of this major class of bacterial metabolites and reflect on their ability to affect intestine, metabolic, and other diseases. Video Abstract.",
+   "ptypes": [
+    "Video-Audio Media",
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 595,
+   "rcr": 73.56092252056862,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35066114",
+   "doi": "10.1016/j.mce.2022.111572",
+   "title": "Short chain fatty acids: Microbial metabolites for gut-brain axis signalling.",
+   "year": 2022,
+   "journal": "Molecular and cellular endocrinology",
+   "iso": "Mol Cell Endocrinol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "O'Riordan KJ",
+    "Collins MK",
+    "Moloney GM",
+    "Knox EG"
+   ],
+   "abstract": "The role of the intestinal microbiota as a regulator of gut-brain axis signalling has risen to prominence in recent years. Understanding the relationship between the gut microbiota, the metabolites it produces, and the brain will be critical for the subsequent development of new therapeutic approaches, including the identification of novel psychobiotics. A key focus in this regard have been the short-chain fatty acids (SCFAs) produced by bacterial fermentation of dietary fibre, which include butyrate, acetate, and propionate. Ongoing research is focused on the entry of SCFAs into systemic circulation from the gut lumen, their migration to cerebral circulation and across the blood brain barrier, and their potential to exert acute and chronic effects on brain structure and function. This review aims to discuss our current mechanistic understanding of the direct and indirect influence that SCFAs have on brain function, behaviour and physiology, which will inform future microbiota-targeted interventions for brain disorders.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 582,
+   "rcr": 53.95752525290883,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36034447",
+   "doi": "10.3389/fendo.2022.958218",
+   "title": "Gut microbiota: A new target for T2DM prevention and treatment.",
+   "year": 2022,
+   "journal": "Frontiers in endocrinology",
+   "iso": "Front Endocrinol (Lausanne)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu L",
+    "Zhang J",
+    "Cheng Y",
+    "Zhu M"
+   ],
+   "abstract": "Type 2 diabetes mellitus (T2DM), one of the fastest growing metabolic diseases, has been characterized by metabolic disorders including hyperglycemia, hyperlipidemia and insulin resistance (IR). In recent years, T2DM has become the fastest growing metabolic disease in the world. Studies have indicated that patients with T2DM are often associated with intestinal flora disorders and dysfunction involving multiple organs. Metabolites of the intestinal flora, such as bile acids (BAs), short-chain fatty acids (SCFAs) and amino acids (AAs)may influence to some extent the decreased insulin sensitivity associated with T2DM dysfunction and regulate metabolic as well as immune homeostasis. In this paper, we review the changes in the gut flora in T2DM and the mechanisms by which the gut microbiota modulates metabolites affecting T2DM, which may provide a basis for the early identification of T2DM-susceptible individuals and guide targeted interventions. Finally, we also highlight gut microecological therapeutic strategies focused on shaping the gut flora to inform the improvement of T2DM progression.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 158,
+   "rcr": 14.33019713204023,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 14.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39458489",
+   "doi": "10.3390/nu16203494",
+   "title": "Intestinal Barrier Impairment, Preservation, and Repair: An Update.",
+   "year": 2024,
+   "journal": "Nutrients",
+   "iso": "Nutrients",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Matar A",
+    "Damianos JA",
+    "Jencks KJ",
+    "Camilleri M"
+   ],
+   "abstract": "Our objective was to review published studies of the intestinal barrier and permeability, the deleterious effects of dietary components (particularly fat), the impact of altered intestinal permeability in disease models and human diseases, the role of the microbiome and epigenomics in control of barrier function, and the opportunities to restore normal barrier function with dietary interventions and products of the microbiota. We conducted a literature review including the following keywords alone or in combination: intestinal barrier, permeability, microbiome, epigenomics, diet, irritable bowel syndrome, inflammatory bowel disease, probiotics. Intestinal permeability is modified by a diet including fat, which increases permeability, and nutrients such as fiber, glutamine, zinc, vitamin D, polyphenols, emulsifiers, and anthocyanins, which decrease permeability. There is significant interaction of the microbiome and barrier function, including the inflammatory of luminal/bacterial antigens, and anti-inflammatory effects of commensals or probiotics and their products, including short-chain fatty acids. Epigenomic modification of barrier functions are best illustrated by effects on junction proteins or inflammation. Detailed documentation of the protective effects of diet, probiotics, prebiotics, and microbiota is provided. intestinal permeability is a critical factor in protection against gastrointestinal diseases and is impacted by nutrients that preserve or heal and repair the barrier and nurture anti-inflammatory effects.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 77,
+   "rcr": 13.452966499696226,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 13.5"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38168034",
+   "doi": "10.1038/s41467-023-44373-x",
+   "title": "Gut microbiota facilitate chronic spontaneous urticaria.",
+   "year": 2024,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhu L",
+    "Jian X",
+    "Zhou B",
+    "Liu R"
+   ],
+   "abstract": "Chronic spontaneous urticaria (CSU) comes with gut dysbiosis, but its relevance remains elusive. Here we use metagenomics sequencing and short-chain fatty acids metabolomics and assess the effects of human CSU fecal microbial transplantation, Klebsiella pneumoniae, Roseburia hominis, and metabolites in vivo. CSU gut microbiota displays low diversity and short-chain fatty acids production, but high gut Klebsiella pneumoniae levels, negatively correlates with blood short-chain fatty acids levels and links to high disease activity. Blood lipopolysaccharide levels are elevated, link to rapid disease relapse, and high gut levels of conditional pathogenic bacteria. CSU microbiome transfer and Klebsiella pneumoniae transplantation facilitate IgE-mediated mast cell(MC)-driven skin inflammatory responses and increase intestinal permeability and blood lipopolysaccharide accumulation in recipient mice. Transplantation of Roseburia hominis and caproate administration protect recipient mice from MC-driven skin inflammation. Here, we show gut microbiome alterations, in CSU, may reduce short-chain fatty acids and increase lipopolysaccharide levels, respectively, and facilitate MC-driven skin inflammation.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 71,
+   "rcr": 11.007752256091962,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39653685",
+   "doi": "10.1080/19490976.2024.2436949",
+   "title": "Dietary inulin ameliorates obesity-induced severe acute pancreatitis via gut-pancreas axis.",
+   "year": 2024,
+   "journal": "Gut microbes",
+   "iso": "Gut Microbes",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li X",
+    "Zheng P",
+    "Zou Y",
+    "Guan L"
+   ],
+   "abstract": "Obesity is a definitive factor of severity and mortality of acute pancreatitis (AP), and gut microbiota dysbiosis is involved in its pathogenesis. However, the effect of gut microbiota modulation by dietary components on high fat diet (HFD)-induced severe AP remains unclear. Here, we found that the inulin, a soluble dietary fiber, mitigated pancreatic injury and systematic inflammation in mice fed HFD, which was dependent on gut microbiota as this protective effect was attenuated in germ-free mice. Inulin treatment suppressed the overgrowth of pathogenic bacteria Escherichia Shigella, Enterococcus, Klebsiella, while increased the abundance of probiotics Akkermansia. Fecal microbiota transplantation from inulin-treated mice to recipient mice reduced pancreatic damage and remodeled intestinal homeostasis. Additionally, inulin increased fecal short chain fatty acids (SCFAs), strengthened gut barrier and restored Paneth cells. The beneficial effect of inulin on improving pancreatic damage and leaky gut was diminished after the suppression of SCFAs. Notably, SCFAs administration, especially butyrate, to HFD mice blocked pancreatic and intestinal injury with the inhibition of histone deacetylase 3 (HDAC3), and pharmacological HDAC3 inhibition mimicked the ameliorative effect of SCFAs. Mechanically, butyrate modulated macrophage M1/M2 polarization balance by suppressing HDAC3 and subsequent acetylation of histone H3K27. Collectively, our data offer new insights into the gut microbiota-pancreas axis that may be leveraged to augment the potential supplementation of prebiotic inulin ",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 39,
+   "rcr": 5.49610754286923,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40971731",
+   "doi": "10.1002/advs.202505208",
+   "title": "Honeysuckle-Derived Nanovesicles Regulate Gut Microbiota for the Treatment of Inflammatory Bowel Disease.",
+   "year": 2025,
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "iso": "Adv Sci (Weinh)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang Y",
+    "Zhou Y",
+    "Wu Q",
+    "Li Y"
+   ],
+   "abstract": "Inflammatory bowel disease (IBD), which includes ulcerative colitis (UC) and Crohn's disease, significantly impairs patients' quality of life and is characterized by a compromised intestinal barrier, pathogenic bacterial colonization, and chronic inflammation. The gut microbiota has emerged as a therapeutic target for IBD owing to its role in modulating immune responses, metabolic pathways, and barrier function. In this study, the therapeutic potential of honeysuckle-derived nanovesicles (HNVs) in a dextran sodium sulfate-induced murine model of UC is investigated. Oral administration of HNVs alleviates colitis symptoms, reduces colonic inflammation and histopathological damage, restores Treg/Th17 balance, and repairs intestinal barrier integrity. These effects are associated with favorable alterations in the gut microbiota, including an increase in beneficial bacteria and a decrease in pathogenic species, along with elevated levels of short-chain fatty acids (SCFAs), which are essential for maintaining mucosal immunity and barrier function. Moreover, metabolomic analysis reveals that HNVs promoted bile acid (BA) absorption and regulated BA metabolism, contributing to the maintenance of intestinal immune homeostasis. Collectively, these findings demonstrate the protective effects of HNVs through modulation of SCFA levels and BA metabolism, supporting their potential as a promising therapeutic strategy for the treatment of IBD.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 38,
+   "rcr": 9.394960945187007,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39110402",
+   "doi": "10.1007/s11427-023-2595-5",
+   "title": "Gut microbiota and healthy longevity.",
+   "year": 2024,
+   "journal": "Science China. Life sciences",
+   "iso": "Sci China Life Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Luo J",
+    "Liang S",
+    "Jin F"
+   ],
+   "abstract": "Recent progress on the underlying biological mechanisms of healthy longevity has propelled the field from elucidating genetic modification of healthy longevity hallmarks to defining mechanisms of gut microbiota influencing it. Importantly, the role of gut microbiota in the healthy longevity of the host may provide unprecedented opportunities to decipher the plasticity of lifespan on a natural evolutionary scale and shed light on using microbiota-targeted strategies to promote healthy aging and combat age-related diseases. This review investigates how gut microbiota affects healthy longevity, focusing on the mechanisms through which gut microbiota modulates it. Specifically, we focused on the ability of gut microbiota to enhance the intestinal barrier integrity, provide protection from inflammaging, ameliorate nutrientsensing pathways, optimize mitochondrial function, and improve defense against age-related diseases, thus participating in enhancing longevity and healthspan.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 29,
+   "rcr": 3.91139186825691,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41929484",
+   "doi": "10.3389/fimmu.2026.1782402",
+   "title": "Reinventing malaria control: hierarchical intervention strategies for African settings based on the microbiota-barrier-innate immunity axis.",
+   "year": 2026,
+   "journal": "Frontiers in immunology",
+   "iso": "Front Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhu Y",
+    "Wu S",
+    "Qi Y",
+    "Wang J"
+   ],
+   "abstract": "Malaria control is challenged by parasite drug resistance and inadequate vaccine protection. Although mosquito gut microbes regulate Plasmodium development, integrated analyses of microbiota-Plasmodium-host interactions are lacking. Innate immunity imbalance is the primary driver of disease pathogenesis. This review proposes a unified \"microbiota-barrier-innate immunity\" axis hypothesis. Under physiological conditions, gut microbiota modulates host innate immunity via metabolites and maintains barrier integrity. However, Plasmodium infection disrupts this axis, causing microbiota imbalance, metabolic derangement, intestinal barrier leakage. The ensuing innate immune dysfunction exacerbates the pathology of malaria. Based on this, we constructed a hierarchical three-tier foundational-targeted-precision intervention pyramid tailored to diverse settings, particularly African regions, with endogenous and technological feasibility. This framework, progressing from foundational nutritional regulation and targeted microbial intervention to precision bioengineering, provides an implementable malaria control strategy for resource-limited African areas, addressing drug resistance and vaccine shortages. It offers a translatable eco-immunological approach to accelerate global malaria elimination.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

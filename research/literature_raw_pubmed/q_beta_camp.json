@@ -1,0 +1,213 @@
+{
+ "query": "cAMP GLP-1 potentiation beta cell insulin secretion",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "37897727",
+   "doi": "10.1016/j.celrep.2023.113326",
+   "title": "GLP-1 and GIP receptors signal through distinct β-arrestin 2-dependent pathways to regulate pancreatic β cell function.",
+   "year": 2023,
+   "journal": "Cell reports",
+   "iso": "Cell Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zaïmia N",
+    "Obeid J",
+    "Varrault A",
+    "Sabatier J"
+   ],
+   "abstract": "Glucagon-like peptide 1 (GLP-1R) and glucose-dependent insulinotropic polypeptide (GIPR) receptors are G-protein-coupled receptors involved in glucose homeostasis. Diabetogenic conditions decrease β-arrestin 2 (ARRB2) levels in human islets. In mouse β cells, ARRB2 dampens insulin secretion by partially uncoupling cyclic AMP (cAMP)/protein kinase A (PKA) signaling at physiological doses of GLP-1, whereas at pharmacological doses, the activation of extracellular signal-related kinase (ERK)/cAMP-responsive element-binding protein (CREB) requires ARRB2. In contrast, GIP-potentiated insulin secretion needs ARRB2 in mouse and human islets. The GIPR-ARRB2 axis is not involved in cAMP/PKA or ERK signaling but does mediate GIP-induced F-actin depolymerization. Finally, the dual GLP-1/GIP agonist tirzepatide does not require ARRB2 for the potentiation of insulin secretion. Thus, ARRB2 plays distinct roles in regulating GLP-1R and GIPR signaling, and we highlight (1) its role in the physiological context and the possible functional consequences of its decreased expression in pathological situations such as diabetes and (2) the importance of assessing the signaling pathways engaged by the agonists (biased/dual) for therapeutic purposes.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 66,
+   "rcr": 6.58027296028089,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34896391",
+   "doi": "10.1016/j.jbc.2021.101484",
+   "title": "Intra-islet glucagon confers β-cell glucose competence for first-phase insulin secretion and favors GLP-1R stimulation by exogenous glucagon.",
+   "year": 2022,
+   "journal": "The Journal of biological chemistry",
+   "iso": "J Biol Chem",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cabrera O",
+    "Ficorilli J",
+    "Shaw J",
+    "Echeverri F"
+   ],
+   "abstract": "We report that intra-islet glucagon secreted from α-cells signals through β-cell glucagon and GLP-1 receptors (GcgR and GLP-1R), thereby conferring to rat islets their competence to exhibit first-phase glucose-stimulated insulin secretion (GSIS). Thus, in islets not treated with exogenous glucagon or GLP-1, first-phase GSIS is abolished by a GcgR antagonist (LY2786890) or a GLP-1R antagonist (Ex[9-39]). Mechanistically, glucose competence in response to intra-islet glucagon is conditional on β-cell cAMP signaling because it is blocked by the cAMP antagonist prodrug Rp-8-Br-cAMPS-pAB. In its role as a paracrine hormone, intra-islet glucagon binds with high affinity to the GcgR, while also exerting a \"spillover\" effect to bind with low affinity to the GLP-1R. This produces a right shift of the concentration-response relationship for the potentiation of GSIS by exogenous glucagon. Thus, 0.3 nM glucagon fails to potentiate GSIS, as expected if similar concentrations of intra-islet glucagon already occupy the GcgR. However, 10 to 30 nM glucagon effectively engages the β-cell GLP-1R to potentiate GSIS, an action blocked by Ex[9-39] but not LY2786890. Finally, we report that the action of intra-islet glucagon to support insulin secretion requires a step-wise increase of glucose concentration to trigger first-phase GSIS. It is not measurable when GSIS is stimulated by a gradient of increasing glucose concentrations, as occurs during an oral glucose tolerance test in vivo. Collectively, such findings are understandable if defective intra-islet glucagon action contributes to the char",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 39,
+   "rcr": 3.2871897331130504,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40270220",
+   "doi": "10.7554/eLife.101011",
+   "title": "Molecular mapping and functional validation of GLP-1R cholesterol binding sites in pancreatic beta cells.",
+   "year": 2025,
+   "journal": "eLife",
+   "iso": "Elife",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Oqua AI",
+    "Chao K",
+    "El Eid L",
+    "Casteller L"
+   ],
+   "abstract": "G protein-coupled receptors (GPCRs) are integral membrane proteins which closely interact with their plasma membrane lipid microenvironment. Cholesterol is a lipid enriched at the plasma membrane with pivotal roles in the control of membrane fluidity and maintenance of membrane microarchitecture, directly impacting on GPCR stability, dynamics, and function. Cholesterol extraction from pancreatic beta cells has previously been shown to disrupt the internalisation, clustering, and cAMP responses of the glucagon-like peptide-1 receptor (GLP-1R), a class B1 GPCR with key roles in the control of blood glucose levels via the potentiation of insulin secretion in beta cells and weight reduction via the modulation of brain appetite control centres. Here, we unveil the detrimental effect of a high cholesterol diet on GLP-1R-dependent glucoregulation in vivo, and the improvement in GLP-1R function that a reduction in cholesterol synthesis using simvastatin exerts in pancreatic islets. We next identify and map sites of cholesterol high occupancy and residence time on active vs inactive GLP-1Rs using coarse-grained molecular dynamics (cgMD) simulations, followed by a screen of key residues selected from these sites and detailed analyses of the effects of mutating one of these, Val229, to alanine on GLP-1R-cholesterol interactions, plasma membrane behaviours, clustering, trafficking and signalling in INS-1 832/3 rat pancreatic beta cells and primary mouse islets, unveiling an improved insulin secretion profile for the V229A mutant receptor. This study (1) highlights the role of cholester",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 2.1320536748719157,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "43103612",
+   "doi": "10.1016/j.cellsig.2026.113032",
+   "title": "Extracellular nucleotides potentiate glucagon-like peptide-1 receptor activation and signalling.",
+   "year": 2027,
+   "journal": "Cellular signalling",
+   "iso": "Cell Signal",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ng GS",
+    "Dixon SJ",
+    "Chidiac P"
+   ],
+   "abstract": "The glucagon-like peptide-1 receptor (GLP-1R) is a key regulator of glucose homeostasis and a major therapeutic target for type 2 diabetes (T2D). The potency of GLP-1R agonists can be modulated by endogenous small molecules, impacting the efficacy of diabetic drugs. Adenosine 5'-triphosphate (ATP), a ubiquitous intracellular metabolite involved in numerous cellular processes, has been reported to modulate the activity and activation state of a variety of proteins, enzymes, and G protein-coupled receptors (GPCRs). Building on our prior work showing that extracellular ATP and other nucleotides enhance signalling of multiple GPCRs spanning different GPCR classes, we hypothesized that extracellular ATP and a related nucleotide, cytidine 5'-monophosphate (CMP), potentiate GLP-1R activity by increasing signalling in response to agonist binding. Cytosolic 3',5'-cyclic adenosine monophosphate (cAMP) production was measured using a luminescent reporter, while the recruitment of β-arrestin-1 and mini-Gαs was assessed via luminescence-based complementation assays. Cytosolic free calcium levels were monitored using a fluorescent calcium-sensitive probe. Agonist binding affinity was assessed using NanoBRET binding techniques. Both ATP and CMP significantly enhanced agonist-induced cAMP production, β-arrestin-1 recruitment, and mini-Gαs recruitment to GLP-1R, accompanied by a >2-fold increase in the Hill slope for the cAMP production concentration-response curves. Extracellular CMP also increased the GLP-1R binding affinity of both the fluorescent probe, rhodamineX-Ex4, and unlabelled ex",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": null,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36482991",
+   "doi": "10.3389/fendo.2022.1061688",
+   "title": "A FFAR1 full agonist restores islet function in models of impaired glucose-stimulated insulin secretion and diabetic non-human primates.",
+   "year": 2022,
+   "journal": "Frontiers in endocrinology",
+   "iso": "Front Endocrinol (Lausanne)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rady B",
+    "Liu J",
+    "Huang H",
+    "Bakaj I"
+   ],
+   "abstract": "The free fatty acid receptor 1 (FFAR1/GPR40) mediates fatty acid-induced insulin secretion from pancreatic β-cells. At least 3 distinct binding sites exist on the FFAR1 receptor and numerous synthetic ligands have been investigated for their anti-diabetic actions. Fasiglifam, binds to site-1 and stimulates intra-cellular calcium release and improves glycemic control in diabetic patients. Recently, small molecule FFAR1 agonists were discovered which bind to site-3, stimulating both intra-cellular calcium and cAMP, resulting in insulin and glucagon-like peptide-1 (GLP-1) secretion. The ability of our site-3 FFAR1 agonist (compound A) to control blood glucose was evaluated in spontaneously diabetic cynomolgus monkeys during an oral glucose tolerance test. In type-2 diabetic (T2D) animals, significant reductions in blood glucose and insulin were noted. To better understand the mechanism of these in vivo findings, we evaluated the effect of compound A in islets under several conditions of dysfunction. First, healthy human and non-human primate islets were treated with compound A and showed potentiation of insulin and glucagon secretion from both species. Next, we determined glucose-responsive insulin secretion under gluco-lipotoxic conditions and from islets isolated from type-2 diabetic humans. Despite a dysfunctional phenotype that failed to secrete insulin in response to glucose, site-3 FFAR1 agonism not only enhanced insulin secretion, but restored glucose responsiveness across a range of glucose concentrations. Lastly, we treated ex vivo human islets chronically with a sulf",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 0.9375873205340508,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42068012",
+   "doi": "10.1002/cph4.70158",
+   "title": "Pancreatic Islet Cell Crosstalk: Insight Into α-/β-Cell Compensatory Mechanisms.",
+   "year": 2026,
+   "journal": "Comprehensive physiology",
+   "iso": "Compr Physiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Benáková Š",
+    "Holendová B",
+    "Dolenšek J",
+    "Křivonosková M"
+   ],
+   "abstract": "To investigate the compensatory role of α-cell-derived paracrine signaling through glucagon and GLP-1 receptors in maintaining β-cell function when insulin secretion is compromised. A β-cell-specific Nox4 knockout mouse (Nox4βKO) displays defective glucose-stimulated insulin secretion and develops a prediabetic phenotype. To uncover the adaptive changes, we ran a detailed analysis of Nox4βKO pancreatic islets. We analyzed their composition, hormone secretion dynamics, receptor expression profiles, and downstream signaling pathways by immunocytochemistry, flow cytometry, RNA sequencing, cAMP assays, and insulin or glucagon secretion assays using both isolated islets and pancreatic slices across different glucose levels and receptor-modulating conditions. Prediabetic Nox4βKO islets showed increased α-cell numbers, expansion of bihormonal cells, and elevated production of glucagon and GLP-1. Receptor profiling revealed a shift in receptor engagement: whereas GLP-1R dominated in wild-type islets, GCGR signaling gained prominence in Nox4βKO islets. This functional rebalancing is consistent with an adaptive response to emerging β-cell dysfunction. Functional assays demonstrated that insulin secretion in prediabetic islets became increasingly reliant on glucagon-driven potentiation of GLP-1R and cAMP-dependent pathways. Transcriptomic and signaling data confirmed enhanced expression of cAMP-related intermediates and calcium-handling components, indicating partial preservation of insulin secretory capacity despite underlying defects. α-cell remodeling and flexible engagement of glu",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42959452",
+   "doi": "10.1002/trc2.70336",
+   "title": "Combined administration of buntanetap and dulaglutide counteracts synaptic dysfunction and memory loss in an Alzheimer's disease mouse model.",
+   "year": 2026,
+   "journal": "Alzheimer's & dementia (New York, N. Y.)",
+   "iso": "Alzheimers Dement (N Y)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Acquarone E",
+    "Gutierrez SBG",
+    "Zhang H",
+    "Morin A"
+   ],
+   "abstract": "Alzheimer's disease (AD) results from disruptions in proteostasis, metabolism, and neurotrophic signaling that impair synaptic plasticity and memory. Dulaglutide, a blood-brain barrier (BBB)-permeant glucagon-like peptide-1 (GLP-1) receptor agonist, enhances phosphoinositide 3-kinase (PI3K)/Akt and cAMP response element-binding protein (CREB) signaling, while buntanetap reduces translation of aggregation-prone proteins such as amyloid precursor protein (APP), tau, α-synuclein, and transactive response DNA-binding protein of 43 kDa. Although both compounds show cognitive benefits individually, their potential synergistic effects remain unexplored. APP/presenilin 1 (PS1) mice and wild-type (WT) littermates were treated with dulaglutide or buntanetap at high or subthreshold doses, alone or in combination, beginning at plaque deposition. Spatial memory was assessed through the 2-day radial arm water maze (RAWM), associative memory using contextual fear conditioning, and hippocampal Schaffer collateral-CA1 long-term potentiation (LTP) was evaluated as a measure of synaptic plasticity. Motor, sensory, motivational, and shock-sensitivity controls were included to rule out confounding non-cognitive effects. Meso Scale Discovery and Western blotting analyses were performed on frozen hippocampal tissue to assess amyloid beta (Aβ) and the postsynaptic density protein 95 (PSD95) marker levels. High doses of either dulaglutide or buntanetap alone rescued deficits in spatial and contextual memory as well as LTP in APP/PS1 mice, whereas lower doses produced minimal or partial benefit. Con",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

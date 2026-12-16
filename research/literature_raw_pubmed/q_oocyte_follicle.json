@@ -1,0 +1,303 @@
+{
+ "query": "ovarian follicle metabolism oocyte quality",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "36198708",
+   "doi": "10.1038/s41467-022-33323-8",
+   "title": "BNC1 deficiency-triggered ferroptosis through the NF2-YAP pathway induces primary ovarian insufficiency.",
+   "year": 2022,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang F",
+    "Liu Y",
+    "Ni F",
+    "Jin J"
+   ],
+   "abstract": "Primary ovarian insufficiency (POI) is a clinical syndrome of ovarian dysfunction characterized by premature exhaustion of primordial follicles. POI causes infertility, severe daily life disturbances and long-term health risks. However, the underlying mechanism remains largely unknown. We previously identified a Basonuclin 1 (BNC1) mutation from a large Chinese POI pedigree and found that mice with targeted Bnc1 mutation exhibit symptoms of POI. In this study, we found that BNC1 plays key roles in ovarian reserve and maintaining lipid metabolism and redox homeostasis in oocytes during follicle development. Deficiency of BNC1 results in premature follicular activation and excessive follicular atresia. Mechanistically, BNC1 deficiency triggers oocyte ferroptosis via the NF2-YAP pathway. We demonstrated that pharmacologic inhibition of YAP signaling or ferroptosis significantly rescues Bnc1 mutation-induced POI. These findings uncover a pathologic mechanism of POI based on BNC1 deficiency and suggest YAP and ferroptosis inhibitors as potential therapeutic targets for POI.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 154,
+   "rcr": 12.611524682654435,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37671592",
+   "doi": "10.1093/humrep/dead177",
+   "title": "Human ovarian aging is characterized by oxidative damage and mitochondrial dysfunction.",
+   "year": 2023,
+   "journal": "Human reproduction (Oxford, England)",
+   "iso": "Hum Reprod",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Smits MAJ",
+    "Schomakers BV",
+    "van Weeghel M",
+    "Wever EJM"
+   ],
+   "abstract": "Are human ovarian aging and the age-related female fertility decline caused by oxidative stress and mitochondrial dysfunction in oocytes? We found oxidative damage in oocytes of advanced maternal age, even at the primordial follicle stage, and confirmed mitochondrial dysfunction in such oocytes, which likely resulted in the use of alternative energy sources. Signs of reactive oxygen species-induced damage and mitochondrial dysfunction have been observed in maturing follicles, and even in early stages of embryogenesis. However, although recent evidence indicates that also primordial follicles have metabolically active mitochondria, it is still often assumed that these follicles avoid oxidative phosphorylation to prevent oxidative damage in dictyate arrested oocytes. Data on the influence of ovarian aging on oocyte metabolism and mitochondrial function are still limited. A set of 39 formalin-fixed and paraffin-embedded ovarian tissue biopsies were divided into different age groups and used for immunofluorescence analysis of oxidative phosphorylation activity and oxidative damage to proteins, lipids, and DNA. Additionally, 150 immature oocytes (90 germinal vesicle oocytes and 60 metaphase I oocytes) and 15 cumulus cell samples were divided into different age groups and used for targeted metabolomics and lipidomics analysis. Ovarian tissues used for immunofluorescence microscopy were collected through PALGA, the nationwide network, and registry of histo- and cytopathology in The Netherlands. Comprehensive metabolomics and lipidomics were performed by liquid-liquid extraction an",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 150,
+   "rcr": 18.321343372641486,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35087042",
+   "doi": "10.1038/s41419-022-04541-1",
+   "title": "Enhanced glycolysis in granulosa cells promotes the activation of primordial follicles through mTOR signaling.",
+   "year": 2022,
+   "journal": "Cell death & disease",
+   "iso": "Cell Death Dis",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang X",
+    "Zhang W",
+    "Wang Z",
+    "Zheng N"
+   ],
+   "abstract": "In mammals, nonrenewable primordial follicles are activated in an orderly manner to maintain the longevity of reproductive life. Mammalian target of rapamycin (mTOR)-KIT ligand (KITL) signaling in pre-granulosa cells and phosphatidylinositol 3-kinase (PI3K)-protein kinase B (Akt)-forkhead Box O3a (FOXO3a) signaling in oocytes are important for primordial follicle activation. The activation process is accompanied by the enhancement of energy metabolism, but the causal relationship is unclear. In the present study, the levels of glycolysis-related proteins GLUT4, HK1, PFKL, and PKM2 were significantly increased in granulosa cells but were decreased in oocytes during the mouse primordial-to-primary follicle transition. Both short-term pyruvate deprivation in vitro and acute fasting in vivo increased the glycolysis-related gene and protein levels, decreased AMPK activity, and increased mTOR activity in mouse ovaries. The downstream pathways Akt and FOXO3a were phosphorylated, resulting in mouse primordial follicle activation. The blockade of glycolysis by 2-deoxyglucose (2-DG), but not the blockade of the communication network between pre-granulosa cells and oocyte by KIT inhibitor ISCK03, decreased short-term pyruvate deprivation-promoted mTOR activity. Glycolysis was also increased in human granulosa cells during the primordial-to-primary follicle transition, and short-term pyruvate deprivation promoted the activation of human primordial follicles by increasing the glycolysis-related protein levels and mTOR activity in ovarian tissues. Taken together, the enhanced glycolysis ",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 140,
+   "rcr": 12.489485591866245,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37741320",
+   "doi": "10.1016/j.lfs.2023.122109",
+   "title": "Spermidine suppresses oxidative stress and ferroptosis by Nrf2/HO-1/GPX4 and Akt/FHC/ACSL4 pathway to alleviate ovarian damage.",
+   "year": 2023,
+   "journal": "Life sciences",
+   "iso": "Life Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Niu C",
+    "Jiang D",
+    "Guo Y",
+    "Wang Z"
+   ],
+   "abstract": "Oxidative stress is considered to be one of the culprits of ovarian dysfunction. Spermidine (SPD) is a natural aliphatic polyamine that is widely present in living organisms and has been shown to exert preventive effects on various ageing-related diseases. This study seeks to investigate the potential preventive and protective effects of SPD on ovarian oxidative damage. Ovarian oxidative stress model in C57BL/6 mice was established by 3-nitropropionic acid. Female mice were administrated 10 mg/kg or 15 mg/kg SPD. The estrous cycle, serum hormone levels and mating test were measured to evaluate ovarian function. Follicle counts and AMH levels to assess ovarian reserve. Masson's trichrome to assess ovarian fibrosis. TUNEL analysis to evaluate follicular granulosa cells (GCs) apoptosis. Oxidative stress and autophagy indicators (Nrf2, HO-1, GPX4, LC3B, P62) were measured in vivo and in vitro. RNA-sequencing was performed on SPD-treated GC to study the effects of SPD on Akt and FHC/ACSL4 signaling. SPD supplementation improved ovarian endocrine function and reproductive capacity in oxidative stress mice. SPD regularized the estrous cycle and alleviated oxidative stress. Furthermore, SPD increased the ovarian reserve, reducing GC apoptosis by activating the Nrf2/HO-1/GPX4 pathway. RNA-sequencing showed that SPD induced 230 genes changes in porcine GC, which were mainly involved in oocyte meiosis, arginine biosynthesis and glutathione metabolism pathways. SPD attenuated H2O2-induced ferroptosis by regulating Akt/FHC/ACSL4 signaling. SPD alleviates oxidative stress and ferroptosis",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 80,
+   "rcr": 9.640207577970779,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39980008",
+   "doi": "10.1186/s12967-025-06223-w",
+   "title": "The impact of mitochondrial dysfunction on ovarian aging.",
+   "year": 2025,
+   "journal": "Journal of translational medicine",
+   "iso": "J Transl Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang X",
+    "Zhang L",
+    "Xiang W"
+   ],
+   "abstract": "Ovarian aging has become a focal point in current research on female aging and refers to the gradual decline in ovarian function as women age. Numerous factors influence ovarian aging, among which mitochondrial function is one because it plays a crucial role by affecting oocytes and granulosa cells. Mitochondrial deterioration not only leads to a decrease in oocyte quality but also hinders follicle development, further impacting women's reproductive health and fertility. This review summarizes and integrates research on the impact of mitochondrial function on ovarian aging, outlining the mechanisms by which mitochondria regulate the functions of oocytes and granulosa cells. This study aims to provide potential therapeutic directions to mitigate mitochondrial decline and support female reproductive health. According to a 2023 study published in Cell, factors such as oxidative stress, mitochondrial dysfunction, chronic inflammation, and telomere shortening collectively drive ovarian aging, directly affecting female fertility. Among these factors, mitochondrial dysfunction plays a key role. This study reviewed literature from databases such as PubMed, Google Scholar, and CNKI, using keywords such as \"mitochondrial dysfunction\", \"decline in oocyte quality and quantity\", and \"ovarian aging\", aiming to summarize current research on the mechanisms of the impact of mitochondrial dysfunction on ovarian aging and provide theoretical support for future exploration of related therapeutic strategies. The main characteristics of ovarian aging include a decline in oocyte quantity and qual",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 79,
+   "rcr": 27.372860972717326,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38550897",
+   "doi": "10.1093/hropen/hoae013",
+   "title": "Ovarian ferroptosis induced by androgen is involved in pathogenesis of PCOS.",
+   "year": 2024,
+   "journal": "Human reproduction open",
+   "iso": "Hum Reprod Open",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li X",
+    "Lin Y",
+    "Cheng X",
+    "Yao G"
+   ],
+   "abstract": "Does ovarian ferroptosis play an active role in the development of polycystic ovary syndrome (PCOS)? Increased ovarian ferroptosis was present in PCOS ovaries and the inhibition of ferroptosis with ferrostatin-1 (Fer-1) ameliorated polycystic ovary morphology and anovulation. Programmed cell death plays a fundamental role in ovarian follicle development. However, the types and mechanisms of cell death involved in the ovary are yet to be elucidated. Ferroptosis is a recently discovered iron-dependent programmed cell death. Impaired iron metabolism and cell death have been observed in women with PCOS, the main cause of anovulatory infertility. Additionally, previous studies reported that an abnormal expression of noncoding RNA may promote ferroptosis in immortalized ovarian granulosa cell lines. However, little is known about whether ovarian ferroptosis is increased in PCOS, and there is insufficient direct evidence for a role of ferroptosis in PCOS, and the underlying mechanism. Moreover, the effect of the inhibition of ferroptosis with Fer-1 in PCOS remains unclear. Ferroptosis was evaluated in human granulosa cells (hGCs) from non-PCOS (n = 6-16) and PCOS (n = 7-18) patients. The experimental study was completed in vitro using primary hGCs from women undergoing IVF. Improvements in PCOS indicators following ferroptosis inhibition with Fer-1 were investigated in a dehydroepiandrosterone (DHEA)-induced PCOS rat model (n = 8 per group). Ovarian ferroptosis was evaluated in the following ways: by detecting iron concentrations via ELISA and fluorescent probes; measuring malondi",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 74,
+   "rcr": 13.37798981815204,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38632610",
+   "doi": "10.1186/s12967-024-05167-x",
+   "title": "Integrated lipid metabolomics and proteomics analysis reveal the pathogenesis of polycystic ovary syndrome.",
+   "year": 2024,
+   "journal": "Journal of translational medicine",
+   "iso": "J Transl Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Qian Y",
+    "Tong Y",
+    "Zeng Y",
+    "Huang J"
+   ],
+   "abstract": "Polycystic ovary syndrome (PCOS) is an endocrinological and metabolic disorder that can lead to female infertility. Lipid metabolomics and proteomics are the new disciplines in systems biology aimed to discover metabolic pathway changes in diseases and diagnosis of biomarkers. This study aims to reveal the features of PCOS to explore its pathogenesis at the protein and metabolic level. We collected follicular fluid samples and granulosa cells of women with PCOS and normal women who underwent in vitro fertilization(IVF) and embryo transfer were recruited. The samples were for the lipidomic study and the proteomic study based on the latest metabolomics and proteomics research platform. Lipid metabolomic analysis revealed abnormal metabolism of glycerides, glycerophospholipids, and sphingomyelin in the FF of PCOS. Differential lipids were strongly linked with the rate of high-quality embryos. In total, 144 differentially expressed proteins were screened in ovarian granulosa cells in women with PCOS compared to controls. Go functional enrichment analysis showed that differential proteins were associated with blood coagulation and lead to follicular development disorders. The results showed that the differential lipid metabolites and proteins in PCOS were closely related to follicle quality,which can be potential biomarkers for oocyte maturation and ART outcomes.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 57,
+   "rcr": 11.636830214340554,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39013118",
+   "doi": "10.1093/humrep/deae154",
+   "title": "Granulosa cell metabolism at ovulation correlates with oocyte competence and is disrupted by obesity and aging.",
+   "year": 2024,
+   "journal": "Human reproduction (Oxford, England)",
+   "iso": "Hum Reprod",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Morimoto A",
+    "Rose RD",
+    "Smith KM",
+    "Dinh DT"
+   ],
+   "abstract": "Is oocyte developmental competence associated with changes in granulosa cell (GC) metabolism? GC metabolism is regulated by the LH surge, altered by obesity and reproductive aging, and, in women, specific metabolic profiles are associated with failed fertilization versus increased blastocyst development. The cellular environment in which an oocyte matures is critical to its future developmental competence. Metabolism is emerging as a potentially important factor; however, relative energy production profiles between GCs and cumulus cells and their use of differential substrates under normal in vivo ovulatory conditions are not well understood. This study identified metabolic and substrate utilization profiles within ovarian cells in response to the LH surge, using mouse models and GCs of women undergoing gonadotropin-induced oocyte aspiration followed by IVF/ICSI. To comprehensively assess follicular energy metabolism, we used real-time metabolic analysis (Seahorse XFe96) to map energy metabolism dynamics (mitochondrial respiration, glycolysis, and fatty acid oxidation) in mouse GCs and cumulus-oocyte complexes (COCs) across a detailed time course in the lead up to ovulation. In parallel, the metabolic profile of GCs was measured in a cohort of 85 women undergoing IVF/ICSI (n = 21 with normal ovarian function; n = 64 with ovarian infertility) and correlated with clinical parameters and cycle outcomes. Our study reveals dynamic changes in GC energy metabolism in response to ovulatory LH, with mitochondrial respiration and glycolysis differentially affected by obesity versus a",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 45,
+   "rcr": 8.036863545450771,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39415242",
+   "doi": "10.1186/s13048-024-01528-8",
+   "title": "N-acetylcysteine supplementation improves endocrine-metabolism profiles and ovulation induction efficacy in polycystic ovary syndrome.",
+   "year": 2024,
+   "journal": "Journal of ovarian research",
+   "iso": "J Ovarian Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Fang YQ",
+    "Ding H",
+    "Li T",
+    "Zhao XJ"
+   ],
+   "abstract": "Polycystic ovary syndrome (PCOS) affects 6-20% of women worldwide, with insulin resistance and hyperinsulinemia occurring in 50-70% of patients. Hyperinsulinemia exacerbates oxidative stress, contributing to PCOS pathogenesis. N-acetylcysteine (NAC) is an antioxidant and insulin sensitizer that shows promise as a therapeutic for PCOS. Our current study aimed to investigate the effects of NAC supplementation on endocrine-metabolic parameters in PCOS mice and its effect on ovulation induction (OI) efficacy in women with PCOS. Female C57BL/6 mice were orally administered letrozole (LE) to induce PCOS and then randomly divided into groups receiving daily oral administration of 160 mg/kg NAC (PCOS + NAC group), 200 mg/kg metformin (PCOS + Met group), or 0.5% carboxymethyl cellulose (drug solvent) (pure PCOS group) for 12 days. Healthy female mice served as pure controls. Estrous cycles were monitored during the intervention. Metabolic and hormone levels, ovarian phenotypes, antioxidant activity in ovarian tissues, and oxidative stress levels in oocytes were assessed post-intervention. Furthermore, a pragmatic, randomized, controlled clinical study was conducted with 230 PCOS women, randomly assigned to the NAC group (1.8 g/day oral NAC, n = 115) or the control group (n = 115). Patients in both groups underwent ≤ 3 cycles of OI with sequential LE and urinary follicle-stimulating hormone (uFSH). Cycle characteristics and pregnancy outcomes were compared between groups. Similar to metformin, NAC supplementation significantly improved the estrous cycles and ovarian phenotypes of PCO",
+   "ptypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Pragmatic Clinical Trial"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 28,
+   "rcr": 6.509492154690105,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 6.5"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40075456",
+   "doi": "10.1186/s13048-025-01633-2",
+   "title": "Follicular metabolic dysfunction, oocyte aneuploidy and ovarian aging: a review.",
+   "year": 2025,
+   "journal": "Journal of ovarian research",
+   "iso": "J Ovarian Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wu D",
+    "Liu C",
+    "Ding L"
+   ],
+   "abstract": "With the development of modern society and prolonged education, more women choose to delay their childbearing age, which greatly increases the number of women aged older than 35 years with childbearing needs. However, with increasing age, the quantity and quality of oocytes continue to fall, especially with increasing aneuploidy, which leads to a low in vitro fertilization (IVF) success rate, high abortion rate and high teratogenesis rate in assisted reproduction in women with advanced maternal age. In addition to genetics and epigenetics, follicular metabolism homeostasis is closely related to ovarian aging and oocyte aneuploidy. Glucose, lipid, and amino acid metabolism not only provide energy for follicle genesis but also regulate oocyte development and maturation. This review focuses on the relationships among follicular metabolism, oocyte aneuploidy, and ovarian aging and discusses potential therapeutic metabolites for ovarian aging.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 24,
+   "rcr": 7.431933344127813,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 7.4"
+   ]
+  }
+ ]
+}

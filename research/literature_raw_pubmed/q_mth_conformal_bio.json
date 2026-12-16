@@ -1,0 +1,123 @@
+{
+ "query": "conformal prediction biology drug discovery uncertainty",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "41523993",
+   "doi": "10.1038/s44387-025-00053-3",
+   "title": "Uncertainty-aware genomic deep learning with knowledge distillation.",
+   "year": 2026,
+   "journal": "NPJ artificial intelligence",
+   "iso": "NPJ Artif Intell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhou J",
+    "Rizzo K",
+    "Christensen T",
+    "Tang Z"
+   ],
+   "abstract": "Deep neural networks (DNNs) have advanced predictive modeling for regulatory genomics, but challenges remain in ensuring the reliability of their predictions and understanding the key factors behind their decision making. Here we introduce DEGU (Distilling Ensembles for Genomic Uncertainty-aware models), a method that integrates ensemble learning and knowledge distillation to improve the robustness and explainability of DNN predictions. DEGU distills the predictions of an ensemble of DNNs into a single model, capturing both the average of the ensemble's predictions and the variability across them, with the latter representing epistemic (or model-based) uncertainty. DEGU also includes an optional auxiliary task to estimate aleatoric, or data-based, uncertainty by modeling variability across experimental replicates. By applying DEGU across various functional genomic prediction tasks, we demonstrate that DEGU-trained models inherit the performance benefits of ensembles in a single model, with improved generalization to out-of-distribution sequences and more consistent explanations of cis-regulatory mechanisms through attribution analysis. Moreover, DEGU-trained models provide calibrated uncertainty estimates, with conformal prediction offering coverage guarantees under minimal assumptions. Overall, DEGU paves the way for robust and trustworthy applications of deep learning in genomics research.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 3.8388627800691086,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40354480",
+   "doi": "10.1371/journal.pcbi.1013098",
+   "title": "Conformal prediction for uncertainty quantification in dynamic biological systems.",
+   "year": 2025,
+   "journal": "PLoS computational biology",
+   "iso": "PLoS Comput Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Portela A",
+    "Banga JR",
+    "Matabuena M"
+   ],
+   "abstract": "Uncertainty quantification (UQ) is the process of systematically determining and characterizing the degree of confidence in computational model predictions. In systems biology, and particularly with dynamic models, UQ is critical due to the nonlinearities and parameter sensitivities that influence the behavior of complex biological systems. Addressing these issues through robust UQ enables a deeper understanding of system dynamics and more reliable extrapolation beyond observed conditions. Many state-of-the-art UQ approaches in this field are grounded in Bayesian statistical methods. While these frameworks naturally incorporate uncertainty quantification, they often require the specification of parameter distributions as priors and may impose parametric assumptions that do not always reflect biological reality. Additionally, Bayesian methods can be computationally expensive, posing significant challenges when dealing with large-scale models and seeking rapid, reliable uncertainty calibration. As an alternative, we propose using conformal predictions methods and introduce two novel algorithms designed for dynamic biological systems. These approaches can provide non-asymptotic guarantees, improving robustness and scalability across various applications, even when the predictive models are misspecified. Through several illustrative scenarios, we demonstrate that these conformal algorithms can serve as powerful complements-or even alternatives-to conventional Bayesian methods, delivering effective uncertainty quantification for predictive tasks in systems biology.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 1.621955819698528,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42589641",
+   "doi": "10.3390/ijms27156989",
+   "title": "A Generalizable and Interpretable Framework for Molecular Subtype Classification of Pancreatic Ductal Adenocarcinoma Integrating Conformal Uncertainty Quantification and Consensus-Based Explainable Artificial Intelligence Across Multiple Cohorts.",
+   "year": 2026,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yasar S",
+    "Yagin FH",
+    "Alzakari SA",
+    "Alkhalifa AK"
+   ],
+   "abstract": "Pancreatic ductal adenocarcinoma (PDAC) has two principal molecular subtypes-classical and basal-like-with divergent prognosis and chemotherapy response, yet transcriptomic classifiers rarely generalize across cohorts or quantify per-patient uncertainty. We trained a classical-versus-basal-like classifier on CPTAC-PDAC (n = 140) and externally validated it on histology-filtered TCGA-PAAD (n = 150). Twelve algorithms were benchmarked under stratified nested cross-validation with four-method consensus feature selection; domain adaptation (naive transfer, CORAL, and ComBat), four conformal procedures (split, weighted, CV+, and Conformal Risk Control), and a four-method consensus explainable-AI framework (SHAP, LIME, permutation importance, and decision-curve ablation) with pathway enrichment were then evaluated. Top models reached a cross-validated AUROC ≈ 0.96 and external AUROC 0.913-0.938 (top-3 ensemble 0.961); batch correction did not improve transfer, indicating minimal residual batch effect. Consensus explainability recovered keratinization biology and nominated five candidate genes (GSDMC, A2ML1, PIP5K1B, IL20RB, and AKR7L) beyond the Moffitt signature. All four conformal procedures plateaued near 0.85 coverage at α = 0.05 under zero-shot transfer, whereas local recalibration on a small target sample restored nominal coverage. We present a transparent, externally validated, uncertainty-aware and TRIPOD+AI-compliant PDAC subtype classifier, best deployed as a calibrated decision-support tool with site-specific recalibration.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41993275",
+   "doi": "10.64898/2026.04.07.717037",
+   "title": "SCOPE: Localizing fate-decision states and their regulatory drivers in single-cell differentiation.",
+   "year": 2026,
+   "journal": "bioRxiv : the preprint server for biology",
+   "iso": "bioRxiv",
+   "type": "preprint",
+   "preprint": true,
+   "authors": [
+    "Zhao Y",
+    "Finkbeiner C",
+    "Setty M",
+    "Lin KZ"
+   ],
+   "abstract": "Identifying the precise transcriptomic states at which cells commit to a lineage (branchpoints) and the temporal lag in which chromatin accessibility foreshadows gene expression (epigenetic priming) remain fundamental challenges in developmental biology. While current methods for single-cell sequencing data effectively capture developmental flow, they often lack a principled mechanism for delineating the discrete boundaries, a crucial aspect required to map the molecular logic of lineage commitment. We present SCOPE (Semi-supervised Conformal Prediction), a framework that transforms high-dimensional single-cell measurements into rigorous, discrete prediction sets of all plausible future fates. By formalizing fate uncertainty via conformal inference, SCOPE localizes the precise biological windows during which multipotent progenitors specify their fate. In multi-omic data, SCOPE uncovers epigenetic priming and identifies its driving transcription factors by detecting regimes where chromatin-derived prediction sets resolve toward terminal fates significantly before their transcriptomic counterparts. We apply SCOPE across simulations, lineage-traced mouse hematopoiesis, multiple human hematopoietic datasets, and human retinogenesis to demonstrate its broad applicability and ability to recapitulate known fate specification drivers. Ultimately, SCOPE provides a statistically grounded foundation for localizing fate decisions across biological replicates and modalities, offering a robust tool for identifying the onset of lineage specification in complex developmental systems.",
+   "ptypes": [
+    "Journal Article",
+    "Preprint"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "preprint",
+   "quality_reasons": [
+    "preprint"
+   ]
+  }
+ ]
+}

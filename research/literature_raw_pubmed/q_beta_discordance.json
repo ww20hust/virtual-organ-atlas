@@ -1,0 +1,305 @@
+{
+ "query": "biphasic insulin secretion second phase granule pool",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32293140",
+   "doi": "10.1002/adbi.201900291",
+   "title": "In Vitro Platform for Studying Human Insulin Release Dynamics of Single Pancreatic Islet Microtissues at High Resolution.",
+   "year": 2020,
+   "journal": "Advanced biosystems",
+   "iso": "Adv Biosyst",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Misun PM",
+    "Yesildag B",
+    "Forschler F",
+    "Neelakandhan A"
+   ],
+   "abstract": "Insulin is released from pancreatic islets in a biphasic and pulsatile manner in response to elevated glucose levels. This highly dynamic insulin release can be studied in vitro with islet perifusion assays. Herein, a novel platform to perform glucose-stimulated insulin secretion (GSIS) assays with single islets is presented for studying the dynamics of insulin release at high temporal resolution. A standardized human islet model is developed and a microfluidic hanging-drop-based perifusion system is engineered, which facilitates rapid glucose switching, minimal sample dilution, low analyte dispersion, and short sampling intervals. Human islet microtissues feature robust and long-term glucose responsiveness and demonstrate reproducible dynamic GSIS with a prominent first phase and a sustained, pulsatile second phase. Perifusion of single islet microtissues produces a higher peak secretion rate, higher secretion during the first and second phases of insulin release, as well as more defined pulsations during the second phase in comparison to perifusion of pooled islets. The developed platform enables to study compound effects on both phases of insulin secretion as shown with two classes of insulin secretagogs. It provides a new tool for studying physiologically relevant dynamic insulin secretion at comparably low sample-to-sample variation and high temporal resolution.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 49,
+   "rcr": 2.339195072852979,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34788857",
+   "doi": "10.1210/clinem/dgab824",
+   "title": "Inhibition of TSH/IGF-1 Receptor Crosstalk by Teprotumumab as a Treatment Modality of Thyroid Eye Disease.",
+   "year": 2022,
+   "journal": "The Journal of clinical endocrinology and metabolism",
+   "iso": "J Clin Endocrinol Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Krieger CC",
+    "Sui X",
+    "Kahaly GJ",
+    "Neumann S"
+   ],
+   "abstract": "We previously presented evidence that TSH receptor (TSHR)-stimulating autoantibodies (TSAbs) bind to and activate TSHRs but do not bind to IGF1 receptors (IGF1Rs). Nevertheless, we showed that IGF1Rs were involved in thyroid eye disease (TED) pathogenesis because TSAbs activated crosstalk between TSHR and IGF1R. Teprotumumab, originally generated to inhibit IGF1 binding to IGF1R, was recently approved for the treatment of TED (Tepezza). To investigate the role of TSHR/IGF1R crosstalk in teprotumumab treatment of TED. We used orbital fibroblasts from patients with TED (TEDOFs) and measured stimulated hyaluronan (HA) secretion as a measure of orbital fibroblast activation by TED immunoglobulins (TED-Igs) and monoclonal TSAb M22. We previously showed that M22, which does not bind to IGF1R, stimulated HA in a biphasic dose-response with the higher potency phase dependent on TSHR/IGF1R crosstalk and the lower potency phase independent of IGF1R. Stimulation by TED-Igs and M22 was measured in the absence or presence of teprotumumab biosimilar (Tepro) or K1-70, an antibody that inhibits TSHR. We show: (1) Tepro dose-dependently inhibits stimulation by TED-Igs; (2) Tepro does not bind to TSHRs; (3) Tepro inhibits IGF1R-dependent M22-induced HA production, which is mediated by TSHR/IGF1R crosstalk, but not IGF1R-independent M22 stimulation; and (4) β-arrestin 1 knockdown, which blocks TSHR/IGF1R crosstalk and prevents Tepro inhibition of HA production by M22 and by a pool of TED-Igs. We conclude that Tepro inhibits HA production by TEDOFs by inhibiting TSHR/IGF1R crosstalk and sugges",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Intramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 30,
+   "rcr": 2.9827922327993432,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34362840",
+   "doi": "10.1073/pnas.2021764118",
+   "title": "Dynamin deficiency causes insulin secretion failure and hyperglycemia.",
+   "year": 2021,
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "iso": "Proc Natl Acad Sci U S A",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Fan F",
+    "Wu Y",
+    "Hara M",
+    "Rizk A"
+   ],
+   "abstract": "Pancreatic β cells operate with a high rate of membrane recycling for insulin secretion, yet endocytosis in these cells is not fully understood. We investigate this process in mature mouse β cells by genetically deleting dynamin GTPase, the membrane fission machinery essential for clathrin-mediated endocytosis. Unexpectedly, the mice lacking all three dynamin genes (DNM1, DNM2, DNM3) in their β cells are viable, and their β cells still contain numerous insulin granules. Endocytosis in these β cells is severely impaired, resulting in abnormal endocytic intermediates on the plasma membrane. Although insulin granules are abundant, their release upon glucose stimulation is blunted in both the first and second phases, leading to hyperglycemia and glucose intolerance in mice. Dynamin triple deletion impairs insulin granule exocytosis and decreases intracellular Ca2+ responses and granule docking. The docking defect is correlated with reduced expression of Munc13-1 and RIM1 and reorganization of cortical F-actin in β cells. Collectively, these findings uncover the role of dynamin in dense-core vesicle endocytosis and secretory capacity. Insulin secretion deficiency in the absence of dynamin-mediated endocytosis highlights the risk of impaired membrane trafficking in endocrine failure and diabetes pathogenesis.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 17,
+   "rcr": 0.9276178907766972,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32051343",
+   "doi": "10.1172/jci.insight.129694",
+   "title": "SNAP23 depletion enables more SNAP25/calcium channel excitosome formation to increase insulin exocytosis in type 2 diabetes.",
+   "year": 2020,
+   "journal": "JCI insight",
+   "iso": "JCI Insight",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liang T",
+    "Qin T",
+    "Kang F",
+    "Kang Y"
+   ],
+   "abstract": "SNAP23 is the ubiquitous SNAP25 isoform that mediates secretion in non-neuronal cells, similar to SNAP25 in neurons. However, some secretory cells like pancreatic islet β cells contain an abundance of both SNAP25 and SNAP23, where SNAP23 is believed to play a redundant role to SNAP25. We show that SNAP23, when depleted in mouse β cells in vivo and human β cells (normal and type 2 diabetes [T2D] patients) in vitro, paradoxically increased biphasic glucose-stimulated insulin secretion corresponding to increased exocytosis of predocked and newcomer insulin granules. Such effects on T2D Goto-Kakizaki rats improved glucose homeostasis that was superior to conventional treatment with sulfonylurea glybenclamide. SNAP23, although fusion competent in slower secretory cells, in the context of β cells acts as a weak partial fusion agonist or inhibitory SNARE. Here, SNAP23 depletion promotes SNAP25 to bind calcium channels more quickly and longer where granule fusion occurs to increase exocytosis efficiency. β Cell SNAP23 antagonism is a strategy to treat diabetes.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 16,
+   "rcr": 0.6814389823829536,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32830548",
+   "doi": "10.1152/ajpendo.00228.2020",
+   "title": "Salicylate administration suppresses the inflammatory response to nutrients and improves ovarian function in polycystic ovary syndrome.",
+   "year": 2020,
+   "journal": "American journal of physiology. Endocrinology and metabolism",
+   "iso": "Am J Physiol Endocrinol Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "González F",
+    "Mather KJ",
+    "Considine RV",
+    "Abdelhadi OA"
+   ],
+   "abstract": "Oxidative stress (OS) and inflammation are often present in polycystic ovary syndrome (PCOS). We examined the effects of salsalate treatment on nutrient-induced OS and inflammation, ovarian androgen secretion, ovulation, and insulin sensitivity in PCOS. Eight lean insulin-sensitive women with PCOS and eight age- and body composition-matched ovulatory controls for baseline comparison participated in the study. The women with PCOS underwent a 12-wk treatment of salsalate, a nonsteroidal anti-inflammatory drug, at a dose of 3 g daily. Markers of OS and inflammation were quantified in mononuclear cells (MNC) and plasma from blood drawn fasting and 2 h after saturated fat ingestion before and after treatment. Ovarian androgen secretion was assessed from blood drawn fasting and 24, 48, and 72 h after human chorionic gonadotropin (HCG) administration before and after treatment. Ovulation was documented based on biphasic basal body temperatures and luteal range progesterone elevations. A two-step pancreatic clamp was performed pre- and posttreatment to measure basal endogenous glucose production (EGP) and the steady-state glucose disposal rate (GDR) during the euglycemic phase and markers of OS and inflammation in MNC and plasma during the hyperglycemic phase. Salsalate administration suppressed lipid- and glucose-stimulated reactive oxygen species generation, activated nuclear factor-κB and circulating tumor necrosis factor-α, normalized basal androgen levels, and lowered HCG-stimulated androgen secretion without altering EGP or GDR. Four salsalate-treated subjects responded with ",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 12,
+   "rcr": 0.7723265691612219,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40108136",
+   "doi": "10.1038/s41467-025-57421-5",
+   "title": "Septin5 deletion enhances β-cell exocytosis by releasing microtubule-tethered insulin granules onto plasma membrane.",
+   "year": 2025,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Xie L",
+    "Kang F",
+    "Qin T",
+    "Kang Y"
+   ],
+   "abstract": "Septin5 interacts with SNARE proteins to regulate exocytosis in neurons, but its role in pancreatic β-cells is unknown. Here, we report that Septin5 is abundant in rodent and human β-cells, deletion of which dramatically enhances biphasic glucose-stimulated insulin secretion, including in type 2 diabetes (T2D). Super-resolution imaging shows that Septin5 is preferentially assembled in microtubule-plasma membrane contact sites in a microtubule-dependent manner, which provides discrete harbor for secretory granule anchoring. By decreasing the stability of the cortical microtubule meshwork, Septin5 depletion increases insulin granule dynamics and access to the plasma membrane. Analysis of spatiotemporal coupling of fusion events and localized Ca2+ influx through L-type Ca2+ channels show that Septin5 depletion increases releasable granule pool clustering on Ca2+ channels, previously shown to be impaired in T2D, thus rectifying this T2D defect. Hence, inhibition of Septin5 can improve insulin secretion.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 0.9760421120658979,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34837336",
+   "doi": "10.1002/jbio.202100257",
+   "title": "Stimulatory responses in α- and β-cells by near-infrared (810 nm) photobiomodulation.",
+   "year": 2022,
+   "journal": "Journal of biophotonics",
+   "iso": "J Biophotonics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liebman C",
+    "Loya S",
+    "Lawrence M",
+    "Bashoo N"
+   ],
+   "abstract": "Significant efforts have been committed to better understand and regulate insulin secretion as it has direct implications on diabetes. The first phase of biphasic insulin secretion in response to glucose lasts about 10 minutes, followed by a more sustained release persisting several hours. Attenuated insulin release in the first phase is typically associated with abnormal β-cells. While near-infrared photobiomodulation (PBM) demonstrates potential for multiple therapeutic applications, photostimulatory effects on α- and β-cells remain to be further elucidated. Herein, we demonstrate that 810 nm PBM exposure at fluence of 9 J/cm2 can elevate the intracellular reactive oxygen species within 15 minutes following photostimulation. In addition, calcium spiking showed an approximately 3-fold increase in both ATC1 (α-cells) and BTC6 (β-cells) and correlates with hormone secretion in response to PBM stimulation. Our findings could lay a foundation for the development of non-biologic therapeutics that can augment islet transplantation.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 1.0444022150464802,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40497406",
+   "doi": "10.1096/fj.202501267R",
+   "title": "Characteristics of Berberine Effects on Insulin Exocytosis in Pancreatic β Cells.",
+   "year": 2025,
+   "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+   "iso": "FASEB J",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jiang ZJ",
+    "Liu YL",
+    "Wang ZL",
+    "Wang H"
+   ],
+   "abstract": "The Coptis chinensis (Franch) is widely used in diabetes therapies in traditional folk medicine from China, and we previously reported that its main active component, berberine (BBR), acted as an insulin secretagogue through blocking the KCNH6 potassium channel. However, the specific actions of BBR on insulin secretory granule (ISG) dynamics are largely unknown. Here, we analyzed the docking and fusion of ISGs from β-cells exposed to either short-term or long-term treatment with BBR. Under short-term treatment, at 8.3 mmol/L glucose, BBR slightly induced insulin secretion with a gradually increasing second phase only, showing an increased number of ISGs fused without stable docking to the plasma membrane. However, in the presence of 16.7 mmol/L glucose, biphasic insulin secretion by BBR was augmented significantly. The intracellular Ca2+ level increased during the second phase by BBR, suggesting that the Ca2+ dynamics contribute to the dynamics of insulin exocytosis. Under long-term BBR treatment for db/db mice, BBR restored impaired biphasic phases of insulin secretion by recovering the number of ISGs fused with or without predocking to the plasma membrane. In addition, BBR enhanced the docking capacity and increased biphasic Ca2+ concentration after glucose stimulation. Further research revealed that the short-term treatment with BBR primarily promoted the fusion of ISGs through blocking KCNH6 channels, whereas the long-term treatment with BBR improved the docking and fusion of ISGs by an additional effect on activating the cAMP-PKA-CREB pathway. Hence, our study indicate",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.8584126635427227,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34059560",
+   "doi": "10.7570/jomes20088",
+   "title": "The Shape of the Oral Glucose Tolerance Test-Glucose Response Curve in Islet Cell Antibody-Positive vs. -Negative Obese Youth Clinically Diagnosed with Type 2 Diabetes.",
+   "year": 2021,
+   "journal": "Journal of obesity & metabolic syndrome",
+   "iso": "J Obes Metab Syndr",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kim JY",
+    "Tfayli H",
+    "Bacha F",
+    "Arslanian S"
+   ],
+   "abstract": "The oral glucose tolerance test (OGTT)-glucose response curves (GRCs; incessant increase, monophasic, and biphasic) reflect insulin sensitivity and β-cell function, being worse in the former and superior in the latter. Here, we examined if the OGTT-GRC pattern is worse in obese antibody (glutamic acid decarboxylase 65-kDa [GAD65] and insulinoma-associated protein-2 [IA-2])-positive (Ab+) vs. -negative (Ab-) youth clinically diagnosed with type 2 diabetes (CDX-T2D). Forty-seven obese youth, 15 Ab+ and 32 Ab-, were divided into three OGTT-GRC groups: incessant increase, monophasic, and biphasic. The prevalence of OGTT-GRC, clamp-measured insulin sensitivity, and β-cell function was compared. Incessant increase OGTT-GRC is the most frequent curve type and is three-fold higher in Ab+ vs. Ab- youth CDX-T2D. In Ab+ youth, there was up to 40% lower second-phase insulin secretion in the incessant increase group vs. the other two groups combined (monophasic and biphasic). In Ab- youth, while first- and second-phase insulin secretion was significantly lower in the incessant increase vs. the other two groups combined, overall β-cell function was less impaired than in Ab+ youth. In neither Ab- or Ab+ youth was OGTT-GRC related to hepatic or peripheral insulin sensitivity. Severe insulin deficiency, a characteristic of type 1 diabetes, seems to be related to higher prevalence of incessant increase in Ab+ vs. Ab- obese youth.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.1489584910921631,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 5.5 y"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37938890",
+   "doi": "10.1049/syb2.12077",
+   "title": "Kinetic modelling of β-cell metabolism reveals control points in the insulin-regulating pyruvate cycling pathways.",
+   "year": 2023,
+   "journal": "IET systems biology",
+   "iso": "IET Syst Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rahul R",
+    "Stinchcombe AR",
+    "Joseph JW",
+    "Ingalls B"
+   ],
+   "abstract": "Insulin, a key hormone in the regulation of glucose homoeostasis, is secreted by pancreatic β-cells in response to elevated glucose levels. Insulin is released in a biphasic manner in response to glucose metabolism in β-cells. The first phase of insulin secretion is triggered by an increase in the ATP:ADP ratio; the second phase occurs in response to both a rise in ATP:ADP and other key metabolic signals, including a rise in the NADPH:NADP+ ratio. Experimental evidence indicates that pyruvate-cycling pathways play an important role in the elevation of the NADPH:NADP+ ratio in response to glucose. The authors developed a kinetic model for the tricarboxylic acid cycle and pyruvate cycling pathways. The authors successfully validated the model against experimental observations and performed a sensitivity analysis to identify key regulatory interactions in the system. The model predicts that the dicarboxylate carrier and the pyruvate transporter are the most important regulators of pyruvate cycling and NADPH production. In contrast, the analysis showed that variation in the pyruvate carboxylase flux was compensated by a response in the activity of mitochondrial isocitrate dehydrogenase (ICDm ) resulting in minimal effect on overall pyruvate cycling flux. The model predictions suggest starting points for further experimental investigation, as well as potential drug targets for the treatment of type 2 diabetes.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.20514612440569596,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 3.5 y"
+   ]
+  }
+ ]
+}

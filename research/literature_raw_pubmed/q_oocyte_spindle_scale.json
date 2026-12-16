@@ -1,0 +1,34 @@
+{
+ "query": "spindle scaling oocyte size chromosome segregation",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "36436912",
+   "doi": "10.1262/jrd.2022-101",
+   "title": "The large cytoplasmic volume of oocyte.",
+   "year": 2023,
+   "journal": "The Journal of reproduction and development",
+   "iso": "J Reprod Dev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kyogoku H",
+    "Kitajima TS"
+   ],
+   "abstract": "The study of the size of cells and organelles has a long history, dating back to the 1600s when cells were defined. In particular, various methods have elucidated the size of the nucleus and the mitotic spindle in several species. However, little research has been conducted on oocyte size and organelles in mammals, and many questions remain to be answered. The appropriate size is essential to cell function properly. Oocytes have a very large cytoplasm, which is more than 100 times larger than that of general somatic cells in mammals. In this review, we discuss how oocytes acquire an enormous cytoplasmic size and the adverse effects of a large cytoplasmic size on cellular functions.",
+   "ptypes": [
+    "Review",
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 18,
+   "rcr": 1.7799978893722572,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

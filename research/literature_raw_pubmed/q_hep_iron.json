@@ -1,0 +1,305 @@
+{
+ "query": "ferroptosis iron hepatocyte lipid peroxidation steatosis",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32374849",
+   "doi": "10.1182/blood.2019002907",
+   "title": "Hepatic transferrin plays a role in systemic iron homeostasis and liver ferroptosis.",
+   "year": 2020,
+   "journal": "Blood",
+   "iso": "Blood",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yu Y",
+    "Jiang L",
+    "Wang H",
+    "Shen Z"
+   ],
+   "abstract": "Although the serum-abundant metal-binding protein transferrin (encoded by the Trf gene) is synthesized primarily in the liver, its function in the liver is largely unknown. Here, we generated hepatocyte-specific Trf knockout mice (Trf-LKO), which are viable and fertile but have impaired erythropoiesis and altered iron metabolism. Moreover, feeding Trf-LKO mice a high-iron diet increased their susceptibility to developing ferroptosis-induced liver fibrosis. Importantly, we found that treating Trf-LKO mice with the ferroptosis inhibitor ferrostatin-1 potently rescued liver fibrosis induced by either high dietary iron or carbon tetrachloride (CCl4) injections. In addition, deleting hepatic Slc39a14 expression in Trf-LKO mice significantly reduced hepatic iron accumulation, thereby reducing ferroptosis-mediated liver fibrosis induced by either a high-iron diet or CCl4 injections. Finally, we found that patients with liver cirrhosis have significantly lower levels of serum transferrin and hepatic transferrin, as well as higher levels of hepatic iron and lipid peroxidation, compared with healthy control subjects. Taken together, these data indicate that hepatic transferrin plays a protective role in maintaining liver function, providing a possible therapeutic target for preventing ferroptosis-induced liver fibrosis.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 548,
+   "rcr": 26.505969805032,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 26.5"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36996941",
+   "doi": "10.1016/j.jhep.2023.03.016",
+   "title": "ATF4 suppresses hepatocarcinogenesis by inducing SLC7A11 (xCT) to block stress-related ferroptosis.",
+   "year": 2023,
+   "journal": "Journal of hepatology",
+   "iso": "J Hepatol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "He F",
+    "Zhang P",
+    "Liu J",
+    "Wang R"
+   ],
+   "abstract": "Hepatocellular carcinoma (HCC), a leading cause of cancer-related death, is associated with viral hepatitis, non-alcoholic steatohepatitis (NASH), and alcohol-related steatohepatitis, all of which trigger endoplasmic reticulum (ER) stress, hepatocyte death, inflammation, and compensatory proliferation. Using ER stress-prone MUP-uPA mice, we established that ER stress and hypernutrition cooperate to cause NASH and HCC, but the contribution of individual stress effectors, such as activating transcription factor 4 (ATF4), to HCC and their underlying mechanisms of action remained unknown. Hepatocyte-specific ATF4-deficient MUP-uPA mice (MUP-uPA/Atf4Δhep) and control MUP-uPA/Atf4F/F mice were fed a high-fat diet to induce NASH-related HCC, and Atf4F/F and Atf4Δhep mice were injected with diethylnitrosamine to model carcinogen-induced HCC. Histological, biochemical, and RNA-sequencing analyses were performed to identify and define the role of ATF4-induced solute carrier family 7a member 11 (SLC7A11) expression in hepatocarcinogenesis. Reconstitution of SLC7A11 in ATF4-deficient primary hepatocytes and mouse livers was used to study its effects on ferroptosis and HCC development. Hepatocyte ATF4 ablation inhibited hepatic steatosis, but increased susceptibility to ferroptosis, resulting in accelerated HCC development. Although ATF4 activates numerous genes, ferroptosis susceptibility and hepatocarcinogenesis were reversed by ectopic expression of a single ATF4 target, Slc7a11, coding for a subunit of the cystine/glutamate antiporter xCT, which is needed for glutathione synthesis. ",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 377,
+   "rcr": 34.49066416117549,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36323829",
+   "doi": "10.1038/s41401-022-01010-5",
+   "title": "Ferroptosis inhibitor liproxstatin-1 alleviates metabolic dysfunction-associated fatty liver disease in mice: potential involvement of PANoptosis.",
+   "year": 2023,
+   "journal": "Acta pharmacologica Sinica",
+   "iso": "Acta Pharmacol Sin",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Tong J",
+    "Lan XT",
+    "Zhang Z",
+    "Liu Y"
+   ],
+   "abstract": "Ferroptosis is a new form of regulated cell death characterized by excessive iron accumulation and uncontrollable lipid peroxidation. The role of ferroptosis in metabolic dysfunction-associated fatty liver disease (MAFLD) is not fully elucidated. In this study we compared the therapeutic effects of ferroptosis inhibitor liproxstatin-1 (LPT1) and iron chelator deferiprone (DFP) in MAFLD mouse models. This model was established in mice by feeding a high-fat diet with 30% fructose in water (HFHF) for 16 weeks. The mice then received LPT1 (10 mg·kg-1·d-1, ip) or DFP (100 mg·kg-1·d-1, ig) for another 2 weeks. We showed that both LPT1 and DFP treatment blocked the ferroptosis markers ACSL4 and ALOX15 in MAFLD mice. Furthermore, LPT1 treatment significantly reduced the liver levels of triglycerides and cholesterol, lipid peroxidation markers 4-hydroxynonenal (4-HNE) and malondialdehyde (MDA), and ameliorated the expression of lipid synthesis/oxidation genes (Pparα, Scd1, Fasn, Hmgcr and Cpt1a), insulin resistance, mitochondrial ROS content and liver fibrosis. Importantly, LPT1 treatment potently inhibited hepatic apoptosis (Bax/Bcl-xL ratio and TUNEL+ cell number), pyroptosis (cleavages of Caspase-1 and GSDMD) and necroptosis (phosphorylation of MLKL). Moreover, LPT1 treatment markedly inhibited cleavages of PANoptosis-related caspase-8 and caspase-6 in MAFLD mouse liver. In an in vitro MAFLD model, treatment with LPT1 (100 nM) prevented cultured hepatocyte against cell death induced by pro-PANoptosis molecules (TNF-α, LPS and nigericin) upon lipid stress. On the contrary, DFP tre",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 221,
+   "rcr": 22.99713322889602,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36723004",
+   "doi": "10.1039/d2fo02716j",
+   "title": "Kaempferol prevents acetaminophen-induced liver injury by suppressing hepatocyte ferroptosis via Nrf2 pathway activation.",
+   "year": 2023,
+   "journal": "Food & function",
+   "iso": "Food Funct",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li H",
+    "Weng Q",
+    "Gong S",
+    "Zhang W"
+   ],
+   "abstract": "Acetaminophen (APAP)-induced liver injury (AILI) has become a growing public health problem. Ferroptosis, an iron-dependent form of cell death associated with lipid peroxide accumulation, has been recently implicated in AILI. The activation of the Nrf2 signaling pathway is a potential therapy for AILI. Kaempferol (KA), a flavonoid widely existing in edible plants, has been reported to exert profound anti-inflammatory and antioxidant activities. This study aimed to investigate whether KA exerts anti-AILI effects via the Nrf2 signaling pathway. Mice were fasted for 22 h and injected intraperitoneally with APAP (250 mg kg-1) to induce AILI. Mice were pre-injected intragastrically with KA for 2 h followed by APAP injection. The hepatic injury was observed by H&E staining. Biochemical parameters of the serum and liver were measured using kits. KA alleviated hepatic injury and inflammatory response in AILI mice and ameliorated APAP-induced hepatic iron overload and oxidative stress in mice. In addition, the protective effects of KA against APAP-induced hepatotoxicity were examined in L02 cells in vitro. Cell viability was assayed by the CCK8 assay. Mitochondrial reactive oxygen species (ROS) in L02 cells were detected by MitoSox fluorescence. KA reversed the APAP-induced decrease in cell viability and GSH levels and inhibited the accumulation of intracellular ROS. Furthermore, KA activated the Nrf2 pathway and upregulated Gpx4 in mouse livers and L02 cells to inhibit ferroptosis induced by APAP. Finally, molecular docking indicated the potential interaction of KA with Keap1. Take",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 102,
+   "rcr": 12.921898674760167,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 12.9"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37564204",
+   "doi": "10.7150/ijbs.85883",
+   "title": "Melatonin Ameliorates Hepatic Ferroptosis in NAFLD by Inhibiting ER Stress via the MT2/cAMP/PKA/IRE1 Signaling Pathway.",
+   "year": 2023,
+   "journal": "International journal of biological sciences",
+   "iso": "Int J Biol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Guan Q",
+    "Wang Z",
+    "Hu K",
+    "Cao J"
+   ],
+   "abstract": "Ferroptosis, an iron-dependent cell death form, has recently been observed in the development of non-alcoholic fatty liver disease (NAFLD). Melatonin (Mel) shows potential benefits for preventing and treating liver diseases. Whether and how Mel ameliorates hepatic ferroptosis in NAFLD is not fully understood. Here we established a mouse model of NAFLD induced by long-term high-fat diet (HFD) feeding. We found that Mel treatment ameliorated global metabolic abnormalities and inhibited the progression of NAFLD in mice. Most importantly, Mel supplementation significantly improved HFD-induced iron homeostasis disorders in the liver, including iron overload and ferritin transport disorders. For another, Mel ameliorated HFD-induced hepatic lipid peroxidation. The recuperative role of exogenous Mel on hepatocyte ferroptosis was also observed in PA- or Erastin-treated HepG2 cells. Mechanistically, MT2, but not MT1, was involved in the effect of Mel. Furthermore, Mel treatment inhibited HFD or Erastin-activated ER stress and activated the PKA/IRE1 signaling pathway. Co-expression of p-PKA and p-IRE1 was enhanced by the MT2 antagonist. Inhibitions of PKA and IRE1 respectively improved hepatocyte ferroptosis, and activations of cAMP/PKA reversed Mel's effect on ferroptosis. Collectively, these findings suggest that exogenous Mel inhibits hepatic ferroptosis in NAFLD by ameliorating ER stress through the MT2/cAMP/PKA/IRE1 pathway, proving that Mel is a promising candidate drug for the treatment of hepatic ferroptosis in NAFLD.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 97,
+   "rcr": 10.102303793157986,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38851189",
+   "doi": "10.1016/j.cmet.2024.05.008",
+   "title": "Reactive oxygen species regulation by NCF1 governs ferroptosis susceptibility of Kupffer cells to MASH.",
+   "year": 2024,
+   "journal": "Cell metabolism",
+   "iso": "Cell Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang J",
+    "Wang Y",
+    "Fan M",
+    "Guan Y"
+   ],
+   "abstract": "Impaired self-renewal of Kupffer cells (KCs) leads to inflammation in metabolic dysfunction-associated steatohepatitis (MASH). Here, we identify neutrophil cytosolic factor 1 (NCF1) as a critical regulator of iron homeostasis in KCs. NCF1 is upregulated in liver macrophages and dendritic cells in humans with metabolic dysfunction-associated steatotic liver disease and in MASH mice. Macrophage NCF1, but not dendritic cell NCF1, triggers KC iron overload, ferroptosis, and monocyte-derived macrophage infiltration, thus aggravating MASH progression. Mechanistically, elevated oxidized phospholipids induced by macrophage NCF1 promote Toll-like receptor (TLR4)-dependent hepatocyte hepcidin production, leading to increased KC iron deposition and subsequent KC ferroptosis. Importantly, the human low-functional polymorphic variant NCF190H alleviates KC ferroptosis and MASH in mice. In conclusion, macrophage NCF1 impairs iron homeostasis in KCs by oxidizing phospholipids, triggering hepatocyte hepcidin release and KC ferroptosis in MASH, highlighting NCF1 as a therapeutic target for improving KC fate and limiting MASH progression.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 80,
+   "rcr": 9.628041521863164,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39218945",
+   "doi": "10.1186/s13045-024-01599-6",
+   "title": "METTL16-SENP3-LTF axis confers ferroptosis resistance and facilitates tumorigenesis in hepatocellular carcinoma.",
+   "year": 2024,
+   "journal": "Journal of hematology & oncology",
+   "iso": "J Hematol Oncol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang J",
+    "Xiu M",
+    "Wang J",
+    "Gao Y"
+   ],
+   "abstract": "Ferroptosis, characterized by iron-dependent lipid peroxidation, emerges as a promising avenue for hepatocellular carcinoma (HCC) intervention due to its tumor susceptibility. RNA N6-methyladenosine (m6A) modification has been involved in several types of regulated cell death. However, the roles and molecular mechanisms of m6A-related regulators in HCC cell ferroptosis remain unclear. By examining a series of m6A modification enzymes upon ferroptosis induction or inhibition, we identified METTL16 as a novel ferroptotic repressor in HCC cells. The roles of METTL16 on ferroptosis and HCC development were investigated in multiple cell lines, human HCC organoids, subcutaneous xenografts and MYC/Trp53-/- HCC model in hepatocyte-specific Mettl16 knockout and overexpression mice. The underlying mechanism was elucidated with MeRIP/RIP-qPCR, luciferase assay, Co-IP assay and Mass Spectrometry. The clinical significance and relevance were evaluated in human samples. High METTL16 expression confers ferroptosis resistance in HCC cells and mouse models, and promotes cell viability and tumor progression. Mechanistically, METTL16 collaborates with IGF2BP2 to modulate SENP3 mRNA stability in an m6A-dependent manner, and the latter impedes the proteasome-mediated ubiquitination degradation of Lactotransferrin (LTF) via de-SUMOylation. Elevated LTF expression facilitates the chelation of free iron and reduces liable iron pool level. SENP3 and LTF are implicated in METTL16-mediated HCC progression and anti-ferroptotic effects both in vivo and in vitro. Clinically, METTL16 and SENP3 expression",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 74,
+   "rcr": 8.313056155188342,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 8.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39060422",
+   "doi": "10.1038/s41418-024-01348-9",
+   "title": "Ferroptosis is a targetable detrimental factor in metabolic dysfunction-associated steatotic liver disease.",
+   "year": 2024,
+   "journal": "Cell death and differentiation",
+   "iso": "Cell Death Differ",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Peleman C",
+    "Hellemans S",
+    "Veeckmans G",
+    "Arras W"
+   ],
+   "abstract": "There is an unmet clinical need for pharmacologic treatment for metabolic dysfunction-associated steatotic liver disease (MASLD). Hepatocyte cell death is a hallmark of this highly prevalent chronic liver disease, but the dominant type of cell death remains uncertain. Here we report that ferroptosis, an iron-catalyzed mode of regulated cell death, contributes to MASLD. Unsupervised clustering in a cohort of biopsy-proven MASLD patients revealed a subgroup with hepatic ferroptosis signature and lower glutathione peroxidase 4 (GPX4) levels. Likewise, a subgroup with reduced ferroptosis defenses was discerned in public transcriptomics datasets. Four weeks of choline-deficient L-amino acid-defined high-fat diet (CDAHFD) induced MASLD with ferroptosis in mice. Gpx4 overexpression did not affect steatohepatitis, instead CDAHFD protected from morbidity due to hepatocyte-specific Gpx4 knockout. The ferroptosis inhibitor UAMC-3203 attenuated steatosis and alanine aminotransferase in CDAHFD and a second model, i.e., the high-fat high-fructose diet (HFHFD). The effect of monounsaturated and saturated fatty acids supplementation on ferroptosis susceptibility was assessed in human HepG2 cells. Fat-laden HepG2 showed a drop in ferroptosis defenses, increased phosphatidylglycerol with two polyunsaturated fatty acid (PUFA) lipid tails, and sustained ferroptosis sensitivity. In conclusion, this study identified hepatic ferroptosis as a detrimental factor in MASLD patients. Unexpectedly, non-PUFA supplementation to hepatocytes altered lipid bilayer composition to maintain ferroptosis sensiti",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 49,
+   "rcr": 6.655257774688486,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39986118",
+   "doi": "10.1016/j.redox.2025.103557",
+   "title": "Quercetin alleviates LPS/iE-DAP-induced liver injury by suppressing ferroptosis via regulating ferritinophagy and intracellular iron efflux.",
+   "year": 2025,
+   "journal": "Redox biology",
+   "iso": "Redox Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang H",
+    "Shi H",
+    "Li X",
+    "Zhou S"
+   ],
+   "abstract": "Ruminal dysbiosis-induced liver injury is prevalent in dairy cows, yet its underlying mechanisms remain incompletely understood. Ferroptosis, a newly identified form of programmed cell death distinct from apoptosis and necrosis, has been implicated in various liver diseases by emerging studies. In the present study, lipopolysaccharide (LPS) and γ-D-glutamyl-meso-diaminopimelic acid (iE-DAP) were employed to establish in vitro and in vivo models of liver injury using bovine hepatocytes and mice, respectively. It was observed that noncytotoxic iE-DAP alone did not influence lipid peroxidation or GPX4, but exacerbated LPS-induced ferroptosis and hepatocyte injury. Notably, co-treatment with LPS and iE-DAP (LPS/iE-DAP)-induced hepatocyte injury was mitigated by intervention with the ferroptosis inhibitor ferrostatin-1 (Fer-1). Mechanistically, the activated IL-6/STAT3 signaling pathway was found to mediate LPS/iE-DAP-induced ferroptosis. Suppression of IL-6/STAT3, either through IL6 and STAT3 knockdown or pharmacological intervention, reduced Fe2+ accumulation and alleviated ferroptotic cell death. Further investigations identified that IL-6/STAT3 signaling enhanced ferritinophagy and impaired iron export. Either disrupting ferritinophagy by knocking down NCOA4 or restoring iron export via HAMP knockdown relieved intracellular iron overload and inhibited ferroptosis. Specifically, LPS/iE-DAP treatment increased the interaction between hepcidin and ferroportin, promoting ferroportin ubiquitination and degradation, thereby blocking iron efflux. Furthermore, we provided several ev",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 38,
+   "rcr": 12.170191854606998,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 12.2"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39503881",
+   "doi": "10.1007/s10565-024-09930-0",
+   "title": "Triptolide induces hepatotoxicity by promoting ferroptosis through Nrf2 degradation.",
+   "year": 2024,
+   "journal": "Cell biology and toxicology",
+   "iso": "Cell Biol Toxicol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Guo L",
+    "Yang Y",
+    "Ma J",
+    "Xiao M"
+   ],
+   "abstract": "Triptolide (TP), a principal active substance from Tripterygium wilfordii, exhibits various pharmacological effects. However, its potential hepatotoxicity has always been a significant concern in clinical applications. This research aimed to explore the involvement of ferroptosis in TP-mediated hepatic injury and the underlying mechanisms. In this study, in vitro and in vivo experiments were involved. Hepatocyte damage caused by TP was evaluated using MTT assays, liver enzyme measurement and H&E staining technique. Ferroptosis was assessed by measuring iron level, lipid peroxide, glutathione (GSH), mitochondrial morphology and the key protein/mRNA expression implicated in ferroptosis. To verify the contribution of ferroptosis to TP-induced liver damage, the ferroptosis inhibitor Ferrostatin-1 (Fer-1) and a plasmid for overexpressing glutathione peroxidase 4 (GPX4) were employed. Subsequently, nuclear factor erythroid 2-related factor 2 (Nrf2) knockout mice and Nrf2 overexpression plasmid were utilized to investigate the underlying mechanisms. Nontargeted lipidomics was used to analyze lipid metabolism in mouse liver. Moreover, the cellular thermal shift assay (CETSA), cycloheximide (CHX) and MG132 treatments, and immunoprecipitation (IP) assays were applied to validate the binding of TP to Nrf2 and their interactions. TP triggered ferroptosis in hepatocytes, as indicated by iron accumulation and lipid peroxidation. Ferroptosis was responsible for TP-induced hepatic injury. During the process of TP-induced liver damage, the Nrf2 signaling pathway was significantly suppressed",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 27,
+   "rcr": 4.529681763068718,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

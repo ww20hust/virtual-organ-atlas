@@ -1,0 +1,299 @@
+{
+ "query": "Gaussian process surrogate biological model",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "34896756",
+   "doi": "10.1016/j.sbi.2021.11.002",
+   "title": "Adaptive machine learning for protein engineering.",
+   "year": 2022,
+   "journal": "Current opinion in structural biology",
+   "iso": "Curr Opin Struct Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hie BL",
+    "Yang KK"
+   ],
+   "abstract": "Machine-learning models that learn from data to predict how protein sequence encodes function are emerging as a useful protein engineering tool. However, when using these models to suggest new protein designs, one must deal with the vast combinatorial complexity of protein sequences. Here, we review how to use a sequence-to-function machine-learning surrogate model to select sequences for experimental measurement. First, we discuss how to select sequences through a single round of machine-learning optimization. Then, we discuss sequential optimization, where the goal is to discover optimized sequences and improve the model across multiple rounds of training, optimization, and experimental measurement.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 81,
+   "rcr": 5.742927556164843,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37716592",
+   "doi": "10.1016/j.neuroimage.2023.120371",
+   "title": "Towards a dynamical understanding of microstate analysis of M/EEG data.",
+   "year": 2023,
+   "journal": "NeuroImage",
+   "iso": "Neuroimage",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jajcay N",
+    "Hlinka J"
+   ],
+   "abstract": "One of the interesting aspects of EEG data is the presence of temporally stable and spatially coherent patterns of activity, known as microstates, which have been linked to various cognitive and clinical phenomena. However, there is still no general agreement on the interpretation of microstate analysis. Various clustering algorithms have been used for microstate computation, and multiple studies suggest that the microstate time series may provide insight into the neural activity of the brain in the resting state. This study addresses two gaps in the literature. Firstly, by applying several state-of-the-art microstate algorithms to a large dataset of EEG recordings, we aim to characterise and describe various microstate algorithms. We demonstrate and discuss why the three \"classically\" used algorithms ((T)AAHC and modified K-Means) yield virtually the same results, while HMM algorithm generates the most dissimilar results. Secondly, we aim to test the hypothesis that dynamical microstate properties might be, to a large extent, determined by the linear characteristics of the underlying EEG signal, in particular, by the cross-covariance and autocorrelation structure of the EEG data. To this end, we generated a Fourier transform surrogate of the EEG signal to compare microstate properties. Here, we found that these are largely similar, thus hinting that microstate properties depend to a very high degree on the linear covariance and autocorrelation structure of the underlying EEG data. Finally, we treated the EEG data as a vector autoregression process, estimated its parameters",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 15,
+   "rcr": 2.3281062260049783,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33238246",
+   "doi": "10.1088/1361-6560/abcde6",
+   "title": "Liver-ultrasound-guided lung tumour tracking for scanned proton therapy: a feasibility study.",
+   "year": 2021,
+   "journal": "Physics in medicine and biology",
+   "iso": "Phys Med Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Krieger M",
+    "Giger A",
+    "Jud C",
+    "Duetschler A"
+   ],
+   "abstract": "Pencil beam scanned (PBS) proton therapy of lung tumours is hampered by respiratory motion and the motion-induced density changes along the beam path. In this simulation study, we aim to investigate the effectiveness of proton beam tracking for lung tumours both under ideal conditions and in conjunction with a respiratory motion model guided by real-time ultrasound imaging of the liver. Multiple-breathing-cycle 4DMRIs of the thorax and abdominal 2D ultrasound images were acquired simultaneously for five volunteers. Deformation vector fields extracted from the 4DMRI, referred to as ground truth motion, were used to generate 4DCT(MRI) data sets of two lung cancer patients, resulting in 10 data sets with variable motion patterns. Given the 4DCT(MRI) and the corresponding ultrasound images as surrogate data, a patient-specific motion model was built. The model consists of an autoregressive model and Gaussian process regression for the temporal and spatial prediction, respectively. Two-field PBS plans were optimised on the reference CTs, and 4D dose calculations (4DDC) were used to simulate dose delivery for (a) unmitigated motion, (b) ideal 2D and 3D tracking (both beam adaption and 4DDC based on ground truth motion), and (c) realistic 2D and 3D tracking (beam adaption based on motion predictions, 4DDC on ground truth motion). Model-guided tracking retrieved clinically acceptable target dose homogeneity, as seen in a substantial reduction of the D5%-D95% compared to the non-mitigated simulation. Tracking in 2D and 3D resulted in a similar improvement of the dose homogeneity, as",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 0.8788831248768524,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39561509",
+   "doi": "10.1016/j.compbiomed.2024.109308",
+   "title": "Automatic Laplacian-based shape optimization for patient-specific vascular grafts.",
+   "year": 2025,
+   "journal": "Computers in biology and medicine",
+   "iso": "Comput Biol Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Habibi M",
+    "Aslan S",
+    "Liu X",
+    "Loke YH"
+   ],
+   "abstract": "Cognitional heart disease is one of the leading causes of mortality among newborns. Tissue-engineered vascular grafts offer the potential to help treat cognitional heart disease through patient-specific vascular grafts. However, current methods often rely on non-personalized designs or involve significant human intervention. This paper presents a computational framework for the automatic shape optimization of patient-specific tissue-engineered vascular grafts for repairing the aortic arch, aimed at reducing the need for manual input and improving current treatment outcomes, which either use non-patient-specific geometry or require extensive human intervention to design the vascular graft. The paper's core innovation lies in an automatic shape optimization pipeline that combines Bayesian optimization techniques with the open-source finite volume solver, OpenFOAM, and a novel graft deformation algorithm. Specifically, our framework begins with Laplacian mode computation and the approximation of a computationally low-cost Gaussian process surrogate model to capture the minimum weighted combination of inlet-outlet pressure drop (PD) and maximum wall shear stress (WSS). Bayesian Optimization then performs a limited number of OpenFOAM simulations to identify the optimal patient-specific shape. We use imaging and flow data obtained from six patients diagnosed with cognitional heart disease to evaluate our approach. Our results showcase the potential of online training and hemodynamic surrogate model optimization for providing optimal graft shapes. These results show how our framew",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": 0.0,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37141868",
+   "doi": "10.1088/1361-6528/acd25a",
+   "title": "Autonomous x-ray scattering.",
+   "year": 2023,
+   "journal": "Nanotechnology",
+   "iso": "Nanotechnology",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yager KG",
+    "Majewski PW",
+    "Noack MM",
+    "Fukuto M"
+   ],
+   "abstract": "Autonomous experimentation (AE) is an emerging paradigm that seeks to automate the entire workflow of an experiment, including-crucially-the decision-making step. Beyond mere automation and efficiency, AE aims to liberate scientists to tackle more challenging and complex problems. We describe our recent progress in the application of this concept at synchrotron x-ray scattering beamlines. We automate the measurement instrument, data analysis, and decision-making, and couple them into an autonomous loop. We exploit Gaussian process modeling to compute a surrogate model and associated uncertainty for the experimental problem, and define an objective function exploiting these. We provide example applications of AE to x-ray scattering, including imaging of samples, exploration of physical spaces through combinatorial methods, and coupling toin situprocessing platforms These uses demonstrate how autonomous x-ray scattering can enhance efficiency, and discover new materials.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 0.8222409951374289,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35395877",
+   "doi": "10.1063/5.0087165",
+   "title": "Geometry meta-optimization.",
+   "year": 2022,
+   "journal": "The Journal of chemical physics",
+   "iso": "J Chem Phys",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Huang D",
+    "Bao JL",
+    "Tristan JB"
+   ],
+   "abstract": "Recent work has demonstrated the promise of using machine-learned surrogates, in particular, Gaussian process (GP) surrogates, in reducing the number of electronic structure calculations (ESCs) needed to perform surrogate model based (SMB) geometry optimization. In this paper, we study geometry meta-optimization with GP surrogates where a SMB optimizer additionally learns from its past \"experience\" performing geometry optimization. To validate this idea, we start with the simplest setting where a geometry meta-optimizer learns from previous optimizations of the same molecule with different initial-guess geometries. We give empirical evidence that geometry meta-optimization with GP surrogates is effective and requires less tuning compared to SMB optimization with GP surrogates on the ANI-1 dataset of off-equilibrium initial structures of small organic molecules. Unlike SMB optimization where a surrogate should be immediately useful for optimizing a given geometry, a surrogate in geometry meta-optimization has more flexibility because it can distribute its ESC savings across a set of geometries. Indeed, we find that GP surrogates that preserve rotational invariance provide increased marginal ESC savings across geometries. As a more stringent test, we also apply geometry meta-optimization to conformational search on a hand-constructed dataset of hydrocarbons and alcohols. We observe that while SMB optimization and geometry meta-optimization do save on ESCs, they also tend to miss higher energy conformers compared to standard geometry optimization. We believe that further resea",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 0.41240397189856476,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40358544",
+   "doi": "10.1093/biomtc/ujaf055",
+   "title": "Continuous-space occupancy models.",
+   "year": 2025,
+   "journal": "Biometrics",
+   "iso": "Biometrics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wright WJ",
+    "Hooten MB"
+   ],
+   "abstract": "Occupancy models are used to infer species distributions over large spatial extents while accounting for imperfect detection. Current approaches, however, are unable to model species occurrence over continuous spatial domains while accounting for the discrete spatial domain of the observed data. We develop a new class of spatial occupancy models that embeds a change of spatial support between the observed data and occurrence process. We use a clipped Gaussian process to represent species occurrence in continuous space, which can provide inferences at a finer resolution than the observed occupancy data. Our approach is beneficial because it allows for more realistic models of species occurrence, can account for species occurring in only a portion of a surveyed site, and can relate detection probabilities to these within-site occurrence proportions. We show how our model can be fit using Bayesian methods and develop a computationally efficient MCMC algorithm. In particular, we rely on a Vecchia approximation to implement the spatial Gaussian process describing species occurrence and develop a surrogate data approach for jointly updating the spatial terms and spatial covariance parameters. We demonstrate our model using simulated data and compare our approach to alternative spatial occupancy models. We also use our model to analyze ovenbird occurrence data collected in New Hampshire, USA.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": 0.0,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35687641",
+   "doi": "10.1109/TCYB.2022.3168551",
+   "title": "Co-Learning Bayesian Optimization.",
+   "year": 2022,
+   "journal": "IEEE transactions on cybernetics",
+   "iso": "IEEE Trans Cybern",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Guo Z",
+    "Ong YS",
+    "He T",
+    "Liu H"
+   ],
+   "abstract": "Bayesian optimization (BO) is well known to be sample efficient for solving black-box problems. However, BO algorithms may get stuck in suboptimal solutions even with plenty of samples. Intrinsically, such a suboptimal problem of BO can attribute to the poor surrogate accuracy of the trained Gaussian process (GP), particularly that in the regions where the optimal solutions locate. Hence, we propose to build multiple GP models instead of a single GP surrogate to complement each other, thus resolving the suboptimal problem of BO. Nevertheless, according to the bias-variance tradeoff equation, the individual prediction errors can increase when increasing the diversity of models, which may lead even worse overall surrogate accuracy. On the other hand, based on the theory of the Rademacher complexity, it has been proven that exploiting the agreement of models on unlabeled information can reduce the complexity of hypothesis space, therefore achieving the required surrogate accuracy with fewer samples. Such value of model agreement has been extensively demonstrated for co-training style algorithms to boost model accuracy with a small portion of samples. Inspired by the above, we propose a novel BO algorithm labeled as co-learning BO (CLBO), which exploits both model diversity and agreement on unlabeled information to improve the overall surrogate accuracy with limited samples, therefore achieving more efficient global optimization. Through tests on five numerical toy problems and three engineering benchmarks, the effectiveness of the proposed CLBO has been well demonstrated.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.12366856869853513,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 4.5 y"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37637800",
+   "doi": "10.3389/fpubh.2023.1202970",
+   "title": "Adaptive restraint design for a diverse population through machine learning.",
+   "year": 2023,
+   "journal": "Frontiers in public health",
+   "iso": "Front Public Health",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sun W",
+    "Liu J",
+    "Hu J",
+    "Jin J"
+   ],
+   "abstract": "Using population-based simulations and machine-learning algorithms to develop an adaptive restraint system that accounts for occupant anthropometry variations to further enhance safety balance throughout the whole population. Two thousand MADYMO full frontal impact crash simulations at 35 mph using two validated vehicle/restraint models representing a sedan and an SUV along with a parametric occupant model were conducted based on the maximal projection design of experiments, which considers varying occupant covariates (sex, stature, and body mass index) and vehicle restraint design variables (three for airbag, three for safety belt, and one for knee bolster). A Gaussian-process-based surrogate model was trained to rapidly predict occupant injury risks and the associated uncertainties. An optimization framework was formulated to seek the optimal adaptive restraint design policy that minimizes the population injury risk across a wide range of occupant sizes and shapes while maintaining a low difference in injury risks among different occupant subgroups. The effectiveness of the proposed method was tested by comparing the population-wise injury risks under the adaptive design policy and the traditional state-of-the-art design. Compared to the traditional state-of-the-art design for midsize males, the optimal design policy shows the potential to further reduce the joint injury risk (combining head, chest, and lower extremity injury risks) among the whole population in the sedan and SUV models. Specifically, the two subgroups of vulnerable occupants including tall obese males an",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.8734663303560349,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 3.5 y"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38372403",
+   "doi": "10.1093/biomtc/ujad012",
+   "title": "Individualized treatment rule characterization via a value function surrogate.",
+   "year": 2024,
+   "journal": "Biometrics",
+   "iso": "Biometrics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Freeman NLB",
+    "Browder SE",
+    "McGinigle KL",
+    "Kosorok MR"
+   ],
+   "abstract": "Precision medicine is a promising framework for generating evidence to improve health and health care. Yet, a gap persists between the ever-growing number of statistical precision medicine strategies for evidence generation and implementation in real-world clinical settings, and the strategies for closing this gap will likely be context-dependent. In this paper, we consider the specific context of partial compliance to wound management among patients with peripheral artery disease. Using a Gaussian process surrogate for the value function, we show the feasibility of using Bayesian optimization to learn optimal individualized treatment rules. Further, we expand beyond the common precision medicine task of learning an optimal individualized treatment rule to the characterization of classes of individualized treatment rules and show how those findings can be translated into clinical contexts.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.11784121550414872,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 2.5 y"
+   ]
+  }
+ ]
+}

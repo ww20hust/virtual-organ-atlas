@@ -1,0 +1,309 @@
+{
+ "query": "unfolded protein response ER stress hepatocyte steatosis",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32457508",
+   "doi": "10.1038/s41580-020-0250-z",
+   "title": "Mechanisms, regulation and functions of the unfolded protein response.",
+   "year": 2020,
+   "journal": "Nature reviews. Molecular cell biology",
+   "iso": "Nat Rev Mol Cell Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hetz C",
+    "Zhang K",
+    "Kaufman RJ"
+   ],
+   "abstract": "Cellular stress induced by the abnormal accumulation of unfolded or misfolded proteins at the endoplasmic reticulum (ER) is emerging as a possible driver of human diseases, including cancer, diabetes, obesity and neurodegeneration. ER proteostasis surveillance is mediated by the unfolded protein response (UPR), a signal transduction pathway that senses the fidelity of protein folding in the ER lumen. The UPR transmits information about protein folding status to the nucleus and cytosol to adjust the protein folding capacity of the cell or, in the event of chronic damage, induce apoptotic cell death. Recent advances in the understanding of the regulation of UPR signalling and its implications in the pathophysiology of disease might open new therapeutic avenues.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2326,
+   "rcr": 110.00065083090942,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33619348",
+   "doi": "10.1038/s41569-021-00511-w",
+   "title": "Endoplasmic reticulum stress and unfolded protein response in cardiovascular diseases.",
+   "year": 2021,
+   "journal": "Nature reviews. Cardiology",
+   "iso": "Nat Rev Cardiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ren J",
+    "Bi Y",
+    "Sowers JR",
+    "Hetz C"
+   ],
+   "abstract": "Cardiovascular diseases (CVDs), such as ischaemic heart disease, cardiomyopathy, atherosclerosis, hypertension, stroke and heart failure, are among the leading causes of morbidity and mortality worldwide. Although specific CVDs and the associated cardiometabolic abnormalities have distinct pathophysiological and clinical manifestations, they often share common traits, including disruption of proteostasis resulting in accumulation of unfolded or misfolded proteins in the endoplasmic reticulum (ER). ER proteostasis is governed by the unfolded protein response (UPR), a signalling pathway that adjusts the protein-folding capacity of the cell to sustain the cell's secretory function. When the adaptive UPR fails to preserve ER homeostasis, a maladaptive or terminal UPR is engaged, leading to the disruption of ER integrity and to apoptosis. ER stress functions as a double-edged sword, with long-term ER stress resulting in cellular defects causing disturbed cardiovascular function. In this Review, we discuss the distinct roles of the UPR and ER stress response as both causes and consequences of CVD. We also summarize the latest advances in our understanding of the importance of the UPR and ER stress in the pathogenesis of CVD and discuss potential therapeutic strategies aimed at restoring ER proteostasis in CVDs.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 609,
+   "rcr": 38.94982573695977,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35269473",
+   "doi": "10.3390/cells11050851",
+   "title": "Ubiquitination-Proteasome System (UPS) and Autophagy Two Main Protein Degradation Machineries in Response to Cell Stress.",
+   "year": 2022,
+   "journal": "Cells",
+   "iso": "Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li Y",
+    "Li S",
+    "Wu H"
+   ],
+   "abstract": "In response to environmental stimuli, cells make a series of adaptive changes to combat the injury, repair the damage, and increase the tolerance to the stress. However, once the damage is too serious to repair, the cells will undergo apoptosis to protect the overall cells through suicidal behavior. Upon external stimulation, some intracellular proteins turn into unfolded or misfolded protein, exposing their hydrophobic regions to form protein aggregation, which may ultimately produce serious damage to the cells. Ubiquitin plays an important role in the degradation of these unnatural proteins by tagging with ubiquitin chains in the ubiquitin-proteasome or autophagy system. If the two processes fail to eliminate the abnormal protein aggregates, the cells will move to apoptosis and death. Dysregulation of ubiquitin-proteasome system (UPS) and autophagy may result in the development of numerous diseases. This review focuses on the molecular mechanisms of UPS and autophagy in clearance of intracellular protein aggregates, and the relationship between dysregulation of ubiquitin network and diseases.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 325,
+   "rcr": 26.152382480667764,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36379317",
+   "doi": "10.1016/j.plipres.2022.101198",
+   "title": "Endoplasmic reticulum stress and lipids in health and diseases.",
+   "year": 2023,
+   "journal": "Progress in lipid research",
+   "iso": "Prog Lipid Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Celik C",
+    "Lee SYT",
+    "Yap WS",
+    "Thibault G"
+   ],
+   "abstract": "The endoplasmic reticulum (ER) is a complex and dynamic organelle that regulates many cellular pathways, including protein synthesis, protein quality control, and lipid synthesis. When one or multiple ER roles are dysregulated and saturated, the ER enters a stress state, which, in turn, activates the highly conserved unfolded protein response (UPR). By sensing the accumulation of unfolded proteins or lipid bilayer stress (LBS) at the ER, the UPR triggers pathways to restore ER homeostasis and eventually induces apoptosis if the stress remains unresolved. In recent years, it has emerged that the UPR works intimately with other cellular pathways to maintain lipid homeostasis at the ER, and so does at cellular levels. Lipid distribution, along with lipid anabolism and catabolism, are tightly regulated, in part, by the ER. Dysfunctional and overwhelmed lipid-related pathways, independently or in combination with ER stress, can have reciprocal effects on other cellular functions, contributing to the development of diseases. In this review, we summarize the current understanding of the UPR in response to proteotoxic stress and LBS and the breadth of the functions mitigated by the UPR in different tissues and in the context of diseases.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 224,
+   "rcr": 23.51661582488803,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 23.5"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32597296",
+   "doi": "10.1080/15548627.2020.1788889",
+   "title": "The unfolded protein response regulates hepatic autophagy by sXBP1-mediated activation of TFEB.",
+   "year": 2021,
+   "journal": "Autophagy",
+   "iso": "Autophagy",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang Z",
+    "Qian Q",
+    "Li M",
+    "Shao F"
+   ],
+   "abstract": "Defective macroautophagy/autophagy and a failure to initiate the adaptive unfolded protein response (UPR) in response to the endoplasmic reticulum (ER) stress contributes to obesity-associated metabolic dysfunction. However, whether and how unresolved ER stress leads to defects in the autophagy pathway and to the progression of obesity-associated hepatic pathologies remains unclear. Obesity suppresses the expression of hepatic spliced XBP1 (X-box binding protein 1; sXBP1), the key transcription factor that promotes the adaptive UPR. Our RNA-seq analysis revealed that sXBP1 regulates genes involved in lysosomal function in the liver under fasting conditions. Chromatin immunoprecipitation (ChIP) analyzes of both primary hepatocytes and whole livers further showed that sXBP1 occupies the -743 to -523 site of the promoter of Tfeb (transcription factor EB), a master regulator of autophagy and lysosome biogenesis. Notably, this occupancy was significantly reduced in livers from patients with steatosis. In mice, hepatic deletion of Xbp1 (xbp1 LKO) suppressed the transcription of Tfeb as well as autophagy, whereas hepatic overexpression of sXbp1 enhanced Tfeb transcription and autophagy. Moreover, overexpression of Tfeb in the xbp1 LKO mouse liver ameliorated glucose intolerance and steatosis in mice with diet-induced obesity (DIO). Conversely, loss of TFEB function impaired the protective role of sXBP1 in hepatic steatosis in mice with DIO. These data indicate that sXBP1-Tfeb signaling has direct functional consequences in the context of obesity. Collectively, our data provide nov",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 86,
+   "rcr": 4.557579185746419,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36675080",
+   "doi": "10.3390/ijms24021566",
+   "title": "Endoplasmic Reticulum Stress and Cancer: Could Unfolded Protein Response Be a Druggable Target for Cancer Therapy?",
+   "year": 2023,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bonsignore G",
+    "Martinotti S",
+    "Ranzato E"
+   ],
+   "abstract": "Unfolded protein response (UPR) is an adaptive response which is used for re-establishing protein homeostasis, and it is triggered by endoplasmic reticulum (ER) stress. Specific ER proteins mediate UPR activation, after dissociation from chaperone Glucose-Regulated Protein 78 (GRP78). UPR can decrease ER stress, producing an ER adaptive response, block UPR if ER homeostasis is restored, or regulate apoptosis. Some tumour types are linked to ER protein folding machinery disturbance, highlighting how UPR plays a pivotal role in cancer cells to keep malignancy and drug resistance. In this review, we focus on some molecules that have been revealed to target ER stress demonstrating as UPR could be a new target in cancer treatment.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 72,
+   "rcr": 8.350397397796902,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35365570",
+   "doi": "10.1136/gutjnl-2021-325013",
+   "title": "NFATc1 signaling drives chronic ER stress responses to promote NAFLD progression.",
+   "year": 2022,
+   "journal": "Gut",
+   "iso": "Gut",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Latif MU",
+    "Schmidt GE",
+    "Mercan S",
+    "Rahman R"
+   ],
+   "abstract": "Non-alcoholic fatty liver disease (NAFLD) can persist in the stage of simple hepatic steatosis or progress to steatohepatitis (NASH) with an increased risk for cirrhosis and cancer. We examined the mechanisms controlling the progression to severe NASH in order to develop future treatment strategies for this disease. NFATc1 activation and regulation was examined in livers from patients with NAFLD, cultured and primary hepatocytes and in transgenic mice with differential hepatocyte-specific expression of the transcription factor (Alb-cre, NFATc1c.a . and NFATc1Δ/Δ ). Animals were fed with high-fat western diet (WD) alone or in combination with tauroursodeoxycholic acid (TUDCA), a candidate drug for NAFLD treatment. NFATc1-dependent ER stress-responses, NLRP3 inflammasome activation and disease progression were assessed both in vitro and in vivo. NFATc1 expression was weak in healthy livers but strongly induced in advanced NAFLD stages, where it correlates with liver enzyme values as well as hepatic inflammation and fibrosis. Moreover, high-fat WD increased NFATc1 expression, nuclear localisation and activation to promote NAFLD progression, whereas hepatocyte-specific depletion of the transcription factor can prevent mice from disease acceleration. Mechanistically, NFATc1 drives liver cell damage and inflammation through ER stress sensing and activation of the PERK-CHOP unfolded protein response (UPR). Finally, NFATc1-induced disease progression towards NASH can be blocked by TUDCA administration. NFATc1 stimulates NAFLD progression through chronic ER stress sensing and subseq",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 67,
+   "rcr": 4.35220064102968,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39188936",
+   "doi": "10.1002/mco2.701",
+   "title": "Endoplasmic reticulum stress in diseases.",
+   "year": 2024,
+   "journal": "MedComm",
+   "iso": "MedComm (2020)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu Y",
+    "Xu C",
+    "Gu R",
+    "Han R"
+   ],
+   "abstract": "The endoplasmic reticulum (ER) is a key organelle in eukaryotic cells, responsible for a wide range of vital functions, including the modification, folding, and trafficking of proteins, as well as the biosynthesis of lipids and the maintenance of intracellular calcium homeostasis. A variety of factors can disrupt the function of the ER, leading to the aggregation of unfolded and misfolded proteins within its confines and the induction of ER stress. A conserved cascade of signaling events known as the unfolded protein response (UPR) has evolved to relieve the burden within the ER and restore ER homeostasis. However, these processes can culminate in cell death while ER stress is sustained over an extended period and at elevated levels. This review summarizes the potential role of ER stress and the UPR in determining cell fate and function in various diseases, including cardiovascular diseases, neurodegenerative diseases, metabolic diseases, autoimmune diseases, fibrotic diseases, viral infections, and cancer. It also puts forward that the manipulation of this intricate signaling pathway may represent a novel target for drug discovery and innovative therapeutic strategies in the context of human diseases.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 62,
+   "rcr": 9.40622930146961,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40513557",
+   "doi": "10.1016/j.cell.2025.05.022",
+   "title": "Perturb-Multimodal: A platform for pooled genetic screens with imaging and sequencing in intact mammalian tissue.",
+   "year": 2025,
+   "journal": "Cell",
+   "iso": "Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Saunders RA",
+    "Allen WE",
+    "Pan X",
+    "Sandhu J"
+   ],
+   "abstract": "Metazoan life requires the coordinated activities of thousands of genes in spatially organized cell types. Understanding the basis of tissue function requires approaches to dissect the genetic control of diverse cellular and tissue phenotypes in vivo. Here, we present Perturb-Multimodal (Perturb-Multi), a paired imaging and sequencing method to construct large-scale, multimodal genotype-phenotype maps in tissues with pooled genetic perturbations. Using imaging, we identify perturbations in individual cells while simultaneously measuring their gene expression profiles and subcellular morphology. Using single-cell sequencing, we measure full transcriptomic responses to the same perturbations. We apply Perturb-Multi to study hundreds of genetic perturbations in the mouse liver. Our data suggest the genetic regulators and mechanisms underlying the dynamic control of hepatocyte zonation, the unfolded protein response, and steatosis. Perturb-Multi accelerates discoveries of the genetic basis of complex cell and tissue physiology and provides critical training data for emerging machine learning models of cellular function.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 49,
+   "rcr": 7.1369806171801935,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41639449",
+   "doi": "10.1038/s41586-025-10036-8",
+   "title": "Activated ATF6α is a hepatic tumour driver restricting immunosurveillance.",
+   "year": 2026,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li X",
+    "Lebeaupin C",
+    "Kadianaki A",
+    "Druelle-Cedano C"
+   ],
+   "abstract": "Hepatocellular carcinoma (HCC) is the fastest growing cause of cancer-related mortality and there are limited therapies1. Although endoplasmic reticulum (ER) stress and the unfolded protein response (UPR) are implicated in HCC, the involvement of the UPR transducer ATF6α remains unclear2. Here we demonstrate the function of ATF6α as an ER-stress-inducing tumour driver and metabolic master regulator restricting cancer immunosurveillance for HCC, in contrast to its well-characterized role as an adaptive response to ER stress3. ATF6α activation in human HCC is significantly correlated with an aggressive tumour phenotype, characterized by reduced patient survival, enhanced tumour progression and local immunosuppression. Hepatocyte-specific ATF6α activation in mice induced progressive hepatitis with ER stress, immunosuppression and hepatocyte proliferation. Concomitantly, activated ATF6α increased glycolysis and directly repressed the gluconeogenic enzyme FBP1 by binding to gene regulatory elements. Restoring FBP1 expression limited ATF6α-activation-related pathologies. Prolonged ATF6α activation in hepatocytes triggered hepatocarcinogenesis, intratumoural T cell infiltration and nutrient-deprived immune exhaustion. Immune checkpoint blockade (ICB)4 restored immunosurveillance and reduced HCC. Consistently, patients with HCC who achieved a complete response to immunotherapy displayed significantly increased ATF6α activation compared with those with a weaker response. Targeting Atf6 through germline ablation, hepatocyte-specific ablation or therapeutic hepatocyte delivery of anti",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 13,
+   "rcr": 6.200081132572679,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

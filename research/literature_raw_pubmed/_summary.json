@@ -1,0 +1,434 @@
+{
+ "cardio_alternans": {
+  "query": "alternans action potential duration calcium instability arrhythmia",
+  "n": 9,
+  "kept": 9,
+  "error": ""
+ },
+ "cardio_fibrosis_remodel": {
+  "query": "electrophysiological remodeling heart failure action potential repolarization",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "cardio_hyperkalemia": {
+  "query": "potassium extracellular hyperkalemia cardiac action potential conduction",
+  "n": 8,
+  "kept": 6,
+  "error": ""
+ },
+ "cardio_sex_hormone": {
+  "query": "sex differences QT interval repolarization estrogen testosterone",
+  "n": 10,
+  "kept": 7,
+  "error": ""
+ },
+ "cardio_ischemia": {
+  "query": "ischemia ATP sensitive potassium channel action potential shortening",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "cardio_drug_qt": {
+  "query": "hERG QTc drug cardiac safety simulation",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "cardio_atrial": {
+  "query": "atrial fibrillation electrical remodeling refractory period",
+  "n": 9,
+  "kept": 9,
+  "error": ""
+ },
+ "cardio_calcium_alt": {
+  "query": "sarcoplasmic reticulum calcium load spontaneous release arrhythmogenesis",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "hep_iron": {
+  "query": "ferroptosis iron hepatocyte lipid peroxidation steatosis",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "hep_fgf21": {
+  "query": "FGF21 lipolysis liver lipid metabolism",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "hep_fructose": {
+  "query": "fructose metabolism liver de novo lipogenesis steatosis",
+  "n": 9,
+  "kept": 9,
+  "error": ""
+ },
+ "hep_ethanol": {
+  "query": "alcohol liver steatosis NADH lipogenesis",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "hep_er_stress": {
+  "query": "unfolded protein response ER stress hepatocyte steatosis",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "hep_glycogen": {
+  "query": "hepatic glycogen metabolism glucose production model",
+  "n": 9,
+  "kept": 9,
+  "error": ""
+ },
+ "hep_meal_frequency": {
+  "query": "meal frequency eating pattern hepatic lipid metabolism",
+  "n": 10,
+  "kept": 8,
+  "error": ""
+ },
+ "hep_gut_liver": {
+  "query": "gut liver axis bile acid FXR lipid metabolism",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "ti_tertiary": {
+  "query": "tertiary lymphoid structures T cell tumour prognosis",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "ti_metabolism": {
+  "query": "T cell metabolic exhaustion tumour microenvironment",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "ti_neutrophil": {
+  "query": "neutrophil tumour immune evasion",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "ti_car_avidity": {
+  "query": "CAR T cell antigen density affinity exhaustion",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "ti_spatial": {
+  "query": "spatial model T cell tumour infiltration exclusion",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "ti_checkpoint_dose": {
+  "query": "PD-1 blockade dose response saturation occupancy",
+  "n": 10,
+  "kept": 7,
+  "error": ""
+ },
+ "ti_ifn_signal": {
+  "query": "interferon gamma signalling JAK STAT tumour resistance",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "ti_treg": {
+  "query": "regulatory T cell tumour immunosuppression",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "gut_mucus": {
+  "query": "mucus layer goblet cell intestinal barrier",
+  "n": 9,
+  "kept": 8,
+  "error": ""
+ },
+ "gut_necrosis": {
+  "query": "necroptosis apoptosis intestinal epithelial barrier",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "gut_iron": {
+  "query": "iron intestinal epithelial barrier oxidative stress",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "gut_devices": {
+  "query": "gut-on-chip intestinal barrier TEER drug toxicity",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "gut_microbiome": {
+  "query": "microbiota short chain fatty acids intestinal barrier",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "gut_arsenic": {
+  "query": "cadmium arsenic intestinal epithelial barrier",
+  "n": 10,
+  "kept": 7,
+  "error": ""
+ },
+ "gut_nsaid": {
+  "query": "NSAID intestinal epithelial barrier permeability",
+  "n": 10,
+  "kept": 6,
+  "error": ""
+ },
+ "gut_glutamine": {
+  "query": "glutamine intestinal epithelial barrier oxidative stress",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "alv_epithelial_plasticity": {
+  "query": "alveolar epithelial plasticity differentiation fibrosis",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "alv_mechano": {
+  "query": "lung stiffness mechanotransduction fibroblast fibrosis",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "alv_macrophage": {
+  "query": "macrophage pulmonary fibrosis resolution",
+  "n": 9,
+  "kept": 9,
+  "error": ""
+ },
+ "alv_vascular": {
+  "query": "vascular remodeling pulmonary fibrosis",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "alv_anti_fibrotic": {
+  "query": "pirfenidone nintedanib pulmonary fibrosis model",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "alv_edema": {
+  "query": "alveolar fluid clearance epithelium model",
+  "n": 10,
+  "kept": 8,
+  "error": ""
+ },
+ "alv_covid": {
+  "query": "post viral alveolar damage fibrosis model",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "alv_organoid": {
+  "query": "lung organoid fibrosis TGF-beta model",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "beta_glucolipotox": {
+  "query": "glucolipotoxicity beta cell dysfunction",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "beta_er_stress": {
+  "query": "ER stress unfolded protein response beta cell insulin secretion",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "beta_camp": {
+  "query": "cAMP GLP-1 potentiation beta cell insulin secretion",
+  "n": 7,
+  "kept": 5,
+  "error": ""
+ },
+ "beta_prolif": {
+  "query": "beta cell proliferation regeneration capacity",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "beta_incretin": {
+  "query": "incretin GLP-1 GIP insulin secretion model",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "beta_discordance": {
+  "query": "biphasic insulin secretion second phase granule pool",
+  "n": 10,
+  "kept": 8,
+  "error": ""
+ },
+ "beta_clock": {
+  "query": "circadian clock beta cell insulin secretion",
+  "n": 10,
+  "kept": 8,
+  "error": ""
+ },
+ "beta_inflammation": {
+  "query": "islet inflammation cytokine beta cell dysfunction",
+  "n": 10,
+  "kept": 8,
+  "error": ""
+ },
+ "oocyte_mt_dynamics": {
+  "query": "mitochondrial dynamics fusion fission oocyte meiosis",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "oocyte_nad": {
+  "query": "NAD sirtuin oocyte aging meiosis",
+  "n": 9,
+  "kept": 8,
+  "error": ""
+ },
+ "oocyte_follicle": {
+  "query": "ovarian follicle metabolism oocyte quality",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "oocyte_telo": {
+  "query": "telomere oocyte aging meiosis",
+  "n": 1,
+  "kept": 1,
+  "error": ""
+ },
+ "oocyte_ubiquitin": {
+  "query": "ubiquitin proteasome oocyte meiosis chromosome segregation",
+  "n": 5,
+  "kept": 4,
+  "error": ""
+ },
+ "oocyte_spindle_scale": {
+  "query": "spindle scaling oocyte size chromosome segregation",
+  "n": 1,
+  "kept": 1,
+  "error": ""
+ },
+ "oocyte_dynein": {
+  "query": "dynein Spindly oocyte meiosis kinetochore",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "oocyte_calm": {
+  "query": "calcium oocyte activation meiosis spindle",
+  "n": 10,
+  "kept": 8,
+  "error": ""
+ },
+ "nsc_metabolic": {
+  "query": "metabolic reprogramming neural stem cell quiescence activation",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "nsc_inflam": {
+  "query": "neuroinflammation cytokine neural stem cell fate",
+  "n": 9,
+  "kept": 9,
+  "error": ""
+ },
+ "nsc_apical": {
+  "query": "apical polarity neural progenitor differentiation",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "nsc_mechanical": {
+  "query": "mechanical cues stiffness neural stem cell differentiation",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "nsc_mito": {
+  "query": "mitochondrial dynamics neural stem cell differentiation",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "nsc_notch_osc": {
+  "query": "Hes1 oscillations Notch signalling neural progenitor",
+  "n": 8,
+  "kept": 7,
+  "error": ""
+ },
+ "nsc_asym": {
+  "query": "asymmetric division neural stem cell fate",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "nsc_aging": {
+  "query": "aging neural stem cell quiescence neurogenesis decline",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "mth_conformal_bio": {
+  "query": "conformal prediction biology drug discovery uncertainty",
+  "n": 4,
+  "kept": 3,
+  "error": ""
+ },
+ "mth_ensemble": {
+  "query": "model averaging ensemble feature selection complexity penalty",
+  "n": 10,
+  "kept": 9,
+  "error": ""
+ },
+ "mth_symbolic_bio": {
+  "query": "symbolic regression biological modelling interpretable equation",
+  "n": 8,
+  "kept": 2,
+  "error": ""
+ },
+ "mth_ood": {
+  "query": "out of distribution generalization scientific machine learning",
+  "n": 10,
+  "kept": 6,
+  "error": ""
+ },
+ "mth_calibration": {
+  "query": "calibration uncertainty regression neural network",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ },
+ "mth_self_evolving": {
+  "query": "self-evolving LLM agent scientific discovery benchmark",
+  "n": 8,
+  "kept": 5,
+  "error": ""
+ },
+ "mth_bayesian_gp": {
+  "query": "Gaussian process surrogate biological model",
+  "n": 10,
+  "kept": 5,
+  "error": ""
+ },
+ "mth_stability": {
+  "query": "stability selection machine learning feature selection",
+  "n": 10,
+  "kept": 10,
+  "error": ""
+ }
+}

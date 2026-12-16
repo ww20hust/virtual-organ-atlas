@@ -1,0 +1,302 @@
+{
+ "query": "neutrophil tumour immune evasion",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "41224972",
+   "doi": "10.1038/s41568-025-00888-7",
+   "title": "Neutrophil extracellular traps in cancer.",
+   "year": 2026,
+   "journal": "Nature reviews. Cancer",
+   "iso": "Nat Rev Cancer",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Shahzad MH",
+    "Rayes RF",
+    "Cools-Lartigue J",
+    "Spicer JD"
+   ],
+   "abstract": "Within the tumour immune microenvironment (TIME), neutrophils can undergo NETosis to release neutrophil extracellular traps (NETs), which are protein-decorated DNA webs that promote cancer progression, metastasis and immune evasion. NETs promote cancer progression by fostering an immunosuppressive, pre-metastatic niche in regional lymph nodes prior to overt metastasis. Anticancer therapies such as immune checkpoint inhibitors, chemotherapy and radiation therapy can induce the formation of NETs, which can facilitate subsequent cancer invasion, migration, metastasis and recurrence through several mechanisms that dampen antitumour immune responses and sequester neoplastic cells. Precision blood and tumour testing for the NET burden could inform both patient prognosis as well as eligibility for treatments aimed at targeting NETosis, NETs and/or neutrophils. The importance of staging with other patient and treatment factors will thus inform the design of clinical trials evaluating NET-directed therapies. In this Review, we highlight our recent understandings of NET biology in cancer, and emphasize the translational data available, as well as the need for further clinical trials evaluating NETs and NET-directed therapies.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 46,
+   "rcr": 22.52043697508262,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40374764",
+   "doi": "10.1038/s41573-025-01210-8",
+   "title": "Targeting neutrophils for cancer therapy.",
+   "year": 2025,
+   "journal": "Nature reviews. Drug discovery",
+   "iso": "Nat Rev Drug Discov",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kwak JW",
+    "Houghton AM"
+   ],
+   "abstract": "Neutrophils are among the most abundant immune cell types in the tumour microenvironment and have been associated with poor outcomes across multiple cancer types. Yet despite mounting evidence of their role in tumour progression, therapeutic strategies targeting neutrophils have only recently gained attention and remain limited in scope. This is probably due to the increasing number of distinct neutrophil subtypes identified in cancer and the limited understanding of the mechanisms by which these subsets influence tumour progression and immune evasion. In this Review, we discuss the spectrum of neutrophil subtypes - including those with antitumour activity - and their potential to polarize towards tumour-suppressive phenotypes. We explore the molecular pathways and effector functions by which neutrophils modulate cancer progression, with an emphasis on identifying tractable therapeutic targets. Finally, we examine emerging clinical trials aimed at modulating neutrophil lineages and consider their implications for patient outcomes.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 42,
+   "rcr": 7.282565204937583,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36130784",
+   "doi": "10.1183/16000617.0008-2022",
+   "title": "Non-typeable Haemophilus influenzae airways infection: the next treatable trait in asthma?",
+   "year": 2022,
+   "journal": "European respiratory review : an official journal of the European Respiratory Society",
+   "iso": "Eur Respir Rev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Brown MA",
+    "Jabeen M",
+    "Bharj G",
+    "Hinks TSC"
+   ],
+   "abstract": "Asthma is a complex, heterogeneous condition that affects over 350 million people globally. It is characterised by bronchial hyperreactivity and airways inflammation. A subset display marked airway neutrophilia, associated with worse lung function, higher morbidity and poor response to treatment. In these individuals, recent metagenomic studies have identified persistent bacterial infection, particularly with non-encapsulated strains of the Gram-negative bacterium Haemophilus influenzae. Here we review knowledge of non-typeable H. influenzae (NTHi) in the microbiology of asthma, the immune consequences of mucosal NTHi infection, various immune evasion mechanisms, and the clinical implications of NTHi infection for phenotyping and targeted therapies in neutrophilic asthma. Airway neutrophilia is associated with production of neutrophil chemokines and proinflammatory cytokines in the airways, including interleukin (IL)-1β, IL-6, IL-8, IL-12, IL-17A and tumour necrosis factor. NTHi adheres to and invades the lower respiratory tract epithelium, inducing the NLR family pyrin domain containing 3 (NLRP3) and absent in melanoma 2 (AIM2) inflammasomes. NTHi reduces expression of tight-junction proteins, impairing epithelial integrity, and can persist intracellularly. NTHi interacts with rhinoviruses synergistically via upregulation of intracellular cell adhesion molecule 1 and promotion of a neutrophilic environment, to which NTHi is adapted. We highlight the clinical relevance of this emerging pathogen and its relevance for the efficacy of long-term macrolide therapy in airways dis",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 2.047000257929247,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37360908",
+   "doi": "10.1016/j.jhepr.2023.100762",
+   "title": "Spatial immunophenotypes predict clinical outcome in intrahepatic cholangiocarcinoma.",
+   "year": 2023,
+   "journal": "JHEP reports : innovation in hepatology",
+   "iso": "JHEP Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhu C",
+    "Ma J",
+    "Zhu K",
+    "Yu L"
+   ],
+   "abstract": "Intrahepatic cholangiocarcinoma (iCCA) is a severe malignant tumour that shows only modest responses to immunotherapy. We aimed to identify the spatial immunophenotypes of iCCA and delineate potential immune escape mechanisms. Multiplex immunohistochemistry (mIHC) was performed to quantitatively evaluate the distribution of 16 immune cell subsets in intratumour, invasive margin and peritumour areas in a cohort of 192 treatment-naïve patients with iCCA. Multiregion unsupervised clustering was used to determine three spatial immunophenotypes, and multiomics analyses were carried out to explore functional differences.Results: iCCA displayed a region-specific distribution of immune cell subsets with abundant CD15+ neutrophil infiltration in intratumour areas. Three spatial immunophenotypes encompassing inflamed (35%), excluded (35%) and ignored (30%) phenotypes were identified. The inflamed phenotype showed characteristics of abundant immune cell infiltration in intratumour areas, increased PD-L1 expression and relatively favourable overall survival. The excluded phenotype with a moderate prognosis was characterized by immune cell infiltration restricted to the invasive margin or peritumour areas and upregulation of activated hepatic stellate cells, extracellular matrix and Notch signalling pathways. The ignored phenotype, with scarce immune cell infiltration across all subregions, was associated with MAPK signalling pathway elevation and a poor prognosis. The excluded and ignored phenotypes, constituting non-inflamed phenotypes, shared features of an increased angiogenesis sco",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 23,
+   "rcr": 1.644913607884733,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39676870",
+   "doi": "10.3389/fimmu.2024.1473909",
+   "title": "ID1 and ID3 functions in the modulation of the tumour immune microenvironment in adult patients with B-cell acute lymphoblastic leukaemia.",
+   "year": 2024,
+   "journal": "Frontiers in immunology",
+   "iso": "Front Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Poveda-Garavito N",
+    "Orozco Castaño CA",
+    "Torres-Llanos Y",
+    "Cruz-Rodriguez N"
+   ],
+   "abstract": "B-cell acute lymphoblastic leukemia (B-ALL) in adults often presents a poor prognosis. ID1 and ID3 genes have been identified as predictors of poor response in Colombian adult B-ALL patients, contributing to cancer development. In various cancer models, these genes have been associated with immune regulatory populations within the tumor immune microenvironment (TIME). B-ALL progression alters immune cell composition and the bone marrow (BM) microenvironment, impacting disease progression and therapy response. This study investigates the relationship between ID1 and ID3 expression, TIME dynamics, and immune evasion mechanisms in adult B-ALL patients. This exploratory study analysed BM samples from 10 B-ALL adult patients diagnosed at the National Cancer Institute of Colombia. First, RT-qPCR was used to assess ID1 and ID3 expression in BM tumour cells. Flow cytometry characterised immune populations in the TIME. RNA-seq evaluated immune genes associatedwith B-ALL immune response, while xCell and CytoSig analysed TIME cell profiles and cytokines. Pathway analysis, gene ontology, and differential gene expression (DEGs) were examined, with functional enrichment analysis performed using KEGG ontology. Patients were divided into two groups based on ID1 and ID3 expression, namely basal and overexpression. A total of 94 differentially expressed genes were identified between these groups, with top overexpressed genes associated with neutrophil pathways. Gene set enrichment analysis revealed increased expression of genes associated with neutrophil degranulation, immune response-relate",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 10,
+   "rcr": 1.138325473849462,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41503514",
+   "doi": "10.1155/jimr/5568021",
+   "title": "Neutrophil Plasticity and NETosis in Tumour Microenvironment: Tumour Evolution and Therapy Resistance.",
+   "year": 2026,
+   "journal": "Journal of immunology research",
+   "iso": "J Immunol Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Soltani M",
+    "Falahi S",
+    "Abbaszadeh M",
+    "Sullman MJM"
+   ],
+   "abstract": "Neutrophil extracellular traps (NETs) are web-like formations consisting of DNA-histone complexes and associated proteins released from activated neutrophils. While NET formation plays an important role in innate immunity, it is also associated with the pathogenesis of autoimmune disorders such as rheumatoid arthritis, psoriasis and systemic lupus erythematosus. Research suggests that NETosis (the process of NET formation) may contribute to the progression of cancer and the spread of malignant tumours. A clear link exists between the accumulation of neutrophils in the tumour microenvironment (TME), known as tumour-associated neutrophils (TANs) and NETosis activation in both primary and metastatic tumours. Furthermore, the literature highlights the role of NETs in modulating immune surveillance within the TME. This review aims to analyse the interplay between NETosis and the TME, emphasising its implications for tumour progression, immune evasion and resistance to therapy.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41922101",
+   "doi": "10.1136/gutjnl-2025-336422",
+   "title": "Selenoprotein P deficiency drives hepatocellular carcinoma progression via induction of neutrophil senescence and immunosuppressive microenvironment.",
+   "year": 2026,
+   "journal": "Gut",
+   "iso": "Gut",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jiao J",
+    "Song L",
+    "Xu S",
+    "Xue Y"
+   ],
+   "abstract": "The hepatocellular carcinoma (HCC) immune microenvironment is heavily influenced by immunosuppressive neutrophils, yet the mechanisms driving their senescence-associated reprogramming remain elusive. To elucidate the role of Selenoprotein P (Sepp1)-mediated selenium metabolism in driving the accumulation and immunosuppressive function of senescent-like neutrophils in HCC, and its impact on tumour immune evasion. We performed integrative single-cell RNA sequencing analyses in HCC mouse models, coupled with functional, metabolic and epigenetic assays to characterise neutrophil subpopulations and dissect the regulatory pathways linking Sepp1 and selenium metabolism to neutrophil senescence-associated reprogramming and tumour progression. We identified a distinct subpopulation of senescent-like tumour-infiltrating neutrophils marked by hepatic depletion of Sepp1, elevated Cdkn1a, S100a8/9 and Vegfa. Loss of tumour-derived Sepp1 impaired selenium uptake via Lrp8-mediated transport, suppressing intracellular selenium metabolism and hydrogen selenide production. This led to S-adenosylmethionine accumulation and increased histone H3 protein of trimethylation of lysine 4 histone modification, driving a prosenescence chromatin landscape. Selenium supplementation reversed these effects, restoring Sepp1 expression, reducing neutrophil senescence-associated reprogramming and reinvigorating anti-tumour immunity. Moreover, selenium synergised with anti-programmed cell death 1 therapy to suppress tumour growth. Sepp1 is a key regulator of neutrophil senescence-associated reprogramming and ",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 3,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40564066",
+   "doi": "10.3390/biomedicines13061348",
+   "title": "Integrative Analysis of Neutrophil-Associated Genes Reveals Prognostic Significance and Immune Microenvironment Modulation in Cervical Cancer.",
+   "year": 2025,
+   "journal": "Biomedicines",
+   "iso": "Biomedicines",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hu T",
+    "Wu H",
+    "Cheng X",
+    "Gao H"
+   ],
+   "abstract": "Background: Tumour-associated neutrophils play an important role in tumour progression and immunomodulation. However, the prognostic significance and immunological implications of neutrophil-associated genes (NAGS) in cervical cancer remain poorly defined. Methods: We analyzed neutrophil infiltration and its correlation with gene expression in TCGA cervical cancer data using immune deconvolution. NAGS were identified via correlation and enrichment analysis. A prognostic model was constructed using Cox and LASSO regression and validated in the GSE30759 cohort. Kaplan-Meier analysis, ROC curves, and multivariate Cox regression were used to assess prognostic performance. The model's association with the tumor immune microenvironment and immunotherapy response was further analyzed. The expression pattern of SEMA6B was explored using cell lines, clinical subgroups, and human protein profiles, and its immunological relevance was evaluated using multiple immune infiltration algorithms. Results: Twelve genes were identified as significantly correlated with neutrophil infiltration and enriched in immune-related pathways such as chemotaxis, neutrophil degranulation, and PI3K-AKT signaling. Further NAGS models were developed based on key genes. High-risk patients exhibited an immunosuppressive tumor microenvironment, elevated TIDE scores, and lower predicted responsiveness to immunotherapy. SEMA6B was significantly downregulated in the tumour group but may be reactivated during metastasis. High expression of SEMA6B was associated with poorer prognostic features and immune evasion. Con",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.7312299725907622,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42557388",
+   "doi": "10.1038/s42255-026-01582-0",
+   "title": "Palmitate promotes liver metastases by decreasing neutrophil antitumour behaviour.",
+   "year": 2026,
+   "journal": "Nature metabolism",
+   "iso": "Nat Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Vandekeere A",
+    "Fernández-García J",
+    "Peng-Winkler Y",
+    "Martín Pérez M"
+   ],
+   "abstract": "Liver metastases are frequent and challenging to treat owing to the liver's metabolically active and immune-tolerant environment. However, how cancer cells exploit nutrient availability in the liver to evade immune surveillance remains unknown. Here we show that cancer cells use the palmitate availability in the liver to impair the neutrophil antitumour function. Mechanistically, we find that breast and colorectal cancer cells metastasizing to the liver, but not the lung, require the palmitoyltransferase 17 (DHHC17, gene name ZDHHC17) to stabilize laminin-511 enabling its secretion. In turn, neutrophils in the liver metastasis environment respond to laminin-511 by decreasing their cancer cell-killing capacity. Consistently, silencing ZDHHC17 in cancer cells decreases liver metastases only in the presence of neutrophils, while metastasis growth is restored in ZDHHC17-silenced metastases upon injection of laminin-511 or inhibition of neutrophil degranulation. Taken together, we find that liver palmitate not only supports tumour intrinsic processes but also enables immune evasion.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42596786",
+   "doi": "10.1111/jre.70165",
+   "title": "The Dual Face of Fusobacterium nucleatum in Cancer: Foe, Friend or Both?",
+   "year": 2026,
+   "journal": "Journal of periodontal research",
+   "iso": "J Periodontal Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chander A",
+    "Lim H",
+    "Bachrach G",
+    "Ferreira MR"
+   ],
+   "abstract": "Fusobacterium is a genus of anaerobic Gram-negative bacteria that has been increasingly implicated in a range of diseases, including periodontitis and cancer. This review critically evaluates the reported role of Fusobacterium nucleatum in cancer, highlighting new findings that suggest a more nuanced cross-talk with the disease. We contextualise current evidence on the interactions with the wider tumour micro-environment, including the roles of polymicrobial communities, microbial metabolites and taxonomic heterogeneity. Collectively, the evidence suggests that Fusobacterium nucleatum should not be regarded as universally pathogenic or oncogenic. Rather, its behaviour is likely context-dependent and shaped by its surrounding microenvironment. Notably, opposing pro- and anti-tumoural mechanisms can coexist within the same cancer type. For example, in colorectal cancer, F. nucleatum is predominantly associated with poorer outcomes by promoting immune evasion (e.g., suppression of cytotoxic T cell responses) and oncogenic signalling (e.g., via the E-cadherin/β-catenin pathway), yet it also displays oncosuppressive activity through promotion of neutrophil-mediated anti-tumoural cytotoxicity and butyrate-driven cytotoxic T cell activation and potentiation of immunotherapy. In head and neck cancer, by contrast, F. nucleatum detection is associated with improved survival across independent cohorts, potentially reflecting a different balance of these same competing mechanisms. We suggest implications for its proposed use as a biomarker and as a target in cancer therapy. Lingering q",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

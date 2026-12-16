@@ -191,7 +191,7 @@ def twin_spec():
         "narrow window x late phase",
         "malonyl-CoA brake on CPT1 (FAO inhibition)",
         "lipogenic flux vs CPT1 capacity (ACC x FAS / CPT1)",
-        # --- round 3 (literature: chrononutrition / circadian mistiming, PNPLA3-DNL,
+        # --- literature pass (literature: chrononutrition / circadian mistiming, PNPLA3-DNL,
         # mitochondrial FAO capacity, VLDL/MTP export bottleneck, lipotoxic ROS) ---
         # Residual diagnosis on the calibration pool pointed at meal-frequency curvature,
         # meal frequency x lipolysis (ATGL), FFA load x VLDL export and glycolytic flux.
@@ -209,6 +209,15 @@ def twin_spec():
         "lipotoxic ROS load (ffa_base x (1 - CPT1/1.2))",
         "VLDL export saturation (1 - exp(-vldl_max / 0.24))",
         "hepatic lipid retention index (DNL + FFA uptake) / (FAO + VLDL)",
+
+        # ---- pass: PubMed/iCite literature candidates ----
+        "lipogenic drive x FFA (dnl x ffa_base)",
+        "lipogenic drive per meal (dnl x meal_size)",
+        "DNL capacity x meal frequency (dnl x n_meals)",
+        "insulin suppression of lipolysis (atgl / (0.2 + ins_sens))",
+        "FFA uptake x VLDL export (vldl_max x ffa_base)",
+        "fasting window / meal frequency (meal_window / n_meals)",
+        "nocturnal FFA (meal_phase x ffa_base)",
     ]
 
     def base_fn(X):
@@ -243,7 +252,7 @@ def twin_spec():
             X[:, 12] * (1.3 - X[:, 10] * X[:, 11] / 2.25),
             X[:, 10] * X[:, 11] / (X[:, 12] + 0.3),
         ]
-        # ---- round-3 candidates ----
+        # ---- later-pass candidates ----
         nm = X[:, 0]; ms = X[:, 1]; win = X[:, 2]; ph = X[:, 3]; ffa = X[:, 4]
         ins = X[:, 7]; cpt = X[:, 12]; atgl = X[:, 13]; vldl = X[:, 14]; pfk = X[:, 15]
         cols += [
@@ -262,6 +271,17 @@ def twin_spec():
             1.0 - np.exp(-vldl / 0.24),
             (dnl + ffa) / (cpt + vldl + 0.3),
         ]
+
+        # ---- pass: literature (PNPLA3-DNL x FFA; fructose/lipogenesis per meal; chrononutrition; VLDL export)
+        cols += [
+            dnl * ffa,
+            dnl * ms,
+            dnl * nm,
+            atgl / (0.2 + ins),
+            vldl * ffa,
+            win / np.maximum(nm, 0.5),
+            ph * ffa,
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -269,8 +289,7 @@ def twin_spec():
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
         base_sign=sign, task="regression", prior_w=prior, prior_b=0.0,
         max_active_genes=12, raw_feature_names=DIM,
-        notes="Rule-based hepatocyte metabolic network (glycolysis, DNL, FAO, VLDL, lipolysis) under periodic nutrient inputs. "
-              "Hypothesis space v3 adds chrononutrition, lipotoxicity and VLDL-export terms from the lipid mass balance.",
+        notes="Hypothesis space adds chrononutrition, lipotoxicity, VLDL-export and lipogenic-drive coupling terms from the lipid mass balance.",
     )
 
 def main(quick=False):
@@ -300,11 +319,22 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
+    # ---- successive pass: resume from the architecture kept by the previous pass ----
+    import json as _json
+    _prev_path = os.path.join(out_dir, "prev_architecture.json")
+    prev_genes = None
+    if os.path.exists(_prev_path):
+        try:
+            prev_genes = _json.load(open(_prev_path)).get("genes")
+        except Exception:
+            prev_genes = None
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261216, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
                     milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90,
+                    sign_audit=True, dedupe_candidates=True,
+                    init_genes=prev_genes)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Hepatocyte RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4),

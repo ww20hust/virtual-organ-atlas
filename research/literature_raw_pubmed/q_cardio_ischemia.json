@@ -1,0 +1,299 @@
+{
+ "query": "ischemia ATP sensitive potassium channel action potential shortening",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "34205420",
+   "doi": "10.3390/cells10061554",
+   "title": "Multidimensional Regulation of Cardiac Mitochondrial Potassium Channels.",
+   "year": 2021,
+   "journal": "Cells",
+   "iso": "Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kulawiak B",
+    "Bednarczyk P",
+    "Szewczyk A"
+   ],
+   "abstract": "Mitochondria play a fundamental role in the energetics of cardiac cells. Moreover, mitochondria are involved in cardiac ischemia/reperfusion injury by opening the mitochondrial permeability transition pore which is the major cause of cell death. The preservation of mitochondrial function is an essential component of the cardioprotective mechanism. The involvement of mitochondrial K+ transport in this complex phenomenon seems to be well established. Several mitochondrial K+ channels in the inner mitochondrial membrane, such as ATP-sensitive, voltage-regulated, calcium-activated and Na+-activated channels, have been discovered. This obliges us to ask the following question: why is the simple potassium ion influx process carried out by several different mitochondrial potassium channels? In this review, we summarize the current knowledge of both the properties of mitochondrial potassium channels in cardiac mitochondria and the current understanding of their multidimensional functional role. We also critically summarize the pharmacological modulation of these proteins within the context of cardiac ischemia/reperfusion injury and cardioprotection.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 27,
+   "rcr": 1.9942650453122965,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33673646",
+   "doi": "10.3390/ijms22052395",
+   "title": "Cardioprotective Properties of Mannitol-Involvement of Mitochondrial Potassium Channels.",
+   "year": 2021,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Feige K",
+    "Rubbert J",
+    "Raupach A",
+    "Stroethoff M"
+   ],
+   "abstract": "Cardiac preconditioning (PC) and postconditioning (PoC) are powerful measures against the consequences of myocardial ischemia and reperfusion (I/R) injury. Mannitol-a hyperosmolar solution-is clinically used for treatment of intracranial and intraocular pressure or promotion of diuresis in renal failure. Next to these clinical indications, different organ-protective properties-e.g., perioperative neuroprotection-are described. However, whether Mannitol also confers cardioprotection via a pre- and/or postconditioning stimulus, possibly reducing consequences of I/R injury, remains to be seen. Therefore, in the present study we investigated whether (1) Mannitol-induced pre- and/or postconditioning induces myocardial infarct size reduction and (2) activation of mitochondrial ATP-sensitive potassium (mKATP) channels is involved in cardioprotection by Mannitol. Experiments were performed on isolated hearts of male Wistar rats via a pressure controlled Langendorff system, randomized into 7 groups. Each heart underwent 33 min of global ischemia and 60 min of reperfusion. Control hearts (Con) received Krebs-Henseleit buffer as vehicle only. Pre- and postconditioning was achieved by administration of 11 mmol/L Mannitol for 10 min before ischemia (Man-PC) or immediately at the onset of reperfusion (Man-PoC), respectively. In further groups, the mKATP channel blocker 5HD, was applied with and without Mannitol, to determine the potential underlying cardioprotective mechanisms. Primary endpoint was infarct size, determined by triphenyltetrazolium chloride staining. Mannitol significantly",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 17,
+   "rcr": 1.3919448435796806,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35742991",
+   "doi": "10.3390/ijms23126549",
+   "title": "Role of miR-133/Dio3 Axis in the T3-Dependent Modulation of Cardiac mitoK-ATP Expression.",
+   "year": 2022,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Canale P",
+    "Nicolini G",
+    "Pitto L",
+    "Kusmic C"
+   ],
+   "abstract": "The opening of the ATP-sensitive mitochondrial potassium channel (mitok-ATP) is a common goal of cardioprotective strategies in the setting of acute and chronic myocardial disease. The biologically active thyroid hormone (TH), 3-5-3-triiodothyronine (T3), has been indicated as a potential activator of mitoK-ATP but the underlying mechanisms are still elusive. Here we describe a novel role of T3 in the transcriptional regulation of mitoK and mitoSur, the recently identified molecular constituents of the channel. To mimic human ischemic heart damage, we used a rat model of a low T3 state as the outcome of a myocardial ischemia/reperfusion event, and neonatal rat cardiomyocytes (NRCM) challenged with hypoxia or H2O2. Either in the in vivo or in vitro models, T3 administration to recover the physiological concentrations was able to restore the expression level of both the channel subunits, which were found to be downregulated under the stress conditions. Furthermore, the T3-mediated transcriptional activation of mitoK-ATP in the myocardium and NRCM was associated with the repression of the TH-inactivating enzyme, deiodinase 3 (Dio3), and an up-regulation of the T3-responsive miR-133a-3p. Mechanistically, the loss and gain of function experiments and reporter gene assays performed in NRCM, have revealed a new regulatory axis whereby the silencing of Dio3 under the control of miR-133a-3p drives the T3-dependent modulation of cardiac mitoK and mitoSur transcription.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 0.9726702946561905,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35434046",
+   "doi": "10.21037/atm-22-711",
+   "title": "The activation of SIRT3 by dexmedetomidine mitigates limb ischemia-reperfusion-induced lung injury.",
+   "year": 2022,
+   "journal": "Annals of translational medicine",
+   "iso": "Ann Transl Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang L",
+    "Ding Y",
+    "Bai Y",
+    "Shi J"
+   ],
+   "abstract": "The lung is one of the most sensitive organs, and is vulnerable to injury caused by limb ischemia-reperfusion (LIR). Dexmedetomidine, an anesthetic adjunct, has been shown to have therapeutic effects on lung injury secondary to LIR. This study aimed to investigate the role of dexmedetomidine in ameliorating LIR-induced lung injury in a mouse model of bilateral hind LIR. In this study, 75 mice were randomly divided into 5 groups to prepare the LIR model. After the model was established, arterial blood was extracted for blood gas analysis. The pathological changes of lung tissue, lung wet/dry weight ratio, arterial blood gas analysis, detection of myeloperoxidase (MPO) activity, the content of reactive oxygen species (ROS), superoxide dismutase (SOD), glutathione peroxidase (GSH-Px) and malondialdehyde (MDA) in oxidative stress indexes, mitochondrial membrane potential (MMP), adenosine triphosphate (ATP) content and cytochrome c content were measured, and the relative protein expression levels of sirtuin-3 (SIRT3) and apoptosis factor Bcl-2 related X protein (Bax), B-cell Lymphoma 2 (Bcl-2), cleaved caspase 3, and nuclear factor erythroid 2-related factor 2 (Nrf2) and cytoplasmic heme oxygenase-1 (HO-1). Pretreatment with dexmedetomidine dramatically ameliorated LIR-induced lung injury, the wet/dry weight ratio, the arterial blood gas parameters, and enhanced SIRT3 expression. Moreover, dexmedetomidine significantly inhibits ROS and MDA level and restores antioxidant enzyme activities (SOD, GSH-Px). Of note, dexmedetomidine suppressed LIR-induced lung tissue apoptosis by modu",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 0.9292727745119118,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40314368",
+   "doi": "10.1097/MOT.0000000000001224",
+   "title": "New methods for improving pancreas preservation.",
+   "year": 2025,
+   "journal": "Current opinion in organ transplantation",
+   "iso": "Curr Opin Organ Transplant",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Elzawahry MA",
+    "Reichman T",
+    "Sutherland A"
+   ],
+   "abstract": "Pancreas and islet transplantation face critical organ shortage challenges, with many potential grafts discarded due to concerns about consequences of ischemia-reperfusion injury, particularly from donation after circulatory death (DCD) donors. Static cold storage remains standard practice but has significant limitations. Novel preservation technologies may improve transplant outcomes, donor selection and even expand the donor pool. Normothermic regional perfusion in DCD donors has increased pancreas utilization with promising one-year graft survival comparable to donation after brain-death (DBD) donors. Hypothermic machine perfusion maintains tissue integrity and shows promising preclinical results. Oxygenated hypothermic machine perfusion successfully restores tissue adenosine triphosphate (ATP) levels without notable tissue injury. Normothermic machine perfusion, despite challenges, offers potential for viability assessment and resuscitation. Advanced preservation technologies provide platforms for assessment, reconditioning, and therapeutic interventions for pancreas grafts. Clinical translation requires consensus on perfusion parameters and perfusate composition optimized for pancreatic preservation. Future developments should focus on implementing sensitive and specific assessment methods, including beta-cell specific biomarkers, to confidently select and utilize marginal pancreas grafts for transplantation.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 1.656765192829386,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40494424",
+   "doi": "10.1016/j.yjmcc.2025.06.004",
+   "title": "Optogenetic mitochondrial preconditioning enhances cardiomyocyte survival under stress.",
+   "year": 2025,
+   "journal": "Journal of molecular and cellular cardiology",
+   "iso": "J Mol Cell Cardiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kim S",
+    "Lim H",
+    "Ernst P",
+    "Zhu L"
+   ],
+   "abstract": "Mitochondria play a central role in preconditioning-mediated cytoprotection, yet the specific role of mitochondrial membrane potential (ΔΨm) in this process remains incompletely understood. In this study, we employed a next-generation, mitochondrial-targeted optogenetic system (mOpto) to induce precisely controlled (partial and transient) ΔΨm depolarization and investigate its role in enhancing cardiomyocyte resilience to stress. Human AC16 cardiomyocytes expressing mOpto were subjected to low-intensity LED illumination for preconditioning, followed by exposure to stressors including FCCP, H2O2, or simulated ischemia-reperfusion. mOpto-preconditioned cells exhibited significantly improved viability, attenuated ΔΨm depolarization, and reduced reactive oxygen species (ROS) production compared to non-preconditioned controls. Notably, this cytoprotective effect occurred independently of canonical ROS signaling and mitochondrial ATP-sensitive potassium channel (mitoKATP) activation. Transcriptional analysis revealed coordinated mitochondrial and metabolic reprogramming, including upregulation of genes involved in lipid biosynthesis, mitochondrial quality control, energy homeostasis, and a shift toward mitochondrial fusion. Importantly, mOpto preconditioning conferred similar cytoprotective effects in human induced pluripotent stem cell-derived cardiomyocytes (hiPSC-CMs), underscoring the translational potential of this approach. These findings demonstrate that mOpto-mediated transient ΔΨm depolarization induces a preconditioning effect that enhances cardiomyocyte resilience thro",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.7478125437817167,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34069217",
+   "doi": "10.3390/molecules26102935",
+   "title": "Mitochondrial K+ Transport: Modulation and Functional Consequences.",
+   "year": 2021,
+   "journal": "Molecules (Basel, Switzerland)",
+   "iso": "Molecules",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Pereira O",
+    "Kowaltowski AJ"
+   ],
+   "abstract": "The existence of a K+ cycle in mitochondria has been predicted since the development of the chemiosmotic theory and has been shown to be crucial for several cellular phenomena, including regulation of mitochondrial volume and redox state. One of the pathways known to participate in K+ cycling is the ATP-sensitive K+ channel, MitoKATP. This channel was vastly studied for promoting protection against ischemia reperfusion when pharmacologically activated, although its molecular identity remained unknown for decades. The recent molecular characterization of MitoKATP has opened new possibilities for modulation of this channel as a mechanism to control cellular processes. Here, we discuss different strategies to control MitoKATP activity and consider how these could be used as tools to regulate metabolism and cellular events.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 19,
+   "rcr": 1.4064587693106416,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35301655",
+   "doi": "10.1007/s11033-022-07281-9",
+   "title": "SUR2A as a base for cardioprotective therapeutic strategies.",
+   "year": 2022,
+   "journal": "Molecular biology reports",
+   "iso": "Mol Biol Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Mahdi H",
+    "Jovanović A"
+   ],
+   "abstract": "ATP-sensitive K+ (KATP) channels link the metabolic state of the cell with membrane excitability and SUR2A serves as a regulatory subunit of sarcolemmal KATP channels. The aim of the present study was to review SUR2A-mediated cardioprotection. A related literature search in PubMed, Scopus, Web of Science, Google Scholar, and Science direct was performed. Levels of SUR2A regulate number of fully assembled KATP channels in the sarcolemma. Increased numbers of sarcolemmal KATP channels protect cardiomyocytes against different types of stress by improving the timing of KATP channels opening, but, also, by catalyzing ATP production in subsarcolemmal space. Fully-assembled sarcolemmal KATP channels protein complex contain ATP-producing enzymes in addition to channel subunits, SUR2A and Kir6.2. An increase in the number of fully-assembled channels results in increased levels of ATP-producing enzymes and subsarcolemmal ATP, which is beneficial in ischemia. Expression of SUR2A is regulated by diverse mechanisms, including AMPK, PI3K/Akt, and ERK1/2 as well as intracellular levels of NAD+/NADH and ATP. There are many compounds and treatments that can be used to regulate SUR2A and some of them seem to be clinically viable options. The most suitable medication to use to increase SUR2A and confer cardioprotection in the clinical setting seems to be nicotinamide. It is one of the safest compounds used in clinical practice and all pre-clinical studies demonstrated that it is an efficient cardioprotective agent. Taken all together, SUR2A-based cardioprotection is a likely efficient and saf",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 0.47946798281534414,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40400696",
+   "doi": "10.5937/arhfarm74-51604",
+   "title": "KATP channels and cardioprotection.",
+   "year": 2024,
+   "journal": "Arhiv za farmaciju",
+   "iso": "Arh Farm (Belgr)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Taskin E",
+    "Samper N",
+    "Yang HQ",
+    "Nakamura TY"
+   ],
+   "abstract": "This review discusses ATP-sensitive potassium (KATP) channels, which connect intracellular energy metabolism to cellular electrical activity and play crucial roles in various physiological processes, particularly in the pancreas and cardiovascular system. KATP channels open when ATP levels decrease during metabolic stress, such as ischemia, helping to protect the heart from injury by maintaining membrane potential and preventing calcium overload. These channels are found in multiple cell types across the cardiovascular system, influencing vascular tone and cardiac excitability. The review highlights the need for further research into the specific expression of KATP channel subunits in humans and the consequences of ischemic events on their functionality. Additionally, it explores the interplay between glycolysis and KATP channels, suggesting that glycolytic ATP can modulate KATP channel activity while emphasizing the cardioprotective effects during ischemic events. The potential for KATP channel openers (KCOs) as therapeutic agents for ischemic heart disease is noted, particularly in improving outcomes in patients undergoing cardiac procedures. Challenges remain in developing specific KCOs with minimal side effects, but advances in precision medicine may enhance targeted therapies in the future. Overall, KATP channels represent promising targets for enhancing cardiovascular health.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 0.7909738477391101,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34285763",
+   "doi": "10.1155/2021/4665632",
+   "title": "Protective Effect of Nicorandil on Cardiac Microvascular Injury: Role of Mitochondrial Integrity.",
+   "year": 2021,
+   "journal": "Oxidative medicine and cellular longevity",
+   "iso": "Oxid Med Cell Longev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jiang X",
+    "Wu D",
+    "Jiang Z",
+    "Ling W"
+   ],
+   "abstract": "A major shortcoming of postischemic therapy for myocardial infarction is the no-reflow phenomenon due to impaired cardiac microvascular function including microcirculatory barrier function, loss of endothelial activity, local inflammatory cell accumulation, and increased oxidative stress. Consequently, inadequate reperfusion of the microcirculation causes secondary ischemia, aggravating the myocardial reperfusion injury. ATP-sensitive potassium ion (KATP) channels regulate the coronary blood flow and protect cardiomyocytes from ischemia-reperfusion injury. Studies in animal models of myocardial ischemia-reperfusion have illustrated that the opening of mitochondrial KATP (mito-KATP) channels alleviates endothelial dysfunction and reduces myocardial necrosis. By contrast, blocking mito-KATP channels aggravates microvascular necrosis and no-reflow phenomenon following ischemia-reperfusion injury. Nicorandil, as an antianginal drug, has been used for ischemic preconditioning (IPC) due to its mito-KATP channel-opening effect, thereby limiting infarct size and subsequent severe ischemic insult. In this review, we analyze the protective actions of nicorandil against microcirculation reperfusion injury with a focus on improving mitochondrial integrity. In addition, we discuss the function of mitochondria in the pathogenesis of myocardial ischemia.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Retracted Publication"
+   ],
+   "retracted": true,
+   "retract_notes": [
+    "RetractionIn"
+   ],
+   "cites": 19,
+   "rcr": 1.3121682118492535,
+   "quality": "reject",
+   "quality_reasons": [
+    "retraction flag"
+   ]
+  }
+ ]
+}

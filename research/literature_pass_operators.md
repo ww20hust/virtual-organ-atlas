@@ -1,6 +1,6 @@
-# Round-2 literature scan (OpenAlex, queries 2026-12-16)
+# Literature pass — operators and framing (OpenAlex, December 2026)
 
-All queries: OpenAlex `title_and_abstract.search`, `from_publication_date:2024-01-01`, sorted by citations. Raw JSON in `research/round2_raw/t_*.json`. Used only as inspiration for the round-2 RSI operators (residual-guided hypothesis scan, crossover, verifier choice) and for the organ hypothesis spaces; no code or numbers are copied.
+All queries: OpenAlex `title_and_abstract.search`, `from_publication_date:2024-01-01`, sorted by citations. Raw JSON in `research/literature_raw_operators/t_*.json`. Used only as inspiration for the RSI search operators (residual-guided hypothesis scan, crossover, verifier choice) and for the organ hypothesis spaces; no code or numbers are copied.
 
 
 ## Recursive self-improvement — `rsi` (1321 hits)

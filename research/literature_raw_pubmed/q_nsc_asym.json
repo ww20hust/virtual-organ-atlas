@@ -1,0 +1,300 @@
+{
+ "query": "asymmetric division neural stem cell fate",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "35804976",
+   "doi": "10.3390/cancers14133203",
+   "title": "Obstacles to Glioblastoma Treatment Two Decades after Temozolomide.",
+   "year": 2022,
+   "journal": "Cancers",
+   "iso": "Cancers (Basel)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cruz JVR",
+    "Batista C",
+    "Afonso BH",
+    "Alexandre-Moreira MS"
+   ],
+   "abstract": "Glioblastomas are considered the most common and aggressive primary brain tumor in adults, with an average of 15 months' survival rate. The treatment is surgery resection, followed by chemotherapy with temozolomide, and/or radiotherapy. Glioblastoma must have wild-type IDH gene and some characteristics, such as TERT promoter mutation, EGFR gene amplification, microvascular proliferation, among others. Glioblastomas have great heterogeneity at cellular and molecular levels, presenting distinct phenotypes and diversified molecular signatures in each tumor mass, making it difficult to define a specific therapeutic target. It is believed that the main responsibility for the emerge of these distinct patterns lies in subcellular populations of tumor stem cells, capable of tumor initiation and asymmetric division. Studies are now focused on understanding molecular mechanisms of chemoresistance, the tumor microenvironment, due to hypoxic and necrotic areas, cytoskeleton and extracellular matrix remodeling, and in controlling blood brain barrier permeabilization to improve drug delivery. Another promising therapeutic approach is the use of oncolytic viruses that are able to destroy specifically glioblastoma cells, preserving the neural tissue around the tumor. In this review, we summarize the main biological characteristics of glioblastoma and the cutting-edge therapeutic targets that are currently under study for promising new clinical trials.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 77,
+   "rcr": 6.836856162013973,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 6.8"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36369349",
+   "doi": "10.1007/s00018-022-04620-8",
+   "title": "Wnt/planar cell polarity signaling controls morphogenetic movements of gastrulation and neural tube closure.",
+   "year": 2022,
+   "journal": "Cellular and molecular life sciences : CMLS",
+   "iso": "Cell Mol Life Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Shi DL"
+   ],
+   "abstract": "Gastrulation and neurulation are successive morphogenetic processes that play key roles in shaping the basic embryonic body plan. Importantly, they operate through common cellular and molecular mechanisms to set up the three spatially organized germ layers and to close the neural tube. During gastrulation and neurulation, convergent extension movements driven by cell intercalation and oriented cell division generate major forces to narrow the germ layers along the mediolateral axis and elongate the embryo in the anteroposterior direction. Apical constriction also makes an important contribution to promote the formation of the blastopore and the bending of the neural plate. Planar cell polarity proteins are major regulators of asymmetric cell behaviors and critically involved in a wide variety of developmental processes, from gastrulation and neurulation to organogenesis. Mutations of planar cell polarity genes can lead to general defects in the morphogenesis of different organs and the co-existence of distinct congenital diseases, such as spina bifida, hearing deficits, kidney diseases, and limb elongation defects. This review outlines our current understanding of non-canonical Wnt signaling, commonly known as Wnt/planar cell polarity signaling, in regulating morphogenetic movements of gastrulation and neural tube closure during development and disease. It also attempts to identify unanswered questions that deserve further investigations.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 47,
+   "rcr": 3.716249017587695,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34887421",
+   "doi": "10.1038/s41467-021-27506-y",
+   "title": "Cell-type-specific chromatin occupancy by the pioneer factor Zelda drives key developmental transitions in Drosophila.",
+   "year": 2021,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Larson ED",
+    "Komori H",
+    "Gibson TJ",
+    "Ostgaard CM"
+   ],
+   "abstract": "During Drosophila embryogenesis, the essential pioneer factor Zelda defines hundreds of cis-regulatory regions and in doing so reprograms the zygotic transcriptome. While Zelda is essential later in development, it is unclear how the ability of Zelda to define cis-regulatory regions is shaped by cell-type-specific chromatin architecture. Asymmetric division of neural stem cells (neuroblasts) in the fly brain provide an excellent paradigm for investigating the cell-type-specific functions of this pioneer factor. We show that Zelda synergistically functions with Notch to maintain neuroblasts in an undifferentiated state. Zelda misexpression reprograms progenitor cells to neuroblasts, but this capacity is limited by transcriptional repressors critical for progenitor commitment. Zelda genomic occupancy in neuroblasts is reorganized as compared to the embryo, and this reorganization is correlated with differences in chromatin accessibility and cofactor availability. We propose that Zelda regulates essential transitions in the neuroblasts and embryo through a shared gene-regulatory network driven by cell-type-specific enhancers.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 42,
+   "rcr": 1.8380701765580267,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33916186",
+   "doi": "10.3390/cells10040783",
+   "title": "Inflammation Regulates the Multi-Step Process of Retinal Regeneration in Zebrafish.",
+   "year": 2021,
+   "journal": "Cells",
+   "iso": "Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Nagashima M",
+    "Hitchcock PF"
+   ],
+   "abstract": "The ability to regenerate tissues varies between species and between tissues within a species. Mammals have a limited ability to regenerate tissues, whereas zebrafish possess the ability to regenerate almost all tissues and organs, including fin, heart, kidney, brain, and retina. In the zebrafish brain, injury and cell death activate complex signaling networks that stimulate radial glia to reprogram into neural stem-like cells that repair the injury. In the retina, a popular model for investigating neuronal regeneration, Müller glia, radial glia unique to the retina, reprogram into stem-like cells and undergo a single asymmetric division to generate multi-potent retinal progenitors. Müller glia-derived progenitors then divide rapidly, numerically matching the magnitude of the cell death, and differentiate into the ablated neurons. Emerging evidence reveals that inflammation plays an essential role in this multi-step process of retinal regeneration. This review summarizes the current knowledge of the inflammatory events during retinal regeneration and highlights the mechanisms whereby inflammatory molecules regulate the quiescence and division of Müller glia, the proliferation of Müller glia-derived progenitors and the survival of regenerated neurons.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 41,
+   "rcr": 2.669880374144835,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32823764",
+   "doi": "10.3390/cells9081897",
+   "title": "Involvement of JNK1 in Neuronal Polarization During Brain Development.",
+   "year": 2020,
+   "journal": "Cells",
+   "iso": "Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Castro-Torres RD",
+    "Busquets O",
+    "Parcerisas A",
+    "Verdaguer E"
+   ],
+   "abstract": "The c-Jun N-terminal Kinases (JNKs) are a group of regulatory elements responsible for the control of a wide array of functions within the cell. In the central nervous system (CNS), JNKs are involved in neuronal polarization, starting from the cell division of neural stem cells and ending with their final positioning when migrating and maturing. This review will focus mostly on isoform JNK1, the foremost contributor of total JNK activity in the CNS. Throughout the text, research from multiple groups will be summarized and discussed in order to describe the involvement of the JNKs in the different steps of neuronal polarization. The data presented support the idea that isoform JNK1 is highly relevant to the regulation of many of the processes that occur in neuronal development in the CNS.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 21,
+   "rcr": 1.1498694883445861,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32225077",
+   "doi": "10.3390/jdb8020008",
+   "title": "Delta-Notch Signaling: The Long and The Short of a Neuron's Influence on Progenitor Fates.",
+   "year": 2020,
+   "journal": "Journal of developmental biology",
+   "iso": "J Dev Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Moore R",
+    "Alexandre P"
+   ],
+   "abstract": "Maintenance of the neural progenitor pool during embryonic development is essential to promote growth of the central nervous system (CNS). The CNS is initially formed by tightly compacted proliferative neuroepithelial cells that later acquire radial glial characteristics and continue to divide at the ventricular (apical) and pial (basal) surface of the neuroepithelium to generate neurons. While neural progenitors such as neuroepithelial cells and apical radial glia form strong connections with their neighbours at the apical and basal surfaces of the neuroepithelium, neurons usually form the mantle layer at the basal surface. This review will discuss the existing evidence that supports a role for neurons, from early stages of differentiation, in promoting progenitor cell fates in the vertebrates CNS, maintaining tissue homeostasis and regulating spatiotemporal patterning of neuronal differentiation through Delta-Notch signalling.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 17,
+   "rcr": 0.6980483262468777,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38103552",
+   "doi": "10.1016/j.devcel.2023.11.021",
+   "title": "Lysosomal dynamics regulate mammalian cortical neurogenesis.",
+   "year": 2024,
+   "journal": "Developmental cell",
+   "iso": "Dev Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zou W",
+    "Lv Y",
+    "Zhang S",
+    "Li L"
+   ],
+   "abstract": "Mammalian neocortex formation follows a stereotypical pattern wherein the self-renew and differentiation of neural stem cells are coordinated with diverse organelle dynamics. However, the role of lysosomes in brain development has long been overlooked. Here, we demonstrate the highly dynamic lysosomal quantities, types, and localizations in developing brain. We observed asymmetric endolysosome inheritance during radial glial cell (RGC) division and the increased autolysosomes within intermediate progenitor cells (IPs) and newborn neurons. Disruption of lysosomal function shortens the S phase of the cell cycle and promotes RGC differentiation. Mechanistically, we revealed a post-transcriptional regulation governing ribosome homeostasis and cell-cycle progression through differential lysosomal activity modulation. In the human forebrain organoid, lysosomal dynamics are conserved; specifically, during the mitosis of outer subventricular zone RGCs (oRGs), lysosomes are inherited by the progeny without basal process. Together, our results identify the critical role of lysosomal dynamics in regulating mouse and human brain development.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 16,
+   "rcr": 1.75372047020668,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38465513",
+   "doi": "10.1242/jcs.261789",
+   "title": "The Drosophila neuroblast polarity cycle at a glance.",
+   "year": 2024,
+   "journal": "Journal of cell science",
+   "iso": "J Cell Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Penkert RR",
+    "LaFoya B",
+    "Moholt-Siebert L",
+    "Vargas E"
+   ],
+   "abstract": "Drosophila neural stem cells, or neuroblasts, rapidly proliferate during embryonic and larval development to populate the central nervous system. Neuroblasts divide asymmetrically to create cellular diversity, with each division producing one sibling cell that retains the neuroblast fate and another that differentiates into glia or neurons. This asymmetric outcome is mediated by the transient polarization of numerous factors to the cell cortex during mitosis. The powerful genetics and outstanding imaging tractability of the neuroblast make it an excellent model system for studying the mechanisms of cell polarity. This Cell Science at a Glance article and the accompanying poster explore the phases of the neuroblast polarity cycle and the regulatory circuits that control them. We discuss the key features of the cycle - the targeted recruitment of proteins to specific regions of the plasma membrane and multiple phases of highly dynamic actomyosin-dependent cortical flows that pattern both protein distribution and membrane structure.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 10,
+   "rcr": 1.092123099309899,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34583062",
+   "doi": "10.1016/j.cdev.2021.203747",
+   "title": "Cell cycle expression of polarity genes features Rb targeting of Vang.",
+   "year": 2022,
+   "journal": "Cells & development",
+   "iso": "Cells Dev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Payankaulam S",
+    "Hickey SL",
+    "Arnosti DN"
+   ],
+   "abstract": "Specification of cellular polarity is vital to normal tissue development and function. Pioneering studies in Drosophila and C. elegans have elucidated the composition and dynamics of protein complexes critical for establishment of cell polarity, which is manifest in processes such as cell migration and asymmetric cell division. Conserved throughout metazoans, planar cell polarity (PCP) genes are implicated in disease, including neural tube closure defects associated with mutations in VANGL1/2. PCP protein regulation is well studied; however, relatively little is known about transcriptional regulation of these genes. Our earlier study revealed an unexpected role for the fly Rbf1 retinoblastoma corepressor protein, a regulator of cell cycle genes, in transcriptional regulation of polarity genes. Here we analyze the physiological relevance of the role of E2F/Rbf proteins in the transcription of the key core polarity gene Vang. Targeted mutations to the E2F site within the Vang promoter disrupts binding of E2F/Rbf proteins in vivo, leading to polarity defects in wing hairs. E2F regulation of Vang is supported by the requirement for this motif in a reporter gene. Interestingly, the promoter is repressed by overexpression of E2F1, a transcription factor generally identified as an activator. Consistent with the regulation of this polarity gene by E2F and Rbf factors, expression of Vang and other polarity genes is found to peak in G2/M phase in cells of the embryo and wing imaginal disc, suggesting that cell cycle signals may play a role in regulation of these genes. These findings",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 0.3170617959532467,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37060946",
+   "doi": "10.1016/j.cdev.2023.203838",
+   "title": "Multimodal Wnt signalling in the mouse neocortex.",
+   "year": 2023,
+   "journal": "Cells & development",
+   "iso": "Cells Dev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Da Silva F",
+    "Niehrs C"
+   ],
+   "abstract": "The neocortex is the site of higher cognitive functions and its development is tightly regulated by cell signalling pathways. Wnt signalling is inexorably linked with neocortex development but its precise role remains unclear. Most studies demonstrate that Wnt/β-catenin regulates neural progenitor self-renewal but others suggest it can also promote differentiation. Wnt/STOP signalling is a novel branch of the Wnt pathway that stabilizes proteins during G2/M by inhibiting glycogen synthase kinase 3 (GSK3)-mediated protein degradation. Recent data from our work in Da Silva et al. (2021) demonstrate that Wnt/STOP is involved in neocortex development where, by stabilizing the neurogenic transcription factors Sox4 and Sox11, it promotes neural progenitor differentiation. We also show that Wnt/STOP regulates asymmetric cell division and cell cycle dynamics in apical and basal progenitors, respectively. Our study reveals a division of labour in the Wnt signalling pathway by suggesting that Wnt/STOP is the primary driver of cortical neurogenesis while Wnt/β-catenin is mainly responsible for self-renewal. These results resolve a decades-old question on the role of Wnt signalling in cortical neural progenitors.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.1778388199135087,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 3.5 y"
+   ]
+  }
+ ]
+}

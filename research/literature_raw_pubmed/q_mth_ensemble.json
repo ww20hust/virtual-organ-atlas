@@ -1,0 +1,299 @@
+{
+ "query": "model averaging ensemble feature selection complexity penalty",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "31347018",
+   "doi": "10.3758/s13414-019-01827-z",
+   "title": "Distributed attention model of perceptual averaging.",
+   "year": 2020,
+   "journal": "Attention, perception & psychophysics",
+   "iso": "Atten Percept Psychophys",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Baek J",
+    "Chong SC"
+   ],
+   "abstract": "The visual system efficiently processes complex and redundant information in a scene despite its limited capacity. One strategy for coping with the complexity and redundancy of a scene is to summarize it by using average information. However, despite its importance, the mechanism of averaging is not well understood. Here, a distributed attention model of averaging is proposed. Human percept for an object can be disturbed by various sources of internal noise, which can occur either before (early noise) or after (late noise) forming an ensemble perception. The model assumes these noises and reflects noise cancellation by averaging multiple items. The model predicts increased precision for more items with decelerated increments for large set-sizes resulting from late noise. Importantly, the model incorporates mechanisms of attention, which modulate each item's contribution to the averaging process. The attention in the model also results in saturation of performance increments for small set-sizes because the amount of attention allocated to each item is greater for small set-sizes than for large set-sizes. To evaluate the proposed model, a psychophysical experiment was conducted in which observers' ability to discriminate average sizes of two displays was measured. The observers' averaging performance increased at a decreasing rate with small set-sizes and it approached an asymptote for large set-sizes. The model accurately predicted the observed pattern of data. It provides a theoretical framework for interpreting behavioral data and leads to an understanding of the character",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 39,
+   "rcr": 3.4958921552914877,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.5"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33090328",
+   "doi": "10.1186/s40708-020-00113-1",
+   "title": "Telemonitoring Parkinson's disease using machine learning by combining tremor and voice analysis.",
+   "year": 2020,
+   "journal": "Brain informatics",
+   "iso": "Brain Inform",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sajal MSR",
+    "Ehsan MT",
+    "Vaidyanathan R",
+    "Wang S"
+   ],
+   "abstract": "With the growing number of the aged population, the number of Parkinson's disease (PD) affected people is also mounting. Unfortunately, due to insufficient resources and awareness in underdeveloped countries, proper and timely PD detection is highly challenged. Besides, all PD patients' symptoms are neither the same nor they all become pronounced at the same stage of the illness. Therefore, this work aims to combine more than one symptom (rest tremor and voice degradation) by collecting data remotely using smartphones and detect PD with the help of a cloud-based machine learning system for telemonitoring the PD patients in the developing countries. This proposed system receives rest tremor and vowel phonation data acquired by smartphones with built-in accelerometer and voice recorder sensors. The data are primarily collected from diagnosed PD patients and healthy people for building and optimizing machine learning models that exhibit higher performance. After that, data from newly suspected PD patients are collected, and the trained algorithms are evaluated to detect PD. Based on the majority-vote from those algorithms, PD-detected patients are connected with a nearby neurologist for consultation. Upon receiving patients' feedback after being diagnosed by the neurologist, the system may update the model by retraining using the latest data. Also, the system requests the detected patients periodically to upload new data to track their disease progress. The highest accuracy in PD detection using offline data was [Formula: see text] from voice data and [Formula: see text] from ",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 38,
+   "rcr": 3.3214432695376255,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.3"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37011150",
+   "doi": "10.1037/rev0000426",
+   "title": "A population response model of ensemble perception.",
+   "year": 2024,
+   "journal": "Psychological review",
+   "iso": "Psychol Rev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Utochkin IS",
+    "Choi J",
+    "Chong SC"
+   ],
+   "abstract": "Ensemble representations have been considered as one of the strategies that the visual system adopts to cope with its limited capacity. Thus, they include various statistical summaries such as mean, variance, and distributional properties and are formed over many stages of visual processing. The present study proposes a population-coding model of ensemble perception to provide a theoretical and computational framework for these various facets of ensemble perception. The proposed model consists of a simple feature layer and a pooling layer. We assumed ensemble representations as population responses in the pooling layer and decoded various statistical properties from population responses. Our model successfully predicted averaging performance in orientation, size, color, and motion direction across different tasks. Furthermore, it predicted variance discrimination performance and the priming effects of feature distributions. Finally, it explained the well-known variance and set-size effects and has a potential for explaining the adaptation and clustering effects. (PsycInfo Database Record (c) 2024 APA, all rights reserved).",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 35,
+   "rcr": 9.964669088328643,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 10.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34968393",
+   "doi": "10.1371/journal.pone.0261307",
+   "title": "Novel loss functions for ensemble-based medical image classification.",
+   "year": 2021,
+   "journal": "PloS one",
+   "iso": "PLoS One",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rajaraman S",
+    "Zamzmi G",
+    "Antani SK"
+   ],
+   "abstract": "Medical images commonly exhibit multiple abnormalities. Predicting them requires multi-class classifiers whose training and desired reliable performance can be affected by a combination of factors, such as, dataset size, data source, distribution, and the loss function used to train deep neural networks. Currently, the cross-entropy loss remains the de-facto loss function for training deep learning classifiers. This loss function, however, asserts equal learning from all classes, leading to a bias toward the majority class. Although the choice of the loss function impacts model performance, to the best of our knowledge, we observed that no literature exists that performs a comprehensive analysis and selection of an appropriate loss function toward the classification task under study. In this work, we benchmark various state-of-the-art loss functions, critically analyze model performance, and propose improved loss functions for a multi-class classification task. We select a pediatric chest X-ray (CXR) dataset that includes images with no abnormality (normal), and those exhibiting manifestations consistent with bacterial and viral pneumonia. We construct prediction-level and model-level ensembles to improve classification performance. Our results show that compared to the individual models and the state-of-the-art literature, the weighted averaging of the predictions for top-3 and top-5 model-level ensembles delivered significantly superior classification performance (p < 0.05) in terms of MCC (0.9068, 95% confidence interval (0.8839, 0.9297)) metric. Finally, we performed lo",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Intramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 14,
+   "rcr": 1.0043043328382661,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39818098",
+   "doi": "10.1016/j.epidem.2024.100810",
+   "title": "Flusion: Integrating multiple data sources for accurate influenza predictions.",
+   "year": 2025,
+   "journal": "Epidemics",
+   "iso": "Epidemics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ray EL",
+    "Wang Y",
+    "Wolfinger RD",
+    "Reich NG"
+   ],
+   "abstract": "Over the last ten years, the US Centers for Disease Control and Prevention (CDC) has organized an annual influenza forecasting challenge with the motivation that accurate probabilistic forecasts could improve situational awareness and yield more effective public health actions. Starting with the 2021/22 influenza season, the forecasting targets for this challenge have been based on hospital admissions reported in the CDC's National Healthcare Safety Network (NHSN) surveillance system. Reporting of influenza hospital admissions through NHSN began within the last few years, and as such only a limited amount of historical data are available for this target signal. To produce forecasts in the presence of limited data for the target surveillance system, we augmented these data with two signals that have a longer historical record: 1) ILI+, which estimates the proportion of outpatient doctor visits where the patient has influenza; and 2) rates of laboratory-confirmed influenza hospitalizations at a selected set of healthcare facilities. Our model, Flusion, is an ensemble model that combines two machine learning models using gradient boosting for quantile regression based on different feature sets with a Bayesian autoregressive model. The gradient boosting models were trained on all three data signals, while the autoregressive model was trained on only data for the target surveillance signal, NHSN admissions; all three models were trained jointly on data for multiple locations. In each week of the influenza season, these models produced quantiles of a predictive distribution of in",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 13,
+   "rcr": 4.5511532675938415,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 4.6"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36473239",
+   "doi": "10.1016/j.cognition.2022.105334",
+   "title": "Efficient sensory encoding predicts robust averaging.",
+   "year": 2023,
+   "journal": "Cognition",
+   "iso": "Cognition",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ni L",
+    "Stocker AA"
+   ],
+   "abstract": "Not every item in a stimulus ensemble equally contributes to the perceived ensemble average. Rather, items with feature values close to the ensemble mean (inlying items) contribute stronger compared to those items whose feature values are further away from the mean (outlying items). This nonuniform weighting process, named robust averaging, has been interpreted as evidence against an optimal integration of sensory information. Here, however, we show that robust averaging naturally emerges from an optimal integration process when sensory encoding is efficiently adapted to the ensemble statistics in the experiment. We demonstrate that such a model can accurately fit several existing datasets showing robust perceptual averaging in discriminating low-level stimulus features such as orientation. Across various feature domains, our model accurately predicts subjects' decision accuracy and nonuniform weighting profile, and both their dependency on the specific stimulus distribution in the experiments. Our results suggest that the human visual system forms efficient sensory representations on short time-scales to improve overall decision performance.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 10,
+   "rcr": 1.3752185252864484,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35850094",
+   "doi": "10.1088/1741-2552/ac81ee",
+   "title": "An improved cross-subject spatial filter transfer method for SSVEP-based BCI.",
+   "year": 2022,
+   "journal": "Journal of neural engineering",
+   "iso": "J Neural Eng",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yan W",
+    "Wu Y",
+    "Du C",
+    "Xu G"
+   ],
+   "abstract": "Objective.Steady-state visual evoked potential (SSVEP) training feature recognition algorithms utilize user training data to reduce the interference of spontaneous electroencephalogram activities on SSVEP response for improved recognition accuracy. The data collection process can be tedious, increasing the mental fatigue of users and also seriously affecting the practicality of SSVEP-based brain-computer interface (BCI) systems.Approach. As an alternative, a cross-subject spatial filter transfer (CSSFT) method to transfer an existing user data model with good SSVEP response to new user test data has been proposed. The CSSFT method uses superposition averages of data for multiple blocks of data as transfer data. However, the amplitude and pattern of brain signals are often significantly different across trials. The goal of this study was to improve superposition averaging for the CSSFT method and propose anEnsemblescheme based on ensemble learning, and anExpansionscheme based on matrix expansion.Main results. The feature recognition performance was compared for CSSFT and the proposed improved CSSFT method using two public datasets. The results demonstrated that the improved CSSFT method can significantly improve the recognition accuracy and information transmission rate of existing methods.Significance.This strategy avoids a tedious data collection process, and promotes the potential practical application of BCI systems.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 1.0610405013332604,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35941166",
+   "doi": "10.1038/s41598-022-16121-6",
+   "title": "Distribution model transferability for a wide-ranging species, the Gray Wolf.",
+   "year": 2022,
+   "journal": "Scientific reports",
+   "iso": "Sci Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gantchoff MG",
+    "Beyer DE",
+    "Erb JD",
+    "MacFarland DM"
+   ],
+   "abstract": "Using existing data can be a reliable and cost-effective way to predict species distributions, and particularly useful for recovering or expanding species. We developed a current gray wolf (Canis lupus) distribution model for the western Great Lakes region, USA, and evaluated the spatial transferability of single-state models to the region. This study is the first assessment of transferability in a wide-ranging carnivore, as well as one of few developed for large spatial extents. We collected 3500 wolf locations from winter surveys in Minnesota (2017-2019), Wisconsin (2019-2020), and Michigan (2017-2020). We included 10 variables: proportion of natural cover, pastures, and crops; distance to natural cover, agriculture, developed land, and water; major and minor road density; and snowfall (1-km res.). We created a regional ensemble distribution by weight-averaging eight models based on their performance. We also developed single-state models, and estimated spatial transferability using two approaches: state cross-validation and extrapolation. We assessed performance by quantifying correlations, receiver operating characteristic curves (ROC), sensitivities, and two niche similarity indices. The regional area estimated to be most suitable for wolves during winter (threshold = maximum sensitivity/specificity) was 106,465 km2 (MN = 48,083 km2, WI = 27,757 km2, MI = 30,625 km2) and correctly predicted 88% of wolf locations analyzed. Increasing natural cover and distance to crops were consistently important for determining regional and single-state wolf distribution. Extrapolation",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 0.6082986002507331,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35973360",
+   "doi": "10.1016/j.ejca.2022.07.002",
+   "title": "Model soups improve performance of dermoscopic skin cancer classifiers.",
+   "year": 2022,
+   "journal": "European journal of cancer (Oxford, England : 1990)",
+   "iso": "Eur J Cancer",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Maron RC",
+    "Hekler A",
+    "Haggenmüller S",
+    "von Kalle C"
+   ],
+   "abstract": "Image-based cancer classifiers suffer from a variety of problems which negatively affect their performance. For example, variation in image brightness or different cameras can already suffice to diminish performance. Ensemble solutions, where multiple model predictions are combined into one, can improve these problems. However, ensembles are computationally intensive and less transparent to practitioners than single model solutions. Constructing model soups, by averaging the weights of multiple models into a single model, could circumvent these limitations while still improving performance. To investigate the performance of model soups for a dermoscopic melanoma-nevus skin cancer classification task with respect to (1) generalisation to images from other clinics, (2) robustness against small image changes and (3) calibration such that the confidences correspond closely to the actual predictive uncertainties. We construct model soups by fine-tuning pre-trained models on seven different image resolutions and subsequently averaging their weights. Performance is evaluated on a multi-source dataset including holdout and external components. We find that model soups improve generalisation and calibration on the external component while maintaining performance on the holdout component. For robustness, we observe performance improvements for pertubated test images, while the performance on corrupted test images remains on par. Overall, souping for skin cancer classifiers has a positive effect on generalisation, robustness and calibration. It is easy for practitioners to implement a",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 0.4986075836744107,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39877330",
+   "doi": "10.1080/01621459.2022.2156348",
+   "title": "Crime in Philadelphia: Bayesian Clustering with Particle Optimization.",
+   "year": 2023,
+   "journal": "Journal of the American Statistical Association",
+   "iso": "J Am Stat Assoc",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Balocchi C",
+    "Deshpande SK",
+    "George EI",
+    "Jensen ST"
+   ],
+   "abstract": "Accurate estimation of the change in crime over time is a critical first step toward better understanding of public safety in large urban environments. Bayesian hierarchical modeling is a natural way to study spatial variation in urban crime dynamics at the neighborhood level, since it facilitates principled \"sharing of information\" between spatially adjacent neighborhoods. Typically, however, cities contain many physical and social boundaries that may manifest as spatial discontinuities in crime patterns. In this situation, standard prior choices often yield overly smooth parameter estimates, which can ultimately produce mis-calibrated forecasts. To prevent potential over-smoothing, we introduce a prior that partitions the set of neighborhoods into several clusters and encourages spatial smoothness within each cluster. In terms of model implementation, conventional stochastic search techniques are computationally prohibitive, as they must traverse a combinatorially vast space of partitions. We introduce an ensemble optimization procedure that simultaneously identifies several high probability partitions by solving one optimization problem using a new local search strategy. We then use the identified partitions to estimate crime trends in Philadelphia between 2006 and 2017. On simulated and real data, our proposed method demonstrates good estimation and partition selection performance. Supplementary materials for this article are available online.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": 0.0,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 3.5 y"
+   ]
+  }
+ ]
+}

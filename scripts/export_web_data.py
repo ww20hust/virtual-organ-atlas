@@ -25,9 +25,9 @@ except Exception:
     FIRST_PRINCIPLES = {}
 
 
-def rsi_op_stats(res):
-    """Summarise which exploration operators the 120-generation run actually used."""
-    hist = res["history"]
+def rsi_op_stats(res, hist=None):
+    """Summarise which exploration operators the run(s) actually used."""
+    hist = res["history"] if hist is None else hist
     from collections import Counter
     moves = Counter()
     for h in hist:
@@ -56,6 +56,12 @@ def rsi_op_stats(res):
         "verify_scan_every": cfg.get("verify_scan_every", 0),
         "verifier": res.get("verifier", {}).get("type", "dev_split"),
         "baseline_cv_score": (res.get("baseline_dev") or {}).get("score"),
+        "dedupe_named": (res.get("dedupe") or {}).get("n_named", len(res["architecture"]["genes"])),
+        "dedupe_unique": (res.get("dedupe") or {}).get("n_unique", len(res["architecture"]["genes"])),
+        "dedupe_duplicates": (res.get("dedupe") or {}).get("duplicates", []),
+        "resumed": bool(res.get("resumed", False)),
+        "resume_dev_score": (res.get("resume_block") or {}).get("dev_score"),
+        "sign_audit_released": (res.get("sign_audit") or {}).get("released", []),
     }
 
 
@@ -66,6 +72,56 @@ for d in ORGANS:
     payload = json.load(open(os.path.join(d, "results", "web_payload.json")))
     summary = json.load(open(os.path.join(d, "results", "summary.json")))
     traces = json.load(open(os.path.join(d, "results", "traces.json")))
+    # ---- successive passes form ONE continuous RSI record: stitch the history recorded by
+    # the earlier pass (results/history_pass1.json) before the current pass's history and
+    # renumber generations 1..N.  Milestones are recomputed on the stitched curve with the
+    # same rule the engine uses (best CV R^2 rises >= +0.01 over the previous milestone).
+    p1_path = os.path.join(d, "results", "history_pass1.json")
+    pass1 = json.load(open(p1_path)) if os.path.exists(p1_path) else None
+    if pass1 is not None:
+        hist1 = pass1["history"]
+        hist2 = res["history"]
+        n1 = len(hist1)
+        stitched = []
+        for i, h in enumerate(hist1 + hist2):
+            hh = dict(h)
+            hh["gen"] = i + 1
+            hh["pass"] = 1 if i < n1 else 2
+            stitched.append(hh)
+        # gen-0 reference = the prior as it stands after the sign audit (identical to the first pass's
+        # prior for organs with no released axis; slightly higher for the three organs where an
+        # audited prior direction was released)
+        prior_cv = float((res.get("baseline_dev") or {}).get("score", pass1.get("prior_cv")))
+        cum_tried = 0
+        stitched_ms = [{"gen": 0, "gen_label": "prior", "pass": 0, "dev_score": prior_cv, "delta": 0.0,
+                        "n_genes": 0, "active_interactions": [], "origin": "sign-constrained linear prior",
+                        "candidates_tried": 0}]
+        for hh in stitched:
+            cum_tried += int(hh.get("tried", 0))
+            if float(hh["best_dev_score"]) - float(stitched_ms[-1]["dev_score"]) >= 0.01:
+                stitched_ms.append({"gen": hh["gen"], "gen_label": f"gen {hh['gen']}", "pass": hh["pass"],
+                                    "dev_score": float(hh["best_dev_score"]),
+                                    "delta": float(hh["best_dev_score"] - stitched_ms[-1]["dev_score"]),
+                                    "n_genes": int(hh["n_genes"]),
+                                    "active_interactions": list(hh.get("active_interactions", [])),
+                                    "origin": str(hh.get("origin", "")), "candidates_tried": int(cum_tried)})
+        res_for_ops = dict(res)
+        res_for_ops["history"] = stitched
+        res_for_ops["config"] = dict(res["config"], generations=len(stitched))
+        ops = rsi_op_stats(res_for_ops)
+        ops["passes"] = [
+            {"generations": n1, "candidates_tried": int(sum(h.get("tried", 0) for h in hist1)),
+             "accepted": int(sum(h.get("accepted", 0) for h in hist1)),
+             "milestones": int(sum(1 for m in stitched_ms if m.get("pass") == 1))},
+            {"generations": len(hist2), "candidates_tried": int(sum(h.get("tried", 0) for h in hist2)),
+             "accepted": int(sum(h.get("accepted", 0) for h in hist2)),
+             "milestones": int(sum(1 for m in stitched_ms if m.get("pass") == 2)),
+             "resumed": bool(res.get("resumed", False))},
+        ]
+        ops["pass1_prior_cv"] = prior_cv
+        ops["current_prior_cv"] = (res.get("baseline_dev") or {}).get("score")
+    else:
+        stitched, stitched_ms, ops = None, None, rsi_op_stats(res)
     # copy figures
     figs = []
     for f in sorted(glob.glob(os.path.join(d, "results", "figures", "*.png"))):
@@ -106,15 +162,22 @@ for d in ORGANS:
         "baseline": res["baseline"], "evolved": res["evolved"], "gate": res["gate"], "tier": res["tier"],
         "probes": res["probes"], "calibration": res.get("calibration", {}), "conformal": res.get("conformal", {}),
         "active_interactions": spec["active_interactions"],
+        "sign_audit": res.get("sign_audit", {}),
+        "dedupe": res.get("dedupe", {}),
+        "resumed": bool(res.get("resumed", False)),
+        "resume_block": res.get("resume_block"),
         "main_weights": main_weights, "inter_weights": [x for x in inter_weights if x["active"]],
         "n_inter_candidates": len(inter_names),
         "history": [{"gen": h["gen"], "best_dev_score": h["best_dev_score"], "n_genes": h["n_genes"],
                      "accepted": h["accepted"], "tried": h["tried"], "sigma": h.get("sigma"),
-                     "origin": h.get("origin", ""), "active": h.get("active_interactions", [])} for h in res["history"]],
+                     "origin": h.get("origin", ""), "active": h.get("active_interactions", []),
+                     **({"pass": h["pass"]} if "pass" in h else {})}
+                    for h in (stitched if stitched is not None else res["history"])],
         "history_base_dev": None,
-        # ---- 120-generation RSI: milestones (major improvements >= +0.01 dev R^2), operators, first principles ----
-        "milestones": res.get("milestones", []),
-        "rsi_ops": rsi_op_stats(res),
+        # ---- continuous RSI record: milestones (major improvements >= +0.01 CV R^2), operators, first principles ----
+        "milestones": (stitched_ms if stitched_ms is not None else res.get("milestones", [])),
+        "rsi_ops": ops,
+        "passes": (ops.get("passes") if isinstance(ops, dict) else None),
         "first_principles": FIRST_PRINCIPLES.get(payload["slug"], {}),
         "figures": figs,
         "curves": traces.get("curves", payload.get("curves", {})),

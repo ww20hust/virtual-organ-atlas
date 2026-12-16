@@ -1,0 +1,310 @@
+{
+ "query": "interferon gamma signalling JAK STAT tumour resistance",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "31676858",
+   "doi": "10.1038/s41577-019-0224-6",
+   "title": "TIM3 comes of age as an inhibitory receptor.",
+   "year": 2020,
+   "journal": "Nature reviews. Immunology",
+   "iso": "Nat Rev Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wolf Y",
+    "Anderson AC",
+    "Kuchroo VK"
+   ],
+   "abstract": "T cell immunoglobulin and mucin domain-containing protein 3 (TIM3), a member of the TIM family, was originally identified as a receptor expressed on interferon-γ-producing CD4+ and CD8+ T cells. Initial data indicated that TIM3 functioned as a 'co-inhibitory' or 'checkpoint' receptor, but due to the lack of a definable inhibitory signalling motif, it was also suggested that TIM3 might act as a co-stimulatory receptor. Recent studies have shown that TIM3 is part of a module that contains multiple co-inhibitory receptors (checkpoint receptors), which are co-expressed and co-regulated on dysfunctional or 'exhausted' T cells in chronic viral infections and cancer. Furthermore, co-blockade of TIM3 and programmed cell death 1 (PD1) can result in tumour regression in preclinical models and can improve anticancer T cell responses in patients with advanced cancers. Here, we highlight the developments in understanding TIM3 biology, including novel ligand identification and the discovery of loss-of-function mutations associated with human disease. In addition, we summarize emerging data from human clinical trials showing that TIM3 indeed acts as a 'checkpoint' receptor and that inhibition of TIM3 enhances the antitumour effect of PD1 blockade.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 838,
+   "rcr": 33.48365366033439,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32269339",
+   "doi": "10.1038/s41586-020-2134-y",
+   "title": "A conserved dendritic-cell regulatory program limits antitumour immunity.",
+   "year": 2020,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Maier B",
+    "Leader AM",
+    "Chen ST",
+    "Tung N"
+   ],
+   "abstract": "Checkpoint blockade therapies have improved cancer treatment, but such immunotherapy regimens fail in a large subset of patients. Conventional type 1 dendritic cells (DC1s) control the response to checkpoint blockade in preclinical models and are associated with better overall survival in patients with cancer, reflecting the specialized ability of these cells to prime the responses of CD8+ T cells1-3. Paradoxically, however, DC1s can be found in tumours that resist checkpoint blockade, suggesting that the functions of these cells may be altered in some lesions. Here, using single-cell RNA sequencing in human and mouse non-small-cell lung cancers, we identify a cluster of dendritic cells (DCs) that we name 'mature DCs enriched in immunoregulatory molecules' (mregDCs), owing to their coexpression of immunoregulatory genes (Cd274, Pdcd1lg2 and Cd200) and maturation genes (Cd40, Ccr7 and Il12b). We find that the mregDC program is expressed by canonical DC1s and DC2s upon uptake of tumour antigens. We further find that upregulation of the programmed death ligand 1 protein-a key checkpoint molecule-in mregDCs is induced by the receptor tyrosine kinase AXL, while upregulation of interleukin (IL)-12 depends strictly on interferon-γ and is controlled negatively by IL-4 signalling. Blocking IL-4 enhances IL-12 production by tumour-antigen-bearing mregDC1s, expands the pool of tumour-infiltrating effector T cells and reduces tumour burden. We have therefore uncovered a regulatory module associated with tumour-antigen uptake that reduces DC1 functionality in human and mouse cancers.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 791,
+   "rcr": 26.754093095352754,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34155388",
+   "doi": "10.1038/s41577-021-00566-3",
+   "title": "Interferon-γ: teammate or opponent in the tumour microenvironment?",
+   "year": 2022,
+   "journal": "Nature reviews. Immunology",
+   "iso": "Nat Rev Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gocher AM",
+    "Workman CJ",
+    "Vignali DAA"
+   ],
+   "abstract": "Cancer immunotherapy offers substantive benefit to patients with various tumour types, in some cases leading to complete tumour clearance. However, many patients do not respond to immunotherapy, galvanizing the field to define the mechanisms of pre-existing and acquired resistance. Interferon-γ (IFNγ) is a cytokine that has both protumour and antitumour activities, suggesting that it may serve as a nexus for responsiveness to immunotherapy. Many cancer immunotherapies and chemotherapies induce IFNγ production by various cell types, including activated T cells and natural killer cells. Patients resistant to these therapies commonly have molecular aberrations in the IFNγ signalling pathway or express resistance molecules driven by IFNγ. Given that all nucleated cells can respond to IFNγ, the functional consequences of IFNγ production need to be carefully dissected on a cell-by-cell basis. Here, we review the cells that produce IFNγ and the different effects of IFNγ in the tumour microenvironment, highlighting the pleiotropic nature of this multifunctional and abundant cytokine.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 503,
+   "rcr": 31.414349513693857,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33627871",
+   "doi": "10.1038/s41586-021-03235-6",
+   "title": "Lipid signalling enforces functional specialization of Treg cells in tumours.",
+   "year": 2021,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lim SA",
+    "Wei J",
+    "Nguyen TM",
+    "Shi H"
+   ],
+   "abstract": "Regulatory T cells (Treg cells) are essential for immune tolerance1, but also drive immunosuppression in the tumour microenvironment2. Therapeutic targeting of Treg cells in cancer will therefore require the identification of context-specific mechanisms that affect their function. Here we show that inhibiting lipid synthesis and metabolic signalling that are dependent on sterol-regulatory-element-binding proteins (SREBPs) in Treg cells unleashes effective antitumour immune responses without autoimmune toxicity. We find that the activity of SREBPs is upregulated in intratumoral Treg cells. Moreover, deletion of SREBP-cleavage-activating protein (SCAP)-a factor required for SREBP activity-in these cells inhibits tumour growth and boosts immunotherapy that is triggered by targeting the immune-checkpoint protein PD-1. These effects of SCAP deletion are associated with uncontrolled production of interferon-γ and impaired function of intratumoral Treg cells. Mechanistically, signalling through SCAP and SREBPs coordinates cellular programs for lipid synthesis and inhibitory receptor signalling in these cells. First, de novo fatty-acid synthesis mediated by fatty-acid synthase (FASN) contributes to functional maturation of Treg cells, and loss of FASN from Treg cells inhibits tumour growth. Second, Treg cells in tumours show enhanced expression of the PD-1 gene, through a process that depends on SREBP activity and signals via mevalonate metabolism to protein geranylgeranylation. Blocking PD-1 or SREBP signalling results in dysregulated activation of phosphatidylinositol-3-kinase in",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 407,
+   "rcr": 19.784391213087527,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37491158",
+   "doi": "10.1136/gutjnl-2023-330291",
+   "title": "Roseburia intestinalis generated butyrate boosts anti-PD-1 efficacy in colorectal cancer by activating cytotoxic CD8+ T cells.",
+   "year": 2023,
+   "journal": "Gut",
+   "iso": "Gut",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kang X",
+    "Liu C",
+    "Ding Y",
+    "Ni Y"
+   ],
+   "abstract": "Roseburia intestinalis is a probiotic species that can suppress intestinal inflammation by producing metabolites. We aimed to study the role of R. intestinalis in colorectal tumourigenesis and immunotherapy. R. intestinalis abundance was evaluated in stools of patients with colorectal cancer (CRC) (n=444) and healthy controls (n=575). The effects of R. intestinalis were studied in ApcMin/+ or azoxymethane (AOM)-induced CRC mouse models, and in syngeneic mouse xenograft models of CT26 (microsatellite instability (MSI)-low) or MC38 (MSI-high). The change of immune landscape was evaluated by multicolour flow cytometry and immunohistochemistry staining. Metabolites were profiled by metabolomic profiling. R. intestinalis was significantly depleted in stools of patients with CRC compared with healthy controls. R. intestinalis administration significantly inhibited tumour formation in ApcMin/+ mice, which was confirmed in mice with AOM-induced CRC. R. intestinalis restored gut barrier function as indicated by improved intestinal permeability and enhanced expression of tight junction proteins. Butyrate was identified as the functional metabolite generated by R. intestinalis. R. intestinalis or butyrate suppressed tumour growth by inducing cytotoxic granzyme B+, interferon (IFN)-γ+ and tumour necrosis factor (TNF)-α+ CD8+ T cells in orthotopic mouse models of MC38 or CT26. R. intestinalis or butyrate also significantly improved antiprogrammed cell death protein 1 (anti-PD-1) efficacy in mice bearing MSI-low CT26 tumours. Mechanistically, butyrate directly bound to toll-like receptor",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 360,
+   "rcr": 31.72617266052654,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34873307",
+   "doi": "10.1038/s41551-021-00826-6",
+   "title": "Cancer-cell stiffening via cholesterol depletion enhances adoptive T-cell immunotherapy.",
+   "year": 2021,
+   "journal": "Nature biomedical engineering",
+   "iso": "Nat Biomed Eng",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lei K",
+    "Kurum A",
+    "Kaynak M",
+    "Bonati L"
+   ],
+   "abstract": "Malignant transformation and tumour progression are associated with cancer-cell softening. Yet how the biomechanics of cancer cells affects T-cell-mediated cytotoxicity and thus the outcomes of adoptive T-cell immunotherapies is unknown. Here we show that T-cell-mediated cancer-cell killing is hampered for cortically soft cancer cells, which have plasma membranes enriched in cholesterol, and that cancer-cell stiffening via cholesterol depletion augments T-cell cytotoxicity and enhances the efficacy of adoptive T-cell therapy against solid tumours in mice. We also show that the enhanced cytotoxicity against stiffened cancer cells is mediated by augmented T-cell forces arising from an increased accumulation of filamentous actin at the immunological synapse, and that cancer-cell stiffening has negligible influence on: T-cell-receptor signalling, production of cytolytic proteins such as granzyme B, secretion of interferon gamma and tumour necrosis factor alpha, and Fas-receptor-Fas-ligand interactions. Our findings reveal a mechanical immune checkpoint that could be targeted therapeutically to improve the effectiveness of cancer immunotherapies.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 249,
+   "rcr": 11.965685133540816,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38867043",
+   "doi": "10.1038/s41586-024-07529-3",
+   "title": "Obesity induces PD-1 on macrophages to suppress anti-tumour immunity.",
+   "year": 2024,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bader JE",
+    "Wolf MM",
+    "Lupica-Tondo GL",
+    "Madden MZ"
+   ],
+   "abstract": "Obesity is a leading risk factor for progression and metastasis of many cancers1,2, yet can in some cases enhance survival3-5 and responses to immune checkpoint blockade therapies, including anti-PD-1, which targets PD-1 (encoded by PDCD1), an inhibitory receptor expressed on immune cells6-8. Although obesity promotes chronic inflammation, the role of the immune system in the obesity-cancer connection and immunotherapy remains unclear. It has been shown that in addition to T cells, macrophages can express PD-19-12. Here we found that obesity selectively induced PD-1 expression on tumour-associated macrophages (TAMs). Type I inflammatory cytokines and molecules linked to obesity, including interferon-γ, tumour necrosis factor, leptin, insulin and palmitate, induced macrophage PD-1 expression in an mTORC1- and glycolysis-dependent manner. PD-1 then provided negative feedback to TAMs that suppressed glycolysis, phagocytosis and T cell stimulatory potential. Conversely, PD-1 blockade increased the level of macrophage glycolysis, which was essential for PD-1 inhibition to augment TAM expression of CD86 and major histocompatibility complex I and II molecules and ability to activate T cells. Myeloid-specific PD-1 deficiency slowed tumour growth, enhanced TAM glycolysis and antigen-presentation capability, and led to increased CD8+ T cell activity with a reduced level of markers of exhaustion. These findings show that obesity-associated metabolic signalling and inflammatory cues cause TAMs to induce PD-1 expression, which then drives a TAM-specific feedback mechanism that impairs t",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 161,
+   "rcr": 15.877416548537942,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39663448",
+   "doi": "10.1038/s41586-024-08305-z",
+   "title": "Neutralizing GDF-15 can overcome anti-PD-1 and anti-PD-L1 resistance in solid tumours.",
+   "year": 2025,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Melero I",
+    "de Miguel Luken M",
+    "de Velasco G",
+    "Garralda E"
+   ],
+   "abstract": "Cancer immunotherapies with antibodies blocking immune checkpoint molecules are clinically active across multiple cancer entities and have markedly improved cancer treatment1. Yet, response rates are still limited, and tumour progression commonly occurs2. Soluble and cell-bound factors in the tumour microenvironment negatively affect cancer immunity. Recently, growth differentiation factor 15 (GDF-15), a cytokine that is abundantly produced by many cancer types, was shown to interfere with antitumour immune response. In preclinical cancer models, GDF-15 blockade synergistically enhanced the efficacy of anti-PD-1-mediated checkpoint inhibition3. In a first-in-human phase 1-2a study (GDFATHER-1/2a trial, NCT04725474 ), patients with advanced cancers refractory to anti-PD-1 or anti-PD-L1 therapy (termed generally as anti-PD-1/PD-L1 refractoriness) were treated with the neutralizing anti-GDF-15 antibody visugromab (CTL-002) in combination with the anti-PD-1 antibody nivolumab. Here we show that durable and deep responses were achieved in some patients with non-squamous non-small cell lung cancer and urothelial cancer, two cancer entities identified as frequently immunosuppressed by GDF-15 in an in silico screening of approximately 10,000 tumour samples in The Cancer Genome Atlas database. Increased levels of tumour infiltration, proliferation, interferon-γ-related signalling and granzyme B expression by cytotoxic T cells were observed in response to treatment. Neutralizing GDF-15 holds promise in overcoming resistance to immune checkpoint inhibition in cancer.",
+   "ptypes": [
+    "Journal Article",
+    "Clinical Trial, Phase I",
+    "Clinical Trial, Phase II",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 126,
+   "rcr": 23.64945346212592,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39112706",
+   "doi": "10.1038/s41586-024-07787-1",
+   "title": "Glycosphingolipid synthesis mediates immune evasion in KRAS-driven cancer.",
+   "year": 2024,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Soula M",
+    "Unlu G",
+    "Welch R",
+    "Chudnovskiy A"
+   ],
+   "abstract": "Cancer cells frequently alter their lipids to grow and adapt to their environment1-3. Despite the critical functions of lipid metabolism in membrane physiology, signalling and energy production, how specific lipids contribute to tumorigenesis remains incompletely understood. Here, using functional genomics and lipidomic approaches, we identified de novo sphingolipid synthesis as an essential pathway for cancer immune evasion. Synthesis of sphingolipids is surprisingly dispensable for cancer cell proliferation in culture or in immunodeficient mice but required for tumour growth in multiple syngeneic models. Blocking sphingolipid production in cancer cells enhances the anti-proliferative effects of natural killer and CD8+ T cells partly via interferon-γ (IFNγ) signalling. Mechanistically, depletion of glycosphingolipids increases surface levels of IFNγ receptor subunit 1 (IFNGR1), which mediates IFNγ-induced growth arrest and pro-inflammatory signalling. Finally, pharmacological inhibition of glycosphingolipid synthesis synergizes with checkpoint blockade therapy to enhance anti-tumour immune response. Altogether, our work identifies glycosphingolipids as necessary and limiting metabolites for cancer immune evasion.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 102,
+   "rcr": 10.022168949408238,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40369076",
+   "doi": "10.1038/s41586-025-09012-z",
+   "title": "Interferon-γ orchestrates leptomeningeal anti-tumour response.",
+   "year": 2025,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Remsik J",
+    "Tong X",
+    "Kunes RZ",
+    "Li MJ"
+   ],
+   "abstract": "Metastasis to the cerebrospinal-fluid-filled leptomeninges, or leptomeningeal metastasis, represents a fatal complication of solid tumours1. Multimodal analyses of clinical specimens reveal substantial inflammatory infiltrate in leptomeningeal metastases with enrichment of IFNγ and resulting downstream signalling. Here, to investigate and overcome this futile anti-tumour response within the leptomeninges, we developed syngeneic lung cancer, breast cancer and melanoma leptomeningeal-metastasis mouse models. We show that transgenic host mice lacking IFNγ or its receptor fail to control the growth of leptomeningeal metastases growth. Leptomeningeal overexpression of Ifng through a targeted adeno-associated-virus-based system controls cancer cell growth independent of adaptive immunity. Using a suite of transgenic hosts, we demonstrate that leptomeningeal T cells generate IFNγ to actively recruit and activate peripheral myeloid cells, generating a diverse spectrum of dendritic cell subsets. Independent of antigen presentation, migratory CCR7+ dendritic cells orchestrate the influx, proliferation and cytotoxic action of natural killer cells to control cancer cell growth in the leptomeninges. This study identifies unique, leptomeninges-specific IFNγ signalling and suggests an immune-therapeutic approach against tumours within this space.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 41,
+   "rcr": 7.015715367406019,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

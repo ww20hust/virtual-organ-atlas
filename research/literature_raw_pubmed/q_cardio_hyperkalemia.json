@@ -1,0 +1,241 @@
+{
+ "query": "potassium extracellular hyperkalemia cardiac action potential conduction",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "37844488",
+   "doi": "10.1016/j.cmpb.2023.107860",
+   "title": "Combining pharmacokinetic and electrophysiological models for early prediction of drug-induced arrhythmogenicity.",
+   "year": 2023,
+   "journal": "Computer methods and programs in biomedicine",
+   "iso": "Comput Methods Programs Biomed",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Llopis-Lorente J",
+    "Baroudi S",
+    "Koloskoff K",
+    "Mora MT"
+   ],
+   "abstract": "In silico methods are gaining attention for predicting drug-induced Torsade de Pointes (TdP) in different stages of drug development. However, many computational models tended not to account for inter-individual response variability due to demographic covariates, such as sex, or physiologic covariates, such as renal function, which may be crucial when predicting TdP. This study aims to compare the effects of drugs in male and female populations with normal and impaired renal function using in silico methods. Pharmacokinetic models considering sex and renal function as covariates were implemented from data published in pharmacokinetic studies. Drug effects were simulated using an electrophysiologically calibrated population of cellular models of 300 males and 300 females. The population of models was built by modifying the endocardial action potential model published by O'Hara et al. (2011) according to the experimentally measured gene expression levels of 12 ion channels. Fifteen pharmacokinetic models for CiPA drugs were implemented and validated in this study. Eight pharmacokinetic models included the effect of renal function and four the effect of sex. The mean difference in action potential duration (APD) between male and female populations was 24.9 ms (p<0.05). Our simulations indicated that women with impaired renal function were particularly susceptible to drug-induced arrhythmias, whereas healthy men were less prone to TdP. Differences between patient groups were more pronounced for high TdP-risk drugs. The proposed in silico tool also revealed that individuals with",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 12,
+   "rcr": 1.9587998819386239,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39809248",
+   "doi": "10.1159/000543385",
+   "title": "EMCREG-International Multidisciplinary Consensus Panel on Management of Hyperkalemia in Chronic Kidney Disease and Heart Failure.",
+   "year": 2025,
+   "journal": "Cardiorenal medicine",
+   "iso": "Cardiorenal Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kreitzer N",
+    "Albert NM",
+    "Amin AN",
+    "Beavers CJ"
+   ],
+   "abstract": "Hyperkalemia, generally defined as serum potassium levels greater than 5.0 mEq/L, poses significant clinical risks, including cardiac toxicity and muscle weakness. Its prevalence and severity increase in patients with chronic kidney disease (CKD), diabetes mellitus, and heart failure (HF), particularly when compounded by medications like angiotensin converting inhibitors, angiotensin receptor blockers, and potassium sparing diuretics. Hyperkalemia arises from disruptions in potassium regulation involving intake, excretion, and intracellular-extracellular distribution. In CKD and acute kidney injury, these regulatory mechanisms are impaired, leading to heightened risk. The management of chronic hyperkalemia presents a challenge due to the necessity of balancing effective cardiovascular and renal therapies against the risk of elevated potassium levels. The emergency department management of acute hyperkalemia focuses on preventing cardiac complications through strategies that stabilize cellular membranes and shift potassium intracellularly. Chronic management often involves dietary interventions and pharmacological treatments. Pharmacological management of acute hyperkalemia includes diuretics, which enhance kaliuresis, and potassium binders such as patiromer and sodium zirconium cyclosilicate, which facilitate fecal excretion of potassium. While diuretics are commonly used, they carry risks of volume contraction and renal function deterioration. The newer potassium binders have shown efficacy in lowering chronically elevated potassium levels in CKD and HF patients, offering ",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Consensus Statement",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 2.2074684660161457,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37169032",
+   "doi": "10.4103/tjem.tjem_288_22",
+   "title": "Acute hyperkalemia in adults.",
+   "year": 2023,
+   "journal": "Turkish journal of emergency medicine",
+   "iso": "Turk J Emerg Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Emektar E"
+   ],
+   "abstract": "Hyperkalemia is a common, life-threatening medical situation in chronic renal disease patients in the emergency department (ED). Since hyperkalemia does not present with any specific symptom, it is difficult to diagnose clinically. Hyperkalemia causes broad and dramatic medical presentations including cardiac arrhythmia and sudden death. Hyperkalemia is generally determined through serum measurement in the laboratory. Treatment includes precautions to stabilize cardiac membranes, shift potassium from the extracellular to the intracellular, and increase potassium excretion. The present article discusses the management of hyperkalemia in the ED in the light of current evidence.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 1.0275500015823216,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39857805",
+   "doi": "10.3390/biomedicines13010222",
+   "title": "Detection of Deaths Caused by Hyperkalemia.",
+   "year": 2025,
+   "journal": "Biomedicines",
+   "iso": "Biomedicines",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Żulicka M",
+    "Sobczak K",
+    "Kowalczyk D",
+    "Sikorska S"
+   ],
+   "abstract": "Under normal conditions, potassium is predominantly found within cells. The concentration gradient of sodium and potassium ions between intracellular and extracellular spaces enables signal transmission through membrane depolarization. The disruption of this transcellular process leads to elevated potassium ion levels in the extracellular space, and thus in the blood, a condition known as hyperkalemia. Clinically, hyperkalemia may present as cardiac arrhythmias, muscle weakness, and palpitations. The post-mortem accumulation of potassium ions in various human tissues and organs, such as the heart, liver, kidneys, lungs, and vitreous body, particularly in cases of overdose, has been an area of research interest for years. Unfortunately, deaths caused by hyperkalemia are difficult to identify due to their non-specific symptoms and are often misinterpreted as cardiovascular-related. Furthermore, most potassium ion concentration tests developed in recent years are non-specific, have limitations, or are based on outdated techniques. Consequently, alternative methods, such as histopathological tissue analysis, potassium concentration assessment in the vitreous body, and aldosterone level measurement, show promise for improving the post-mortem detection of exogenous hyperkalemia.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": 0.0,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39577884",
+   "doi": "10.1053/j.akdh.2024.08.001",
+   "title": "Potassium Homeostasis.",
+   "year": 2024,
+   "journal": "Advances in kidney disease and health",
+   "iso": "Adv Kidney Dis Health",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Desai NB",
+    "Hoenig MP"
+   ],
+   "abstract": "Potassium homeostasis is essential for maintaining the normal resting membrane potential of excitable cells. Yet daily dietary potassium typically far exceeds total extracellular potassium, thus the body has elegant strategies to shift potassium into cells promptly after a meal and then the kidneys efficiently excrete potassium. Potassium excretion depends on adequate kidney perfusion and filtration, sodium delivery to the distal nephron and aldosterone action on the distal nephron. Both hypokalemia and hyperkalemia have been associated with an increase in mortality. In this piece, we share 5 challenging cases to explore normal potassium homeostasis and disorders that can lead to derangements in potassium balance or excretion.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Case Reports",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 1.2994943280677522,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38896354",
+   "doi": "10.1007/s13730-024-00902-1",
+   "title": "Hyperkalemia presentation at a clinic during the cold season.",
+   "year": 2025,
+   "journal": "CEN case reports",
+   "iso": "CEN Case Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Takaki R",
+    "Kohatsu K",
+    "Kuwano K",
+    "Yazawa M"
+   ],
+   "abstract": "Familial pseudohyperkalemia (FP) is an underrecognized cause of pseudohyperkalemia, caused by the leaking of potassium from red blood cells. This extracellular shift of potassium is temperature-dependent and occurs when blood samples are stored below room temperature or for a long time, manifesting as apparent hyperkalemia. We report a suspicious case of FP, which demonstrated an apparent seasonal trajectory of serum-potassium levels at the local clinic. At first, laboratory test results did not show an increase in the serum-potassium levels in our tertiary hospital. However, by replicating the clinic's storage conditions, the patient's serum sample showed hyperkalemia only when it was stored at a temperature of 4 °C or 20 °C for 4-8 h. Hyperkalemia was not observed in the patient's sample when it was stored at 37 °C, or in the healthy control's sample at a temperature of 20 °C or 37 °C. When encountering hyperkalemia without an obvious cause and symptoms, physicians should consider pseudohyperkalemia in the differential diagnosis. In particular, if a seasonal trajectory of serum-potassium levels is observed, FP should be suspected as a potential cause of pseudohyperkalemia. Although a genetic test is needed to properly diagnose FP, confirming it by verifying the sample storage conditions or proving it by replicating the test using different storage conditions is easy and very important, as it can prevent unnecessary treatment.",
+   "ptypes": [
+    "Journal Article",
+    "Case Reports"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 1.6478726904062782,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38285416",
+   "doi": "10.1097/TME.0000000000000504",
+   "title": "Acute Hyperkalemia Management in the Emergency Department.",
+   "year": 2024,
+   "journal": "Advanced emergency nursing journal",
+   "iso": "Adv Emerg Nurs J",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Weant KA",
+    "Gregory H"
+   ],
+   "abstract": "Acute hyperkalemia is characterized by high concentrations of potassium in the blood that can potentially lead to life-threatening arrhythmias that require emergent treatment. Therapy involves the utilization of a constellation of different agents, all targeting different goals of care. The first, and most important step in the treatment of severe hyperkalemia with electrocardiographic (ECG) changes, is to stabilize the myocardium with calcium in order to resolve or mitigate the development of arrythmias. Next, it is vital to target the underlying etiology of any ECG changes by redistributing potassium from the extracellular space with the use of intravenous regular insulin and inhaled beta-2 agonists. Finally, the focus should shift to the elimination of excess potassium from the body through the use of intravenous furosemide, oral potassium-binding agents, or renal replacement therapy. Multiple nuances and controversies exist with these therapies, and it is important to have a robust understanding of the underlying support and recommendations for each of these agents to ensure optimal efficacy and minimize the potential for adverse effects and medication errors.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.3917878421935611,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 2.5 y"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34434413",
+   "doi": "10.14740/jmc3498",
+   "title": "Sulfamethoxazole-Trimethoprim and Hyperkalemia in an Infant.",
+   "year": 2020,
+   "journal": "Journal of medical cases",
+   "iso": "J Med Cases",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hudzik SA",
+    "Johnson HC",
+    "Tobias JD"
+   ],
+   "abstract": "Hyperkalemia is a potentially life-threatening electrolyte abnormality in both children and adults. In the setting of elevated serum potassium concentrations, cardiac conduction disturbances and cardiac arrest may occur. In the pediatric intensive care unit (PICU) setting, the differential diagnosis of hyperkalemia may be extensive including increased potassium intake or administration, increased endogenous production, decreased renal excretion, and intracellular to extracellular shifts related to changes in acid-base status. We present a 4-month-old infant who developed hyperkalemia during the recovery phase of her PICU course for respiratory failure. A thorough investigation demonstrated that the hyperkalemia was most likely the result of the commonly used antibiotic, trimethoprim-sulfamethoxazole (Bactrim®). Potential etiologies of hyperkalemia in the PICU patient are discussed and previous reports of hyperkalemia associated with trimethoprim-sulfamethoxazole presented.",
+   "ptypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": 0.0,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 6.5 y"
+   ]
+  }
+ ]
+}

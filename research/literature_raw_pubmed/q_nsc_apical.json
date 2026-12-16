@@ -1,0 +1,300 @@
+{
+ "query": "apical polarity neural progenitor differentiation",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "34996870",
+   "doi": "10.1073/pnas.2112040119",
+   "title": "FASN-dependent de novo lipogenesis is required for brain development.",
+   "year": 2022,
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "iso": "Proc Natl Acad Sci U S A",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gonzalez-Bohorquez D",
+    "Gallego López IM",
+    "Jaeger BN",
+    "Pfammatter S"
+   ],
+   "abstract": "Fate and behavior of neural progenitor cells are tightly regulated during mammalian brain development. Metabolic pathways, such as glycolysis and oxidative phosphorylation, that are required for supplying energy and providing molecular building blocks to generate cells govern progenitor function. However, the role of de novo lipogenesis, which is the conversion of glucose into fatty acids through the multienzyme protein fatty acid synthase (FASN), for brain development remains unknown. Using Emx1Cre-mediated, tissue-specific deletion of Fasn in the mouse embryonic telencephalon, we show that loss of FASN causes severe microcephaly, largely due to altered polarity of apical, radial glia progenitors and reduced progenitor proliferation. Furthermore, genetic deletion and pharmacological inhibition of FASN in human embryonic stem cell-derived forebrain organoids identifies a conserved role of FASN-dependent lipogenesis for radial glia cell polarity in human brain organoids. Thus, our data establish a role of de novo lipogenesis for mouse and human brain development and identify a link between progenitor-cell polarity and lipid metabolism.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 47,
+   "rcr": 3.4214705202025475,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35979738",
+   "doi": "10.15252/embr.202254605",
+   "title": "RAB6 and dynein drive post-Golgi apical transport to prevent neuronal progenitor delamination.",
+   "year": 2022,
+   "journal": "EMBO reports",
+   "iso": "EMBO Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Brault JB",
+    "Bardin S",
+    "Lampic M",
+    "Carpentieri JA"
+   ],
+   "abstract": "Radial glial (RG) cells are the neural stem cells of the developing neocortex. Apical RG (aRG) cells can delaminate to generate basal RG (bRG) cells, a cell type associated with human brain expansion. Here, we report that aRG delamination is regulated by the post-Golgi secretory pathway. Using in situ subcellular live imaging, we show that post-Golgi transport of RAB6+ vesicles occurs toward the minus ends of microtubules and depends on dynein. We demonstrate that the apical determinant Crumbs3 (CRB3) is also transported by dynein. Double knockout of RAB6A/A' and RAB6B impairs apical localization of CRB3 and induces a retraction of aRG cell apical process, leading to delamination and ectopic division. These defects are phenocopied by knockout of the dynein activator LIS1. Overall, our results identify a RAB6-dynein-LIS1 complex for Golgi to apical surface transport in aRG cells, and highlights the role of this pathway in the maintenance of neuroepithelial integrity.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 35,
+   "rcr": 2.4193577193675275,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32494754",
+   "doi": "10.1126/sciadv.abb0601",
+   "title": "Primary cilium remodeling mediates a cell signaling switch in differentiating neurons.",
+   "year": 2020,
+   "journal": "Science advances",
+   "iso": "Sci Adv",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Toro-Tapia G",
+    "Das RM"
+   ],
+   "abstract": "Cellular differentiation leads to the formation of specialized cell types and complex morphological variations. Often, differentiating cells transition between states by switching how they respond to the signaling environment. However, the mechanisms regulating these transitions are poorly understood. Differentiating neurons delaminate from the neuroepithelium through the regulated process of apical abscission, which mediates an acute loss of polarity and primary cilium disassembly. Using high-resolution live-cell imaging in chick neural tube, we show that these cells retain an Arl13b+ particle, which elongates and initiates intraflagellar trafficking as it transits toward the cell body, indicating primary cilium remodeling. Notably, disrupting cilia during and after remodeling inhibits axon extension and leads to axon collapse, respectively. Furthermore, cilium remodeling corresponds to a switch from a canonical to noncanonical cellular response to Shh. This work transforms our understanding of how cells can rapidly reinterpret signals to produce qualitatively different responses within the same tissue context.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 30,
+   "rcr": 1.242938588302885,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34321999",
+   "doi": "10.3389/fnmol.2021.686034",
+   "title": "Cell-Type-Specific Gene Expression in Developing Mouse Neocortex: Intermediate Progenitors Implicated in Axon Development.",
+   "year": 2021,
+   "journal": "Frontiers in molecular neuroscience",
+   "iso": "Front Mol Neurosci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bedogni F",
+    "Hevner RF"
+   ],
+   "abstract": "Cerebral cortex projection neurons (PNs) are generated from intermediate progenitors (IPs), which are in turn derived from radial glial progenitors (RGPs). To investigate developmental processes in IPs, we profiled IP transcriptomes in embryonic mouse neocortex, using transgenic Tbr2-GFP mice, cell sorting, and microarrays. These data were used in combination with in situ hybridization to ascertain gene sets specific for IPs, RGPs, PNs, interneurons, and other neural and non-neural cell types. RGP-selective transcripts (n = 419) included molecules for Notch receptor signaling, proliferation, neural stem cell identity, apical junctions, necroptosis, hippo pathway, and NF-κB pathway. RGPs also expressed specific genes for critical interactions with meningeal and vascular cells. In contrast, IP-selective genes (n = 136) encoded molecules for activated Delta ligand presentation, epithelial-mesenchymal transition, core planar cell polarity (PCP), axon genesis, and intrinsic excitability. Interestingly, IPs expressed several \"dependence receptors\" (Unc5d, Dcc, Ntrk3, and Epha4) that induce apoptosis in the absence of ligand, suggesting a competitive mechanism for IPs and new PNs to detect key environmental cues or die. Overall, our results imply a novel role for IPs in the patterning of neuronal polarization, axon differentiation, and intrinsic excitability prior to mitosis. Significantly, IPs highly express Wnt-PCP, netrin, and semaphorin pathway molecules known to regulate axon polarization in other systems. In sum, IPs not only amplify neurogenesis quantitatively, but also mol",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 16,
+   "rcr": 0.7987910864144538,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36303610",
+   "doi": "10.1007/s40778-021-00193-7",
+   "title": "Cytokinetic Abscission Regulation in Neural Stem Cells and Tissue Development.",
+   "year": 2021,
+   "journal": "Current stem cell reports",
+   "iso": "Curr Stem Cell Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "McNeely KC",
+    "Dwyer ND"
+   ],
+   "abstract": "How stem cells balance proliferation with differentiation, giving rise to specific daughter cells during development to build an embryo or tissue, remains an open question. Here, we discuss recent evidence that cytokinetic abscission regulation in stem cells, particularly neural stem cells (NSCs), is part of the answer. Abscission is a multi-step process mediated by the midbody, a microtubule-based structure formed in the intercellular bridge between daughter cells after mitosis. Human mutations and mouse knockouts in abscission genes reveal that subtle disruptions of NSC abscission can cause brain malformations. Experiments in several epithelial systems have shown that midbodies serve as scaffolds for apical junction proteins and are positioned near apical membrane fate determinants. Abscission timing is tightly controlled and developmentally regulated in stem cells, with delayed abscission in early embryos and faster abscission later. Midbody remnants (MBRs) contain over 400 proteins and may influence polarity, fate, and ciliogenesis. As NSCs and other stem cells build tissues, they tightly regulate three aspects of abscission: midbody positioning, duration, and MBR handling. Midbody positioning and remnants establish or maintain cell polarity. MBRs are deposited on the apical membranes of epithelia, can be released or internalized by surrounding cells, and may sequester fate determinants or transfer information between cells. Work in cell lines and simpler systems has shown multiple roles for abscission regulation influencing stem cell polarity, potency, and daughter fat",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 13,
+   "rcr": 0.7124354548575983,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33332551",
+   "doi": "10.1083/jcb.201910080",
+   "title": "SNAP23 deficiency causes severe brain dysplasia through the loss of radial glial cell polarity.",
+   "year": 2021,
+   "journal": "The Journal of cell biology",
+   "iso": "J Cell Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kunii M",
+    "Noguchi Y",
+    "Yoshimura SI",
+    "Kanda S"
+   ],
+   "abstract": "In the developing brain, the polarity of neural progenitor cells, termed radial glial cells (RGCs), is important for neurogenesis. Intercellular adhesions, termed apical junctional complexes (AJCs), at the apical surface between RGCs are necessary for cell polarization. However, the mechanism by which AJCs are established remains unclear. Here, we show that a SNARE complex composed of SNAP23, VAMP8, and Syntaxin1B has crucial roles in AJC formation and RGC polarization. Central nervous system (CNS)-specific ablation of SNAP23 (NcKO) results in mice with severe hypoplasia of the neocortex and no hippocampus or cerebellum. In the developing NcKO brain, RGCs lose their polarity following the disruption of AJCs and exhibit reduced proliferation, increased differentiation, and increased apoptosis. SNAP23 and its partner SNAREs, VAMP8 and Syntaxin1B, are important for the localization of an AJC protein, N-cadherin, to the apical plasma membrane of RGCs. Altogether, SNARE-mediated localization of N-cadherin is essential for AJC formation and RGC polarization during brain development.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 12,
+   "rcr": 0.6511522743478186,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39174524",
+   "doi": "10.1038/s41467-024-51310-z",
+   "title": "Loss of symmetric cell division of apical neural progenitors drives DENND5A-related developmental and epileptic encephalopathy.",
+   "year": 2024,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Banks E",
+    "Francis V",
+    "Lin SJ",
+    "Kharfallah F"
+   ],
+   "abstract": "Developmental and epileptic encephalopathies (DEEs) feature altered brain development, developmental delay and seizures, with seizures exacerbating developmental delay. Here we identify a cohort with biallelic variants in DENND5A, encoding a membrane trafficking protein, and develop animal models with phenotypes like the human syndrome. We demonstrate that DENND5A interacts with Pals1/MUPP1, components of the Crumbs apical polarity complex required for symmetrical division of neural progenitor cells. Human induced pluripotent stem cells lacking DENND5A fail to undergo symmetric cell division with an inherent propensity to differentiate into neurons. These phenotypes result from misalignment of the mitotic spindle in apical neural progenitors. Cells lacking DENND5A orient away from the proliferative apical domain surrounding the ventricles, biasing daughter cells towards a more fate-committed state, ultimately shortening the period of neurogenesis. This study provides a mechanism for DENND5A-related DEE that may be generalizable to other developmental conditions and provides variant-specific clinical information for physicians and families.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 1.0952622570362418,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "31589834",
+   "doi": "10.1016/j.ydbio.2019.09.016",
+   "title": "LongAxis: A MATLAB-based program for 3D quantitative analysis of epithelial cell shape and orientation.",
+   "year": 2020,
+   "journal": "Developmental biology",
+   "iso": "Dev Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Carney KR",
+    "Bryan CD",
+    "Gordon HB",
+    "Kwan KM"
+   ],
+   "abstract": "Epithelial morphogenesis, a fundamental aspect of development, generates 3-dimensional tissue structures crucial for organ function. Underlying morphogenetic mechanisms are, in many cases, poorly understood, but mutations that perturb organ development can affect epithelial cell shape and orientation - difficult features to quantify in three dimensions. The basic structure of the eye is established via epithelial morphogenesis: in the embryonic optic cup, the retinal progenitor epithelium enwraps the lens. We previously found that loss of the extracellular matrix protein laminin-alpha1 (lama1) led to mislocalization of apical polarity markers and apparent misorientation of retinal progenitors. We sought to visualize and quantify this phenotype, and determine whether loss of the apical polarity determinant pard3 might rescue the phenotype. To this end, we developed LongAxis, a MATLAB-based program optimized for the retinal progenitor neuroepithelium. LongAxis facilitates 3-dimensional cell segmentation, visualization, and quantification of cell orientation and morphology. Using LongAxis, we find that retinal progenitors in the lama1-/- optic cup are misoriented and slightly less elongated. In the lama1;MZpard3 double mutant, cells are still misoriented, but larger. Therefore, loss of pard3 does not rescue loss of lama1, and in fact uncovers a novel cell size phenotype. LongAxis enables population-level visualization and quantification of retinal progenitor cell orientation and morphology. These results underscore the importance of visualizing and quantifying cell orientation",
+   "ptypes": [
+    "Journal Article",
+    "Video-Audio Media"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 0.45433570442787913,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32930348",
+   "doi": "10.1387/ijdb.200113fz",
+   "title": "Photoreceptor progenitor dynamics in the zebrafish embryo retina and its modulation by primary cilia and N-cadherin.",
+   "year": 2021,
+   "journal": "The International journal of developmental biology",
+   "iso": "Int J Dev Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Aparicio G",
+    "Rodao M",
+    "Badano JL",
+    "Zolessi FR"
+   ],
+   "abstract": "Photoreceptor cells of the vertebrate neural retina originate in the neuroepithelium, and like other neurons, must undergo cell body translocation and polarity transitions to acquire their final functional morphology, which includes features of neuronal and epithelial cells. We analyzed this process in detail in zebrafish embryos using in vivo confocal microscopy and electron microscopy. Photoreceptor progenitors were labeled by the transgenic expression of enhanced green fluorescent protein under the regulation of the photoreceptor-specific promoter crx, and structures of interest were disrupted using morpholino oligomers to knock-down specific genes. Photoreceptor progenitors detached from the basal retina at pre-mitotic stages, rapidly retracting a short basal process as the cell body translocated apically. They remained at an apical position indefinitely to form the outer nuclear layer (ONL), initially extending and retracting highly dynamic neurite-like processes, tangential to the apical surface. Many photoreceptor progenitors presented a short apical primary cilium. The number and length of these cilia was gradually reduced until nearly disappearing around 60 hpf. Their disruption by knocking-down ift88 and elipsa caused a notorious defect on basal process retraction. To assess the role of cell adhesion in the organization of photoreceptor progenitors, we knocked-down cdh2/N-cadherin and observed the cell behavior by time-lapse microscopy. The ectopic photoreceptor progenitors initially migrated in an apparent random manner, profusely extending cell processes, until ",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 0.2912189649345816,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32101365",
+   "doi": "10.1002/hipo.23153",
+   "title": "The polarity and properties of radial glia-like neural stem cells are altered by seizures with status epilepticus: Study using an improved mouse pilocarpine model of epilepsy.",
+   "year": 2020,
+   "journal": "Hippocampus",
+   "iso": "Hippocampus",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Sasaki-Takahashi N",
+    "Shinohara H",
+    "Shioda S",
+    "Seki T"
+   ],
+   "abstract": "In the adult mouse hippocampus, new neurons are produced by radial glia-like (RGL) neural stem cells in the subgranular zone, which extend their apical processes toward the molecular layer, and express the astrocyte marker glial fibrillary acidic protein, but not the astrocyte marker S100β. In rodent models of epilepsy, adult hippocampal neurogenesis was reported to be increased after acute and mild seizures, but to be decreased by chronic and severe epilepsy. In the present study, we investigated how the severity of seizures affects neurogenesis and RGL neural stem cells in acute stages of epilepsy, using an improved mouse pilocarpine model in which pilocarpine-induced hypothermia was prevented by maintaining body temperature, resulting in a high incidence rate of epileptic seizures and low rate of mortality. In mice that experienced seizures without status epilepticus (SE), the number of proliferating progenitors and immature neurons were significantly increased, whereas no changes were observed in RGL cells. In mice that experienced seizures with SE, the number of proliferating progenitors and immature neurons were unchanged, but the number of RGL cells with an apical process was significantly reduced. Furthermore, the processes of the majority of RGL cells extended inversely toward the hilus, and about half of the aberrant RGL cells expressed S100β. These results suggest that seizures with SE lead to changes in the polarity and properties of RGL neural stem cells, which may direct them toward astrocyte differentiation, resulting in the reduction of neural stem cells pro",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 0.23974327588386632,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

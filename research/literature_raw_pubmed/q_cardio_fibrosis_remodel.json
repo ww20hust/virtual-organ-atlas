@@ -1,0 +1,307 @@
+{
+ "query": "electrophysiological remodeling heart failure action potential repolarization",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "33118864",
+   "doi": "10.1152/physrev.00024.2019",
+   "title": "Cardiac transmembrane ion channels and action potentials: cellular physiology and arrhythmogenic behavior.",
+   "year": 2021,
+   "journal": "Physiological reviews",
+   "iso": "Physiol Rev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Varró A",
+    "Tomek J",
+    "Nagy N",
+    "Virág L"
+   ],
+   "abstract": "Cardiac arrhythmias are among the leading causes of mortality. They often arise from alterations in the electrophysiological properties of cardiac cells and their underlying ionic mechanisms. It is therefore critical to further unravel the pathophysiology of the ionic basis of human cardiac electrophysiology in health and disease. In the first part of this review, current knowledge on the differences in ion channel expression and properties of the ionic processes that determine the morphology and properties of cardiac action potentials and calcium dynamics from cardiomyocytes in different regions of the heart are described. Then the cellular mechanisms promoting arrhythmias in congenital or acquired conditions of ion channel function (electrical remodeling) are discussed. The focus is on human-relevant findings obtained with clinical, experimental, and computational studies, given that interspecies differences make the extrapolation from animal experiments to human clinical settings difficult. Deepening the understanding of the diverse pathophysiology of human cellular electrophysiology will help in developing novel and effective antiarrhythmic strategies for specific subpopulations and disease conditions.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 196,
+   "rcr": 13.194555903711743,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32838188",
+   "doi": "10.1007/s42399-020-00454-2",
+   "title": "Arrhythmia in COVID-19.",
+   "year": 2020,
+   "journal": "SN comprehensive clinical medicine",
+   "iso": "SN Compr Clin Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Babapoor-Farrokhran S",
+    "Rasekhi RT",
+    "Gill D",
+    "Babapoor S"
+   ],
+   "abstract": "The current outbreak of severe acute respiratory syndrome coronavirus-2 (SARS-CoV-2) also known as coronavirus disease 2019 (COVID-19) has quickly progressed to a global pandemic. There are well-documented cardiac complications of COVID-19 in patients with and without prior cardiovascular disease. The cardiac complications include myocarditis, heart failure, and acute coronary syndrome resulting from coronary artery thrombosis or SARS-CoV-2-related plaque ruptures. There is growing evidence showing that arrhythmias are also one of the major complications. Myocardial inflammation caused by viral infection leads to electrophysiological and structural remodeling as a possible mechanism for arrhythmia. This could also be the mechanism through which SARS-CoV-2 leads to different arrhythmias. In this review article, we discuss arrhythmia manifestations in COVID-19.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 84,
+   "rcr": 4.42629339609212,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38693114",
+   "doi": "10.1038/s41419-024-06703-9",
+   "title": "Modeling acute myocardial infarction and cardiac fibrosis using human induced pluripotent stem cell-derived multi-cellular heart organoids.",
+   "year": 2024,
+   "journal": "Cell death & disease",
+   "iso": "Cell Death Dis",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Song M",
+    "Choi DB",
+    "Im JS",
+    "Song YN"
+   ],
+   "abstract": "Heart disease involves irreversible myocardial injury that leads to high morbidity and mortality rates. Numerous cell-based cardiac in vitro models have been proposed as complementary approaches to non-clinical animal research. However, most of these approaches struggle to accurately replicate adult human heart conditions, such as myocardial infarction and ventricular remodeling pathology. The intricate interplay between various cell types within the adult heart, including cardiomyocytes, fibroblasts, and endothelial cells, contributes to the complexity of most heart diseases. Consequently, the mechanisms behind heart disease induction cannot be attributed to a single-cell type. Thus, the use of multi-cellular models becomes essential for creating clinically relevant in vitro cell models. This study focuses on generating self-organizing heart organoids (HOs) using human-induced pluripotent stem cells (hiPSCs). These organoids consist of cardiomyocytes, fibroblasts, and endothelial cells, mimicking the cellular composition of the human heart. The multi-cellular composition of HOs was confirmed through various techniques, including immunohistochemistry, flow cytometry, q-PCR, and single-cell RNA sequencing. Subsequently, HOs were subjected to hypoxia-induced ischemia and ischemia-reperfusion (IR) injuries within controlled culture conditions. The resulting phenotypes resembled those of acute myocardial infarction (AMI), characterized by cardiac cell death, biomarker secretion, functional deficits, alterations in calcium ion handling, and changes in beating properties. Additio",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 62,
+   "rcr": 8.929151590007605,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33520105",
+   "doi": "10.4239/wjd.v12.i1.1",
+   "title": "Diabetes-induced changes in cardiac voltage-gated ion channels.",
+   "year": 2021,
+   "journal": "World journal of diabetes",
+   "iso": "World J Diabetes",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ozturk N",
+    "Uslu S",
+    "Ozdemir S"
+   ],
+   "abstract": "Diabetes mellitus affects the heart through various mechanisms such as microvascular defects, metabolic abnormalities, autonomic dysfunction and incompatible immune response. Furthermore, it can also cause functional and structural changes in the myocardium by a disease known as diabetic cardiomyopathy (DCM) in the absence of coronary artery disease. As DCM progresses it causes electrical remodeling of the heart, left ventricular dysfunction and heart failure. Electrophysiological changes in the diabetic heart contribute significantly to the incidence of arrhythmias and sudden cardiac death in diabetes mellitus patients. In recent studies, significant changes in repolarizing K+ currents, Na+ currents and L-type Ca2+ currents along with impaired Ca2+ homeostasis and defective contractile function have been identified in the diabetic heart. In addition, insulin levels and other trophic factors change significantly to maintain the ionic channel expression in diabetic patients. There are many diagnostic tools and management options for DCM, but it is difficult to detect its development and to effectively prevent its progress. In this review, diabetes-associated alterations in voltage-sensitive cardiac ion channels are comprehensively assessed to understand their potential role in the pathophysiology and pathogenesis of DCM.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 34,
+   "rcr": 2.2236092635669196,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39266508",
+   "doi": "10.1038/s41467-024-52221-9",
+   "title": "Engineered model of heart tissue repair for exploring fibrotic processes and therapeutic interventions.",
+   "year": 2024,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yang P",
+    "Zhu L",
+    "Wang S",
+    "Gong J"
+   ],
+   "abstract": "Advancements in human-engineered heart tissue have enhanced the understanding of cardiac cellular alteration. Nevertheless, a human model simulating pathological remodeling following myocardial infarction for therapeutic development remains essential. Here we develop an engineered model of myocardial repair that replicates the phased remodeling process, including hypoxic stress, fibrosis, and electrophysiological dysfunction. Transcriptomic analysis identifies nine critical signaling pathways related to cellular fate transitions, leading to the evaluation of seventeen modulators for their therapeutic potential in a mini-repair model. A scoring system quantitatively evaluates the restoration of abnormal electrophysiology, demonstrating that the phased combination of TGFβ inhibitor SB431542, Rho kinase inhibitor Y27632, and WNT activator CHIR99021 yields enhanced functional restoration compared to single factor treatments in both engineered and mouse myocardial infarction model. This engineered heart tissue repair model effectively captures the phased remodeling following myocardial infarction, providing a crucial platform for discovering therapeutic targets for ischemic heart disease.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 3.458976117755745,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37128899",
+   "doi": "10.1161/CIRCULATIONAHA.122.062660",
+   "title": "CIB2 Is a Novel Endogenous Repressor of Atrial Remodeling.",
+   "year": 2023,
+   "journal": "Circulation",
+   "iso": "Circulation",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang Y",
+    "Wang J",
+    "Shi L",
+    "Chen X"
+   ],
+   "abstract": "Atrial fibrillation (AF) is a highly prevalent condition that can cause or exacerbate heart failure, is an important risk factor for stroke, and is associated with pronounced morbidity and death. Genes uniquely expressed in the atria are known to be essential for maintaining atrial structure and function. Atrial tissue remodeling contributes to arrhythmia recurrence and maintenance. However, the mechanism underlying atrial remodeling remains poorly understood. This study was designed to investigate whether other uncharacterized atrial specific genes play important roles in atrial physiology and arrhythmogenesis. RNA-sequencing analysis was used to identify atrial myocyte specific and angiotensin II-responsive genes. Genetically modified, cardiomyocyte-specific mouse models (knockout and overexpression) were generated. In vivo and in vitro electrophysiological, histology, and biochemical analyses were performed to determine the consequences of CIB2 (calcium and integrin binding family member 2 protein) gain and loss of function in the atrium. Using RNA-sequencing analysis, we identified CIB2 as an atrial-enriched protein that is significantly downregulated in the left atria of patients with AF and mouse models of AF from angiotensin II infusion or pressure overload. Using cardiomyocyte-specific Cib2 knockout (Cib2-/-) and atrial myocyte-specific Cib2-overexpressing mouse models, we found that loss of Cib2 enhances AF occurrence, prolongs AF duration, and correlates with a significant increase in atrial fibrosis under stress. Conversely, Cib2 overexpression mitigates AF occur",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 20,
+   "rcr": 1.8682220933434224,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36595632",
+   "doi": "10.1161/CIRCEP.122.011466",
+   "title": "Chronic Kidney Disease Induces Proarrhythmic Remodeling.",
+   "year": 2023,
+   "journal": "Circulation. Arrhythmia and electrophysiology",
+   "iso": "Circ Arrhythm Electrophysiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "King BMN",
+    "Mintz S",
+    "Lin X",
+    "Morley GE"
+   ],
+   "abstract": "Patients with chronic kidney disease (CKD) are at increased risk of developing cardiac arrhythmogenesis and sudden cardiac death; however, the basis for this association is incompletely known. Here, using murine models of CKD, we examined interactions between kidney disease progression and structural, electrophysiological, and molecular cardiac remodeling. C57BL/6 mice with adenine supplemented in their diet developed progressive CKD. Electrocardiographically, CKD mice developed significant QT prolongation and episodes of bradycardia. Optical mapping of isolated-perfused hearts using voltage-sensitive dyes revealed significant prolongation of action potential duration with no change in epicardial conduction velocity. Patch-clamp studies of isolated ventricular cardiomyocytes revealed changes in sodium and potassium currents consistent with action potential duration prolongation. Global transcriptional profiling identified dysregulated expression of cellular stress response proteins RBM3 (RNA-binding motif protein 3) and CIRP (cold-inducible RNA-binding protein) that may underlay the ion channel remodeling. Unexpectedly, we found that female sex is a protective factor in the progression of CKD and its cardiac sequelae. Our data provide novel insights into the association between CKD and pathologic proarrhythmic cardiac remodeling. Cardiac cellular stress response pathways represent potential targets for pharmacologic intervention for CKD-induced heart rhythm disorders.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 20,
+   "rcr": 2.318618663273877,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34434970",
+   "doi": "10.3389/fcvm.2021.662410",
+   "title": "Electrophysiological and Molecular Mechanisms of Sinoatrial Node Mechanosensitivity.",
+   "year": 2021,
+   "journal": "Frontiers in cardiovascular medicine",
+   "iso": "Front Cardiovasc Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Turner D",
+    "Kang C",
+    "Mesirca P",
+    "Hong J"
+   ],
+   "abstract": "The understanding of the electrophysiological mechanisms that underlie mechanosensitivity of the sinoatrial node (SAN), the primary pacemaker of the heart, has been evolving over the past century. The heart is constantly exposed to a dynamic mechanical environment; as such, the SAN has numerous canonical and emerging mechanosensitive ion channels and signaling pathways that govern its ability to respond to both fast (within second or on beat-to-beat manner) and slow (minutes) timescales. This review summarizes the effects of mechanical loading on the SAN activity and reviews putative candidates, including fast mechanoactivated channels (Piezo, TREK, and BK) and slow mechanoresponsive ion channels [including volume-regulated chloride channels and transient receptor potential (TRP)], as well as the components of mechanochemical signal transduction, which may contribute to SAN mechanosensitivity. Furthermore, we examine the structural foundation for both mechano-electrical and mechanochemical signal transduction and discuss the role of specialized membrane nanodomains, namely, caveolae, in mechanical regulation of both membrane and calcium clock components of the so-called coupled-clock pacemaker system responsible for SAN automaticity. Finally, we emphasize how these mechanically activated changes contribute to the pathophysiology of SAN dysfunction and discuss controversial areas necessitating future investigations. Though the exact mechanisms of SAN mechanosensitivity are currently unknown, identification of such components, their impact into SAN pacemaking, and pathologica",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 18,
+   "rcr": 1.2549829899430194,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36332480",
+   "doi": "10.1016/j.bbrc.2022.10.036",
+   "title": "Pinocembrin alleviates the susceptibility to atrial fibrillation in isoproterenol-induced rats.",
+   "year": 2022,
+   "journal": "Biochemical and biophysical research communications",
+   "iso": "Biochem Biophys Res Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu Z",
+    "Chen X",
+    "Ye T",
+    "Wan W"
+   ],
+   "abstract": "Inflammation can contribute to the initiation and progression of atrial fibrillation (AF), and pinocembrin can suppress downstream inflammatory cytokine production by inhibiting the inflammation pathway. In our previous studies, pinocembrin was also beneficial in ameliorating cardiac arrhythmia in different models of rats, such as depression, myocardial infarction, and heart failure. This study aims to investigate the effect of pinocembrin on the susceptibility to AF in isoproterenol-induced rats. Rats were randomly divided into four groups. Pinocembrin was injected through the tail vein. Isoproterenol was treated by intraperitoneal injection for one week (5 mg/kg/day). We evaluated the susceptibility to AF by atrial electrophysiological experiments. Masson staining was used to evaluate the fibrosis area. The protein levels of connexin (Cx) 40, Cav1.2, Kv4.2, collagen I, collagen III, α-SMA, transforming growth factor (TGF)-β, NLRP3, caspase 1, and interleukin (IL)-1β were detected by western blot. Our data demonstrated that pinocembrin could prolong the atrial effective refractory period (ERP) and action potential duration (APD), and decrease AF inducibility. Isoproterenol increased the expression of Cav1.2 and Kv4.2 ion channels whereas pinocembrin could alleviate this change. Pinocembrin could reduce the fibrosis area, fibrosis-related protein collagen I, collagen III, α-SMA, and TGF-β and upregulate gap junction protein Cx40. In addition, pinocembrin reduced the expression of NLRP3, caspase 1, and IL-1β. Our study indicated that pinocembrin was beneficial to alleviate a",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 0.6675546158117576,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41707992",
+   "doi": "10.1016/j.ijrobp.2026.02.203",
+   "title": "Sacubitril/Valsartan as a Cardiac Radioprotector.",
+   "year": 2026,
+   "journal": "International journal of radiation oncology, biology, physics",
+   "iso": "Int J Radiat Oncol Biol Phys",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ghita-Pettigrew M",
+    "Kerr BN",
+    "Brown KH",
+    "Karuna N"
+   ],
+   "abstract": "The role of the natriuretic peptides in radiation heart injury (RHI) has not been thoroughly examined. Pharmacologic modulation of the natriuretic peptide system with sacubitril/valsartan (sac/val) has led to improvements in heart failure therapy, and preliminary data suggest that RHI is associated with decreased atrial natriuretic peptide (ANP). In this study, we assessed sac/val as a radioprotector in a partial-heart irradiation mouse model and explored preliminary trends in patients receiving thoracic irradiation. Female 8-10-week-old C57BL/6J mice were randomly assigned to receive sham irradiation, with or without sac/val, or irradiation with or without sac/val. The superior two-thirds of the heart was exposed to 20 Gy of x-rays using a small animal radiation research platform. Cardiac function was assessed at 10-week intervals over 30 weeks by transthoracic echocardiography and electrocardiography. Plasma levels of ANP were analyzed at 30 weeks. Small retrospective clinical series were undertaken in patients undergoing thoracic radiation therapy, to assess ANP dynamics and sac/val safety. At 30 weeks, irradiated mice that received sac/val exhibited a marked improvement in structural remodeling, systolic longitudinal strain, diastolic function, and electrophysiological parameters, compared with irradiated animals that did not receive sac/val. Functional sparing with sac/val was detectable as early as 10 weeks postirradiation by global longitudinal strain. Animals and patients tolerated the combination of sac/val with radiation without additional adverse effects. NT-proA",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

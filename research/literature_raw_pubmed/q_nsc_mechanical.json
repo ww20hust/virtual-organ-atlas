@@ -1,0 +1,300 @@
+{
+ "query": "mechanical cues stiffness neural stem cell differentiation",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "37518181",
+   "doi": "10.1038/s41392-023-01501-9",
+   "title": "Cellular mechanotransduction in health and diseases: from molecular mechanism to therapeutic targets.",
+   "year": 2023,
+   "journal": "Signal transduction and targeted therapy",
+   "iso": "Signal Transduct Target Ther",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Di X",
+    "Gao X",
+    "Peng L",
+    "Ai J"
+   ],
+   "abstract": "Cellular mechanotransduction, a critical regulator of numerous biological processes, is the conversion from mechanical signals to biochemical signals regarding cell activities and metabolism. Typical mechanical cues in organisms include hydrostatic pressure, fluid shear stress, tensile force, extracellular matrix stiffness or tissue elasticity, and extracellular fluid viscosity. Mechanotransduction has been expected to trigger multiple biological processes, such as embryonic development, tissue repair and regeneration. However, prolonged excessive mechanical stimulation can result in pathological processes, such as multi-organ fibrosis, tumorigenesis, and cancer immunotherapy resistance. Although the associations between mechanical cues and normal tissue homeostasis or diseases have been identified, the regulatory mechanisms among different mechanical cues are not yet comprehensively illustrated, and no effective therapies are currently available targeting mechanical cue-related signaling. This review systematically summarizes the characteristics and regulatory mechanisms of typical mechanical cues in normal conditions and diseases with the updated evidence. The key effectors responding to mechanical stimulations are listed, such as Piezo channels, integrins, Yes-associated protein (YAP) /transcriptional coactivator with PDZ-binding motif (TAZ), and transient receptor potential vanilloid 4 (TRPV4). We also reviewed the key signaling pathways, therapeutic targets and cutting-edge clinical applications of diseases related to mechanical cues.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 564,
+   "rcr": 60.78894603678095,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 60.8"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32051585",
+   "doi": "10.1038/s41586-020-1998-1",
+   "title": "Mechanical regulation of glycolysis via cytoskeleton architecture.",
+   "year": 2020,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Park JS",
+    "Burckhardt CJ",
+    "Lazcano R",
+    "Solis LM"
+   ],
+   "abstract": "The mechanics of the cellular microenvironment continuously modulates cell functions such as growth, survival, apoptosis, differentiation and morphogenesis via cytoskeletal remodelling and actomyosin contractility1-3. Although all of these processes consume energy4,5, it is unknown whether and how cells adapt their metabolic activity to variable mechanical cues. Here we report that the transfer of human bronchial epithelial cells from stiff to soft substrates causes a downregulation of glycolysis via proteasomal degradation of the rate-limiting metabolic enzyme phosphofructokinase (PFK). PFK degradation is triggered by the disassembly of stress fibres, which releases the PFK-targeting E3 ubiquitin ligase tripartite motif (TRIM)-containing protein 21 (TRIM21). Transformed non-small-cell lung cancer cells, which maintain high glycolytic rates regardless of changing environmental mechanics, retain PFK expression by downregulating TRIM21, and by sequestering residual TRIM21 on a stress-fibre subset that is insensitive to substrate stiffness. Our data reveal a mechanism by which glycolysis responds to architectural features of the actomyosin cytoskeleton, thus coupling cell metabolism to the mechanical properties of the surrounding tissue. These processes enable normal cells to tune energy production in variable microenvironments, whereas the resistance of the cytoskeleton in response to mechanical cues enables the persistence of high glycolytic rates in cancer cells despite constant alterations of the tumour tissue.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 483,
+   "rcr": 20.05544100604544,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38238471",
+   "doi": "10.1038/s41568-023-00656-5",
+   "title": "Linking cell mechanical memory and cancer metastasis.",
+   "year": 2024,
+   "journal": "Nature reviews. Cancer",
+   "iso": "Nat Rev Cancer",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cambria E",
+    "Coughlin MF",
+    "Floryan MA",
+    "Offeddu GS"
+   ],
+   "abstract": "Metastasis causes most cancer-related deaths; however, the efficacy of anti-metastatic drugs is limited by incomplete understanding of the biological mechanisms that drive metastasis. Focusing on the mechanics of metastasis, we propose that the ability of tumour cells to survive the metastatic process is enhanced by mechanical stresses in the primary tumour microenvironment that select for well-adapted cells. In this Perspective, we suggest that biophysical adaptations favourable for metastasis are retained via mechanical memory, such that the extent of memory is influenced by both the magnitude and duration of the mechanical stress. Among the mechanical cues present in the primary tumour microenvironment, we focus on high matrix stiffness to illustrate how it alters tumour cell proliferation, survival, secretion of molecular factors, force generation, deformability, migration and invasion. We particularly centre our discussion on potential mechanisms of mechanical memory formation and retention via mechanotransduction and persistent epigenetic changes. Indeed, we propose that the biophysical adaptations that are induced by this process are retained throughout the metastatic process to improve tumour cell extravasation, survival and colonization in the distant organ. Deciphering mechanical memory mechanisms will be key to discovering a new class of anti-metastatic drugs.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 165,
+   "rcr": 19.268873632747585,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34638470",
+   "doi": "10.3390/cancers13194987",
+   "title": "Mechanical Aspects of Angiogenesis.",
+   "year": 2021,
+   "journal": "Cancers",
+   "iso": "Cancers (Basel)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kretschmer M",
+    "Rüdiger D",
+    "Zahler S"
+   ],
+   "abstract": "Angiogenesis is of high clinical relevance as it plays a crucial role in physiological (e.g., tissue regeneration) and pathological processes (e.g., tumor growth). Besides chemical signals, such as VEGF, the relationship between cells and the extracellular matrix (ECM) can influence endothelial cell behavior during angiogenesis. Previously, in terms of the connection between angiogenesis and mechanical factors, researchers have focused on shear forces due to blood flow. However, it is becoming increasingly important to include the direct influence of the ECM on biological processes, such as angiogenesis. In this context, we focus on the stiffness of the surrounding ECM and the adhesion of cells to the ECM. Furthermore, we highlight the mechanical cues during the main stages of angiogenesis: cell migration, tip and stalk cells, and vessel stabilization. It becomes clear that the different stages of angiogenesis require various chemical and mechanical cues to be modulated by/modulate the stiffness of the ECM. Thus, changes of the ECM during tumor growth represent additional potential dysregulations of angiogenesis in addition to erroneous biochemical signals. This awareness could be the basis of therapeutic approaches to counteract specific processes in tumor angiogenesis.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 124,
+   "rcr": 8.039324593747876,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 8.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33922651",
+   "doi": "10.3390/cells10050994",
+   "title": "Mechanosensitive Regulation of Fibrosis.",
+   "year": 2021,
+   "journal": "Cells",
+   "iso": "Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yang S",
+    "Plotnikov SV"
+   ],
+   "abstract": "Cells in the human body experience and integrate a wide variety of environmental cues. A growing interest in tissue mechanics in the past four decades has shown that the mechanical properties of tissue drive key biological processes and facilitate disease development. However, tissue stiffness is not only a potent behavioral cue, but also a product of cellular signaling activity. This review explores both roles of tissue stiffness in the context of inflammation and fibrosis, and the important molecular players driving such processes. During inflammation, proinflammatory cytokines upregulate tissue stiffness by increasing hydrostatic pressure, ECM deposition, and ECM remodeling. As the ECM stiffens, cells involved in the immune response employ intricate molecular sensors to probe and alter their mechanical environment, thereby facilitating immune cell recruitment and potentiating the fibrotic phenotype. This powerful feedforward loop raises numerous possibilities for drug development and warrants further investigation into the mechanisms specific to different fibrotic diseases.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 46,
+   "rcr": 2.804334075231986,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40997217",
+   "doi": "10.1126/science.adl1988",
+   "title": "Mechanosensitive genomic enhancers potentiate the cellular response to matrix stiffness.",
+   "year": 2025,
+   "journal": "Science (New York, N.Y.)",
+   "iso": "Science",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cosgrove BD",
+    "Bounds LR",
+    "Taylor CK",
+    "Su AL"
+   ],
+   "abstract": "Epigenetic control of gene expression and cellular phenotype is influenced by changes in the local microenvironment, yet how mechanical cues precisely influence epigenetic state to regulate transcription remains largely unmapped. In this study, we combined genome-wide epigenome profiling, epigenome editing, and phenotypic and single-cell RNA sequencing CRISPR screening to identify a class of genomic enhancers that responds to the mechanical microenvironment. These \"mechanoenhancers\" can be preferentially activated on either soft or stiff extracellular matrix contexts and regulate transcription to influence critical cell functions including apoptosis, adhesion, proliferation, and migration. Epigenetic editing of mechanoenhancers reprograms the cellular response to the mechanical microenvironment and modulates the activation of disease-related genes in lung fibroblasts from healthy and fibrotic donors. Epigenetic editing of mechanoenhancers holds potential for precise targeting of mechanically driven diseases.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 29,
+   "rcr": 6.227694844227893,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32848617",
+   "doi": "10.3389/fncel.2020.00222",
+   "title": "Mechanosensitivity of Human Oligodendrocytes.",
+   "year": 2020,
+   "journal": "Frontiers in cellular neuroscience",
+   "iso": "Front Cell Neurosci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Espinosa-Hoyos D",
+    "Burstein SR",
+    "Cha J",
+    "Jain T"
+   ],
+   "abstract": "Oligodendrocytes produce and repair myelin, which is critical for the integrity and function of the central nervous system (CNS). Oligodendrocyte and oligodendrocyte progenitor cell (OPC) biology is modulated in vitro by mechanical cues within the magnitudes observed in vivo. In some cases, these cues are sufficient to accelerate or inhibit terminal differentiation of murine oligodendrocyte progenitors. However, our understanding of oligodendrocyte lineage mechanobiology has been restricted primarily to animal models to date, due to the inaccessibility and challenges of human oligodendrocyte cell culture. Here, we probe the mechanosensitivity of human oligodendrocyte lineage cells derived from human induced pluripotent stem cells. We target phenotypically distinct stages of the human oligodendrocyte lineage and quantify the effect of substratum stiffness on cell migration and differentiation, within the range documented in vivo. We find that human oligodendrocyte lineage cells exhibit mechanosensitive migration and differentiation. Further, we identify two patterns of human donor line-dependent mechanosensitive differentiation. Our findings illustrate the variation among human oligodendrocyte responses, otherwise not captured by animal models, that are important for translational research. Moreover, these findings highlight the importance of studying glia under conditions that better approximate in vivo mechanical cues. Despite significant progress in human oligodendrocyte derivation methodology, the extended duration, low yield, and low selectivity of human-induced pluripo",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 16,
+   "rcr": 0.7975508550368986,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41151627",
+   "doi": "10.1016/j.jare.2025.10.041",
+   "title": "Matrix stiffness drives squamous cell carcinoma progression via a Piezo1-mediated mechanotransduction feedback loop.",
+   "year": 2026,
+   "journal": "Journal of advanced research",
+   "iso": "J Adv Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jiang Z",
+    "Xu Y",
+    "Wang Y",
+    "Dong Z"
+   ],
+   "abstract": "Squamous cell carcinoma (SCC) is one of the most frequent solid tumor accounting for more than one million cancer deaths annually. Emerging evidence highlights the critical role of mechanical signaling in tumor progression, yet the mechanobiological interplay between extracellular matrix (ECM) stiffness and SCC pathogenesis remains poorly understood. This study aimed to investigate how matrix stiffness drives SCC progression via Piezo1-mediated mechanotransduction and its clinical implications. Atomic force microscopy quantified tissue stiffness in human cutaneous, oral, and lung SCC samples. Spatial transcriptomics and single-cell RNA sequencing (scRNA-seq) analyzed ECM- and mechanoreceptor-related gene expression. In vitro models using tunable-stiffness gels assessed SCC cell proliferation, invasion, and Piezo1/YAP activity. Xenograft models evaluated Piezo1's role in tumor growth and stiffness regulation. Clinical correlation studies analyzed Piezo1 expression and outcomes in a cutaneous SCC cohort (n = 53). SCC tissues exhibited elevated stiffness compared to adjacent normal tissues. Stiff matrices activated Piezo1, promoting proliferation and invasion in SCC cells via a non-canonical Hippo pathway involving RCC2. Piezo1 knockdown reduced tumor growth and stiffness in vivo. Mechanistically, Piezo1 activation induced TGFβ1 secretion, driving fibroblast-to-myofibroblast transition and collagen deposition, thereby reinforcing matrix stiffness. Clinically, high Piezo1 expression correlated with poor differentiation (p = 0.0034), recurrence (p = 0.047), and shorter disease-f",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 14,
+   "rcr": 6.952625859930844,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 7.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32455794",
+   "doi": "10.3390/cells9051282",
+   "title": "Integrating Biophysics in Toxicology.",
+   "year": 2020,
+   "journal": "Cells",
+   "iso": "Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Del Favero G",
+    "Kraegeloh A"
+   ],
+   "abstract": "Integration of biophysical stimulation in test systems is established in diverse branches of biomedical sciences including toxicology. This is largely motivated by the need to create novel experimental setups capable of reproducing more closely in vivo physiological conditions. Indeed, we face the need to increase predictive power and experimental output, albeit reducing the use of animals in toxicity testing. In vivo, mechanical stimulation is essential for cellular homeostasis. In vitro, diverse strategies can be used to model this crucial component. The compliance of the extracellular matrix can be tuned by modifying the stiffness or through the deformation of substrates hosting the cells via static or dynamic strain. Moreover, cells can be cultivated under shear stress deriving from the movement of the extracellular fluids. In turn, introduction of physical cues in the cell culture environment modulates differentiation, functional properties, and metabolic competence, thus influencing cellular capability to cope with toxic insults. This review summarizes the state of the art of integration of biophysical stimuli in model systems for toxicity testing, discusses future challenges, and provides perspectives for the further advancement of in vitro cytotoxicity studies.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 0.4110420306686718,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42013804",
+   "doi": "10.1016/j.cub.2026.03.005",
+   "title": "Synthetic mechanobiology.",
+   "year": 2026,
+   "journal": "Current biology : CB",
+   "iso": "Curr Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ngo JT"
+   ],
+   "abstract": "Cells do not simply endure mechanical forces - they generate, transmit, and interpret them as biological signals. From membrane tension and receptor pulling to substrate stiffness and fluid shear, physical inputs shape migration, differentiation, immune function, and tissue organization. Whereas mechanobiology seeks to understand how living systems read these cues, synthetic mechanobiology treats mechanoregulatory pathways as an input-output relationship that can be deliberately programmed. Integrating tools from synthetic biology with mechanobiological principles, this emerging field reframes force-sensing as a design problem in which mechanical signaling is rewired to achieve useful outcomes - and in which the act of rewiring can itself serve as a powerful investigational strategy. Here, I survey the molecular mechanisms of mechanosensing, describe their use as modular mechanogenetic parts, and discuss applications and open challenges. The long-term vision is to build engineered cells that not only read tissue mechanics but act on them, turning the physical signatures of disease into precise, locally delivered therapeutic programs.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

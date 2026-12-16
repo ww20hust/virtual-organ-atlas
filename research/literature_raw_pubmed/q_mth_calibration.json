@@ -1,0 +1,299 @@
+{
+ "query": "calibration uncertainty regression neural network",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32570223",
+   "doi": "10.1088/1361-6560/ab9efc",
+   "title": "Improving depth-of-interaction resolution in pixellated PET detectors using neural networks.",
+   "year": 2020,
+   "journal": "Physics in medicine and biology",
+   "iso": "Phys Med Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zatcepin A",
+    "Pizzichemi M",
+    "Polesel A",
+    "Paganoni M"
+   ],
+   "abstract": "Parallax error is a common issue in high-resolution preclinical positron emission tomography (PET) scanners as well as in clinical scanners that have a long axial field of view (FOV), which increases estimation uncertainty of the annihilation position and therefore degrades the spatial resolution. A way to address this issue is depth-of-interaction (DOI) estimation. In this work we propose two machine learning-based algorithms, a dense and a convolutional neural network (NN), as well as a multiple linear regression (MLR)-based method to estimate DOI in depolished PET detector arrays with single-sided readout. The algorithms were tested on an 8× 8 array of 1.53× 1.53× 15 mm3 crystals and a 4× 4 array of 3.1× 3.1× 15 mm3 crystals, both made of Ce:LYSO scintillators and coupled to a 4× 4 array of 3× 3 mm3 silicon photomultipliers (SiPMs). Using the conventional linear DOI estimation method resulted in an average DOI resolution of 3.76 mm and 3.51 mm FWHM for the 8× 8 and the 4× 4 arrays, respectively. Application of MLR outperformed the conventional method with average DOI resolutions of 3.25 mm and 3.33 mm FWHM, respectively. Using the machine learning approaches further improved the DOI resolution, to an average DOI resolution of 2.99 mm and 3.14 mm FWHM, respectively, and additionally improved the uniformity of the DOI resolution in both arrays. Lastly, preliminary results obtained by using only a section of the crystal array for training showed that the NN-based methods could be used to reduce the number of calibration steps required for each detector array.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 16,
+   "rcr": 1.1040436217106493,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34624770",
+   "doi": "10.1016/j.compmedimag.2021.101994",
+   "title": "Uncertainty-aware body composition analysis with deep regression ensembles on UK Biobank MRI.",
+   "year": 2021,
+   "journal": "Computerized medical imaging and graphics : the official journal of the Computerized Medical Imaging Society",
+   "iso": "Comput Med Imaging Graph",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Langner T",
+    "Gustafsson FK",
+    "Avelin B",
+    "Strand R"
+   ],
+   "abstract": "Along with rich health-related metadata, medical images have been acquired for over 40,000 male and female UK Biobank participants, aged 44-82, since 2014. Phenotypes derived from these images, such as measurements of body composition from MRI, can reveal new links between genetics, cardiovascular disease, and metabolic conditions. In this work, six measurements of body composition and adipose tissues were automatically estimated by image-based, deep regression with ResNet50 neural networks from neck-to-knee body MRI. Despite the potential for high speed and accuracy, these networks produce no output segmentations that could indicate the reliability of individual measurements. The presented experiments therefore examine uncertainty quantification with mean-variance regression and ensembling to estimate individual measurement errors and thereby identify potential outliers, anomalies, and other failure cases automatically. In 10-fold cross-validation on data of about 8500 subjects, mean-variance regression and ensembling showed complementary benefits, reducing the mean absolute error across all predictions by 12%. Both improved the calibration of uncertainties and their ability to identify high prediction errors. With intra-class correlation coefficients (ICC) above 0.97, all targets except the liver fat content yielded relative measurement errors below 5%. Testing on another 1000 subjects showed consistent performance, and the method was finally deployed for inference to 30,000 subjects with missing reference values. The results indicate that deep regression ensembles could ",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 0.6126129011260489,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32764710",
+   "doi": "10.1038/s41370-020-0255-x",
+   "title": "Using a network of lower-cost monitors to identify the influence of modifiable factors driving spatial patterns in fine particulate matter concentrations in an urban environment.",
+   "year": 2020,
+   "journal": "Journal of exposure science & environmental epidemiology",
+   "iso": "J Expo Sci Environ Epidemiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rose Eilenberg S",
+    "Subramanian R",
+    "Malings C",
+    "Hauryliuk A"
+   ],
+   "abstract": "There is substantial interest in using networks of lower-cost air quality sensors to characterize urban population exposure to fine particulate matter mass (PM2.5). However, sensor uncertainty is a concern with these monitors. (1) Quantify the uncertainty of lower-cost PM2.5 sensors; (2) Use the high spatiotemporal resolution of a lower-cost sensor network to quantify the contribution of different modifiable and non-modifiable factors to urban PM2.5. A network of 64 lower-cost monitors was deployed across Pittsburgh, PA, USA. Measurement and sampling uncertainties were quantified by comparison to local reference monitors. Data were sorted by land-use characteristics, time of day, and wind direction. Careful calibration, temporal averaging, and reference site corrections reduced sensor uncertainty to 1 μg/m3, ~10% of typical long-term average PM2.5 concentrations in Pittsburgh. Episodic and long-term enhancements to urban PM2.5 due to a nearby large metallurgical coke manufacturing facility were 1.6 ± 0.36 μg/m3 and 0.3 ± 0.2 μg/m3, respectively. Daytime land-use regression models identified restaurants as an important local contributor to urban PM2.5. PM2.5 above EPA and WHO daily health standards was observed at several sites across the city. With proper management, a large network of lower-cost sensors can identify statistically significant trends and factors in urban exposure.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 0.5915609942894794,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34098793",
+   "doi": "10.1177/0272989X211016307",
+   "title": "Choosing a Metamodel of a Simulation Model for Uncertainty Quantification.",
+   "year": 2022,
+   "journal": "Medical decision making : an international journal of the Society for Medical Decision Making",
+   "iso": "Med Decis Making",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "de Carvalho TM",
+    "van Rosmalen J",
+    "Wolff HB",
+    "Koffijberg H"
+   ],
+   "abstract": "Metamodeling may substantially reduce the computational expense of individual-level state transition simulation models (IL-STM) for calibration, uncertainty quantification, and health policy evaluation. However, because of the lack of guidance and readily available computer code, metamodels are still not widely used in health economics and public health. In this study, we provide guidance on how to choose a metamodel for uncertainty quantification. We built a simulation study to evaluate the prediction accuracy and computational expense of metamodels for uncertainty quantification using life-years gained (LYG) by treatment as the IL-STM outcome. We analyzed how metamodel accuracy changes with the characteristics of the simulation model using a linear model (LM), Gaussian process regression (GP), generalized additive models (GAMs), and artificial neural networks (ANNs). Finally, we tested these metamodels in a case study consisting of a probabilistic analysis of a lung cancer IL-STM. In a scenario with low uncertainty in model parameters (i.e., small confidence interval), sufficient numbers of simulated life histories, and simulation model runs, commonly used metamodels (LM, ANNs, GAMs, and GP) have similar, good accuracy, with errors smaller than 1% for predicting LYG. With a higher level of uncertainty in model parameters, the prediction accuracy of GP and ANN is superior to LM. In the case study, we found that in the worst case, the best metamodel had an error of about 2.1%. To obtain good prediction accuracy, in an efficient way, we recommend starting with LM, and if the",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 0.5380589322287387,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38560526",
+   "doi": "10.1093/pnasnexus/pgae063",
+   "title": "Inferring networks from time series: A neural approach.",
+   "year": 2024,
+   "journal": "PNAS nexus",
+   "iso": "PNAS Nexus",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gaskin T",
+    "Pavliotis GA",
+    "Girolami M"
+   ],
+   "abstract": "Network structures underlie the dynamics of many complex phenomena, from gene regulation and foodwebs to power grids and social media. Yet, as they often cannot be observed directly, their connectivities must be inferred from observations of the dynamics to which they give rise. In this work, we present a powerful computational method to infer large network adjacency matrices from time series data using a neural network, in order to provide uncertainty quantification on the prediction in a manner that reflects both the degree to which the inference problem is underdetermined as well as the noise on the data. This is a feature that other approaches have hitherto been lacking. We demonstrate our method's capabilities by inferring line failure locations in the British power grid from its response to a power cut, providing probability densities on each edge and allowing the use of hypothesis testing to make meaningful probabilistic statements about the location of the cut. Our method is significantly more accurate than both Markov-chain Monte Carlo sampling and least squares regression on noisy data and when the problem is underdetermined, while naturally extending to the case of nonlinear dynamics, which we demonstrate by learning an entire cost matrix for a nonlinear model of economic activity in Greater London. Not having been specifically engineered for network inference, this method in fact represents a general parameter estimation scheme that is applicable to any high-dimensional parameter space.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 0.9285020784574649,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35754923",
+   "doi": "",
+   "title": "Estimating Uncertainty Intervals from Collaborating Networks.",
+   "year": 2021,
+   "journal": "Journal of machine learning research : JMLR",
+   "iso": "J Mach Learn Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhou T",
+    "Li Y",
+    "Wu Y",
+    "Carlson D"
+   ],
+   "abstract": "Effective decision making requires understanding the uncertainty inherent in a prediction. In regression, this uncertainty can be estimated by a variety of methods; however, many of these methods are laborious to tune, generate overconfident uncertainty intervals, or lack sharpness (give imprecise intervals). We address these challenges by proposing a novel method to capture predictive distributions in regression by defining two neural networks with two distinct loss functions. Specifically, one network approximates the cumulative distribution function, and the second network approximates its inverse. We refer to this method as Collaborating Networks (CN). Theoretical analysis demonstrates that a fixed point of the optimization is at the idealized solution, and that the method is asymptotically consistent to the ground truth distribution. Empirically, learning is straightforward and robust. We benchmark CN against several common approaches on two synthetic and six real-world datasets, including forecasting A1c values in diabetic patients from electronic health records, where uncertainty is critical. In the synthetic data, the proposed approach essentially matches ground truth. In the real-world datasets, CN improves results on many performance metrics, including log-likelihood estimates, mean absolute errors, coverage estimates, and prediction interval widths.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 0.2981369353731036,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40465796",
+   "doi": "10.1371/journal.pcbi.1013133",
+   "title": "DeepDeconUQ estimates malignant cell fraction prediction intervals in bulk RNA-seq tissue.",
+   "year": 2025,
+   "journal": "PLoS computational biology",
+   "iso": "PLoS Comput Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Huang J",
+    "Du Y",
+    "Kelly KR",
+    "Lv J"
+   ],
+   "abstract": "Accurate estimation of malignant cell fractions in tissues plays a critical role in cancer diagnosis, prognosis, and subsequent treatment decisions. However, most currently available methods provide only point estimates, neglecting the quantification of uncertainties, which is essential for both clinical and research applications. This study introduces DeepDeconUQ, a deep neural network model developed to estimate prediction intervals for malignant cell fractions based on bulk RNA-seq data. This approach addresses limitations in current malignant cell fraction estimation methods by integrating uncertainty quantification into predictions of cancer cell fractions. DeepDeconUQ leverages single-cell RNA sequencing (scRNA-seq) data in conjunction with conformalized quantile regression to produce reliable prediction intervals. The model trains a quantile regression neural network to establish upper and lower bounds for cancer cell proportions, followed by a calibration step that refines these intervals to ensure both statistical validity (coverage probability) and discrimination (narrow intervals). Benchmark analyses indicate that DeepDeconUQ consistently surpasses existing methods, achieving high coverage accuracy with tight prediction intervals across simulated and real cancer datasets. The robustness of DeepDeconUQ is further demonstrated by its resilience to various gene expression perturbations. The DeepDeconUQ method is publicly accessible at https://github.com/jiaweih14/DeepDeconUQ.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.15099817085450648,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33798514",
+   "doi": "10.1016/j.envres.2021.111087",
+   "title": "Soil erosion modelling: A bibliometric analysis.",
+   "year": 2021,
+   "journal": "Environmental research",
+   "iso": "Environ Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bezak N",
+    "Mikoš M",
+    "Borrelli P",
+    "Alewell C"
+   ],
+   "abstract": "Soil erosion can present a major threat to agriculture due to loss of soil, nutrients, and organic carbon. Therefore, soil erosion modelling is one of the steps used to plan suitable soil protection measures and detect erosion hotspots. A bibliometric analysis of this topic can reveal research patterns and soil erosion modelling characteristics that can help identify steps needed to enhance the research conducted in this field. Therefore, a detailed bibliometric analysis, including investigation of collaboration networks and citation patterns, should be conducted. The updated version of the Global Applications of Soil Erosion Modelling Tracker (GASEMT) database contains information about citation characteristics and publication type. Here, we investigated the impact of the number of authors, the publication type and the selected journal on the number of citations. Generalized boosted regression tree (BRT) modelling was used to evaluate the most relevant variables related to soil erosion modelling. Additionally, bibliometric networks were analysed and visualized. This study revealed that the selection of the soil erosion model has the largest impact on the number of publication citations, followed by the modelling scale and the publication's CiteScore. Some of the other GASEMT database attributes such as model calibration and validation have negligible influence on the number of citations according to the BRT model. Although it is true that studies that conduct calibration, on average, received around 30% more citations, than studies where calibration was not performed. More",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 15,
+   "rcr": 1.3166422051058628,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33253060",
+   "doi": "10.1089/sur.2020.354",
+   "title": "Neural Network Model to Detect Long-Term Skin and Soft Tissue Infection after Hernia Repair.",
+   "year": 2021,
+   "journal": "Surgical infections",
+   "iso": "Surg Infect (Larchmt)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "O'Brien WJ",
+    "Ramos RD",
+    "Gupta K",
+    "Itani KMF"
+   ],
+   "abstract": "Background: Skin and soft tissue infection (SSTI) after hernia surgery is infrequent yet catastrophic and is associated with mesh infection, interventions, and hernia recurrence. Although hernia repair is one of the most common general surgery procedures, uncertainty persists regarding incidence of long-term infections. Our goal is to develop a machine learning regression model that detects the occurrence of long-term hernia-associated SSTI. Patients and Methods: The data set consisted of veterans receiving hernia repair with implanted synthetic mesh during 2008-2015. The outcome of interest was occurrence of SSTI related to the index hernia surgery over a five-year follow-up. A neural network regression was fit on a medical record reviewed sample, then applied to the study population. Results: The study population was 96,435 surgeries, of which 76,886 (79.7%) were inguinal, 11,177 (11.6%) were umbilical, and 8,372 (8.7%) were ventral. In the training set, 40 patients had SSTI probability ≥90%, of whom 38 (95%) had a true SSTI. In 249 patients with SSTI probability <10%, only five (2%) patients had a true SSTI. In the testing set, nine patients were assigned a probability >90% and all were true-positives. In 100 patients with probability <10%, only two (2%) patients had a true infection. C-statistics were 0.929 in the training set and 0.901 in the testing set. Conclusions: The model showed excellent discrimination between those with and without infection and had good calibration. The model could be used to reduce the cost of detecting long-term infections.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 1.01579055728805,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37979612",
+   "doi": "10.1016/j.jtbi.2023.111671",
+   "title": "Network-based uncertainty quantification for mathematical models in epidemiology.",
+   "year": 2024,
+   "journal": "Journal of theoretical biology",
+   "iso": "J Theor Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rahnsch B",
+    "Taghizadeh L"
+   ],
+   "abstract": "After the new Coronavirus disease (COVID-19) emerged in the end of January 2020 in Germany, a large number of individuals suffered from severe symptoms and eventually needed intensive care in hospitals. Due to the rapid spread of the disease, the number of deceased individuals increased as well, which is a motivation to prevent as many new infections as possible. Therefore, the knowledge about the current evolution of the virus spread is crucial to predict its future behavior and to react with suitable interventions. In this paper, the evolution of the COVID-19 pandemic in Germany is forecasted by a network-based inference method, in which the interactions of individuals are taken into account using a contact matrix. Then the results are compared to the predictions without considering a contact matrix as well as to the logistic regression, which shows the advantage of incorporating the contact matrix. Furthermore, the basic reproduction number of the pandemic in Germany using a neural network approach is estimated and used for further predictions of the evolution of COVID-19 in Germany. In order to mathematically model the different compartments of the population in the considered regions, the classical SIR model is employed. In this work, we deploy the LASSO (Least Absolute Shrinkage and Selection Operator) for the unknown parameter estimation. Furthermore, we calculate and illustrate the MAPE (Mean Absolute Percentage Error) of the estimations to show the accuracy of the predictions. The results include model parameter estimation and model validation, as well as the outbr",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 3,
+   "rcr": 0.3799014829160335,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

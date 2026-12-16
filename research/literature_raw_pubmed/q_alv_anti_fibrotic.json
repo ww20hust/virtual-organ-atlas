@@ -1,0 +1,304 @@
+{
+ "query": "pirfenidone nintedanib pulmonary fibrosis model",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "35486072",
+   "doi": "10.1164/rccm.202202-0399ST",
+   "title": "Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline.",
+   "year": 2022,
+   "journal": "American journal of respiratory and critical care medicine",
+   "iso": "Am J Respir Crit Care Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Raghu G",
+    "Remy-Jardin M",
+    "Richeldi L",
+    "Thomson CC"
+   ],
+   "abstract": "Background: This American Thoracic Society, European Respiratory Society, Japanese Respiratory Society, and Asociación Latinoamericana de Tórax guideline updates prior idiopathic pulmonary fibrosis (IPF) guidelines and addresses the progression of pulmonary fibrosis in patients with interstitial lung diseases (ILDs) other than IPF. Methods: A committee was composed of multidisciplinary experts in ILD, methodologists, and patient representatives. 1) Update of IPF: Radiological and histopathological criteria for IPF were updated by consensus. Questions about transbronchial lung cryobiopsy, genomic classifier testing, antacid medication, and antireflux surgery were informed by systematic reviews and answered with evidence-based recommendations using the Grading of Recommendations, Assessment, Development and Evaluation (GRADE) approach. 2) Progressive pulmonary fibrosis (PPF): PPF was defined, and then radiological and physiological criteria for PPF were determined by consensus. Questions about pirfenidone and nintedanib were informed by systematic reviews and answered with evidence-based recommendations using the GRADE approach. Results:1) Update of IPF: A conditional recommendation was made to regard transbronchial lung cryobiopsy as an acceptable alternative to surgical lung biopsy in centers with appropriate expertise. No recommendation was made for or against genomic classifier testing. Conditional recommendations were made against antacid medication and antireflux surgery for the treatment of IPF. 2) PPF: PPF was defined as at least two of three criteria (worsening sympt",
+   "ptypes": [
+    "Journal Article",
+    "Practice Guideline",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2576,
+   "rcr": 243.08021106970816,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33359599",
+   "doi": "10.1016/j.pharmthera.2020.107798",
+   "title": "Idiopathic pulmonary fibrosis: Disease mechanisms and drug development.",
+   "year": 2021,
+   "journal": "Pharmacology & therapeutics",
+   "iso": "Pharmacol Ther",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Spagnolo P",
+    "Kropski JA",
+    "Jones MG",
+    "Lee JS"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a chronic progressive disease of unknown cause characterized by relentless scarring of the lung parenchyma leading to reduced quality of life and earlier mortality. IPF is an age-related disorder, and with the population aging worldwide, the economic burden of IPF is expected to steadily increase in the future. The mechanisms of fibrosis in IPF remain elusive, with favored concepts of disease pathogenesis involving recurrent microinjuries to a genetically predisposed alveolar epithelium, followed by an aberrant reparative response characterized by excessive collagen deposition. Pirfenidone and nintedanib are approved for treatment of IPF based on their ability to slow functional decline and disease progression; however, they do not offer a cure and are associated with tolerability issues. In this review, we critically discuss how cutting-edge research in disease pathogenesis may translate into identification of new therapeutic targets, thus facilitate drug discovery. There is a growing portfolio of treatment options for IPF. However, targeting the multitude of profibrotic cytokines and growth factors involved in disease pathogenesis may require a combination of therapeutic strategies with different mechanisms of action.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 527,
+   "rcr": 34.032351364428294,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 34.0"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38648021",
+   "doi": "10.1001/jama.2024.3669",
+   "title": "Interstitial Lung Disease: A Review.",
+   "year": 2024,
+   "journal": "JAMA",
+   "iso": "JAMA",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Maher TM"
+   ],
+   "abstract": "Interstitial lung disease (ILD) consists of a group of pulmonary disorders characterized by inflammation and/or fibrosis of the lung parenchyma associated with progressive dyspnea that frequently results in end-stage respiratory failure. In the US, ILD affects approximately 650 000 people and causes approximately 25 000 to 30 000 deaths per year. The most common forms of ILD are idiopathic pulmonary fibrosis (IPF), which accounts for approximately one-third of all cases of ILD, hypersensitivity pneumonitis, accounting for 15% of ILD cases, and connective tissue disease (CTD), accounting for 25% of ILD cases. ILD typically presents with dyspnea on exertion. Approximately 30% of patients with ILD report cough. Thoracic computed tomography is approximately 91% sensitive and 71% specific for diagnosing subtypes of ILDs such as IPF. Physiologic assessment provides important prognostic information. A 5% decline in forced vital capacity (FVC) over 12 months is associated with an approximately 2-fold increase in mortality compared with no change in FVC. Antifibrotic therapy with nintedanib or pirfenidone slows annual FVC decline by approximately 44% to 57% in individuals with IPF, scleroderma associated ILD, and in those with progressive pulmonary fibrosis of any cause. For connective tissue disease-associated ILD, immunomodulatory therapy, such as tocilizumab, rituximab, and mycophenolate mofetil, may slow decline or even improve FVC at 12-month follow-up. Structured exercise therapy reduces symptoms and improves 6-minute walk test distance in individuals with dyspnea. Oxygen redu",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 371,
+   "rcr": 62.003419312852394,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35001525",
+   "doi": "10.1111/crj.13466",
+   "title": "Idiopathic pulmonary fibrosis: Current and future treatment.",
+   "year": 2022,
+   "journal": "The clinical respiratory journal",
+   "iso": "Clin Respir J",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Glass DS",
+    "Grossfeld D",
+    "Renna HA",
+    "Agarwala P"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a chronic fibrotic lung disease characterized by dry cough, fatigue, and progressive exertional dyspnea. Lung parenchyma and architecture is destroyed, compliance is lost, and gas exchange is compromised in this debilitating condition that leads inexorably to respiratory failure and death within 3-5 years of diagnosis. This review discusses treatment approaches to IPF in current use and those that appear promising for future development. The data were obtained from the Randomized Controlled Trials and scientific studies published in English literature. We used search terms related to IPF, antifibrotic treatment, lung transplant, and management. Etiopathogenesis of IPF is not fully understood, and treatment options are limited. Pathological features of IPF include extracellular matrix remodeling, fibroblast activation and proliferation, immune dysregulation, cell senescence, and presence of aberrant basaloid cells. The mainstay therapies are the oral antifibrotic drugs pirfenidone and nintedanib, which can improve quality of life, attenuate symptoms, and slow disease progression. Unilateral or bilateral lung transplantation is the only treatment for IPF shown to increase life expectancy. Clearly, there is an unmet need for accelerated research into IPF mechanisms so that progress can be made in therapeutics toward the goals of increasing life expectancy, alleviating symptoms, and improving well-being.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 276,
+   "rcr": 24.892258621634852,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 24.9"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40387033",
+   "doi": "10.1056/NEJMoa2414108",
+   "title": "Nerandomilast in Patients with Idiopathic Pulmonary Fibrosis.",
+   "year": 2025,
+   "journal": "The New England journal of medicine",
+   "iso": "N Engl J Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Richeldi L",
+    "Azuma A",
+    "Cottin V",
+    "Kreuter M"
+   ],
+   "abstract": "Nerandomilast (BI 1015550) is an orally administered preferential inhibitor of phosphodiesterase 4B with antifibrotic and immunomodulatory effects. In a phase 2 trial involving patients with idiopathic pulmonary fibrosis, treatment with nerandomilast stabilized lung function over a period of 12 weeks. In this phase 3, double-blind trial, we randomly assigned patients with idiopathic pulmonary fibrosis in a 1:1:1 ratio to receive nerandomilast at a dose of 18 mg twice daily, nerandomilast at a dose of 9 mg twice daily, or placebo, with stratification according to background antifibrotic therapy (nintedanib or pirfenidone vs. none). The primary end point was the absolute change from baseline in forced vital capacity (FVC), measured in milliliters, at week 52. A total of 1177 patients underwent randomization, of whom 77.7% were taking nintedanib or pirfenidone at enrollment. Adjusted mean changes in FVC at week 52 were -114.7 ml (95% confidence interval [CI], -141.8 to -87.5) in the nerandomilast 18-mg group, -138.6 ml (95% CI, -165.6 to -111.6) in the nerandomilast 9-mg group, and -183.5 ml (95% CI, -210.9 to -156.1) in the placebo group. The adjusted difference between the nerandomilast 18-mg group and the placebo group was 68.8 ml (95% CI, 30.3 to 107.4; P<0.001), and the adjusted difference between the nerandomilast 9-mg group and the placebo group was 44.9 ml (95% CI, 6.4 to 83.3; P = 0.02). The most frequent adverse event in the nerandomilast groups was diarrhea, reported in 41.3% of the 18-mg group and 31.1% of the 9-mg group, as compared with 16.0% in the placebo group",
+   "ptypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Multicenter Study",
+    "Clinical Trial, Phase III"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 247,
+   "rcr": 71.33624199193865,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39314887",
+   "doi": "10.1002/mco2.744",
+   "title": "Pulmonary fibrosis: pathogenesis and therapeutic strategies.",
+   "year": 2024,
+   "journal": "MedComm",
+   "iso": "MedComm (2020)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang J",
+    "Li K",
+    "Hao D",
+    "Li X"
+   ],
+   "abstract": "Pulmonary fibrosis (PF) is a chronic and progressive lung disease characterized by extensive alterations of cellular fate and function and excessive accumulation of extracellular matrix, leading to lung tissue scarring and impaired respiratory function. Although our understanding of its pathogenesis has increased, effective treatments remain scarce, and fibrotic progression is a major cause of mortality. Recent research has identified various etiological factors, including genetic predispositions, environmental exposures, and lifestyle factors, which contribute to the onset and progression of PF. Nonetheless, the precise mechanisms by which these factors interact to drive fibrosis are not yet fully elucidated. This review thoroughly examines the diverse etiological factors, cellular and molecular mechanisms, and key signaling pathways involved in PF, such as TGF-β, WNT/β-catenin, and PI3K/Akt/mTOR. It also discusses current therapeutic strategies, including antifibrotic agents like pirfenidone and nintedanib, and explores emerging treatments targeting fibrosis and cellular senescence. Emphasizing the need for omni-target approaches to overcome the limitations of current therapies, this review integrates recent findings to enhance our understanding of PF and contribute to the development of more effective prevention and management strategies, ultimately improving patient outcomes.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 113,
+   "rcr": 18.593140952240603,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37156412",
+   "doi": "10.1016/j.lpm.2023.104166",
+   "title": "Idiopathic pulmonary fibrosis.",
+   "year": 2023,
+   "journal": "Presse medicale (Paris, France : 1983)",
+   "iso": "Presse Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Koudstaal T",
+    "Wijsenbeek MS"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a progressive devastating lung disease with substantial morbidity. It is associated with cough, dyspnea and impaired quality of life. If left untreated, IPF has a median survival of 3 years. IPF affects ∼3 million people worldwide, with increasing incidence in older patients. The current concept of pathogenesis is that pulmonary fibrosis results from repetitive injury to the lung epithelium, with fibroblast accumulation, myofibroblast activation, and deposition of matrix. These injuries, in combination with innate and adaptive immune responses, dysregulated wound repair and fibroblast dysfunction, lead to recurring tissue remodeling and self-perpetuating fibrosis as seen in IPF. The diagnostic approach includes the exclusion of other interstitial lung diseases or underlying conditions and depends on a multidisciplinary team-based discussion combining radiological and clinical features and well as in some cases histology. In the last decade, considerable progress has been made in the understanding of IPF clinical management, with the availability of two drugs, pirfenidone and nintedanib, that decrease pulmonary lung function decline. However, current IPF therapies only slow disease progression and prognosis remains poor. Fortunately, there are multiple clinical trials ongoing with potential new therapies targeting different disease pathways. This review provides an overview of IPF epidemiology, current insights in pathophysiology, diagnostic and therapeutic management approaches. Finally, a detailed description of current and evolving t",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 99,
+   "rcr": 11.82885524717042,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40340941",
+   "doi": "10.1186/s12967-025-06514-2",
+   "title": "Pulmonary fibrosis: from mechanisms to therapies.",
+   "year": 2025,
+   "journal": "Journal of translational medicine",
+   "iso": "J Transl Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jiang M",
+    "Bu W",
+    "Wang X",
+    "Ruan J"
+   ],
+   "abstract": "Pulmonary fibrosis (PF) is a chronic, progressive interstitial lung disease characterized by excessive deposition of extracellular matrix (ECM) and abnormal fibroblast proliferation, which is mainly caused by air pollution, smoking, aging, occupational exposure, environmental pollutants exposure, and microbial infections. Although antifibrotic agents such as pirfenidone and nintedanib, approved by the United States (US) Food and Drug Administration (FDA), can slow the decline in lung function and disease progression, their side effects and delivery inefficiency limit the overall prognosis of PF. Therefore, there is an urgent need to develop effective therapeutic targets and delivery approaches for PF in clinical settings. This review provides an overview of the pathogenic mechanisms, therapeutic drug targeting signaling pathways, and promising drug delivery strategies for treating PF.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 87,
+   "rcr": 24.964570218030985,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42276742",
+   "doi": "10.1183/13993003.01557-2025",
+   "title": "Progressive pulmonary fibrosis: a state-of-the-art review.",
+   "year": 2026,
+   "journal": "The European respiratory journal",
+   "iso": "Eur Respir J",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cottin V",
+    "Brown K",
+    "Flaherty KR",
+    "Kolb M"
+   ],
+   "abstract": "Fibrosing interstitial lung disease encompasses a large number of diverse conditions, the prototype being idiopathic pulmonary fibrosis (IPF). IPF is characterised by irreversible progression and accounts for loss of lung function, exercise intolerance and complications, especially acute exacerbation and respiratory failure leading to early mortality. A significant proportion of patients with fibrosing interstitial lung diseases other than IPF will develop a progressive phenotype comparable to IPF. Progression occurs despite conventional treatment, which, depending on the underlying condition, may include close monitoring, antigen eviction, glucocorticoids, immunosuppressive therapy and pulmonary rehabilitation. Progressive pulmonary fibrosis (PPF) has a disease course similar to IPF, with worsening respiratory symptoms, decline in lung function, impairment of quality of life and premature death. In 2019, a phase 3 trial demonstrated that treatment with the tyrosine kinase inhibitor nintedanib halves disease progression as measured by a decline in forced vital capacity over 1 year, and contributed to the validation of the PPF concept. In the 2022 international clinical practice guideline, nintedanib received a conditional recommendation for treating patients with PPF. In 2025, it was demonstrated that the phosphodiesterase 4B inhibitor nerandomilast further reduces disease progression in patients with PPF. Other smaller trials have suggested that pirfenidone may also benefit patients with PPF. Several newer compounds are currently being developed for both IPF and PPF. Becau",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": null,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36537095",
+   "doi": "10.5578/tt.20229609",
+   "title": "Progressive pulmonary fibrosis (PPF).",
+   "year": 2022,
+   "journal": "Tuberkuloz ve toraks",
+   "iso": "Tuberk Toraks",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Duman D"
+   ],
+   "abstract": "Progressive pulmonary fibrosis (PPF) is defined as the presence of at least two of the three criteria, which are worsening respiratory symptoms, functional decline, and radiological progression in patients with interstitial lung disease with radiological pulmonary fibrosis for known or unknown reasons other than IPF, within the previous year (1). A conditional recommendation has been made for nintedanib in the treatment of PPF, and further studies are needed for pirfenidone (1). In this review, the diagnostic and therapeutic approach to progressive pulmonary fibrosis with its new name, previously known as progressive fibrotic interstitial lung diseases, will be discussed, accompanied by updates.",
+   "ptypes": [
+    "Review",
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 0.3881175818872524,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

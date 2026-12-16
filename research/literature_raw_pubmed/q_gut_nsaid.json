@@ -1,0 +1,308 @@
+{
+ "query": "NSAID intestinal epithelial barrier permeability",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32445447",
+   "doi": "10.2174/1381612826666200523180301",
+   "title": "BPC 157 Rescued NSAID-cytotoxicity Via Stabilizing Intestinal Permeability and Enhancing Cytoprotection.",
+   "year": 2020,
+   "journal": "Current pharmaceutical design",
+   "iso": "Curr Pharm Des",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Park JM",
+    "Lee HJ",
+    "Sikiric P",
+    "Hahm KB"
+   ],
+   "abstract": "The stable gastric pentadecapeptide BPC 157 protects stomach cells, maintains gastric integrity against various noxious agents such as alcohol, nonsteroidal anti-inflammatory drugs (NSAIDs), and exerts cytoprotection/ adaptive cytoprotection/organoprotection in other epithelia, that is, skin, liver, pancreas, heart, and brain. Especially BPC 157 counteracts gastric endothelial injury that precedes and induces damage to the gastric epithelium and generalizes \"gastric endothelial protection\" to protection of the endothelium of other vessels including thrombosis, prolonged bleeding, and thrombocytopenia. In this background, we put the importance of BPC 157 as a possible way of securing GI safety against NSAIDs-induced gastroenteropathy since still unmet medical needs to mitigate NSAIDs-induced cytotoxicity are urgent. Furthermore, gastrointestinal irritants such as physical or mental stress, NSAIDs administration, surfactants destroyer such as bile acids, alcohol can lead to leaky gut syndrome through increasing epithelial permeability. In this review article, we described the potential rescuing actions of BPC 157 against leaky gut syndrome after NSAIDs administration for the first time.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 52,
+   "rcr": 4.666238226037288,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 4.7"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33436961",
+   "doi": "10.1038/s41598-020-80482-z",
+   "title": "Probiotic lactobacilli as a promising strategy to ameliorate disorders associated with intestinal inflammation induced by a non-steroidal anti-inflammatory drug.",
+   "year": 2021,
+   "journal": "Scientific reports",
+   "iso": "Sci Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Monteros MJM",
+    "Galdeano CM",
+    "Balcells MF",
+    "Weill R"
+   ],
+   "abstract": "Damage to the small intestine caused by non-steroidal anti-inflammatory drugs (NSAIDs) occurs more frequently than in the upper gastrointestinal tract, is more difficult to diagnose and no effective treatments exist. Hence, we investigated whether probiotics can control the onset of this severe condition in a murine model of intestinal inflammation induced by the NSAID, indomethacin. Probiotic supplementation to mice reduce the body weight loss, anemia, shortening of the small intestine, cell infiltration into the intestinal tissue and the loss of Paneth and Goblet cells associated with intestinal inflammation. Furthermore, a high antimicrobial activity in the intestinal fluids of mice fed with probiotics compared to animals on a conventional diet was elicited against several pathogens. Interestingly, probiotics dampened the oxidative stress and several local and systemic markers of an inflammatory process, as well as increased the secretion of IL-10 by regulatory T cells. Even more importantly, probiotics induced important changes in the large intestine microbiota characterized by an increase in anaerobes and lactobacilli, and a significant decrease in total enterobacteria. We conclude that oral probiotic supplementation in NSAID-induced inflammation increases intestinal antimicrobial activity and reinforces the intestinal epithelial barrier in order to avoid pathogens and commensal invasion and maintain intestinal homeostasis.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 35,
+   "rcr": 2.67925042897322,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.7"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36899865",
+   "doi": "10.3390/cells12050728",
+   "title": "Differential Effects of Nonsteroidal Anti-Inflammatory Drugs in an In Vitro Model of Human Leaky Gut.",
+   "year": 2023,
+   "journal": "Cells",
+   "iso": "Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "d'Angelo M",
+    "Brandolini L",
+    "Catanesi M",
+    "Castelli V"
+   ],
+   "abstract": "The intestinal barrier is the main contributor to gut homeostasis. Perturbations of the intestinal epithelium or supporting factors can lead to the development of intestinal hyperpermeability, termed \"leaky gut\". A leaky gut is characterized by loss of epithelial integrity and reduced function of the gut barrier, and is associated with prolonged use of Non-Steroidal Anti-Inflammatories. The harmful effect of NSAIDs on intestinal and gastric epithelial integrity is considered an adverse effect that is common to all drugs belonging to this class, and it is strictly dependent on NSAID properties to inhibit cyclo-oxygenase enzymes. However, different factors may affect the specific tolerability profile of different members of the same class. The present study aims to compare the effects of distinct classes of NSAIDs, such as ketoprofen (K), Ibuprofen (IBU), and their corresponding lysine (Lys) and, only for ibuprofen, arginine (Arg) salts, using an in vitro model of leaky gut. The results obtained showed inflammatory-induced oxidative stress responses, and related overloads of the ubiquitin-proteasome system (UPS) accompanied by protein oxidation and morphological changes to the intestinal barrier, many of these effects being counteracted by ketoprofen and ketoprofen lysin salt. In addition, this study reports for the first time a specific effect of R-Ketoprofen on the NFkB pathway that sheds new light on previously reported COX-independent effects, and that may account for the observed unexpected protective effect of K on stress-induced damage on the IEB.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 12,
+   "rcr": 1.6069228518328555,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41226709",
+   "doi": "10.3390/ijms262110673",
+   "title": "Clinical Applications of Bovine Colostrum in GastrointestinaI Disorders: Mechanisms, Evidence, and Therapeutic Potential.",
+   "year": 2025,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Karakülah YS",
+    "Yalçıntaş YM",
+    "Bechelany M",
+    "Karav S"
+   ],
+   "abstract": "Bovine colostrum stands out as a natural supplement with rich bioactive components that attract attention for its therapeutic potential in the maintenance and improvement of gastrointestinal (GI) health. The major bioactive components of bovine colostrum include immunoglobulin (Ig) (especially immunoglobulin G), lactoferrin (LF), growth Factors (IGF-I, TGF-β, EGF), oligosaccharides (OS), and bioactive peptides. These components play a role in epithelial repair, suppression of inflammation, balancing the microbiota, and enhancing the mucosal barrier. Various animal models and recent human studies show that bovine colostrum has various positive effects against gastrointestinal tract diseases such as inflammatory bowel disease (IBD), irritable bowel syndrome (IBS), non-steroidal anti-Inflammatory drug (NSAID)-induced enteropathy, and necrotizing enterocolitis (NEC). These effects include preservation of epithelial integrity, reduction of inflammatory markers, and improvement of intestinal permeability. Studies on the tolerability and efficacy profiles of various bovine colostrum formulations for oral, oropharyngeal, and enteral administration are increasing. In this review, the multifaceted effects of bovine colostrum on the gastrointestinal tract are explained at a mechanistic level, and potential areas of study for clinical translation are presented. Bovine Colostrum stands out as a promising natural biotherapeutic agent for both preventive and therapeutic approaches.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 1.9281566498321896,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33075311",
+   "doi": "10.1016/j.bcp.2020.114290",
+   "title": "Revaprazan prevented indomethacin-induced intestinal damages by enhancing tight junction related mechanisms.",
+   "year": 2020,
+   "journal": "Biochemical pharmacology",
+   "iso": "Biochem Pharmacol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Han YM",
+    "Park JM",
+    "Her S",
+    "Kim MS"
+   ],
+   "abstract": "Non-steroidal anti-inflammatory drugs (NSAIDs) are the most commonly prescribed medications for alleviating pain and inflammation but may cause gastrointestinal tract damage. Proton pump inhibitors (PPI) prevent NSAID-induced gastric damage but may aggravate intestinal damage via dysbiosis and intestinal permeability alteration. Currently, there is growing interest regarding the influence of potassium competitive acid blockers (PCAB) on NSAID-induced enteropathy. Here, we investigated the relative changes in indomethacin-induced enteropathy by combining indomethacin with pantoprazole (as PPI) or revaprazan (as PCAB). We examined intestinal permeability-related molecular changes in in vitro Caco-2 cell models and in an in vivo indomethacin-induced enteropathy rat model. Indomethacin alone or in combination with pantoprazole significantly increased relative lucifer yellow dye flux and decreased relative trans-epithelial electrical resistance and tight junction protein (TJP) expression compare to normal cells. In contrast, indomethacin combined with revaprazan significantly preserved TJPs compare to indomethacin-treated cells. MLC phosphorylation, Rho activation, and ERK activation responsible for TJP were significantly increased by indomethacin alone or a combination of indomethacin and pantoprazole but not by a combination of indomethacin and revaprazan. Intestinal damage scores significantly increased with indomethacin and pantoprazole combination but not with indomethacin and revaprazan combination. Indomethacin and pantoprazole combination significantly activated Rho-GTPa",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 13,
+   "rcr": 0.8307497239985308,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39511288",
+   "doi": "10.1038/s41598-024-78581-2",
+   "title": "Effect of tegoprazan, a novel potassium-competitive acid blocker, on non-steroidal anti-inflammatory drug (NSAID)-induced enteropathy.",
+   "year": 2024,
+   "journal": "Scientific reports",
+   "iso": "Sci Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lee HJ",
+    "Moon JW",
+    "Koh SJ",
+    "Im JP"
+   ],
+   "abstract": "As the non-steroidal anti-inflammatory drugs (NSAIDs) are typically used in the treatment of chronic conditions, the incidence of NSAID-induced enteropathy is increasing. Given the challenges associated with discontinuing NSAIDs, effective preventive and treatment strategies are crucial. We assessed the effect of tegoprazan on NSAID-induced enteropathy. Human epithelial cells (HIEC-6, HT-29, and Caco-2) were treated with indomethacin and tegoprazan. Cell viability, expression levels of tight-junction proteins, levels of proinflammatory cytokines, and apoptosis were assessed by conducting MTT assays, RT-PCR, western blotting, and immunofluorescence staining, respectively. Tegoprazan significantly ameliorated the inhibition of cell proliferation induced by indomethacin. Tegoprazan also mitigated the suppression of occludin and ZO-1 expression by indomethacin, thereby restoring intestinal permeability. Additionally, tegoprazan reversed the indomethacin-induced elevation of the levels of proinflammatory cytokines and the rate of apoptosis of small intestinal epithelial cells. Our findings indicate that tegoprazan exerts a protective effect against NSAID-induced injury to small intestinal epithelial cells. The effect involves enhancement of the expression levels of tight junction proteins and the suppression of inflammation and apoptosis.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 1.0337575941192416,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32583327",
+   "doi": "10.1007/s43440-020-00119-w",
+   "title": "Role of proteinase-activated receptors 1 and 2 in nonsteroidal anti-inflammatory drug enteropathy.",
+   "year": 2020,
+   "journal": "Pharmacological reports : PR",
+   "iso": "Pharmacol Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Fornai M",
+    "Colucci R",
+    "Pellegrini C",
+    "Benvenuti L"
+   ],
+   "abstract": "The use of nonsteroidal anti-inflammatory drugs (NSAIDs) can promote lower gastrointestinal detrimental effects. Proteinase-activated receptors 1 (PAR1) and PAR2 are involved in the pathophysiology of several digestive disorders. This study examines the contribution of PAR1 and PAR2 in NSAID-induced small intestinal injury, and to investigate the underlying mechanisms. Male Wistar rats (40 weeks old) were treated with indomethacin (1.5 mg/kg BID) for 14 days. Subgroups of animals were treated intraperitoneally with TFFLR-NH2 (PAR1 agonist), AC55541 (PAR2 agonist), SCH79797 (PAR1 antagonist) or ENMD-1068 (PAR2 antagonist). After treatments, blood and feces were collected for the assessment of hemoglobin and calprotectin, respectively. The ileum was processed for the evaluation of myeloperoxidase (MPO), malondialdehyde (MDA), and the protein expression of occludin and activated caspase-3. Indomethacin elicited a significant intestinal damage, associated with a decrease in blood hemoglobin and an increase in tissue MPO, MDA and fecal calprotectin. In this setting, either the PAR1 agonist or PAR2 antagonist counteracted these changes, with the exception of MDA, which was unaffected. By contrast, the PAR1 antagonist or PAR2 agonist did not exert any effect on all the parameters. Indomethacin also decreased occludin and increased activated caspase-3 expression in ileal tissues. The PAR1 agonist or PAR2 antagonist prevented the reduced occludin expression, while the PAR2 antagonist also decreased the levels of activated caspase-3. PAR2 is involved in the pathogenesis of indomethac",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 0.33367481227634915,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40128405",
+   "doi": "10.1007/s11033-025-10457-8",
+   "title": "The dopamine receptor agonist rotigotine attenuated indomethacin-induced enteropathy in the small intestinal mucosa of mice.",
+   "year": 2025,
+   "journal": "Molecular biology reports",
+   "iso": "Mol Biol Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Su T",
+    "Zhou L",
+    "Peng B",
+    "Du W"
+   ],
+   "abstract": "Nonsteroidal anti-inflammatory drugs induced enteropathy is characterized by disruption of the epithelial barrier and immune homeostasis, resulting in symptoms such as congestion, ulcers and inflammation. Research has suggested that dopamine (DA) exerts a protective effect on the gastroduodenal and colonic mucosa. The present study aimed to explore the effect of DA on NSAID-induced injury to the small intestinal mucosa. A mouse model of enteropathy induced by indomethacin (Indo, which is a commonly used NSAID) was established by gavage. The DA agonist rotigotine (Roti) was administered alone or in combination with the DA receptor 2 (DRD2) antagonist domperidone (Domp) to model mice to determine the effect of Roti and the key role of DRD2 in this effect. Bilateral vagotomy was performed to determine whether the effect of Roti was mediated by the brain‒gut axis. Roti administration attenuated small intestinal injury in Indo-induced model mice. However, Domp administration alone exacerbated this injury. Moreover, Roti mitigated small intestinal injury by increasing Occludin and zonula occludens-1 (ZO-1) expression and decreasing TNF-α and cyclooxygenase 2 (COX-2) expression. However, the effects of Roti were abrogated by Domp. In contrast to Domp, vagotomy before Indo administration did not alter the enteroprotective effects of Roti. The DA receptor agonist Roti attenuated Indo-induced enteropathy via peripheral DRD2 and could be a potential drug for treating NSAID-mediated enteropathy.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.4324585266303244,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33745271",
+   "doi": "10.1021/acsinfecdis.0c00762",
+   "title": "Synergistic Action of Diclofenac with Endotoxin-Mediated Inflammation Exacerbates Intestinal Injury in Vitro.",
+   "year": 2021,
+   "journal": "ACS infectious diseases",
+   "iso": "ACS Infect Dis",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chen WLK",
+    "Suter E",
+    "Miyazaki H",
+    "Velazquez J"
+   ],
+   "abstract": "Intestinal homeostasis is tightly regulated by the orchestrated actions of a multitude of cell types, including enterocytes, goblet cells, and immune cells. Disruption of intestinal barrier function can increase susceptibility to pathogen invasion and destabilize commensal microbial-epithelial-immune interaction, manifesting in various intestinal and systemic pathologies. However, a quantitative understanding of how these cell types communicate and collectively contribute to tissue function in health and disease is lacking. Here, we utilized a human intestinal epithelial-dendritic cell model and multivariate analysis of secreted factors to investigate the cellular crosstalk in response to physiological and/or pathological cues (e.g., endotoxin, nonsteroidal anti-inflammation drug (NSAID)). Specifically, we demonstrated that treatment with diclofenac (DCF), an NSAID commonly used to treat inflammation associated with acute infection and other conditions, globally suppressed cytokine secretion when dosed in isolation. However, the disruption of barrier function induced by DCF allowed for luminal lipopolysaccharide (LPS) translocation and activation of resident immune cells that overrode the anti-inflammatory influence of DCF. DCF-facilitated inflammation in the presence of LPS was in part mediated by upregulation of macrophage migration inhibitory factor (MIF), an important regulator of innate immunity. However, while neutralization of MIF activity normalized inflammation, it did not lead to intestinal healing. Our data suggest that systems-wide suppression of inflammation al",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.08115507160220364,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 5.5 y"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33282952",
+   "doi": "10.1155/2020/6757495",
+   "title": "Macrophage Deficiency Makes Intestinal Epithelial Cells Susceptible to NSAID-Induced Damage.",
+   "year": 2020,
+   "journal": "BioMed research international",
+   "iso": "Biomed Res Int",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang X",
+    "Wang J",
+    "Xie T",
+    "Li S"
+   ],
+   "abstract": "In Crohn's disease (CD), the mechanisms underlying the regulation by granulocyte-macrophage colony-stimulating factor (GM-CSF) of mucosal barrier function in the ileum are unclear. We analyzed the molecular mechanisms underlying the regulation by GM-CSF of the mucosal barrier function. We examined the role of GM-CSF in the intestinal barrier function in CD at the molecular-, cellular-, and animal-model levels. Macrophages directly secreted GM-CSF, promoting intestinal epithelial proliferation and inhibiting apoptosis, which maintained intestinal barrier function. Macrophages were absent in NSAID-induced ileitis, causing GM-CSF deficiency, increasing the apoptosis rate, decreasing the proliferation rate, increasing inter- and paracellular permeabilities, decreasing the TJP levels, and reducing the numbers of mesenteric lymph nodes, memory T cells, and regulatory T cells in Csf1op/op transgenic mice. GM-CSF is required for the maintenance of intestinal barrier function. Macrophages directly secrete GM-CSF, promoting intestinal epithelial proliferation and inhibiting apoptosis.",
+   "ptypes": [
+    "Journal Article",
+    "Retracted Publication"
+   ],
+   "retracted": true,
+   "retract_notes": [
+    "RetractionIn"
+   ],
+   "cites": null,
+   "rcr": null,
+   "quality": "reject",
+   "quality_reasons": [
+    "retraction flag"
+   ]
+  }
+ ]
+}

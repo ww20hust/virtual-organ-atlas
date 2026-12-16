@@ -1,0 +1,301 @@
+{
+ "query": "regulatory T cell tumour immunosuppression",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "38424196",
+   "doi": "10.1038/s41571-024-00870-6",
+   "title": "Regulatory T cell-mediated immunosuppression orchestrated by cancer: towards an immuno-genomic paradigm for precision medicine.",
+   "year": 2024,
+   "journal": "Nature reviews. Clinical oncology",
+   "iso": "Nat Rev Clin Oncol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kumagai S",
+    "Itahashi K",
+    "Nishikawa H"
+   ],
+   "abstract": "Accumulating evidence indicates that aberrant signalling stemming from genetic abnormalities in cancer cells has a fundamental role in their evasion of antitumour immunity. Immune escape mechanisms include enhanced expression of immunosuppressive molecules, such as immune-checkpoint proteins, and the accumulation of immunosuppressive cells, including regulatory T (Treg) cells, in the tumour microenvironment. Therefore, Treg cells are key targets for cancer immunotherapy. Given that therapies targeting molecules predominantly expressed by Treg cells, such as CD25 or GITR, have thus far had limited antitumour efficacy, elucidating how certain characteristics of cancer, particularly genetic abnormalities, influence Treg cells is necessary to develop novel immunotherapeutic strategies. Hence, Treg cell-targeted strategies based on the particular characteristics of cancer in each patient, such as the combination of immune-checkpoint inhibitors with molecularly targeted agents that disrupt the immunosuppressive networks mediating Treg cell recruitment and/or activation, could become a new paradigm of cancer therapy. In this Review, we discuss new insights on the mechanisms by which cancers generate immunosuppressive networks that attenuate antitumour immunity and how these networks confer resistance to cancer immunotherapy, with a focus on Treg cells. These insights lead us to propose the concept of 'immuno-genomic precision medicine' based on specific characteristics of cancer, especially genetic profiles, that correlate with particular mechanisms of tumour immune escape and mig",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 148,
+   "rcr": 14.420817532261886,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39448877",
+   "doi": "10.1038/s41568-024-00761-z",
+   "title": "Convergent inducers and effectors of T cell paralysis in the tumour microenvironment.",
+   "year": 2025,
+   "journal": "Nature reviews. Cancer",
+   "iso": "Nat Rev Cancer",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hanahan D",
+    "Michielin O",
+    "Pittet MJ"
+   ],
+   "abstract": "Tumorigenesis embodies the formation of a heterotypic tumour microenvironment (TME) that, among its many functions, enables the evasion of T cell-mediated immune responses. Remarkably, most TME cell types, including cancer cells, fibroblasts, myeloid cells, vascular endothelial cells and pericytes, can be stimulated to deploy immunoregulatory programmes. These programmes involve regulatory inducers (signals-in) and functional effectors (signals-out) that impair CD8+ and CD4+ T cell activity through cytokines, growth factors, immune checkpoints and metabolites. Some signals target specific cell types, whereas others, such as transforming growth factor-β (TGFβ) and prostaglandin E2 (PGE2), exert broad, pleiotropic effects; as signals-in, they trigger immunosuppressive programmes in most TME cell types, and as signals-out, they directly inhibit T cells and also modulate other cells to reinforce immunosuppression. This functional diversity and redundancy pose a challenge for therapeutic targeting of the immune-evasive TME. Fundamentally, the commonality of regulatory programmes aimed at abrogating T cell activity, along with paracrine signalling between cells of the TME, suggests that many normal cell types are hard-wired with latent functions that can be triggered to prevent inappropriate immune attack. This intrinsic capability is evidently co-opted throughout the TME, enabling tumours to evade immune destruction.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 88,
+   "rcr": 14.75414546684488,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35046623",
+   "doi": "10.3748/wjg.v27.i46.7956",
+   "title": "T cells in pancreatic cancer stroma.",
+   "year": 2021,
+   "journal": "World journal of gastroenterology",
+   "iso": "World J Gastroenterol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Goulart MR",
+    "Stasinos K",
+    "Fincham REA",
+    "Delvecchio FR"
+   ],
+   "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is a highly devastating disease with a dismal 5-year survival rate. PDAC has a complex tumour microenvironment; characterised by a robust desmoplastic stroma, extensive infiltration of immunesuppressive cells such as immature myeloid cells, tumour-associated macrophages, neutrophils and regulatory T cells, and the presence of exhausted and senescent T cells. The cross-talk between cells in this fibrotic tumour establishes an immune-privileged microenvironment that supports tumour cell escape from immune-surveillance, disease progression and spread to distant organs. PDAC tumours, considered to be non-immunogenic or cold, express low mutation burden, low infiltration of CD8+ cytotoxic lymphocytes that are localised along the invasive margin of the tumour border in the surrounding fibrotic tissue, and often display an exhausted phenotype. Here, we review the role of T cells in pancreatic cancer, examine the complex interactions of these crucial effector units within pancreatic cancer stroma and shed light on the increasingly attractive use of T cells as therapy.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 87,
+   "rcr": 4.441161279585441,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40604285",
+   "doi": "10.1038/s41586-025-09212-7",
+   "title": "Rewiring endogenous genes in CAR T cells for tumour-restricted payload delivery.",
+   "year": 2025,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chen AXY",
+    "Yap KM",
+    "Kim JS",
+    "Sek K"
+   ],
+   "abstract": "The efficacy of chimeric antigen receptor (CAR) T cell therapy in solid tumours is limited by immunosuppression and antigen heterogeneity1-3. To overcome these barriers, 'armoured' CAR T cells, which secrete proinflammatory cytokines, have been developed4. However, their clinical application has been limited because of toxicity related to peripheral expression of the armouring transgene5. Here, we have developed a CRISPR knock-in strategy that leverages the regulatory mechanisms of endogenous genes to drive transgene expression in a tumour-localized manner. By screening endogenous genes with tumour-restricted expression, we have identified the NR4A2 and RGS16 promoters as promising candidates to support the delivery of cytokines such as IL-12 and IL-2 directly to the tumour site, leading to enhanced antitumour efficacy and long-term survival of mice in both syngeneic and xenogeneic models. This effect was concomitant with improved CAR T cell polyfunctionality, activation of endogenous antitumour immunity and a favourable safety profile, and was applicable in CAR T cells from patients.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 73,
+   "rcr": 12.874421572723113,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38614865",
+   "doi": "10.1016/j.ebiom.2024.105102",
+   "title": "Spatial and single-cell colocalisation analysis reveals MDK-mediated immunosuppressive environment with regulatory T cells in colorectal carcinogenesis.",
+   "year": 2024,
+   "journal": "EBioMedicine",
+   "iso": "EBioMedicine",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hashimoto M",
+    "Kojima Y",
+    "Sakamoto T",
+    "Ozato Y"
+   ],
+   "abstract": "Cell-cell interaction factors that facilitate the progression of adenoma to sporadic colorectal cancer (CRC) remain unclear, thereby hindering patient survival. We performed spatial transcriptomics on five early CRC cases, which included adenoma and carcinoma, and one advanced CRC. To elucidate cell-cell interactions within the tumour microenvironment (TME), we investigated the colocalisation network at single-cell resolution using a deep generative model for colocalisation analysis, combined with a single-cell transcriptome, and assessed the clinical significance in CRC patients. CRC cells colocalised with regulatory T cells (Tregs) at the adenoma-carcinoma interface. At early-stage carcinogenesis, cell-cell interaction inference between colocalised adenoma and cancer epithelial cells and Tregs based on the spatial distribution of single cells highlighted midkine (MDK) as a prominent signalling molecule sent from tumour epithelial cells to Tregs. Interaction between MDK-high CRC cells and SPP1+ macrophages and stromal cells proved to be the mechanism underlying immunosuppression in the TME. Additionally, we identified syndecan4 (SDC4) as a receptor for MDK associated with Treg colocalisation. Finally, clinical analysis using CRC datasets indicated that increased MDK/SDC4 levels correlated with poor overall survival in CRC patients. MDK is involved in the immune tolerance shown by Tregs to tumour growth. MDK-mediated formation of the TME could be a potential target for early diagnosis and treatment of CRC. Japan Society for the Promotion of Science (JSPS) Grant-in-Aid for S",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 63,
+   "rcr": 6.27418781598988,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40468083",
+   "doi": "10.1038/s41586-025-09087-8",
+   "title": "CREM is a regulatory checkpoint of CAR and IL-15 signalling in NK cells.",
+   "year": 2025,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rafei H",
+    "Basar R",
+    "Acharya S",
+    "Hsu YS"
+   ],
+   "abstract": "Chimeric antigen receptor (CAR) natural killer (NK) cell immunotherapy offers a promising approach against cancer1-3. However, the molecular mechanisms that regulate CAR-NK cell activity remain unclear. Here we identify the transcription factor cyclic AMP response element modulator (CREM) as a crucial regulator of NK cell function. Transcriptomic analysis revealed a significant induction of CREM in CAR-NK cells during the peak of effector function after adoptive transfer in a tumour mouse model, and this peak coincided with signatures of both activation and dysfunction. We demonstrate that both CAR activation and interleukin-15 signalling rapidly induce CREM upregulation in NK cells. Functionally, CREM deletion enhances CAR-NK cell effector function both in vitro and in vivo and increases resistance to tumour-induced immunosuppression after rechallenge. Mechanistically, we establish that induction of CREM is mediated by the PKA-CREB signalling pathway, which can be activated by immunoreceptor tyrosine-based activation motif signalling downstream of CAR activation or by interleukin-15. Finally, our findings reveal that CREM exerts its regulatory functions through epigenetic reprogramming of CAR-NK cells. Our results provide support for CREM as a therapeutic target to enhance the antitumour efficacy of CAR-NK cells.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 60,
+   "rcr": 10.961247717824754,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40695620",
+   "doi": "10.1136/gutjnl-2025-335084",
+   "title": "Targeting Treg-fibroblast interaction to enhance immunotherapy in steatotic liver disease-related hepatocellular carcinoma.",
+   "year": 2025,
+   "journal": "Gut",
+   "iso": "Gut",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Prawira A",
+    "Xu H",
+    "Mei Y",
+    "Leow WQ"
+   ],
+   "abstract": "Steatotic liver disease-related hepatocellular carcinoma (SLD-HCC), a rising global challenge, is characterised by unique tumour microenvironment (TME) adaptations. This study investigates the immune microenvironment and interactions driving immunosuppression and potential resistance to immunotherapy in SLD-HCC. We employed single-cell transcriptomics, cytometry by time-of-flight (CyTOF) and two independent spatial transcriptomics platforms to study the TME of 22 SLD-HCC and 31 non-SLD-HCC cases. Findings were further validated using multiplex immunohistochemistry in an independent cohort of 103 patients, an HCC model and an immunotherapy-treated patient cohort to evaluate clinical relevance. Our findings revealed significant alterations in immune and lipid metabolism pathways, particularly in regulatory T cells (Tregs) and cancer-associated fibroblasts (CAFs), suggesting distinct cellular adaptations to a high-fat TME and general immunosuppression. CyTOF revealed a cold, immunosuppressive TME with reduced CD8+ T cells and increased Tregs. Spatial transcriptomics further highlighted distinct Treg-CAF clusters localised at tumour margins, suggesting a spatially organised immunosuppressive niche. Mechanistically, tumour necrosis factor superfamily member 14 (TNFSF14)-tumour necrosis factor receptor superfamily member 14 (TNFRSF14)-mediated Treg-CAF interaction was identified as a critical driver of immunotherapy resistance in SLD-HCC. Blocking TNFRSF14 in an HCC model fed with a high-fat diet resulted in reduced Tregs, increased active CD8+ and memory CD4+ T cells, and a syne",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 30,
+   "rcr": 5.346778853149844,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39524206",
+   "doi": "10.1016/j.jhepr.2024.101212",
+   "title": "Oncogenic role of PMEPA1 and its association with immune exhaustion and TGF-β activation in HCC.",
+   "year": 2024,
+   "journal": "JHEP reports : innovation in hepatology",
+   "iso": "JHEP Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Piqué-Gili M",
+    "Andreu-Oller C",
+    "Mesropian A",
+    "Esteban-Fabró R"
+   ],
+   "abstract": "Transforming growth factor β (TGF-β) plays an oncogenic role in advanced cancer by promoting cell proliferation, metastasis and immunosuppression. PMEPA1 (prostate transmembrane protein androgen induced 1) has been shown to promote TGF-β oncogenic effects in other tumour types. Thus, we aimed to explore the role of PMEPA1 in hepatocellular carcinoma (HCC). We analysed 1,097 tumours from patients with HCC, including discovery (n = 228) and validation (n = 361) cohorts with genomic and clinicopathological data. PMEPA1 levels were assessed by qPCR (n = 228), gene expression data (n = 869) and at the single-cell level (n = 54). Genetically engineered mouse models overexpressing MYC+PMEPA1 compared to MYC were generated and molecular analyses were performed on the HCCs obtained. PMEPA1 was overexpressed in 18% of HCC samples (fold-change >2; n = 201/1,097), a feature associated with TGF-β signalling activation (p <0.05) and absence of gene body hypomethylation (p <0.01). HCCs showing both TGF-β signalling and high PMEPA1 levels (12% of cases) were linked to immune exhaustion, late TGF-β activation, aggressiveness and higher recurrence rates after resection, in contrast to HCCs with only TGF-β signalling (8%) or PMEPA1 overexpression (9%). Single-cell RNA sequencing analysis identified PMEPA1 expression in HCC and stromal cells. PMEPA1-expressing tumoural cells were predicted to interact with CD4+ regulatory T cells and CD4+ CXCL13+ and CD8+ exhausted T cells. In vivo, overexpression of MYC+PMEPA1 led to HCC development in ∼60% of mice and a decreased survival compared to mice ov",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 1.02044704547638,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35766145",
+   "doi": "10.1080/08916934.2022.2093862",
+   "title": "Characterization of IL-10-producing regulatory B cells in thymoma.",
+   "year": 2022,
+   "journal": "Autoimmunity",
+   "iso": "Autoimmunity",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lin F",
+    "You H",
+    "Cao X",
+    "Li T"
+   ],
+   "abstract": "Regulatory B cells (Bregs) are a subset of B cells that secrete interleukin 10 (IL-10) and play a vital role in suppressing the immune response. The aim of this study was to evaluate the proportion of Bregs in patients with thymoma. The proportions of subgroups of Bregs in 23 patients with thymoma and 15 healthy controls were detected by flow cytometry. The serum IL-2, IL-4, IL-6, IL-10, IL-17A, IFN-γ, and TNF-α levels of the subjects were measured using a cytometric bead array (CBA). The proportions of circulating IL-10+ B cells, IL-10+CD24hiCD38hi Bregs, and IL-10+CD24hiCD27+ Bregs and the serum IL-10 level were significantly higher in patients with thymoma than in the control group and were negatively correlated with the Karnofsky Performance Scale (KPS) score. The serum levels of cytokines IL-2, IL-6, IFN-γ, and TNF-α were higher and serum IL-17A level was lower in patients with thymoma. Patients with advanced-stage thymoma exhibited significantly higher proportions of IL-10-producing Bregs and a higher serum IL-10 level. After tumour resection, the frequency of circulating IL-10+CD24hiCD38hi Bregs and the serum IL-10 level were significantly decreased in patients with thymoma. The serum IL-10 levels exhibited the best accuracy in assessing the risk of thymoma occurrence in this study. The expression of IL-10 produced by Bregs is increased in patients with thymoma, particularly those with advanced-stage disease, which may suggest that Bregs are involved in the pathogenesis and progression of thymoma.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 3,
+   "rcr": 0.2498359117784743,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42392864",
+   "doi": "10.1136/gutjnl-2026-338277",
+   "title": "USP20 promotes CD8+ T cell exhaustion and impairs KRASG12D inhibitor efficacy by orchestrating cholesterol metabolism and autophagy in pancreatic cancer.",
+   "year": 2026,
+   "journal": "Gut",
+   "iso": "Gut",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yu Z",
+    "Qing H",
+    "Wang T",
+    "Xing Z"
+   ],
+   "abstract": "The application of the novel KRASG12D inhibitor in pancreatic ductal adenocarcinoma (PDAC) is currently hindered by adaptive resistance. Metabolic reprogramming is a hallmark of KRASG12D signalling, yet the mechanisms linking these alterations to immunosuppression and low therapeutic response are poorly defined. To identify the key regulatory nodes connecting KRASG12D-driven metabolic adaptations to tumour microenvironment and develop a mechanistic-based combinatorial strategy. We integrated whole-exome sequencing, untargeted metabolomics and single-cell RNA sequencing of human PDAC specimens to analyse the metabolic-immune landscape. We evaluated therapeutic efficacy using the autochthonous mouse and patient-derived xenograft models. We found that KRASG12D enhanced cholesterol metabolism and promoted CD8+ T cell exhaustion, whereas KRASG12D inhibition or cholesterol synthesis blockade induced compensatory ULK1-associated autophagy. Cotargeting cholesterol metabolism and autophagy potentiated the antitumour efficacy of the KRASG12D inhibitor MRTX1133 and alleviated CD8+ T cell exhaustion. Mechanistically, KRASG12D transcriptionally upregulated USP20 via EGR1, which simultaneously deubiquitinated and stabilised 3-hydroxy-3-methylglutaryl-CoA reductase and ULK1, thereby orchestrating cholesterol metabolism and autophagy-associated survival. Genetic depletion or pharmacological inhibition of USP20 with GSK2643943A suppressed these pathways and restored CD8+ T cell function, improving responses to MRTX1133 and anti-programmed cell death protein-1 (anti-PD-1). In preclinical PDA",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

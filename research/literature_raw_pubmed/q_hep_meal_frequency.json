@@ -1,0 +1,303 @@
+{
+ "query": "meal frequency eating pattern hepatic lipid metabolism",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32181258",
+   "doi": "10.3389/fnut.2020.00018",
+   "title": "Time-of-Day-Dependent Physiological Responses to Meal and Exercise.",
+   "year": 2020,
+   "journal": "Frontiers in nutrition",
+   "iso": "Front Nutr",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Aoyama S",
+    "Shibata S"
+   ],
+   "abstract": "The mammalian circadian clock drives the temporal coordination in cellular homeostasis and it leads the day-night fluctuation of physiological functions, such as sleep/wake cycle, hormonal secretion, and body temperature. The mammalian circadian clock system in the body is classified hierarchically into two classes, the central clock in the suprachiasmatic nucleus (SCN) of the hypothalamus and the peripheral clocks in peripheral tissues such as the intestine and liver, as well as other brain areas outside the SCN. The circadian rhythm of various tissue-specific functions is mainly controlled by each peripheral clock and partially by the central clock as well. The digestive, absorptive, and metabolic capacities of nutrients also show the day-night variations in several peripheral tissues such as small intestine and liver. It is therefore indicated that the bioavailability or metabolic capacity of nutrients depends on the time of day. In fact, the postprandial response of blood triacylglycerol to a specific diet and glucose tolerance exhibit clear time-of-day effects. Meal frequency and distribution within a day are highly related to metabolic functions, and optimal time-restricted feeding has the potential to prevent several metabolic dysfunctions. In this review, we summarize the time-of-day-dependent postprandial response of macronutrients to each meal and the involvement of circadian clock system in the time-of-day effect. Furthermore, the chronic beneficial and adverse effects of meal time and eating pattern on metabolism and its related diseases are discussed. Finally, ",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 73,
+   "rcr": 4.433790458295215,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 4.4"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33539467",
+   "doi": "10.1371/journal.pone.0246569",
+   "title": "The feeding microstructure of male and female mice.",
+   "year": 2021,
+   "journal": "PloS one",
+   "iso": "PLoS One",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Rathod YD",
+    "Di Fulvio M"
+   ],
+   "abstract": "The feeding pattern and control of energy intake in mice housed in groups are poorly understood. Here, we determined and quantified the normal feeding microstructure of social male and female mice of the C57BL/6J genetic background fed a chow diet. Mice at 10w, 20w and 30w of age showed the expected increase in lean and fat mass, being the latter more pronounced and variable in males than in females. Under ad libitum conditions, 20w and 30w old females housed in groups showed significantly increased daily energy intake when adjusted to body weight relative to age-matched males. This was the combined result of small increases in energy intake during the nocturnal and diurnal photoperiods of the day without major changes in the circadian pattern of energy intake or spontaneous ambulatory activity. The analysis of the feeding microstructure suggests sex- and age-related contributions of meal size, meal frequency and intermeal interval to the control of energy intake under stable energy balance, but not under negative energy balance imposed by prolonged fasting. During the night, 10-20w old females ate less frequently bigger meals and spent more time eating them resulting in reduced net energy intake relative to age-matched males. In addition, male and female mice at all ages tested significantly shortened the intermeal interval during the first hours of re-feeding in response to fasting without affecting meal size. Further, 20-30w old males lengthened their intermeal interval as re-feeding time increased to reach fed-levels faster than age-matched females. Collectively, our re",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 43,
+   "rcr": 2.7078363180473506,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38788519",
+   "doi": "10.1016/j.smrv.2024.101953",
+   "title": "Chrono-nutrition and sleep: lessons from the temporal feature of eating patterns in human studies - A systematic scoping review.",
+   "year": 2024,
+   "journal": "Sleep medicine reviews",
+   "iso": "Sleep Med Rev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Saidi O",
+    "Rochette E",
+    "Dambel L",
+    "St-Onge MP"
+   ],
+   "abstract": "An emerging field of research has revealed a bidirectional relationship between sleep and diet, highlighting the potential role of a healthy diet in improving sleep. However, the impact of chrono-nutrition on sleep remains less explored. Here we conducted a systematic scoping review, considering the multiple dimensions of chrono-nutrition, to describe the extent, range, and nature of the existing literature in this area (PROSPERO: CRD42021274637). There has been a significant increase in the literature exploring this topic over the past six years (almost 67 % of the evolving literature). A breakdown of the included studies was performed according to three major chrono-nutritional dimensions: meal timing [n = 35], irregular eating patterns [n = 84], and frequency of eating occasions [n = 3]. Meal timing included three sub-dimensions: breakfast skipping [n = 13], late eating [n = 16], and earlier vs later meals schedules [n = 6]. Irregular meal patterns included three sub-dimensions: diurnal fasting [n = 65], intermittent fasting [n = 16], and daily meal patterns [n = 3]. Frequency was the least studied dimension (n = 3). We provided a synthetic and illustrative framework underlining important preliminary evidence linking the temporal characteristics of eating patterns to various facets of sleep health. Nonetheless, much work remains to be done to provide chrono-nutrition guidelines to improve sleep health in the general population.",
+   "ptypes": [
+    "Journal Article",
+    "Scoping Review",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 30,
+   "rcr": 6.917277049855085,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38363031",
+   "doi": "10.1002/dmrr.3778",
+   "title": "Chrononutrition in type 2 diabetes mellitus and obesity: A narrative review.",
+   "year": 2024,
+   "journal": "Diabetes/metabolism research and reviews",
+   "iso": "Diabetes Metab Res Rev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Verde L",
+    "Di Lorenzo T",
+    "Savastano S",
+    "Colao A"
+   ],
+   "abstract": "Chrononutrition is a nutritional regimen that follows our biological clock, marked by the changes in metabolism that occur during the day. This regimen includes the distribution of energy, the regularity and frequency of meals, and the importance of these factors for metabolic health. A growing body of animal and human evidence indicates that the timing of food intake throughout the day can have a significant and beneficial impact on the metabolic health and well-being of individuals. In particular, both the timing and frequency of meals have been associated with obesity, type 2 diabetes mellitus (T2DM), cardiovascular disease, and other chronic conditions. Today's busy lifestyle makes many people skip breakfast and eat late at night. Eating late at night has been shown to cause a circadian misalignment, with the latter having a negative impact on weight control and glucose metabolism. Additionally, some studies have found a relatively strong association between skipping breakfast and insulin resistance, and T2DM. Against the backdrop of escalating obesity and T2DM rates, coupled with the recognized influence of food timing on disease evolution and control, this review aimed to synthesize insights from epidemiological and intervention studies of the interplay of timing of food intake and macronutrient consumption, reporting their impact on obesity and T2DM.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 27,
+   "rcr": 4.89013941946747,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40197715",
+   "doi": "10.1249/MSS.0000000000003725",
+   "title": "Impact of Vegan Diets on Resistance Exercise-Mediated Myofibrillar Protein Synthesis in Healthy Young Males and Females: A Randomized Controlled Trial.",
+   "year": 2025,
+   "journal": "Medicine and science in sports and exercise",
+   "iso": "Med Sci Sports Exerc",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Askow AT",
+    "Barnes TM",
+    "Zupancic Z",
+    "Deutz MT"
+   ],
+   "abstract": "Protein ingestion stimulates muscle protein synthesis (MPS) rates to support the turnover of skeletal muscle protein mass. However, dietary patterns consist of a variety of protein foods with different amino acid compositions consumed at multiple meal times throughout the day. Omnivorous (OMN) and vegan (VGN) dietary patterns may differentially stimulate MPS. Moreover, the distribution and frequency of protein intake may also play an important anabolic regulatory role. We aimed to determine the effect of OMN and VGN dietary patterns and protein distribution (balanced (B) and unbalanced (UB)) in regulating changes in daily myofibrillar protein synthesis rates during a 9-d resistance training intervention. Forty healthy, physically active males and females (28 males, 12 females; 25 ± 4 yr; body mass index, 24.1 ± 2.1 kg·m -2 ) consumed a weight-maintenance diet providing 1.1-1.2 g·kg -1 ·d -1 of dietary protein from an OMN or VGN dietary pattern with UB (10%, 30%, and 60% of daily protein at meals 1, 2, and 3, respectively) or B (20% of daily protein at five eating occasions) distribution. Participants completed whole-body resistance exercise three times during the controlled feeding trial while consuming deuterated water (D 2 O) for the measurement of daily myofibrillar protein synthesis rates. The percent kilocalories from carbohydrate was higher ( P = 0.045) in the OMN compared with VGN groups, but no other differences in dietary intakes were observed. Myofibrillar protein synthesis rates did not differ between the OMN-UB (3.04% ± 1.85%·d -1 ), OMN-B (2.43% ± 1.21%·d -1 ),",
+   "ptypes": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 3.188345978966918,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34250884",
+   "doi": "10.1017/S0007114521002580",
+   "title": "Meal patterns associated with energy intake in people with obesity.",
+   "year": 2022,
+   "journal": "The British journal of nutrition",
+   "iso": "Br J Nutr",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Horn C",
+    "Laupsa-Borge J",
+    "Andersen AIO",
+    "Dyer L"
+   ],
+   "abstract": "It is widely assumed that people with obesity have several common eating patterns, including breakfast skipping, eating during the night and high fast-food consumption. However, differences in individual meal and dietary patterns may be crucial to optimising obesity treatment. Therefore, we investigated the inter-individual variation in eating patterns, hypothesising that individuals with obesity show different dietary and meal patterns, and that these associate with self-reported energy intake (rEI) and/or anthropometric measures. Cross-sectional data from 192 participants (aged 20-55 years) with obesity, including 6 d of weighed food records, were analysed. Meal patterns and dietary patterns were derived using exploratory hierarchical cluster analysis and k-means cluster analysis, respectively. Five clear meal patterns were found based on the time-of-day with the highest mean rEI. The daily rEI was highest among 'midnight-eaters' (10 669 (sd 2301) kJ), and significantly (P < 0·05) higher than 'dinner-eaters' (8619 (sd 2301) kJ), 'lunch-eaters' (8703 (sd 2176) kJ) and 'supper-eaters' (8786 (sd 1925) kJ), but not 'regular-eaters' (9749 (sd 2720) kJ). Despite differences of up to 2050 kJ between meal patterns, there were no significant differences in anthropometric measures or physical activity level (PAL). Four dietary patterns were also found with significant differences in intake of specific food groups, but without significant differences in anthropometry, PAL or rEI. Our data highlight meal timing as a determinant of individual energy intake in people with obesity. The ",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 13,
+   "rcr": 1.2987260980291837,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33955842",
+   "doi": "10.2196/22929",
+   "title": "Meal-time Smartphone Use in an Obesogenic Environment: Two Longitudinal Observational Studies.",
+   "year": 2021,
+   "journal": "JMIR mHealth and uHealth",
+   "iso": "JMIR Mhealth Uhealth",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yong JYY",
+    "Tong EMW",
+    "Liu JCJ"
+   ],
+   "abstract": "Despite a large volume of research on the impact of other digital screens (eg, televisions) on eating behavior, little is known about the nature and impact of mealtime smartphone use. We investigated how smartphones are used in everyday meals, whether phone users differ according to mealtime phone use patterns, and whether specific phone functions (particularly food photography) would affect the amount and enjoyment of food eaten. Across 2 studies, we used the experience sampling method to track 1780 meals in situ. In study 1, a total 137 young adults reported on their mealtime smartphone use 3 times per day over 7 consecutive days. This corresponded to each main meal, with participants recording whether they used their phones and what phone functions they engaged in while eating. In study 2, a total of 71 young adults were similarly tracked for 3 meals per day over 7 days. Across the week, participants' meals were randomized to 1 of 3 smartphone conditions: food photography while eating, nonfood photography while eating, or no phone use. As the outcome measures, participants reported on the amount and enjoyment of food they ate. During the week-long tracking, most participants (110/129, 85.3%) recorded at least one instance of mealtime smartphone use, with an average frequency of 1 in 3 meals where phones were used (27.1%; 95% CI 23.6-30.6). Unlike traditional digital screens, mealtime phone use encompassed a wide range of social and nonsocial activities. Further, specific forms of phone use behaviors influenced food intake in different ways. Specifically, in study 2, part",
+   "ptypes": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 0.844983951132759,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34621774",
+   "doi": "10.3389/fnut.2021.718936",
+   "title": "Time-Restricted Feeding and Aerobic Performance in Elite Runners: Ramadan Fasting as a Model.",
+   "year": 2021,
+   "journal": "Frontiers in nutrition",
+   "iso": "Front Nutr",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Al-Nawaiseh AM",
+    "Bataineh MF",
+    "Kilani HA",
+    "Bellar DM"
+   ],
+   "abstract": "A distance runner's performance is generally limited by energy availability when competing or training. Modifying meal frequency and timing by abstaining from eating or drinking, from dawn to dusk, during Ramadan fasting is hypothesized to induce hypohydration and reduced caloric and nutrient intake. The purpose of this study was to investigate the impact of Ramadan fasting on runners' performances. Fifteen trained male distance runners who observed Ramadan participated in this study (Age = 23.9 ± 3.1 years; Peak VO2 = 71.1 ± 3.4 ml/kg/min). Each participant reported to the human performance lab on two testing occasions (pre-Ramadan and the last week of Ramadan). In each visit, participants performed a graded exercise test on the treadmill (Conconi protocol) and their VO2, Heart Rate, time to exhaustion, RPE, and running speed were recorded. Detailed anthropometrics, food records, and exercise logs were kept for the entire period of the study. Repeated measure ANOVA, paired t-test, and Cohen's effect size analysis were carried out. Results indicated no significant influence for Ramadan fasting on body mass (p = 0.201), body fat (p = 0.488), lean body mass (p = 0.525), VO2max (p = 0.960), energy availability (p = 0.137), and protein intake (p = 0.124). However, carbohydrate (p = 0.026), lipid (p = 0.009), water (p < 0.001), and caloric intakes (p = 0.002) were significantly reduced during Ramadan Fasting. Daily training duration (p < 0.001) and exercise energy expenditure (p = 0.001) were also reduced after Ramadan. Time to exhaustion (p = 0.049), and maximal running speed (",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 0.30436319045329924,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35204795",
+   "doi": "10.3390/biom12020293",
+   "title": "Neuronal GHS-R Differentially Modulates Feeding Patterns under Normal and Obesogenic Conditions.",
+   "year": 2022,
+   "journal": "Biomolecules",
+   "iso": "Biomolecules",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lee JH",
+    "Xue B",
+    "Chen Z",
+    "Sun Y"
+   ],
+   "abstract": "The orexigenic hormone ghrelin increases food intake and promotes obesity through its receptor, growth hormone secretagogue receptor (GHS-R). We previously reported two neuron-specific GHS-R knockout mouse lines, namely pan-neuronal deletion by Syn1-cre and hypothalamic deletion by AgRP-cre, exhibiting differential diet-dependent effects on body weight. GHS-R deficiency in neurons elicited less pronounced metabolic effects under regular diet (RD) than high fat diet (HFD). While there was no difference in total food intake of HFD in either mouse line, Syn1-cre; Ghsrf/f mice showed much greater anti-obesity effect than that of AgRP-cre; Ghsrf/f mice. Meal feeding pattern is known to have a major impact on energy homeostasis and obesity development. Here, we investigated the feeding behaviors of these two neuron-specific GHS-R knockout mice under RD and HFD feeding, by assessing meal number, meal size, meal duration, and feeding frequency. Under the normal diet, RD-fed Syn1-cre; Ghsrf/f mice showed a decreased meal size in dark phase, while RD-fed AgRP-cre; Ghsrf/f mice showed an increased meal duration in dark phase. Under the obesogenic diet, HFD-fed Syn1-cre; Ghsrf/f mice displayed reduced meal numbers in light phase and increased feeding in both light and dark phases, whereas HFD-fed AgRP-cre; Ghsrf/f mice showed a decreased meal duration in the light phase only. Consistently, the expression of neuropeptides (Neuropeptide Y and Orexin) was increased in the hypothalamus of RD-fed Syn1-cre; Ghsrf/f mice, whereas the expression of cannabinoid receptor type 1 (CB1) was increas",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 0.31457056777416875,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39736329",
+   "doi": "10.1016/j.tjnut.2024.12.025",
+   "title": "Effect of 3 Different Daily Protein Intakes in a 2-Meal Eating Pattern on Protein Turnover in Middle Age and Older Adults: A Randomized Controlled Trial.",
+   "year": 2025,
+   "journal": "The Journal of nutrition",
+   "iso": "J Nutr",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Church DD",
+    "Hirsch KR",
+    "Kviatkovsky SA",
+    "Matthews JJ"
+   ],
+   "abstract": "Reduced meal frequency patterns have become popular for weight loss, maintenance, and improving cardiometabolic health. The extended fasting windows with these dietary patterns could lead to greater protein breakdown, which is a concern for middle-aged and older adults who may need higher protein intakes to maintain or increase net protein balance. This study aimed to quantify muscle and whole-body protein kinetic responses to 3 different daily protein intakes within a 2-meal eating pattern. Thirty participants (age: 61 ± 6 y, BMI: 26.5 ± 4.8 kg/m2) participated in this 24-h metabolic study using oral stable isotope tracer techniques and were randomized to 1 of 3 protein intakes: 1) recommended dietary allowance (RDA): 0.8 g/kg/d; 2) habitual United States intake: 1.1 g/kg/d; or 3) ≈2RDA: 1.5 g/kg/d distributed across 2 meals, consumed within a 9-h window. Whole-body net protein balance was significantly higher for 1.5 g/kg/d compared with 0.8 g/kg/d [mean difference: 0.55 g/kg; lean body mass (LBM)/d; 95% confidence interval (CI): 0.17, 0.93 g/kg LBM/d; P = 0.004] and 1.1 g/kg/d (mean difference: 0.6 g/kg LBM/d; 95%CI: 0.23, 0.97 g/kg LBM/d; P = 0.001), with no difference between 0.8 and 1.1 g/kg/d (mean difference: 0.05 g/kg LBM/d; 95%CI: -0.31, 0.40 g/kg LBM/d; P = 0.936). Muscle protein synthesis was not significantly different between any groups (P = 0.388). s: Within a 2-meal eating pattern, a protein intake of 1.5 g/kg/d led to a more positive whole-body net protein balance than intakes of 0.8 and 1.1 g/kg/d in middle-aged and older adults. This trial was registered ",
+   "ptypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.5464925206398918,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

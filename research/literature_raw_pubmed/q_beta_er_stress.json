@@ -1,0 +1,310 @@
+{
+ "query": "ER stress unfolded protein response beta cell insulin secretion",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32457508",
+   "doi": "10.1038/s41580-020-0250-z",
+   "title": "Mechanisms, regulation and functions of the unfolded protein response.",
+   "year": 2020,
+   "journal": "Nature reviews. Molecular cell biology",
+   "iso": "Nat Rev Mol Cell Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hetz C",
+    "Zhang K",
+    "Kaufman RJ"
+   ],
+   "abstract": "Cellular stress induced by the abnormal accumulation of unfolded or misfolded proteins at the endoplasmic reticulum (ER) is emerging as a possible driver of human diseases, including cancer, diabetes, obesity and neurodegeneration. ER proteostasis surveillance is mediated by the unfolded protein response (UPR), a signal transduction pathway that senses the fidelity of protein folding in the ER lumen. The UPR transmits information about protein folding status to the nucleus and cytosol to adjust the protein folding capacity of the cell or, in the event of chronic damage, induce apoptotic cell death. Recent advances in the understanding of the regulation of UPR signalling and its implications in the pathophysiology of disease might open new therapeutic avenues.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2326,
+   "rcr": 110.00065083090942,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33619348",
+   "doi": "10.1038/s41569-021-00511-w",
+   "title": "Endoplasmic reticulum stress and unfolded protein response in cardiovascular diseases.",
+   "year": 2021,
+   "journal": "Nature reviews. Cardiology",
+   "iso": "Nat Rev Cardiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ren J",
+    "Bi Y",
+    "Sowers JR",
+    "Hetz C"
+   ],
+   "abstract": "Cardiovascular diseases (CVDs), such as ischaemic heart disease, cardiomyopathy, atherosclerosis, hypertension, stroke and heart failure, are among the leading causes of morbidity and mortality worldwide. Although specific CVDs and the associated cardiometabolic abnormalities have distinct pathophysiological and clinical manifestations, they often share common traits, including disruption of proteostasis resulting in accumulation of unfolded or misfolded proteins in the endoplasmic reticulum (ER). ER proteostasis is governed by the unfolded protein response (UPR), a signalling pathway that adjusts the protein-folding capacity of the cell to sustain the cell's secretory function. When the adaptive UPR fails to preserve ER homeostasis, a maladaptive or terminal UPR is engaged, leading to the disruption of ER integrity and to apoptosis. ER stress functions as a double-edged sword, with long-term ER stress resulting in cellular defects causing disturbed cardiovascular function. In this Review, we discuss the distinct roles of the UPR and ER stress response as both causes and consequences of CVD. We also summarize the latest advances in our understanding of the importance of the UPR and ER stress in the pathogenesis of CVD and discuss potential therapeutic strategies aimed at restoring ER proteostasis in CVDs.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 609,
+   "rcr": 38.94982573695977,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35269473",
+   "doi": "10.3390/cells11050851",
+   "title": "Ubiquitination-Proteasome System (UPS) and Autophagy Two Main Protein Degradation Machineries in Response to Cell Stress.",
+   "year": 2022,
+   "journal": "Cells",
+   "iso": "Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li Y",
+    "Li S",
+    "Wu H"
+   ],
+   "abstract": "In response to environmental stimuli, cells make a series of adaptive changes to combat the injury, repair the damage, and increase the tolerance to the stress. However, once the damage is too serious to repair, the cells will undergo apoptosis to protect the overall cells through suicidal behavior. Upon external stimulation, some intracellular proteins turn into unfolded or misfolded protein, exposing their hydrophobic regions to form protein aggregation, which may ultimately produce serious damage to the cells. Ubiquitin plays an important role in the degradation of these unnatural proteins by tagging with ubiquitin chains in the ubiquitin-proteasome or autophagy system. If the two processes fail to eliminate the abnormal protein aggregates, the cells will move to apoptosis and death. Dysregulation of ubiquitin-proteasome system (UPS) and autophagy may result in the development of numerous diseases. This review focuses on the molecular mechanisms of UPS and autophagy in clearance of intracellular protein aggregates, and the relationship between dysregulation of ubiquitin network and diseases.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 325,
+   "rcr": 26.152382480667764,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36738733",
+   "doi": "10.1016/j.chom.2023.01.006",
+   "title": "Autophagy controls mucus secretion from intestinal goblet cells by alleviating ER stress.",
+   "year": 2023,
+   "journal": "Cell host & microbe",
+   "iso": "Cell Host Microbe",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Naama M",
+    "Telpaz S",
+    "Awad A",
+    "Ben-Simon S"
+   ],
+   "abstract": "Colonic goblet cells are specialized epithelial cells that secrete mucus to physically separate the host and its microbiota, thus preventing bacterial invasion and inflammation. How goblet cells control the amount of mucus they secrete is unclear. We found that constitutive activation of autophagy in mice via Beclin 1 enables the production of a thicker and less penetrable mucus layer by reducing endoplasmic reticulum (ER) stress. Accordingly, genetically inhibiting Beclin 1-induced autophagy impairs mucus secretion, while pharmacologically alleviating ER stress results in excessive mucus production. This ER-stress-mediated regulation of mucus secretion is microbiota dependent and requires the Crohn's-disease-risk gene Nod2. Overproduction of mucus alters the gut microbiome, specifically expanding mucus-utilizing bacteria, such as Akkermansia muciniphila, and protects against chemical and microbial-driven intestinal inflammation. Thus, ER stress is a cell-intrinsic switch that limits mucus secretion, whereas autophagy maintains intestinal homeostasis by relieving ER stress.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 163,
+   "rcr": 15.355846352301546,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36351432",
+   "doi": "10.1016/j.cmet.2022.10.010",
+   "title": "Cancer cell-intrinsic XBP1 drives immunosuppressive reprogramming of intratumoral myeloid cells by promoting cholesterol production.",
+   "year": 2022,
+   "journal": "Cell metabolism",
+   "iso": "Cell Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yang Z",
+    "Huo Y",
+    "Zhou S",
+    "Guo J"
+   ],
+   "abstract": "A hostile microenvironment in tumor tissues disrupts endoplasmic reticulum homeostasis and induces the unfolded protein response (UPR). A chronic UPR in both cancer cells and tumor-infiltrating leukocytes could facilitate the evasion of immune surveillance. However, how the UPR in cancer cells cripples the anti-tumor immune response is unclear. Here, we demonstrate that, in cancer cells, the UPR component X-box binding protein 1 (XBP1) favors the synthesis and secretion of cholesterol, which activates myeloid-derived suppressor cells (MDSCs) and causes immunosuppression. Cholesterol is delivered in the form of small extracellular vesicles and internalized by MDSCs through macropinocytosis. Genetic or pharmacological depletion of XBP1 or reducing the tumor cholesterol content remarkably decreases MDSC abundance and triggers robust anti-tumor responses. Thus, our data unravel the cell-non-autonomous role of XBP1/cholesterol signaling in the regulation of tumor growth and suggest its inhibition as a useful strategy for improving the efficacy of cancer immunotherapy.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 161,
+   "rcr": 9.518870927654625,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34440674",
+   "doi": "10.3390/cells10081901",
+   "title": "Mitochondrial Metabolic Signatures in Hepatocellular Carcinoma.",
+   "year": 2021,
+   "journal": "Cells",
+   "iso": "Cells",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lee HY",
+    "Nga HT",
+    "Tian J",
+    "Yi HS"
+   ],
+   "abstract": "Hepatocellular carcinoma (HCC) is one of the leading causes of cancer death worldwide. HCC progression and metastasis are closely related to altered mitochondrial metabolism, including mitochondrial stress responses, metabolic reprogramming, and mitoribosomal defects. Mitochondrial oxidative phosphorylation (OXPHOS) defects and reactive oxygen species (ROS) production are attributed to mitochondrial dysfunction. In response to oxidative stress caused by increased ROS production, misfolded or unfolded proteins can accumulate in the mitochondrial matrix, leading to initiation of the mitochondrial unfolded protein response (UPRmt). The mitokines FGF21 and GDF15 are upregulated during UPRmt and their levels are positively correlated with liver cancer development, progression, and metastasis. In addition, mitoribosome biogenesis is important for the regulation of mitochondrial respiration, cell viability, and differentiation. Mitoribosomal defects cause OXPHOS impairment, mitochondrial dysfunction, and increased production of ROS, which are associated with HCC progression in mouse models and human HCC patients. In this paper, we focus on the role of mitochondrial metabolic signatures in the development and progression of HCC. Furthermore, we provide a comprehensive review of cell autonomous and cell non-autonomous mitochondrial stress responses during HCC progression and metastasis.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 128,
+   "rcr": 7.5173699363777216,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37949065",
+   "doi": "10.1016/j.cmet.2023.10.014",
+   "title": "Stress-induced β cell early senescence confers protection against type 1 diabetes.",
+   "year": 2023,
+   "journal": "Cell metabolism",
+   "iso": "Cell Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lee H",
+    "Sahin GS",
+    "Chen CW",
+    "Sonthalia S"
+   ],
+   "abstract": "During the progression of type 1 diabetes (T1D), β cells are exposed to significant stress and, therefore, require adaptive responses to survive. The adaptive mechanisms that can preserve β cell function and survival in the face of autoimmunity remain unclear. Here, we show that the deletion of the unfolded protein response (UPR) genes Atf6α or Ire1α in β cells of non-obese diabetic (NOD) mice prior to insulitis generates a p21-driven early senescence phenotype and alters the β cell secretome that significantly enhances the leukemia inhibitory factor-mediated recruitment of M2 macrophages to islets. Consequently, M2 macrophages promote anti-inflammatory responses and immune surveillance that cause the resolution of islet inflammation, the removal of terminally senesced β cells, the reduction of β cell apoptosis, and protection against T1D. We further demonstrate that the p21-mediated early senescence signature is conserved in the residual β cells of T1D patients. Our findings reveal a previously unrecognized link between β cell UPR and senescence that, if leveraged, may represent a novel preventive strategy for T1D.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 63,
+   "rcr": 5.463243579566837,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37146607",
+   "doi": "10.1016/j.cmet.2023.04.012",
+   "title": "The mitochondrial unfolded protein response regulates hippocampal neural stem cell aging.",
+   "year": 2023,
+   "journal": "Cell metabolism",
+   "iso": "Cell Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang CL",
+    "Ohkubo R",
+    "Mu WC",
+    "Chen W"
+   ],
+   "abstract": "Aging results in a decline in neural stem cells (NSCs), neurogenesis, and cognitive function, and evidence is emerging to demonstrate disrupted adult neurogenesis in the hippocampus of patients with several neurodegenerative disorders. Here, single-cell RNA sequencing of the dentate gyrus of young and old mice shows that the mitochondrial protein folding stress is prominent in activated NSCs/neural progenitors (NPCs) among the neurogenic niche, and it increases with aging accompanying dysregulated cell cycle and mitochondrial activity in activated NSCs/NPCs in the dentate gyrus. Increasing mitochondrial protein folding stress results in compromised NSC maintenance and reduced neurogenesis in the dentate gyrus, neural hyperactivity, and impaired cognitive function. Reducing mitochondrial protein folding stress in the dentate gyrus of old mice improves neurogenesis and cognitive function. These results establish the mitochondrial protein folding stress as a driver of NSC aging and suggest approaches to improve aging-associated cognitive decline.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 60,
+   "rcr": 4.492023065384188,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36047499",
+   "doi": "10.1172/JCI162030",
+   "title": "Goblet cells need some stress.",
+   "year": 2022,
+   "journal": "The Journal of clinical investigation",
+   "iso": "J Clin Invest",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Johansson ME",
+    "Hansson GC"
+   ],
+   "abstract": "The intestinal tract is protected by epithelium-covering mucus, which is constantly renewed by goblet cells, a specialized type of epithelial cell. Mucus is largely composed of MUC2 mucin, an enormous molecule that poses a high demand on the endoplasmic reticulum (ER) for proper folding and protein assembly, creating a challenge for the secretory machinery in goblet cells. In this issue of the JCI, Grey et al. reveal that the ER resident protein and folding sensor ERN2 (also known as IRE1β) was instrumental for goblet cells to produce sufficient amounts of mucus to form a protective mucus layer. In the absence of ERN2, mucus production was reduced, impairing the mucus barrier, which allowed bacteria to penetrate and cause an epithelial cell stress response. This study emphasizes the importance of a controlled unfolded protein response (UPR) for goblet cell secretion.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Comment"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 1.858413893294391,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34808500",
+   "doi": "10.1016/j.bbrc.2021.11.038",
+   "title": "Endoplasmic reticulum stress increases LECT2 expression via ATF4.",
+   "year": 2021,
+   "journal": "Biochemical and biophysical research communications",
+   "iso": "Biochem Biophys Res Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Park CY",
+    "Lee SK",
+    "Kim J",
+    "Kim D"
+   ],
+   "abstract": "Non-alcoholic fatty liver disease (NAFLD) is frequently associated with obesity, insulin resistance, and endoplasmic reticulum (ER) stress. Elevated circulating levels of the hepatokine leukocyte cell-derived chemotaxin-2 (LECT2) have also been noted in NAFLD; however, the mechanism underlying this association is unclear. To investigate a possible link between ER stress/unfolded protein response (UPR) signaling and LECT2 secretion, HepG2 cells were incubated with ER stress inducers with or without an ER stress-reducing chemical chaperone. Additionally, UPR pathway genes were knocked down and overexpressed, and a ChIP assay was performed. In diet-induced obese mice, hepatic expression of LECT2 and activating transcription factor 4 (ATF4) was measured. In HepG2 cells, LECT2 expression was increased by ER stressors, an effect blocked by the chemical chaperone. Among UPR pathway proteins, only knockdown of ATF4 suppressed ER stress-induced LECT2 expression, while overexpression of ATF4 enhanced LECT2 expression. The ChIP assay revealed that ATF4 binds to three putative binding sites on the LECT2 promoter and binding is promoted by an ER stress inducer. In steatotic livers of obese mice, LECT2 and ATF4 expression was concomitantly elevated. Our data indicate that activation of ER stress/UPR signaling induces LECT2 expression in steatotic liver; specifically, ATF4 appears to mediate upregulation of LECT2 transcription.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 10,
+   "rcr": 0.6010477624695375,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

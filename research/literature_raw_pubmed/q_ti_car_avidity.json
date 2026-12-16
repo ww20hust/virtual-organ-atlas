@@ -1,0 +1,308 @@
+{
+ "query": "CAR T cell antigen density affinity exhaustion",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "33795428",
+   "doi": "10.1126/science.aba1786",
+   "title": "Transient rest restores functionality in exhausted CAR-T cells through epigenetic remodeling.",
+   "year": 2021,
+   "journal": "Science (New York, N.Y.)",
+   "iso": "Science",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Weber EW",
+    "Parker KR",
+    "Sotillo E",
+    "Lynn RC"
+   ],
+   "abstract": "T cell exhaustion limits immune responses against cancer and is a major cause of resistance to chimeric antigen receptor (CAR)-T cell therapeutics. Using murine xenograft models and an in vitro model wherein tonic CAR signaling induces hallmark features of exhaustion, we tested the effect of transient cessation of receptor signaling, or rest, on the development and maintenance of exhaustion. Induction of rest through enforced down-regulation of the CAR protein using a drug-regulatable system or treatment with the multikinase inhibitor dasatinib resulted in the acquisition of a memory-like phenotype, global transcriptional and epigenetic reprogramming, and restored antitumor functionality in exhausted CAR-T cells. This work demonstrates that rest can enhance CAR-T cell efficacy by preventing or reversing exhaustion, and it challenges the notion that exhaustion is an epigenetically fixed state.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 565,
+   "rcr": 25.500229888159964,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32193224",
+   "doi": "10.1158/2159-8290.CD-19-0945",
+   "title": "Tuning the Antigen Density Requirement for CAR T-cell Activity.",
+   "year": 2020,
+   "journal": "Cancer discovery",
+   "iso": "Cancer Discov",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Majzner RG",
+    "Rietberg SP",
+    "Sotillo E",
+    "Dong R"
+   ],
+   "abstract": "Insufficient reactivity against cells with low antigen density has emerged as an important cause of chimeric antigen receptor (CAR) T-cell resistance. Little is known about factors that modulate the threshold for antigen recognition. We demonstrate that CD19 CAR activity is dependent upon antigen density and that the CAR construct in axicabtagene ciloleucel (CD19-CD28ζ) outperforms that in tisagenlecleucel (CD19-4-1BBζ) against antigen-low tumors. Enhancing signal strength by including additional immunoreceptor tyrosine-based activation motifs (ITAM) in the CAR enables recognition of low-antigen-density cells, whereas ITAM deletions blunt signal and increase the antigen density threshold. Furthermore, replacement of the CD8 hinge-transmembrane (H/T) region of a 4-1BBζ CAR with a CD28-H/T lowers the threshold for CAR reactivity despite identical signaling molecules. CARs incorporating a CD28-H/T demonstrate a more stable and efficient immunologic synapse. Precise design of CARs can tune the threshold for antigen recognition and endow 4-1BBζ-CARs with enhanced capacity to recognize antigen-low targets while retaining a superior capacity for persistence. SIGNIFICANCE: Optimal CAR T-cell activity is dependent on antigen density, which is variable in many cancers, including lymphoma and solid tumors. CD28ζ-CARs outperform 4-1BBζ-CARs when antigen density is low. However, 4-1BBζ-CARs can be reengineered to enhance activity against low-antigen-density tumors while maintaining their unique capacity for persistence.This article is highlighted in the In This Issue feature, p. 627.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 532,
+   "rcr": 18.95013362232231,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33910979",
+   "doi": "10.1126/scitranslmed.abe7378",
+   "title": "SynNotch-CAR T cells overcome challenges of specificity, heterogeneity, and persistence in treating glioblastoma.",
+   "year": 2021,
+   "journal": "Science translational medicine",
+   "iso": "Sci Transl Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Choe JH",
+    "Watchmaker PB",
+    "Simic MS",
+    "Gilbert RD"
+   ],
+   "abstract": "Treatment of solid cancers with chimeric antigen receptor (CAR) T cells is plagued by the lack of ideal target antigens that are both absolutely tumor specific and homogeneously expressed. We show that multi-antigen prime-and-kill recognition circuits provide flexibility and precision to overcome these challenges in the context of glioblastoma. A synNotch receptor that recognizes a specific priming antigen, such as the heterogeneous but tumor-specific glioblastoma neoantigen epidermal growth factor receptor splice variant III (EGFRvIII) or the central nervous system (CNS) tissue-specific antigen myelin oligodendrocyte glycoprotein (MOG), can be used to locally induce expression of a CAR. This enables thorough but controlled tumor cell killing by targeting antigens that are homogeneous but not absolutely tumor specific. Moreover, synNotch-regulated CAR expression averts tonic signaling and exhaustion, maintaining a higher fraction of the T cells in a naïve/stem cell memory state. In immunodeficient mice bearing intracerebral patient-derived xenografts (PDXs) with heterogeneous expression of EGFRvIII, a single intravenous infusion of EGFRvIII synNotch-CAR T cells demonstrated higher antitumor efficacy and T cell durability than conventional constitutively expressed CAR T cells, without off-tumor killing. T cells transduced with a synNotch-CAR circuit primed by the CNS-specific antigen MOG also exhibited precise and potent control of intracerebral PDX without evidence of priming outside of the brain. In summary, by using circuits that integrate recognition of multiple imperfec",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 470,
+   "rcr": 22.269580849512543,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34861191",
+   "doi": "10.1016/j.cell.2021.11.016",
+   "title": "An NK-like CAR T cell transition in CAR T cell dysfunction.",
+   "year": 2021,
+   "journal": "Cell",
+   "iso": "Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Good CR",
+    "Aznar MA",
+    "Kuramitsu S",
+    "Samareh P"
+   ],
+   "abstract": "Chimeric antigen receptor (CAR) T cell therapy has achieved remarkable success in hematological malignancies but remains ineffective in solid tumors, due in part to CAR T cell exhaustion in the solid tumor microenvironment. To study dysfunction of mesothelin-redirected CAR T cells in pancreatic cancer, we establish a robust model of continuous antigen exposure that recapitulates hallmark features of T cell exhaustion and discover, both in vitro and in CAR T cell patients, that CAR dysregulation is associated with a CD8+ T-to-NK-like T cell transition. Furthermore, we identify a gene signature defining CAR and TCR dysregulation and transcription factors, including SOX4 and ID3 as key regulators of CAR T cell exhaustion. Our findings shed light on the plasticity of human CAR T cells and demonstrate that genetic downmodulation of ID3 and SOX4 expression can improve the efficacy of CAR T cell therapy in solid tumors by preventing or delaying CAR T cell dysfunction.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 362,
+   "rcr": 15.60896897840653,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35301179",
+   "doi": "10.1016/j.ebiom.2022.103941",
+   "title": "Improving CAR-T immunotherapy: Overcoming the challenges of T cell exhaustion.",
+   "year": 2022,
+   "journal": "EBioMedicine",
+   "iso": "EBioMedicine",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gumber D",
+    "Wang LD"
+   ],
+   "abstract": "Chimeric antigen receptor (CAR) T cell therapy has emerged as a cancer treatment with enormous potential, demonstrating impressive antitumor activity in the treatment of hematological malignancies. However, CAR T cell exhaustion is a major limitation to their efficacy, particularly in the application of CAR T cells to solid tumors. CAR T cell exhaustion is thought to be due to persistent antigen stimulation, as well as an immunosuppressive tumor microenvironment, and mitigating exhaustion to maintain CAR T cell effector function and persistence and achieve clinical potency remains a central challenge. Here, we review the underlying mechanisms of exhaustion and discuss emerging strategies to prevent or reverse exhaustion through modifications of the CAR receptor or CAR independent pathways. Additionally, we discuss the potential of these strategies for improving clinical outcomes of CAR T cell therapy.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 344,
+   "rcr": 21.19129558853105,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35483375",
+   "doi": "10.1016/j.cell.2022.03.041",
+   "title": "Enhanced safety and efficacy of protease-regulated CAR-T cell receptors.",
+   "year": 2022,
+   "journal": "Cell",
+   "iso": "Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Labanieh L",
+    "Majzner RG",
+    "Klysz D",
+    "Sotillo E"
+   ],
+   "abstract": "Regulatable CAR platforms could circumvent toxicities associated with CAR-T therapy, but existing systems have shortcomings including leakiness and attenuated activity. Here, we present SNIP CARs, a protease-based platform for regulating CAR activity using an FDA-approved small molecule. Design iterations yielded CAR-T cells that manifest full functional capacity with drug and no leaky activity in the absence of drug. In numerous models, SNIP CAR-T cells were more potent than constitutive CAR-T cells and showed diminished T cell exhaustion and greater stemness. In a ROR1-based CAR lethality model, drug cessation following toxicity onset reversed toxicity, thereby credentialing the platform as a safety switch. In the same model, reduced drug dosing opened a therapeutic window that resulted in tumor eradication in the absence of toxicity. SNIP CARs enable remote tuning of CAR activity, which provides solutions to safety and efficacy barriers that are currently limiting progress in using CAR-T cells to treat solid tumors.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 196,
+   "rcr": 11.11126587898072,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36867678",
+   "doi": "10.1126/sciimmunol.adf1426",
+   "title": "CD19 CAR antigen engagement mechanisms and affinity tuning.",
+   "year": 2023,
+   "journal": "Science immunology",
+   "iso": "Sci Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "He C",
+    "Mansilla-Soto J",
+    "Khanra N",
+    "Hamieh M"
+   ],
+   "abstract": "Chimeric antigen receptor (CAR) T cell therapy relies on T cells that are guided by synthetic receptors to target and lyse cancer cells. CARs bind to cell surface antigens through an scFv (binder), the affinity of which is central to determining CAR T cell function and therapeutic success. CAR T cells targeting CD19 were the first to achieve marked clinical responses in patients with relapsed/refractory B cell malignancies and to be approved by the U.S. Food and Drug Administration (FDA). We report cryo-EM structures of CD19 antigen with the binder FMC63, which is used in four FDA-approved CAR T cell therapies (Kymriah, Yescarta, Tecartus, and Breyanzi), and the binder SJ25C1, which has also been used extensively in multiple clinical trials. We used these structures for molecular dynamics simulations, which guided creation of lower- or higher-affinity binders, and ultimately produced CAR T cells endowed with distinct tumor recognition sensitivities. The CAR T cells exhibited different antigen density requirements to trigger cytolysis and differed in their propensity to prompt trogocytosis upon contacting tumor cells. Our work shows how structural information can be applied to tune CAR T cell performance to specific target antigen densities.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 71,
+   "rcr": 5.230134509909364,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40179881",
+   "doi": "10.1016/j.cell.2025.02.035",
+   "title": "Engineering sonogenetic EchoBack-CAR T cells.",
+   "year": 2025,
+   "journal": "Cell",
+   "iso": "Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu L",
+    "He P",
+    "Wang Y",
+    "Ma F"
+   ],
+   "abstract": "Chimeric antigen receptor (CAR) T cell therapy for solid tumors encounters challenges such as on-target off-tumor toxicity, exhaustion, and limited T cell persistence. Here, we engineer sonogenetic EchoBack-CAR T cells using an ultrasensitive heat-shock promoter screened from a library and integrated with a positive feedback loop from CAR signaling, enabling long-lasting CAR expression upon focused-ultrasound (FUS) stimulation. EchoBack-hGD2CAR T cells, targeting disialoganglioside GD2, exhibited potent cytotoxicity and persistence in 3D glioblastoma (GBM) models. In mice, EchoBack-hGD2CAR T cells suppressed GBM without off-tumor toxicity and outperformed their constitutive counterparts. Single-cell RNA sequencing revealed enhanced cytotoxicity and reduced exhaustion in EchoBack-CAR T cells compared with the standard CAR T cells. This EchoBack design was further adapted to target prostate-specific membrane antigen (EchoBack-PSMACAR) for prostate cancer treatment, demonstrating long-lasting tumor suppression with minimal off-tumor toxicity. Thus, the sonogenetic EchoBack-CAR T cells can serve as a versatile, efficient, and safe strategy for solid tumor treatment.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 62,
+   "rcr": 11.279409094165047,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39609126",
+   "doi": "10.1016/j.immuni.2024.11.005",
+   "title": "Phase separation of chimeric antigen receptor promotes immunological synapse maturation and persistent cytotoxicity.",
+   "year": 2024,
+   "journal": "Immunity",
+   "iso": "Immunity",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Xu X",
+    "Chen H",
+    "Ren Z",
+    "Xu X"
+   ],
+   "abstract": "Major challenges of chimeric antigen receptor (CAR)-T cell therapy include poor antigen sensitivity and cell persistence. Here, we report a solution to these issues by exploiting CAR phase separation. We found that incorporation of an engineered T cell receptor CD3ε motif, EB6I, into the conventional 28Z or BBZ CAR induced self-phase separation through cation-π interactions. EB6I CAR formed a mature immunological synapse with the CD2 corolla to transduce efficient antigen and costimulatory signaling, although its tonic signaling remained low. Functionally, EB6I CAR-T cells exhibited improved signaling and cytotoxicity against low-antigen tumor cells and persistent tumor-killing function. In multiple primary and relapsed murine tumor models, EB6I CAR-T cells exerted better antitumor functions than conventional CAR-T cells against blood and solid cancers. This study thus unveils a CAR engineering strategy to improve CAR-T cell immunity by leveraging molecular condensation and signaling integration.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 37,
+   "rcr": 3.3113033363059863,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40973578",
+   "doi": "10.1016/j.trecan.2025.08.014",
+   "title": "CAR T cell persistence in cancer.",
+   "year": 2025,
+   "journal": "Trends in cancer",
+   "iso": "Trends Cancer",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Mueller KP",
+    "Grenier JM",
+    "Weber EW"
+   ],
+   "abstract": "Chimeric antigen receptor T cell (CAR T) therapies are 'living drugs' in which T cells are genetically engineered to recognize and kill cancer cells. A major barrier to progress for CAR T targeting liquid and solid tumors is the poor persistence of these cells in vivo, which limits therapeutic efficacy. In this review, we summarize the field's current understanding of CAR T persistence, including clinical observations, patient correlatives and multiomics approaches, and emerging cell engineering and manufacturing strategies. We also propose a conceptual framework for CAR T persistence to guide interpretation of clinical data and the design of more potent and efficacious CAR T therapeutics.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 21,
+   "rcr": 3.9017650056671016,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

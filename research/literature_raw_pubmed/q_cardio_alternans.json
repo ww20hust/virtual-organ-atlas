@@ -1,0 +1,273 @@
+{
+ "query": "alternans action potential duration calcium instability arrhythmia",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32762493",
+   "doi": "10.1161/CIRCRESAHA.120.316710",
+   "title": "Atrial Myocyte NLRP3/CaMKII Nexus Forms a Substrate for Postoperative Atrial Fibrillation.",
+   "year": 2020,
+   "journal": "Circulation research",
+   "iso": "Circ Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Heijman J",
+    "Muna AP",
+    "Veleva T",
+    "Molina CE"
+   ],
+   "abstract": "Postoperative atrial fibrillation (POAF) is a common and troublesome complication of cardiac surgery. POAF is generally believed to occur when postoperative triggers act on a preexisting vulnerable substrate, but the underlying cellular and molecular mechanisms are largely unknown. To identify cellular POAF mechanisms in right atrial samples from patients without a history of atrial fibrillation undergoing open-heart surgery. Multicellular action potentials, membrane ion-currents (perforated patch-clamp), or simultaneous membrane-current (ruptured patch-clamp) and [Ca2+]i-recordings in atrial cardiomyocytes, along with protein-expression levels in tissue homogenates or cardiomyocytes, were assessed in 265 atrial samples from patients without or with POAF. No indices of electrical, profibrotic, or connexin remodeling were noted in POAF, but Ca2+-transient amplitude was smaller, although spontaneous sarcoplasmic reticulum (SR) Ca2+-release events and L-type Ca2+-current alternans occurred more frequently. CaMKII (Ca2+/calmodulin-dependent protein kinase-II) protein-expression, CaMKII-dependent phosphorylation of the cardiac RyR2 (ryanodine-receptor channel type-2), and RyR2 single-channel open-probability were significantly increased in POAF. SR Ca2+-content was unchanged in POAF despite greater SR Ca2+-leak, with a trend towards increased SR Ca2+-ATPase activity. Patients with POAF also showed stronger expression of activated components of the NLRP3 (NACHT, LRR, and PYD domains-containing protein-3)-inflammasome system in atrial whole-tissue homogenates and cardiomyocytes. A",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 276,
+   "rcr": 14.19151152271525,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34176211",
+   "doi": "10.1111/apha.13707",
+   "title": "Prolonged QT intervals in mice with cardiomyocyte-specific deficiency of the molecular clock.",
+   "year": 2021,
+   "journal": "Acta physiologica (Oxford, England)",
+   "iso": "Acta Physiol (Oxf)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Gottlieb LA",
+    "Larsen K",
+    "Halade GV",
+    "Young ME"
+   ],
+   "abstract": "Cardiac arrhythmias and sudden deaths have diurnal rhythms in humans. The underlying mechanisms are unknown. Mice with cardiomyocyte-specific disruption of the molecular clock genes have lower heart rate than control. Because changes in the QT interval on the electrocardiogram is a clinically used marker of risk of arrhythmias, we sought to test if the biological rhythms of QT intervals are dependent on heart rate and if this dependency is changed when the molecular clock is disrupted. We implanted radio transmitters in male mice with cardiomyocyte-specific Bmal1 knockout (CBK) and in control mice and recorded 24-h ECGs under diurnal and circadian conditions. We obtained left ventricular monophasic action potentials during pacing in hearts ex vivo. Both RR and QT intervals were longer in conscious CBK than control mice (RR: 117 ± 7 vs 110 ± 9 ms, P < .05; and QT: 53 ± 4 vs 48 ± 2 ms, P < .05). The prolonged QT interval was independent of the slow heart rate in CBK mice. The QT interval exhibited diurnal and circadian rhythms in both CBK and control mice. The action potential duration was longer in CBK than in control mice, indicating slower repolarization. Action potential alternans occurred at lower pacing rate in hearts from CBK than control mice (12 ± 3 vs 16 ± 2 Hz, respectively, P < .05). The bradycardic CBK mice have prolonged ventricular repolarization independent of the heart rate. Diurnal and circadian rhythms in repolarization are preserved in CBK mice and are not a consequence of the 24-h rhythm in heart rate. Arrhythmia vulnerability appears to be increased when",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 28,
+   "rcr": 1.8732776771553974,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38910563",
+   "doi": "10.1161/CIRCULATIONAHA.123.066577",
+   "title": "Impaired Intracellular Calcium Buffering Contributes to the Arrhythmogenic Substrate in Atrial Myocytes From Patients With Atrial Fibrillation.",
+   "year": 2024,
+   "journal": "Circulation",
+   "iso": "Circulation",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Fakuade FE",
+    "Hubricht D",
+    "Möller V",
+    "Sobitov I"
+   ],
+   "abstract": "Alterations in the buffering of intracellular Ca2+, for which myofilament proteins play a key role, have been shown to promote cardiac arrhythmia. It is interesting that although studies report atrial myofibrillar degradation in patients with persistent atrial fibrillation (persAF), the intracellular Ca2+ buffering profile in persAF remains obscure. Therefore, we aimed to investigate the intracellular buffering of Ca2+ and its potential arrhythmogenic role in persAF. Transmembrane Ca2+ fluxes (patch-clamp) and intracellular Ca2+ signaling (fluo-3-acetoxymethyl ester) were recorded simultaneously in myocytes from right atrial biopsies of sinus rhythm (Ctrl) and patients with persAF, alongside human atrial subtype induced pluripotent stem cell-derived cardiac myocytes (iPSC-CMs). Protein levels were quantified by immunoblotting of human atrial tissue and induced pluripotent stem cell-derived cardiac myocytes. Mouse whole heart and atrial electrophysiology were measured on a Langendorff system. Cytosolic Ca2+ buffering was decreased in atrial myocytes of patients with persAF because of a depleted amount of Ca2+ buffers. In agreement, protein levels of selected Ca2+ binding myofilament proteins, including cTnC (cardiac troponin C), a major cytosolic Ca2+ buffer, were significantly lower in patients with persAF. Small interfering RNA (siRNA)-mediated knockdown of cTnC (si-cTNC) in atrial iPSC-CM phenocopied the reduced cytosolic Ca2+ buffering observed in persAF. Si-cTnC treated atrial iPSC-CM exhibited a higher predisposition to spontaneous Ca2+ release events and developed act",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 26,
+   "rcr": 4.1559200202372475,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37124922",
+   "doi": "10.1007/s12551-023-01055-8",
+   "title": "Whole-cell patch-clamp recording and parameters.",
+   "year": 2023,
+   "journal": "Biophysical reviews",
+   "iso": "Biophys Rev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kodirov SA"
+   ],
+   "abstract": "The patch-clamp technique represents an electrophysiology type of method. This is one of several insightful approaches with five major configurations, namely a loose patch, cell-attached (also known as on-cell), whole-cell, inside-out, and outside-out modes. The patch-clamp method is more advanced compared to classical electrophysiology since it elucidates single-channel activation in a tiny portion of the membrane in addition to action potential (AP), junction potential (JP), endplate potential (EP), electrical coupling between two adjacent cells via Gap junction hemi-channels, excitatory/inhibitory postsynaptic potentials, and resting membrane potential (RMP). In fact, a malfunction of only one channel or even one component will alter AP amplitude or duration in vitro. If parameters are inferred appropriately and recordings are performed properly, the patch-clamp trace readouts and results are robust. The main hallmarks of currents via voltage-dependent calcium (Cav), hyperpolarization-activated cyclic nucleotide gated non-selective cation (HCN), inwardly rectifying potassium (Kir), voltage-dependent potassium (Kv), and voltage-dependent sodium (Nav) channels are similar and tractable among cells even when they are derived from evolutionary distinct organs and species. However, the size of the membrane area, where the functional subunits reside, and current magnitudes vary among cells of the same type. Therefore, dividing current magnitudes by cell capacitance- current density enables the estimate of functional and active channels relative to recorded cytoplasmic membrane",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 24,
+   "rcr": 3.710268221053811,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33911090",
+   "doi": "10.1038/s41598-021-87402-9",
+   "title": "COSMAS: a lightweight toolbox for cardiac optical mapping analysis.",
+   "year": 2021,
+   "journal": "Scientific reports",
+   "iso": "Sci Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Tomek J",
+    "Wang ZJ",
+    "Burton RB",
+    "Herring N"
+   ],
+   "abstract": "Optical mapping is widely used in experimental cardiology, as it allows visualization of cardiac membrane potential and calcium transients. However, optical mapping measurements from a single heart or cell culture can produce several gigabytes of data, warranting automated computer analysis. Here we present COSMAS, a software toolkit for automated analysis of optical mapping recordings in cardiac preparations. COSMAS generates activation and conduction velocity maps, as well as visualizations of action potential and calcium transient duration, S1-S2 protocol analysis, and alternans mapping. The software is built around our recent 'comb' algorithm for segmentation of action potentials and calcium transients, offering excellent performance and high resistance to noise. A core feature of our software is that it is based on scripting as opposed to relying on a graphical user interface for user input. The central role of scripts in the analysis pipeline enables batch processing and promotes reproducibility and transparency in the interpretation of large cardiac data sets. Finally, the code is designed to be easily extended, allowing researchers to add functionality if needed. COSMAS is provided in two languages, Matlab and Python, and is distributed with a user guide and sample scripts, so that accessibility to researchers is maximized.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 24,
+   "rcr": 1.7131432240944489,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37154033",
+   "doi": "10.1161/CIRCRESAHA.122.322213",
+   "title": "Downregulation of FKBP5 Promotes Atrial Arrhythmogenesis.",
+   "year": 2023,
+   "journal": "Circulation research",
+   "iso": "Circ Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang X",
+    "Song J",
+    "Yuan Y",
+    "Li L"
+   ],
+   "abstract": "Atrial fibrillation (AF), the most common arrhythmia, is associated with the downregulation of FKBP5 (encoding FKBP5 [FK506 binding protein 5]). However, the function of FKBP5 in the heart remains unknown. Here, we elucidate the consequences of cardiomyocyte-restricted loss of FKBP5 on cardiac function and AF development and study the underlying mechanisms. Right atrial samples from patients with AF were used to assess the protein levels of FKBP5. A cardiomyocyte-specific FKBP5 knockdown mouse model was established by crossbreeding Fkbp5flox/flox mice with Myh6MerCreMer/+ mice. Cardiac function and AF inducibility were assessed by echocardiography and programmed intracardiac stimulation. Histology, optical mapping, cellular electrophysiology, and biochemistry were employed to elucidate the proarrhythmic mechanisms due to loss of cardiomyocyte FKBP5. FKBP5 protein levels were lower in the atrial lysates of patients with paroxysmal AF or long-lasting persistent (chronic) AF. Cardiomyocyte-specific knockdown mice exhibited increased AF inducibility and duration compared with control mice. Enhanced AF susceptibility in cardiomyocyte-specific knockdown mice was associated with the development of action potential alternans and spontaneous Ca2+ waves, and increased protein levels and activity of the NCX1 (Na+/Ca2+-exchanger 1), mimicking the cellular phenotype of chronic AF patients. FKBP5-deficiency enhanced transcription of Slc8a1 (encoding NCX1) via transcription factor hypoxia-inducible factor 1α. In vitro studies revealed that FKBP5 negatively modulated the protein levels of ",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 21,
+   "rcr": 2.2062954981347063,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33614751",
+   "doi": "10.3389/fcvm.2021.620539",
+   "title": "Arrhythmogenic Mechanisms in Hypokalaemia: Insights From Pre-clinical Models.",
+   "year": 2021,
+   "journal": "Frontiers in cardiovascular medicine",
+   "iso": "Front Cardiovasc Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Tse G",
+    "Li KHC",
+    "Cheung CKY",
+    "Letsas KP"
+   ],
+   "abstract": "Potassium is the predominant intracellular cation, with its extracellular concentrations maintained between 3. 5 and 5 mM. Among the different potassium disorders, hypokalaemia is a common clinical condition that increases the risk of life-threatening ventricular arrhythmias. This review aims to consolidate pre-clinical findings on the electrophysiological mechanisms underlying hypokalaemia-induced arrhythmogenicity. Both triggers and substrates are required for the induction and maintenance of ventricular arrhythmias. Triggered activity can arise from either early afterdepolarizations (EADs) or delayed afterdepolarizations (DADs). Action potential duration (APD) prolongation can predispose to EADs, whereas intracellular Ca2+ overload can cause both EADs and DADs. Substrates on the other hand can either be static or dynamic. Static substrates include action potential triangulation, non-uniform APD prolongation, abnormal transmural repolarization gradients, reduced conduction velocity (CV), shortened effective refractory period (ERP), reduced excitation wavelength (CV × ERP) and increased critical intervals for re-excitation (APD-ERP). In contrast, dynamic substrates comprise increased amplitude of APD alternans, steeper APD restitution gradients, transient reversal of transmural repolarization gradients and impaired depolarization-repolarization coupling. The following review article will summarize the molecular mechanisms that generate these electrophysiological abnormalities and subsequent arrhythmogenesis.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 18,
+   "rcr": 1.5620877851013055,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39479451",
+   "doi": "10.7150/thno.99065",
+   "title": "Brain-to-heart cholinergic synapse-calcium signaling mediates ischemic stroke-induced atrial fibrillation.",
+   "year": 2024,
+   "journal": "Theranostics",
+   "iso": "Theranostics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liang Y",
+    "Wang G",
+    "Fan S",
+    "Zhang J"
+   ],
+   "abstract": "Background: Stroke-related cardiovascular diseases have attracted considerable attention, with atrial fibrillation (AF) being among the most frequent complications. Despite increasing clinical evidence, experimental models of stroke-induced AF are still lacking, hindering mechanistic discoveries and the development of adequate therapeutics targeting this stroke-heart syndrome (SHS). This study aims to create a rat model of ischemic stroke-induced AF (ISIAF) and to explore the efficacy and mechanism of Wenxin Keli (WK), an antiarrhythmic Chinese medicine. Method: The middle cerebral artery occlusion/reperfusion model was adapted to create subacute brain ischemia in rats with normal cardiac function. Invasive electrophysiologic studies and ex vivo optical mapping were performed to evaluate the altered electrophysiological parameters and Ca2+ handling properties. RNA-seq analysis, RT-PCR, and immunohistochemistry (IHC) with immunofluorescence (IF) were employed to assess the SHS model and elucidate the mechanisms of ISIAF and the effects of WK. UPLC/Q-TOF-MS, molecular docking, and whole-cell patch recordings were used to identify the active components of WK for SHS. Results: Ischemic stroke aggravated atrial electrical instability, altered action potential duration (APD), Ca2+ transient duration (CaT), conduction heterogeneity, and spatially discordant alternans in SHS rat hearts. These abnormalities were alleviated by WK. RNA-seq analysis revealed that M3-mediated cholinergic synapse signaling and L-type calcium channel (LTCCs)-mediated Ca2+ signaling play prominent roles in",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 14,
+   "rcr": 2.3397516721831093,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36589437",
+   "doi": "10.3389/fphys.2022.1004605",
+   "title": "In silico mechanisms of arsenic trioxide-induced cardiotoxicity.",
+   "year": 2022,
+   "journal": "Frontiers in physiology",
+   "iso": "Front Physiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li Y",
+    "Wan R",
+    "Liu J",
+    "Liu W"
+   ],
+   "abstract": "It has been found that arsenic trioxide (ATO) is effective in treating acute promyelocytic leukemia (APL). However, long QT syndrome was reported in patients receiving therapy using ATO, which even led to sudden cardiac death. The underlying mechanisms of ATO-induced cardiotoxicity have been investigated in some biological experiments, showing that ATO affects human ether-à-go-go-related gene (hERG) channels, coding rapid delayed rectifier potassium current (I Kr ), as well as L-type calcium (I CaL ) channels. Nevertheless, the mechanism by which these channel reconstitutions induced the arrhythmia in ventricular tissue remains unsolved. In this study, a mathematical model was developed to simulate the effect of ATO on ventricular electrical excitation at cellular and tissue levels by considering ATO's effects on I Kr and I CaL . The ATO-dose-dependent pore block model was incorporated into the I Kr model, and the enhanced degree of ATO to I CaL was based on experimental data. Simulation results indicated that ATO extended the action potential duration of three types of ventricular myocytes (VMs), including endocardial cells (ENDO), midmyocardial cells (MCELL), and epicardial cells (EPI), and exacerbated the heterogeneity among them. ATO could also induce alternans in all three kinds of VMs. In a cable model of the intramural ventricular strand, the effects of ATO are reflected in a prolonged QT interval of simulated pseudo-ECG and a wide vulnerable window, thus increasing the possibility of spiral wave formation in ventricular tissue. In addition to showing that ATO prolon",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 0.6246184995335938,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

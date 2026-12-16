@@ -1,0 +1,239 @@
+{
+ "query": "symbolic regression biological modelling interpretable equation",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "42974613",
+   "doi": "10.1109/TMBMC.2026.3731398",
+   "title": "Interpretable Reaction-Diffusion Learning for Molecular Communication via Graph Kolmogorov-Arnold Networks.",
+   "year": 2026,
+   "journal": "IEEE transactions on molecular, biological, and multi-scale communications",
+   "iso": "IEEE Trans Mol Biol Multiscale Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Dong L"
+   ],
+   "abstract": "Molecular communication (MC) lets biological cells coordinate collective behaviors through diffusion-mediated signaling molecules that couple intracellular reaction kinetics across a spatial graph. Existing graph neural networks are accurate but opaque, while classical reaction-diffusion models require an explicit kinetics function unavailable in most biological settings. This paper proposes Reaction-Diffusion Graph Kolmogorov-Arnold Networks (RD-GKAN), an interpretable architecture whose forward pass implements reaction-diffusion dynamics: a learnable B-spline per species captures the reaction, and diffusion uses an explicit graph Laplacian with prescribed distance-dependent weights, MC-derived where the channel parameters are available. Each learned spline is projected onto a symbolic library via sparse regression, selecting the dominant kinetics basis (e.g., Hill or Michaelis-Menten) without assuming the form a priori. Evaluation spans five independent domains: MC testbeds, bacterial quorum sensing, ERK signaling waves, and wound-healing and two-tissue spatial transcriptomics. Under leakage-controlled evaluation, graph-structured coupling improves none of the real-data tasks. A trivial persistence baseline matches or outperforms the full model on both temporal datasets. The S. aureus device suppresses diffusive coupling, so that result is a specificity check; the ERK monolayers carry documented collective waves, and there the null reflects a task dominated by temporal autocorrelation. Static spatial reconstruction reduces to local self-feature denoising rather than inter",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40671953",
+   "doi": "",
+   "title": "Scientific Machine Learning of Chaotic Systems Discovers Governing Equations for Neural Populations.",
+   "year": 2025,
+   "journal": "ArXiv",
+   "iso": "ArXiv",
+   "type": "preprint",
+   "preprint": true,
+   "authors": [
+    "Chesebro AG",
+    "Hofmann D",
+    "Dixit V",
+    "Miller EK"
+   ],
+   "abstract": "Discovering governing equations that describe complex chaotic systems remains a fundamental challenge in physics and neuroscience. Here, we introduce the PEM-UDE method, which combines the prediction-error method with universal differential equations to extract interpretable mathematical expressions from chaotic dynamical systems, even with limited or noisy observations. This approach succeeds where traditional techniques fail by smoothing optimization landscapes and removing the chaotic properties during the fitting process without distorting optimal parameters. We demonstrate its efficacy by recovering hidden states in the Rossler system and reconstructing dynamics from noise-corrupted electrical circuit data, where the correct functional form of the dynamics is recovered even when one of the observed time series is corrupted by noise 5x the magnitude of the true signal. We demonstrate that this method is capable of recovering the correct dynamics, whereas direct symbolic regression methods, such as SINDy, fail to do so with the given amount of data and noise. Importantly, when applied to neural populations, our method derives novel governing equations that respect biological constraints such as network sparsity - a constraint necessary for cortical information processing yet not captured in next-generation neural mass models - while preserving microscale neuronal parameters. These equations predict an emergent relationship between connection density and both oscillation frequency and synchrony in neural circuits. We validate these predictions using three intracranial ele",
+   "ptypes": [
+    "Journal Article",
+    "Preprint"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": 0.0,
+   "quality": "preprint",
+   "quality_reasons": [
+    "preprint"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41269283",
+   "doi": "10.1093/bib/bbaf621",
+   "title": "LogicSR: prior-guided symbolic regression for gene regulatory network inference from single-cell transcriptomics data.",
+   "year": 2025,
+   "journal": "Briefings in bioinformatics",
+   "iso": "Brief Bioinform",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang D",
+    "Liu ZP",
+    "Gao R"
+   ],
+   "abstract": "Deciphering gene regulatory mechanisms from high-dimensional biology data remains a central challenge in modern systems biology, despite the growing availability of single-cell datasets. The difficulty stems partly from the sparsity and noise inherent in single-cell data and partly from the complexity of dynamic combinatorial regulation mediated by transcription factors. In this work, we introduce LogicSR, a computational framework that reconstructs gene regulatory networks from single-cell gene expression data with high accuracy by integrating the mechanistic interpretability of Boolean logical models with the equation-discovery capabilities of symbolic regression. It incorporates prior knowledge into a multi-objective Monte Carlo tree search (MCTS) framework, leveraging it to ensure biological plausibility and accelerate the search for optimal governing equations. LogicSR outperforms existing methods on both synthetic and real-world benchmark datasets. When applied to a human embryonic stem cell dataset, it demonstrates superior performance in elucidating complex combinatorial TF-target gene regulations and identifying key regulators.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 3,
+   "rcr": 0.9369429086149628,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42635215",
+   "doi": "10.1093/bioinformatics/btag449",
+   "title": "Universal differential equations for quantifying NF-κB-p53 signaling crosstalk.",
+   "year": 2026,
+   "journal": "Bioinformatics (Oxford, England)",
+   "iso": "Bioinformatics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kaya UC",
+    "Kodragjini X",
+    "Zambrano S",
+    "Baum K"
+   ],
+   "abstract": "Universal differential equations (UDEs) have emerged as a powerful tool for scientific discovery, uniting differential equations and deep learning. Yet, their application to the noisy and complex data of systems biology remains limited. Here, we demonstrate that UDEs, paired with symbolic regression, can quantify the crosstalk between NF-κB and p53 signaling pathways based on experimental data exhibiting complex, oscillatory dynamics. We validate the framework on synthetic benchmarks, showing that crosstalk recovery is robust to measurement noise and improves markedly with the number of available time series. We then apply the framework to 106 simultaneously measured single-cell p53 and NF-κB time series following DNA damage and NF-κB activation, constituting the largest-scale UDE application in systems biology so far. UDEs with both a detailed and a minimal mechanistic p53 model consistently identify a monotonically increasing crosstalk function in which elevated NF-κB levels enhance p53 synthesis. Symbolic regression distills the learned neural network output into a compact, interpretable closed-form expression, providing a quantitative, time-resolved characterization of NF-κB-driven amplification of p53 at the single-cell level. Our work thus delivers a dual contribution: methodologically, it establishes UDEs as a viable tool for gaining quantitative insights in complex, noisy biological systems at scale; biologically, it provides a data-driven characterization of NF-κB-p53 pathway crosstalk from single-cell dynamics. Source code is available at: https://github.com/DILiS",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42889962",
+   "doi": "10.1021/acsomega.6c04487",
+   "title": "ChemODE: A Physics-Informed Neural Surrogate for Robust Pharmacokinetics and Biochemical Dynamics.",
+   "year": 2026,
+   "journal": "ACS omega",
+   "iso": "ACS Omega",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kulvutiroj W"
+   ],
+   "abstract": "The automated discovery of governing kinetic laws from observational data is a critical challenge in systems biology, pharmacology, and chemical engineering. In these experimental domains, data-driven mechanism discovery is complicated by sparse sampling, measurement noise (e.g., blood assays), and the prevalence of nonlinear saturation limits (Michaelis-Menten kinetics). Existing symbolic regression methods, such as SINDy, rely on polynomial basis functions that fundamentally fail to extrapolate physical saturation, and their reliance on numerical differentiation degrades catastrophically in high-noise regimes (>5%). In this work, we introduce ChemODE, a physics-informed gray-box framework tailored for biochemical and pharmacokinetic (PK) networks. ChemODE integrates (1) Constrained Rational Layers to autonomously enforce physical saturation laws, (2) On-the-fly Feature Normalization to resolve magnitude bias in multicompartment scale separations, and (3) a noise-robust integral-based optimization scheme. We validate ChemODE on fundamental biological benchmarks, including the nonlinear Brusselator limit cycle and a synthetic 3-compartment pharmacokinetic model. To demonstrate clinical applicability, ChemODE successfully extracts physiological absorption and elimination rates from real-world human theophylline pharmacokinetic assays. Furthermore, rigorous uncertainty quantification (10-seed ensembles) proves that ChemODE recovers enzyme kinetics with high precision (V max error ≈ 1%), significantly outperforming unconstrained baselines. This work establishes that integral-b",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "43154575",
+   "doi": "10.1098/rsif.2026.0924",
+   "title": "Discovering induction mechanism of hormetic effect by integrating dynamic model with deep learning.",
+   "year": 2026,
+   "journal": "Journal of the Royal Society, Interface",
+   "iso": "J R Soc Interface",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "He M",
+    "Yan D",
+    "Tan Y",
+    "Tang S"
+   ],
+   "abstract": "Hormesis, characterized by low-dose stimulation and high-dose inhibition, is a fundamental adaptive response observed across fields, yet its underlying mechanisms remain poorly understood, and a broadly applicable modelling framework is still lacking. Existing static models lack biological interpretability, while current dynamic models presuppose specific functional forms, limiting generalizability to systems with unknown overcompensatory mechanism. To address this gap, we propose a novel deep learning framework, equilibrium-equation-informed neural network (EEINN), which integrates the equilibrium condition and stability constraint of a discrete model into the loss function to discover unknown overcompensatory mechanisms directly from dose-response data without prespecifying functional forms. We first validate EEINN on synthetic data for parameter identification and then combine it with symbolic regression (SR) into a two-step hybrid framework, EEINN-SR, to extract interpretable analytical expressions from real data, yielding two partially learned mechanistic models. These models reveal that hormesis arises from overcompensation of disrupted homeostasis under external intervention and show how intervention timing modulates the hormetic response. Validation experiments on 12 additional datasets provide further support for the generalizability and fitting performance across multiple fields. Overall, this work establishes a new paradigm for quantifying hormetic effects by fusing dynamical systems, deep learning and SR, offering interpretability and generalizability for uncove",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": null,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41928614",
+   "doi": "10.1021/acs.chemrestox.5c00440",
+   "title": "Interpretable Machine Learning to Understand Wildfire Toxicity: Bridging Chemicals, Omics, and Toxicological Outcomes via Symbolic Regression with Novel Feature Scoring.",
+   "year": 2026,
+   "journal": "Chemical research in toxicology",
+   "iso": "Chem Res Toxicol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chappel JR",
+    "Kim YH",
+    "Gilmour MI",
+    "Baker ES"
+   ],
+   "abstract": "Wildfire smoke exposures are increasingly common, consisting of complex mixtures of gases and particulates known to cause diverse pulmonary health effects. While health outcomes are regularly studied, quantitative links between smoke chemical composition and toxicological outcomes remain poorly defined, limiting interpretation of wildfire smoke health risks. This study explores symbolic regression (SR) as an interpretable artificial intelligence/machine learning method to generate closed-form mathematical models linking chemical exposure to biological responses relevant to wildfire smoke. Prior to application on wildfire-relevant data sets, we benchmarked three Python-based SR packages on simulated data, assessing performance across varying noise levels and operator complexities. Insights from these simulation tests, such as the importance of including necessary operators, were incorporated when applying SR to lab-generated wildland fire exposure-toxicity data. This data set included chemical characterizations of biomass smoke exposures and corresponding pulmonary responses in female CD-1 mice (n = 60). Specifically, we evaluated the ability to predict a lung injury marker using (1) targeted measures of over 80 chemicals measured in smoke (RMSE = 17.57 mg/mL) and (2) lung tissue measures of hundreds of transcripts (RMSE = 15.12 mg/mL). Resulting error metrics were comparable to Random Forest and XGBoost models. To aid model interpretation, we developed directional ensemble contribution scores (DECS), a novel feature importance scoring method that quantifies the direction an",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41838582",
+   "doi": "10.1063/5.0303533",
+   "title": "Machine learning additive corrections in a gray-box model for air temperature in the Southwest Amazon rainforest: Dry and wet season analysis.",
+   "year": 2026,
+   "journal": "Chaos (Woodbury, N.Y.)",
+   "iso": "Chaos",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Barros da Silva IMC",
+    "de Paulo SR",
+    "Maionchi DO",
+    "De Decker Y"
+   ],
+   "abstract": "This study develops an integrative modeling approach combining gray-box modeling and machine learning (ML) to predict micrometeorological dynamics in the Amazon rainforest, specifically at the Jaru Biological Reserve in Rondônia, Brazil. A physics-based \"dry model,\" describing temperature dynamics primarily through radiative forcing and cooling processes, provides a baseline subsequently corrected by ML-derived additive terms. A fully connected neural network with 641 parameters successfully learned nonlinear corrections, significantly reducing prediction errors by over 60% in the dry season and by approximately 55.5% in the wet season. To ensure model reliability, we employed bootstrap ensemble modeling with 100 trained networks to quantify prediction uncertainty, revealing well-calibrated confidence intervals for the dry season (94.2% empirical coverage for nominal 90% intervals) but systematic biases during the wet season (mean bias: 2.08 K), highlighting fundamental limitations when key moisture-related processes are omitted from the physics-based framework. Systematic comparison with Gaussian process regression and polynomial approximations validated our uncertainty quantification approach while demonstrating that the neural network bootstrap ensemble provides superior robustness across diverse seasonal conditions. To enhance interpretability, neural corrections were approximated using symbolic (polynomial) regression, revealing dominant nonlinear temperature-radiation interactions in both dry and wet conditions. Our findings demonstrate marked seasonal contrasts in ra",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

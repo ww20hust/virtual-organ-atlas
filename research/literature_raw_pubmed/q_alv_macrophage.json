@@ -1,0 +1,273 @@
+{
+ "query": "macrophage pulmonary fibrosis resolution",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "37027478",
+   "doi": "10.1126/sciimmunol.add8945",
+   "title": "Identification of a broadly fibrogenic macrophage subset induced by type 3 inflammation.",
+   "year": 2023,
+   "journal": "Science immunology",
+   "iso": "Sci Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Fabre T",
+    "Barron AMS",
+    "Christensen SM",
+    "Asano S"
+   ],
+   "abstract": "Macrophages are central orchestrators of the tissue response to injury, with distinct macrophage activation states playing key roles in fibrosis progression and resolution. Identifying key macrophage populations found in human fibrotic tissues could lead to new treatments for fibrosis. Here, we used human liver and lung single-cell RNA sequencing datasets to identify a subset of CD9+TREM2+ macrophages that express SPP1, GPNMB, FABP5, and CD63. In both human and murine hepatic and pulmonary fibrosis, these macrophages were enriched at the outside edges of scarring and adjacent to activated mesenchymal cells. Neutrophils expressing MMP9, which participates in the activation of TGF-β1, and the type 3 cytokines GM-CSF and IL-17A coclustered with these macrophages. In vitro, GM-CSF, IL-17A, and TGF-β1 drive the differentiation of human monocytes into macrophages expressing scar-associated markers. Such differentiated cells could degrade collagen IV but not collagen I and promote TGF-β1-induced collagen I deposition by activated mesenchymal cells. In murine models blocking GM-CSF, IL-17A or TGF-β1 reduced scar-associated macrophage expansion and hepatic or pulmonary fibrosis. Our work identifies a highly specific macrophage population to which we assign a profibrotic role across species and tissues. It further provides a strategy for unbiased discovery, triage, and preclinical validation of therapeutic targets based on this fibrogenic macrophage population.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 347,
+   "rcr": 28.952012440045383,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39232171",
+   "doi": "10.1038/s41586-024-07926-8",
+   "title": "An aberrant immune-epithelial progenitor niche drives viral lung sequelae.",
+   "year": 2024,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Narasimhan H",
+    "Cheon IS",
+    "Qian W",
+    "Hu SS"
+   ],
+   "abstract": "The long-term physiological consequences of respiratory viral infections, particularly in the aftermath of the COVID-19 pandemic-termed post-acute sequelae of SARS-CoV-2 (PASC)-are rapidly evolving into a major public health concern1-3. While the cellular and molecular aetiologies of these sequelae are poorly defined, increasing evidence implicates abnormal immune responses3-6 and/or impaired organ recovery7-9 after infection. However, the precise mechanisms that link these processes in the context of PASC remain unclear. Here, with insights from three cohorts of patients with respiratory PASC, we established a mouse model of post-viral lung disease and identified an aberrant immune-epithelial progenitor niche unique to fibroproliferation in respiratory PASC. Using spatial transcriptomics and imaging, we found a central role for lung-resident CD8+ T cell-macrophage interactions in impairing alveolar regeneration and driving fibrotic sequelae after acute viral pneumonia. Specifically, IFNγ and TNF derived from CD8+ T cells stimulated local macrophages to chronically release IL-1β, resulting in the long-term maintenance of dysplastic epithelial progenitors and lung fibrosis. Notably, therapeutic neutralization of IFNγ + TNF or IL-1β markedly improved alveolar regeneration and pulmonary function. In contrast to other approaches, which require early intervention10, we highlight therapeutic strategies to rescue fibrotic disease after the resolution of acute disease, addressing a current unmet need in the clinical management of PASC and post-viral disease.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 92,
+   "rcr": 9.570595479317479,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32197363",
+   "doi": "10.3390/ijms21062080",
+   "title": "Resolution of Deep Venous Thrombosis: Proposed Immune Paradigms.",
+   "year": 2020,
+   "journal": "International journal of molecular sciences",
+   "iso": "Int J Mol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Nicklas JM",
+    "Gordon AE",
+    "Henke PK"
+   ],
+   "abstract": "Venous thromboembolism (VTE) is a pathology encompassing deep vein thrombosis (DVT) and pulmonary embolism (PE) associated with high morbidity and mortality. Because patients often present after a thrombus has already formed, the mechanisms that drive DVT resolution are being investigated in search of treatment. Herein, we review the current literature, including the molecular mechanisms of fibrinolysis and collagenolysis, as well as the critical cellular roles of macrophages, neutrophils, and endothelial cells. We propose two general models for the operation of the immune system in the context of venous thrombosis. In early thrombus resolution, neutrophil influx stabilizes the tissue through NETosis. Meanwhile, macrophages and intact neutrophils recognize the extracellular DNA by the TLR9 receptor and induce fibrosis, a complimentary stabilization method. At later stages of resolution, pro-inflammatory macrophages police the thrombus for pathogens, a role supported by both T-cells and mast cells. Once they verify sterility, these macrophages transform into their pro-resolving phenotype. Endothelial cells both coat the stabilized thrombus, a necessary early step, and can undergo an endothelial-mesenchymal transition, which impedes DVT resolution. Several of these interactions hold promise for future therapy.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 71,
+   "rcr": 4.063285456464833,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38126199",
+   "doi": "10.1161/CIRCULATIONAHA.122.062984",
+   "title": "Single-Cell RNA Sequencing Reveals Metabolic Stress-Dependent Activation of Cardiac Macrophages in a Model of Dyslipidemia-Induced Diastolic Dysfunction.",
+   "year": 2024,
+   "journal": "Circulation",
+   "iso": "Circulation",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Panico C",
+    "Felicetta A",
+    "Kunderfranco P",
+    "Cremonesi M"
+   ],
+   "abstract": "Metabolic distress is often associated with heart failure with preserved ejection fraction (HFpEF) and represents a therapeutic challenge. Metabolism-induced systemic inflammation links comorbidities with HFpEF. How metabolic changes affect myocardial inflammation in the context of HFpEF is not known. We found that ApoE knockout mice fed a Western diet recapitulate many features of HFpEF. Single-cell RNA sequencing was used for expression analysis of CD45+ cardiac cells to evaluate the involvement of inflammation in diastolic dysfunction. We focused bioinformatics analysis on macrophages, obtaining high-resolution identification of subsets of these cells in the heart, enabling us to study the outcomes of metabolic distress on the cardiac macrophage infiltrate and to identify a macrophage-to-cardiomyocyte regulatory axis. To test whether a clinically relevant sodium glucose cotransporter-2 inhibitor could ameliorate the cardiac immune infiltrate profile in our model, mice were randomized to receive the sodium glucose cotransporter-2 inhibitor dapagliflozin or vehicle for 8 weeks. ApoE knockout mice fed a Western diet presented with reduced diastolic function, reduced exercise tolerance, and increased pulmonary congestion associated with cardiac lipid overload and reduced polyunsaturated fatty acids. The main immune cell types infiltrating the heart included 4 subpopulations of resident and monocyte-derived macrophages, determining a proinflammatory profile exclusively in ApoE knockout-Western diet mice. Lipid overload had a direct effect on inflammatory gene activation in ma",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 62,
+   "rcr": 8.426751966544975,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39018367",
+   "doi": "10.1126/scitranslmed.adn0136",
+   "title": "Comparative single-cell analysis reveals IFN-γ as a driver of respiratory sequelae after acute COVID-19.",
+   "year": 2024,
+   "journal": "Science translational medicine",
+   "iso": "Sci Transl Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li C",
+    "Qian W",
+    "Wei X",
+    "Narasimhan H"
+   ],
+   "abstract": "Postacute sequelae of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection (PASC) represent an urgent public health challenge and are estimated to affect more than 60 million individuals globally. Although a growing body of evidence suggests that dysregulated immune reactions may be linked with PASC symptoms, most investigations have primarily centered around blood-based studies, with few focusing on samples derived from affected tissues. Furthermore, clinical studies alone often provide correlative insights rather than causal mechanisms. Thus, it is essential to compare clinical samples with relevant animal models and conduct functional experiments to understand the etiology of PASC. In this study, we comprehensively compared bronchoalveolar lavage fluid single-cell RNA sequencing data derived from clinical PASC samples and a mouse model of PASC. This revealed a pro-fibrotic monocyte-derived macrophage response in respiratory PASC, as well as abnormal interactions between pulmonary macrophages and respiratory resident T cells, in both humans and mice. Interferon-γ (IFN-γ) emerged as a key node mediating the immune anomalies in respiratory PASC. Neutralizing IFN-γ after the resolution of acute SARS-CoV-2 infection reduced lung inflammation and tissue fibrosis in mice. Together, our study underscores the importance of performing comparative analysis to understand the cause of PASC and suggests that the IFN-γ signaling axis might represent a therapeutic target.",
+   "ptypes": [
+    "Journal Article",
+    "Comparative Study",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 47,
+   "rcr": 4.727777925405652,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41281740",
+   "doi": "10.7150/ijbs.123492",
+   "title": "Macrophage Immunometabolism in Pulmonary Homeostasis and Chronic Lung Diseases.",
+   "year": 2025,
+   "journal": "International journal of biological sciences",
+   "iso": "Int J Biol Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Xie C",
+    "Yalikun M",
+    "Ruan Z",
+    "Yu H"
+   ],
+   "abstract": "Macrophages play a central role in maintaining pulmonary immune homeostasis and responding to injury. In the lung, alveolar macrophages modulate their metabolic profiles to support essential functions such as microbial clearance, inflammation resolution, and tissue repair. Recent studies have shown that these metabolic adaptations are not merely byproducts of activation but represent key regulators of macrophage behavior. In chronic lung diseases including asthma, chronic obstructive pulmonary disease (COPD), and idiopathic pulmonary fibrosis (IPF), macrophage metabolism is pathologically reprogrammed, contributing to persistent inflammation in asthma and COPD, or to unrestrained fibrotic remodeling in IPF, and ultimately leading to ongoing tissue damage. Specifically, in asthma, type 2 cytokine signaling promotes alternative macrophage activation, accompanied by increased fatty acid oxidation and disrupted lipid mediator profiles. COPD-associated macrophages exhibit mitochondrial dysfunction, enhanced glycolysis, and iron overload, impairing bacterial phagocytosis and amplifying oxidative stress. In IPF, macrophages simultaneously engage glycolytic and oxidative pathways while losing regulatory metabolites such as itaconate, supporting persistent fibrogenic signaling. These disease-specific metabolic features sustain maladaptive macrophage phenotypes and constitute promising targets for therapeutic intervention. This review outlines current knowledge of macrophage immunometabolism in the lung and its contribution to chronic respiratory diseases. It also discusses strategie",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 23,
+   "rcr": 5.301871669534428,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37742814",
+   "doi": "10.1016/j.ejphar.2023.176047",
+   "title": "The therapeutic potential of resolvins in pulmonary diseases.",
+   "year": 2023,
+   "journal": "European journal of pharmacology",
+   "iso": "Eur J Pharmacol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Centanni D",
+    "Henricks PAJ",
+    "Engels F"
+   ],
+   "abstract": "Uncontrolled inflammation leads to nonspecific destruction and remodeling of tissues and can contribute to many human pathologies, including pulmonary diseases. Stimulation of inflammatory resolution is considered an important process that protects against the progression of chronic inflammatory diseases. Resolvins generated from essential omega-3 polyunsaturated fatty acids have been demonstrated to be signaling molecules in inflammation with important pro-resolving and anti-inflammatory capabilities. By binding to specific receptors, resolvins can modulate inflammatory processes such as neutrophil migration, macrophage phagocytosis and the presence of pro-inflammatory mediators to reduce inflammatory pathologies. The discovery of these pro-resolving mediators has led to a shift in drug research from suppressing pro-inflammatory molecules to investigating compounds that promote resolution to treat inflammation. The exploration of inflammatory resolution also provided the opportunity to further understand the pathophysiology of pulmonary diseases. Alterations of resolution are now linked to both the development and exacerbation of diseases such as asthma, chronic obstructive pulmonary disease, cystic fibrosis, acute respiratory distress syndrome, cancer and COVID-19. These findings have resulted in the rise of novel design and testing of innovative resolution-based therapeutics to treat diseases. Hence, this paper reviews the generation and mechanistic actions of resolvins and investigates their role and therapeutic potential in several pulmonary diseases that may benefit f",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 15,
+   "rcr": 1.4358761686947823,
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40759629",
+   "doi": "10.1038/s41467-025-61880-1",
+   "title": "Temporo-spatial cellular atlas of the regenerating alveolar niche in idiopathic pulmonary fibrosis.",
+   "year": 2025,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Weeratunga P",
+    "Hunter B",
+    "Sergeant M",
+    "Bull J"
+   ],
+   "abstract": "Healthy alveolar repair relies on the ability of alveolar stem cells to differentiate into specialized epithelial cells for gas exchange. In chronic fibrotic lung diseases such as idiopathic pulmonary fibrosis (IPF), this regenerative process is abnormal but the underlying mechanisms remain unclear. Here, using human lung tissue that represents different stages of disease and a 33-plex single-cell imaging mass cytometry (IMC), we present a high-resolution, temporo-spatial cell atlas of the regenerating alveolar niche. With unbiased mathematical methods which quantify statistically enriched interactions, CD206himacrophage subtype and an alveolar basal intermediate epithelial cell emerge as the most statistically robust spatial association in the epithelial and immune cell interactome, found across all stages of disease. Spatially resolved receptor-ligand analysis further offers an in silico mechanism by which these macrophages may influence epithelial regeneration. These findings provide a foundational step toward understanding immune-epithelial dynamics in aberrant alveolar regeneration in IPF.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 13,
+   "rcr": 2.6612924193287633,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39406908",
+   "doi": "10.1007/978-3-031-65944-7_9",
+   "title": "Macrophage Dysfunction in Respiratory Disease.",
+   "year": 2024,
+   "journal": "Results and problems in cell differentiation",
+   "iso": "Results Probl Cell Differ",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hassibi S",
+    "Donnelly LE"
+   ],
+   "abstract": "Our understanding of the origin, phenotype, and function of pulmonary macrophages has evolved over recent years. The use of lineage tracing and single-cell RNA sequencing has led to a greater understanding of how these cells regulate homeostasis in the lung. The primary function of alveolar macrophages is to clear any inhaled particles or pathogens and they as well as tissue-resident cells also play a role in the clearance of apoptotic cells and the resolution of inflammation. Lung diseases affect over half a billion people globally and are attributable to 7% of all deaths each year. The common diseases are chronic obstructive pulmonary disease (COPD) and asthma but others that contribute to this statistic include cystic fibrosis and idiopathic pulmonary fibrosis (IPF). Macrophages are aberrant in all these diseases with a reduced phagocytic capacity and a high proinflammatory phenotype with changes to their capacity to resolve inflammation. The pathways leading to these macrophage dysfunctions differ with disease and may relate to the specific lung environment in each condition. However, there are clear changes in metabolic profiles and mitochondrial activity in many of these conditions that contribute to a change in macrophage phenotype towards a more proinflammatory, less homeostatic cell. Understanding the mechanisms that drive these changes will allow for more targeted therapies for the treatment of these long-term and debilitating conditions.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 3,
+   "rcr": 0.542766278548133,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

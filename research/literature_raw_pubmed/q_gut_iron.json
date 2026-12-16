@@ -1,0 +1,300 @@
+{
+ "query": "iron intestinal epithelial barrier oxidative stress",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32015337",
+   "doi": "10.1038/s41419-020-2299-1",
+   "title": "Ferroptosis involves in intestinal epithelial cell death in ulcerative colitis.",
+   "year": 2020,
+   "journal": "Cell death & disease",
+   "iso": "Cell Death Dis",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Xu M",
+    "Tao J",
+    "Yang Y",
+    "Tan S"
+   ],
+   "abstract": "Ferroptosis has recently emerged as an iron-dependent form of nonapoptotic cell death, which is also a regulated necrosis process and a response to tumor suppression. However, whether ferroptosis is involved in ulcerative colitis (UC) is unknown. The aims of this study were to investigate whether the ferroptosis is involved in UC, particularly intestinal epithelial cell (IEC) death, and to analyze the effect of the nuclear factor kappa Bp65 subunit (NF-κBp65) on ferroptosis. The gene expression of ferroptosis-related proteins was assessed in intestinal mucosal samples from human UC. The experimental model of UC was induced with dextran sulfate sodium (DSS). Ferroptosis of IECs was evaluated, the effect of NF-κBp65 on ferroptosis was analyzed by using IEC-specific NF-κBp65-deleted mice (p65IEC-KO), and the ferroptosis signaling pathway was investigated in vitro and in vivo. The results showed that ferroptosis was significantly induced in the IECs from UC patients and mice with colitis, and the ferroptosis was mediated by endoplasmic reticulum (ER) stress signaling. The specific deletion of IEC NF-κBp65 clearly upregulated ferroptosis and exacerbated colitis, and the result showed that phosphorylated-NF-κBp65 significantly inhibited ER stress signaling by directly binding eukaryotic initiation factor 2α. These data indicate that ferroptosis contributes to UC via ER stress-mediated IEC cell death, and that NF-κBp65 phosphorylation suppresses ER stress-mediated IEC ferroptosis to alleviate UC. The results suggest that ferroptosis involves in IEC death in UC, NF-κBp65 play a cri",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 389,
+   "rcr": 19.026422245130387,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36563842",
+   "doi": "10.1016/j.lfs.2022.121312",
+   "title": "Deferasirox alleviates DSS-induced ulcerative colitis in mice by inhibiting ferroptosis and improving intestinal microbiota.",
+   "year": 2023,
+   "journal": "Life sciences",
+   "iso": "Life Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wu Y",
+    "Ran L",
+    "Yang Y",
+    "Gao X"
+   ],
+   "abstract": "Ulcerative colitis (UC) is a chronic inflammatory bowel disease (IBD) caused by multiple factors. Studies have shown that epithelial cell damage was associated with ferroptosis in UC. Therefore, our research focused on the effects and mechanism of iron chelator deferasirox in UC. The UC model was induced by 2.5 % dextran sulfate sodium salt (DSS) and administered with deferasirox (10 mg/kg) for 7 days. Histological pathologies, inflammatory response, ferrous iron contents, oxidative stress and ferroptosis regulators were determined. Intestinal microbiota alteration and short-chain fatty acids (SCFAs) production were analyzed through 16S rRNA gene sequencing and targeted metabolomics. Deferasirox significantly relieved the DSS-induced UC in mice, as evidenced by weight loss, survival rate, colon length shortening disease activity index (DAI) score and histology score. Deferasirox treatment reduced the level of pro inflammatory cytokines (IL-1β, IL-6, TNF-α and INF-γ). Ferroptosis was induced in mice with UC, as evidenced by ferrous iron accumulation, increased ROS production, SOD and GSH depletion, decreased the expression of GPX-4 and FTH, accompanied by increased expression of TF. Deferasirox treatment strongly reversed the alterations caused by ferroptotic characteristics in DSS-induced mice. Moreover, deferasirox treatment reshaped the composition of intestinal microbiota. The results revealed the genera of norank_f__Muribaculaceae, Lachnospiraceae_NK4A136_group, Prevotellaceae_UCG-001, Odoribacter and Blautia were increased distinctly, while Escherichia-Shigella and Str",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 209,
+   "rcr": 24.70145355974854,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37649073",
+   "doi": "10.1186/s13020-023-00819-4",
+   "title": "Gegen Qinlian decoction (GQD) inhibits ulcerative colitis by modulating ferroptosis-dependent pathway in mice and organoids.",
+   "year": 2023,
+   "journal": "Chinese medicine",
+   "iso": "Chin Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang X",
+    "Quan J",
+    "Xiu C",
+    "Wang J"
+   ],
+   "abstract": "Gegen Qinlian decoction (GQD) is a classic prescription for treating ulcerative colitis (UC) in traditional Chinese medicine. However, the therapeutic mechanism has not been fully clarified. In the present study, we aimed to evaluate the role of ferroptosis-mediated IEC death in UC treated mice with GQD by using DSS-induced a colitis mouse model and RSL3-induced ferroptosis in intestinal organoids. The effects of GQD on DSS-treated colitis were examined via daily body weight, DAI, colon length, HE staining, PAS staining, ZO-1 and Occludin immunohistochemical staining. Ferroptosis was determined by analysis of iron load, MDA, GSH, mitochondrial morphology, and expression of ferroptosis-associated proteins (GPX4, SLC7A11 and ACSL4). In vivo, GQD administration reduced body weight loss and DAI scores, increased colon length, and improved intestinal histological characteristics and epithelial barrier dysfunction. GQD administration obviously improved the levels of ferroptosis markers (iron load, MDA, GSH, and mitochondrial morphology) and the expression of ferroptosis-associated proteins (GPX4, SLC7A11 and ACSL4). Consistent with in vivo results, GQD administration partially reversed the levels of mtROS, Fe2+ and MDA in intestinal organoids induced by RSL3, and notably improved morphological destruction, histological damage and epithelial barrier dysfunction in organoids. In this study, we demonstrated that ferroptosis was triggered in DSS-induced experimental colitis and that GQD adiministration could protect against colonic damage and intestinal epithelial barrier dysfunction",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 47,
+   "rcr": 5.517038400491907,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35983876",
+   "doi": "10.1039/d2fo00945e",
+   "title": "Prdx6-induced inhibition of ferroptosis in epithelial cells contributes to liquiritin-exerted alleviation of colitis.",
+   "year": 2022,
+   "journal": "Food & function",
+   "iso": "Food Funct",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu J",
+    "Sun L",
+    "Chen D",
+    "Huo X"
+   ],
+   "abstract": "Inhibition of ferroptosis in intestinal epithelial cells ameliorates clinical symptoms and improves endoscopic presentations in inflammatory bowel disease (IBD). Licorice is used worldwide in food and medicine fields. Liquiritin, a flavonoid component in licorice, is an effective substance used as an anti-inflammatory, antioxidant food that has been shown to improve chemically induced colitis. Herein we evaluated the therapeutic effects of liquiritin on colitis and determined whether liquiritin could affect colitis by modulating ferroptosis in epithelial cells. A colitis model was induced in mice by oral administration with 2.5% DSS dissolved in drinking water. The results showed that liquiritin significantly alleviated symptoms, suppressed intestinal inflammation and restored the epithelial barrier function in the colitis mouse model. Liquiritin supplementation upregulated colonic ferritin expression, increased the storage of cellular iron, reduced the cellular iron level and further inhibited ferroptosis in epithelial cells from the colitis model. Pharmacological stimulation of ferroptosis largely blocked liquiritin-induced alleviation of colitis. Peroxiredoxin-6 (Prdx6) expression was significantly decreased in the DSS group, which was reversed by liquiritin treatment. Genetic or pharmacological silencing of Prdx6 largely reversed liquiritin-induced modulation of the ferritin/iron level and ferroptosis in epithelial cells. Molecular docking results showed that liquiritin could bind to Prdx6 through the hydrogen bond interaction with amino acid residues Thr208, Val206 and",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 47,
+   "rcr": 3.9421356319871035,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 3.9"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38390866",
+   "doi": "10.1021/acsnano.3c11496",
+   "title": "Metabolic Nanoregulator Remodels Gut Microenvironment for Treatment of Inflammatory Bowel Disease.",
+   "year": 2024,
+   "journal": "ACS nano",
+   "iso": "ACS Nano",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Xu T",
+    "Ning X",
+    "Wu J",
+    "Wang Q"
+   ],
+   "abstract": "Inflammatory bowel disease (IBD) is strongly related to the occurrence of accumulation of toxic reactive oxygen species (ROS), inflammation of the mucosa, and an imbalance of intestinal microbes. However, current treatments largely focus on a single factor, yielding unsatisfactory clinical outcomes. Herein, we report a biocompatible and IBD-targeted metabolic nanoregulator (TMNR) that synergistically regulates cellular and bacterial metabolism. The TMNR comprises a melanin-gallium complex (MNR) encapsulated within a thermosensitive and colitis-targeting hydrogel, all composed of natural and FDA-approved components. The TMNR confers superior broad-spectrum antioxidant properties, effectively scavenging reactive oxygen species (ROS) and blocking inflammatory signaling pathways. The presence of Ga3+ in TMNR selectively disrupts iron metabolism in pathogenic microorganisms due to its structural resemblance to the iron atom. Additionally, incorporating a thermosensitive injectable hydrogel enables targeted delivery of TMNR to inflammatory regions, prolonging their retention time and providing a physical barrier function for optimizing IBD treatment efficacy. Collectively, TMNR effectively modulates the redox balance of inflamed colonic epithelial tissue and disrupts iron metabolism in pathogenic microorganisms, thereby eliminating inflammation and restoring intestinal homeostasis against IBD. Hence, this work presents a comprehensive approach for precise spatiotemporal regulation of the intestinal microenvironmental metabolism for IBD treatment.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 31,
+   "rcr": 4.007710481626485,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40691131",
+   "doi": "10.1038/s41419-025-07883-8",
+   "title": "HIF-1α alleviates ferroptosis in ulcerative colitis by regulation of GPX4.",
+   "year": 2025,
+   "journal": "Cell death & disease",
+   "iso": "Cell Death Dis",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hu W",
+    "Cai Y",
+    "Cai D",
+    "Chen Z"
+   ],
+   "abstract": "Ferroptosis is an iron-dependent form of regulated cell death induced by the lethal accumulation of lipid peroxidation, while the precise mechanism of ferroptosis in the pathogenesis of ulcerative colitis (UC) remains to be elucidated. This study aimed to explore the potential effect of hypoxia inducible factor-1α (HIF-1α) on ferroptosis in intestinal epithelial cells (IECs) in UC. The relationship between ferroptosis and HIF-1α was initially investigated using clinical UC colon samples. In vitro and in vivo models of acute intestinal inflammatory response were constructed using lipopolysaccharide (LPS) and dextran sulfate sodium (DSS), respectively. The effect of HIF-1α on ferroptosis in UC was determined by establishing HIF-1α overexpression (HIF1A-OE) or knockdown (shHIF1A) IEC lines, and the mechanism by which HIF-1α mediated the transcription of glutathione peroxidase 4 (GPX4) was explored by combining Co-immunoprecipitation (Co-IP) and Chromatin immunoprecipitation-qPCR (ChIP-qPCR). The results indicated that ferroptosis was present in IECs from UC patients and colitis mice. Elevated expression of HIF-1α ameliorated the secretion of inflammatory cytokines and ferroptosis in IECs in vitro. HIF-1α inhibited ferroptosis by transcriptional activation of the GPX4 gene in inflammatory IECs. HIF-1α ameliorated the general conditions of mice and intestinal barrier dysfunction and by suppressing ferroptosis in IECs of mice through upregulating the expression of GPX4. In conclusion, ferroptosis occurred in the IECs of UC patients and colitis mice. HIF-1α may improve UC by suppr",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 30,
+   "rcr": 7.838469432678529,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40545965",
+   "doi": "10.1002/jev2.70105",
+   "title": "Macrophages Internalize Epithelial-Derived Extracellular Vesicles That Contain Ferritin via the Macrophage Scavenger Receptor 1 to Promote Inflammatory Bowel Disease.",
+   "year": 2025,
+   "journal": "Journal of extracellular vesicles",
+   "iso": "J Extracell Vesicles",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang W",
+    "Dong W",
+    "Cheng C",
+    "Zhao H"
+   ],
+   "abstract": "The incidence of inflammatory bowel disease (IBD) is on the rise, yet current clinical treatments are limited. Previous studies have identified impairments in both systemic and local iron metabolism in IBD patients. However, the impact of iron dyshomeostasis on the development and pathogenesis of IBD remains elusive. In this study, we confirmed iron deposition in inflamed intestinal lesions of IBD patients and mice with DSS-induced colitis, accompanied by distinct distribution patterns of the iron storage protein ferritin. To reveal the role of ferritin in the involvement of pathology of IBD, we constructed intestinal epithelial cell- or myeloid-specific ferritin H (FtH) knockout mice and demonstrated that intestinal epithelial cells (IECs) release extracellular vesicles (EVs) that contain iron-loaded ferritin. These EVs are internalized by macrophages via the macrophage scavenger receptor 1 (Msr1), leading to the activation of inflammatory responses and oxidative stress, thereby exacerbating colitis severity. Genetic deletion of FtH in IECs or blockage of macrophage ferritin uptake, either through Msr1 inhibitor fucoidan or through Msr1 knockdown (KD), suppressed inflammatory symptoms. Thus, EVs containing iron-loaded ferritin released from IECs activate macrophages and contribute to IBD development, supporting that IBD patients with iron deficiency anaemia are often prescribed iron supplementation in a remission phase, other than in an active phase of the disease. Pharmacological inhibition of this ferritin secretion and engulfing process provides a therapeutic target for",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 13,
+   "rcr": 3.192435180423835,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37068656",
+   "doi": "10.1016/j.impact.2023.100464",
+   "title": "Sustained oral intake of nano-iron oxide perturbs the gut-liver axis.",
+   "year": 2023,
+   "journal": "NanoImpact",
+   "iso": "NanoImpact",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Li J",
+    "Wang L",
+    "Li S",
+    "Liang X"
+   ],
+   "abstract": "Nanomaterial have shown excellent properties in the food industry. Although iron oxides are often considered safe and widely used as food additives, the toxicity of nano‑iron oxide remains unclear. Here we established a subchronic exposure mouse model by gavage, tested the biodistribution of nano‑iron oxide, and explored the mechanism of liver injury caused by it through disturbance of the gut-liver axis. Oral intake of nano‑iron oxide will likely disrupt the small intestinal epithelial barrier, induce hepatic lipid metabolism disorders through the gut-liver axis, and cause hepatic damage accompanied with hepatic iron deposition. Nano‑iron oxide mainly caused hepatic lipid metabolism disorder by perturbing glycerophospholipid metabolism and the sphingolipid metabolism pathways, with the total abundance of phosphatidylcholine (PC) and phosphatidylethanolamine (PE) tending to decrease while that of triglyceride tended to increase, in a time- and dose-dependent manner. The imbalanced lipid homeostasis could cause damage via membrane disruption, lipid accumulation, and lipotoxicity. This data provides information about the subchronic toxicity of nano‑iron oxide, highlights the importance of gut-liver axis in the hepatotoxicity.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 10,
+   "rcr": 1.2798353185324307,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35889770",
+   "doi": "10.3390/nu14142814",
+   "title": "Lactoferrin Supplementation during Gestation and Lactation Is Efficient for Boosting Rat Pup Development.",
+   "year": 2022,
+   "journal": "Nutrients",
+   "iso": "Nutrients",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Blais A",
+    "Lan A",
+    "Boluktas A",
+    "Grauso-Culetto M"
+   ],
+   "abstract": "Lactoferrin (LF) is an iron-binding protein found at relatively high concentrations in human milk. LF, which is little degraded in the infant intestinal lumen, is known to stimulate the proliferation and differentiation of the small intestine epithelial cells. The present study was designed to evaluate in the rat model the effects of bovine LF (bLF) given to the mothers during gestation and lactation on the growth of the offspring. Female Wistar rats were randomly separated into two groups of animals that received from mating and during gestation and lactation a standard diet including or not including bLF (10 g/kg of diet). The pups' growth was determined up to postnatal day 17 (PND17), and parameters related to lean and fat mass, intestinal differentiation, intestinal barrier function, bone mineral density, osteoblast activity, and brain development were measured. In addition, metabolites in pup plasma were determined at PND17. bLF was detected in the plasma and milk of the supplemented mothers as well as in the pup plasma. Although the body weight of the pups in the two groups did not differ at birth, the pups recovered from the supplemented mothers displayed an increase body weight from PND12 up to PND17. At PND17 in the bLF group, increased small intestine epithelial cell differentiation was detected, and colon barrier function was reinforced in association with increased expression of genes coding for the tight-junction proteins. Regarding bone physiology, improved bone mineral density was measured in the pups. Lastly, the plasma metabolite analysis revealed mainly hi",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 0.7425110552149887,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42422585",
+   "doi": "10.34133/research.1352",
+   "title": "AI-Powered Discovery of Rosmarinic Acid as a Novel Ferroptosis Inhibitor for Ulcerative Colitis via Targeting the ALOX15-VDAC1 Axis.",
+   "year": 2026,
+   "journal": "Research (Washington, D.C.)",
+   "iso": "Research (Wash D C)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Fang G",
+    "Ao J",
+    "Li X",
+    "Wang W"
+   ],
+   "abstract": "Ulcerative colitis (UC) is a chronic inflammatory bowel disease with limited mechanism-based therapies, and ferroptosis-an iron-dependent lipid peroxidation-driven cell death-has emerged as a critical pathogenic event. Using a machine learning model that combines molecular fingerprints and transfer learning representations to screen for ALOX15 inhibitors, we identified rosmarinic acid (RA) from natural product libraries. RA exhibited high-affinity binding to ALOX15 and maintained stable complex conformation in molecular dynamics simulations. In dextran sulfate sodium-induced colitis mice and lipopolysaccharide-treated intestinal epithelial cells (IEC-6 and mouse colonic epithelial cell), RA alleviated disease activity index, colon shortening, histological damage, and barrier protein loss (ZO-1, Occludin, and Claudin-1). Mechanistically, RA suppressed ferroptosis by restoring GPX4, SLC7A11, and FTH1; reducing ACSL4, COX-2, and lipid reactive oxygen species (ROS); and lowering intracellular Fe2+ and malondialdehyde. Crucially, RA disrupted the ALOX15-VDAC1 protein complex, preserved mitochondrial membrane potential, and reduced mitochondrial ROS, effects that were abrogated by ALOX15 knockdown or VDAC1 knockdown. Serum metabolomics further revealed that RA remodels lipid metabolism pathways (arachidonic acid and linoleic acid metabolism) linked to ferroptosis. Collectively, this artificial intelligence-driven discovery positions RA as a novel ferroptosis inhibitor that targets the ALOX15-VDAC1 axis, offering a promising therapeutic candidate for UC.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

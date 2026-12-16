@@ -1,6 +1,6 @@
-# Round-3 literature scan — critical appraisal (OpenAlex + retraction checks, 2026-12-16)
+# Literature pass — critical appraisal of organ evidence (OpenAlex + retraction checks, December 2026)
 
-Purpose: enrich the eight organ models and the RSI engine, while treating every claim critically. Script: `research/query_round3.py` (OpenAlex `title_and_abstract.search`, `is_retracted:false`, sorted by citations; abstracts decoded). Raw JSON in `research/round3_raw/` plus a supplementary gap-fill batch for queries that returned few hits in `research/round3_raw_fix/`.
+Purpose: enrich the eight organ models and the RSI engine, while treating every claim critically. Script: `research/query_organs_openalex.py` (OpenAlex `title_and_abstract.search`, `is_retracted:false`, sorted by citations; abstracts decoded). Raw JSON in `research/literature_raw_organs/` plus a supplementary gap-fill batch for queries that returned few hits in `research/literature_raw_organs_fix/`.
 
 ## How records were appraised (heuristic, not a truth oracle)
 
@@ -18,7 +18,7 @@ Additional retraction probes (`is_retracted:true` counts per area, 2018–2026):
 
 ## cardiomyocyte
 
-**Absorbed into round 3:**
+**Absorbed into the hypothesis library:**
 - CaMKII / late-I_Na synergy with Ca²⁺ handling → `late-Na × NCX`, `late-Na × RyR2`, `late-Na / SERCA`, `Ca/Na overload load` genes (the late-Na gain is named `gnal` in the simulator)
 - Repolarization reserve as a threshold bifurcation (EAD fast–slow / bifurcation analyses) → M-cell × (1/reserve) × (1+late-Na) × (1+ICaL) and M-cell × square[1/reserve]
 - Transmural dispersion / digital-twin sensitivity → M-cell × bradycardia × 1/reserve, M-cell × 1/I_Kr × late-Na
@@ -44,7 +44,7 @@ Additional retraction probes (`is_retracted:true` counts per area, 2018–2026):
 
 ## hepatocyte
 
-**Absorbed into round 3:**
+**Absorbed into the hypothesis library:**
 - Chrononutrition / circadian mistiming (time-restricted feeding, circadian liver reviews) → `circadian mistiming load`, `nocturnal lipogenic load`, `square[n_meals]`
 - PNPLA3 / DNL and mitochondrial β-oxidation capacity (steatosis organoid and lipotoxicity reviews) → `DNL × insulin resistance`, `lipotoxic ROS load`, `square[n_meals] × ATGL`
 - VLDL/MTP export as a saturation bottleneck → `FFA : VLDL export ratio`, `VLDL export saturation`, `hepatic lipid retention index`
@@ -70,7 +70,7 @@ Additional retraction probes (`is_retracted:true` counts per area, 2018–2026):
 
 ## tumour–immune co-culture
 
-**Absorbed into round 3:**
+**Absorbed into the hypothesis library:**
 - T-cell exhaustion dynamics models (Bull Math Biol 2025; PLoS Comput Biol 2026) → `chronic stimulation load`, `exhaustion : T-cell pressure ratio`, `PD-1 blockade diminishing returns`
 - MHC-I antigen-presentation loss / antigen heterogeneity (Curr Opin Immunol 2023) → `antigen heterogeneity load`, `residual peptide presentation`, `checkpoint brake × antigen heterogeneity`
 - Adaptive IFN-γ→PD-L1 resistance and EMT–PD-L1 crosstalk → `IFN-gamma adaptive resistance`, `stem-like escape reservoir`
@@ -96,7 +96,7 @@ Additional retraction probes (`is_retracted:true` counts per area, 2018–2026):
 
 ## intestinal epithelium
 
-**Absorbed into round 3:**
+**Absorbed into the hypothesis library:**
 - MLCK → occludin internalisation (IJMS 2020 reviews; MMP-9/IL-1β–miR-200c–occludin axis) → `exposure × k_int_occ`, `MLCK load × occludin internalisation`
 - ROS → ZO-1 dissociation and the claudin-2 pore pathway (JCI 2020; microplastics–ROS barrier studies) → `ROS load × ZO-1 dissociation`, `pore load × claudin-2 conductance`
 - Junctional disassembly as a summed rate → `junction disassembly rate`, `ZO-1 scaffold loss hinge`
@@ -122,7 +122,7 @@ Additional retraction probes (`is_retracted:true` counts per area, 2018–2026):
 
 ## alveolar niche
 
-**Absorbed into round 3:**
+**Absorbed into the hypothesis library:**
 - AT2 senescence / regenerative failure in fibrosis (AJP Cell 2023; Nat Cell Biol 2020 transitional-state persistence; Autophagy 2024) → `senescence × regeneration failure`, `Square[injury]`, `injury × square[dose]`
 - Mechanotransduction & MMP/TIMP cross-linked ECM (Matrix Biology 2020 multi-scale fibrosis models; Frontiers Physiology 2021) → `ECM deposit × MMP inhibition`, `stiffness loop gain × MMP inhibition`, `TGF drive × MMP inhibition`
 - Bistable switch / loop gain → `tanh[log(loop gain / damping) − 0.5]`, `tanh[... − 1.2]`
@@ -148,7 +148,7 @@ Additional retraction probes (`is_retracted:true` counts per area, 2018–2026):
 
 ## pancreatic β-cell
 
-**Absorbed into round 3:**
+**Absorbed into the hypothesis library:**
 - Metabolism–secretion coupling & K_ATP closure (Diabetology International 2022; Metabolites 2023) → `K_ATP conductance × (1 − k_open)`, `K_ATP closure amplitude`, `K_ATP leak at basal glucose`
 - CaV1.2 gain/loss-of-function and KCa burst termination → `CaV1.2 drive × potentiation`, `K_ATP × KCa`, `excitability margin`
 - β-cell dedifferentiation / secretory reserve → `secretory capacity × metabolic output`, `non-responder floor`
@@ -174,7 +174,7 @@ Additional retraction probes (`is_retracted:true` counts per area, 2018–2026):
 
 ## oocyte spindle
 
-**Absorbed into round 3:**
+**Absorbed into the hypothesis library:**
 - Cohesin protection loss with maternal age (Current Biology 2023; Mutation Research Reviews 2020) → `cohesion fatigue: square[ROS] × loss of cohesin`, `age-like cohesion : SAC ratio`
 - Aurora B / SAC integrity under oxidative stress (Aging Cell 2021; CMLS 2022 KIF15) → `ROS × SAC strength`, `ROS × Aurora B surveillance`, `square[tau_sac]`, `SAC slippage clock`
 - Mitochondrial ROS & spindle microtubules (Communications Biology 2024; oocyte ROS studies) → `ROS × MT reserve`, `ROS × biorientation rate`, `MT turnover under ROS`
@@ -200,7 +200,7 @@ Additional retraction probes (`is_retracted:true` counts per area, 2018–2026):
 
 ## neural stem cell
 
-**Absorbed into round 3:**
+**Absorbed into the hypothesis library:**
 - Brain-organoid cell-fate regulomes (Nature 2022) → `bimodal commit: square[exp(tf_neuro) × u_N]`, `TF dosage log-ratio`
 - Notch/ERK/SHH control of cortical glia vs neurons (PNAS 2025; Theranostics 2022) → `Notch gate on neurogenic TF`, `gliogenic shift`, `fate switch: tanh[neurogenic priming − astrocytic priming]`
 - Wnt–Notch interactions in neural/astroglial patterning (Tissue Eng Part A 2020) → `neurogenic TF × N→A repression`, `progenitor-to-neuron ratio`
@@ -226,10 +226,10 @@ Additional retraction probes (`is_retracted:true` counts per area, 2018–2026):
 
 ## methods / RSI
 
-**Absorbed into round 3:**
-- Verifier-gated self-improvement / AI co-scientist (Nature 2026 Co-Scientist; arXiv SEVerA 2026) → the existing loop already implements the key principle (verifier decides); round 3 adds **repeated k-fold CV** (2 repeats × 5 folds) so structure selection is not tied to one fold partition
+**Absorbed into the hypothesis library:**
+- Verifier-gated self-improvement / AI co-scientist (Nature 2026 Co-Scientist; arXiv SEVerA 2026) → the existing loop already implements the key principle (verifier decides); the engine then adopted **repeated k-fold CV** (2 repeats × 5 folds) so structure selection is not tied to one fold partition
 - Cross-validation feature-selection stability and consensus nested CV (Bioinformatics 2020) → repeated CV + per-structure ridge inner CV
-- Conformal prediction (PNAS 2022; Scientific Reports 2024) → **cross-conformal 90 % intervals** from repeated out-of-fold calibration residuals; replaces the uncalibrated bootstrap spread (round-2 90 % coverage was 0.13–0.36)
+- Conformal prediction (PNAS 2022; Scientific Reports 2024) → **cross-conformal 90 % intervals** from repeated out-of-fold calibration residuals; replaces the uncalibrated bootstrap spread (whose 90 % coverage was 0.13–0.36)
 - Symbolic-regression / physics-informed discovery (LLM-SR ICLR 2025; AI-Aristotle PLoS Comput Biol 2024; IEEE TNNLS 2020) → confirms the design choice: closed-form weights, sparse physically-motivated interaction terms, physics-structured candidate library
 
 **Key credible sources read:**

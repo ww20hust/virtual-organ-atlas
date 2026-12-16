@@ -1,0 +1,303 @@
+{
+ "query": "mitochondrial dynamics fusion fission oocyte meiosis",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "31585519",
+   "doi": "10.1146/annurev-pathmechdis-012419-032711",
+   "title": "Mitochondrial Dynamics and Its Involvement in Disease.",
+   "year": 2020,
+   "journal": "Annual review of pathology",
+   "iso": "Annu Rev Pathol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chan DC"
+   ],
+   "abstract": "The dynamic properties of mitochondria-including their fusion, fission, and degradation-are critical for their optimal function in energy generation. The interplay of fusion and fission confers widespread benefits on mitochondria, including efficient transport, increased homogenization of the mitochondrial population, and efficient oxidative phosphorylation. These benefits arise through control of morphology, content exchange, equitable inheritance of mitochondria, maintenance of high-quality mitochondrial DNA, and segregation of damaged mitochondria for degradation. The key components of the machinery mediating mitochondrial fusion and fission belong to the dynamin family of GTPases that utilize GTP hydrolysis to drive mechanical work on biological membranes. Defects in this machinery cause a range of diseases that especially affect the nervous system. In addition, several common diseases, including neurodegenerative diseases and cancer, strongly affect mitochondrial dynamics.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1229,
+   "rcr": 60.77916640752303,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "37669960",
+   "doi": "10.1038/s41392-023-01547-9",
+   "title": "Mitochondrial dynamics in health and disease: mechanisms and potential targets.",
+   "year": 2023,
+   "journal": "Signal transduction and targeted therapy",
+   "iso": "Signal Transduct Target Ther",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chen W",
+    "Zhao H",
+    "Li Y"
+   ],
+   "abstract": "Mitochondria are organelles that are able to adjust and respond to different stressors and metabolic needs within a cell, showcasing their plasticity and dynamic nature. These abilities allow them to effectively coordinate various cellular functions. Mitochondrial dynamics refers to the changing process of fission, fusion, mitophagy and transport, which is crucial for optimal function in signal transduction and metabolism. An imbalance in mitochondrial dynamics can disrupt mitochondrial function, leading to abnormal cellular fate, and a range of diseases, including neurodegenerative disorders, metabolic diseases, cardiovascular diseases and cancers. Herein, we review the mechanism of mitochondrial dynamics, and its impacts on cellular function. We also delve into the changes that occur in mitochondrial dynamics during health and disease, and offer novel perspectives on how to target the modulation of mitochondrial dynamics.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1189,
+   "rcr": 131.6432564837711,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 131.6"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34048084",
+   "doi": "10.1096/fj.202100067R",
+   "title": "Mitochondrial fusion and fission: The fine-tune balance for cellular homeostasis.",
+   "year": 2021,
+   "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+   "iso": "FASEB J",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Adebayo M",
+    "Singh S",
+    "Singh AP",
+    "Dasgupta S"
+   ],
+   "abstract": "Mitochondria are highly dynamic, maternally inherited cytoplasmic organelles, which fulfill cellular energy demand through the oxidative phosphorylation system. Besides, they play an active role in calcium and damage-associated molecular patterns signaling, amino acid, and lipid metabolism, and apoptosis. Thus, the maintenance of mitochondrial integrity and homeostasis is extremely critical, which is achieved through continual fusion and fission. Mitochondrial fusion allows the transfer of gene products between mitochondria for optimal functioning, especially under metabolic and environmental stress. On the other hand, fission is crucial for mitochondrial division and quality control. The imbalance between these two processes is associated with various ailments such as cancer, neurodegenerative and cardiovascular diseases. This review discusses the molecular mechanisms that control mitochondrial fusion and fission and how the disruption of mitochondrial dynamics manifests into various disease conditions.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 660,
+   "rcr": 43.066531068553296,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 43.1"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39420231",
+   "doi": "10.1038/s41580-024-00785-1",
+   "title": "Molecular mechanisms of mitochondrial dynamics.",
+   "year": 2025,
+   "journal": "Nature reviews. Molecular cell biology",
+   "iso": "Nat Rev Mol Cell Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Tábara LC",
+    "Segawa M",
+    "Prudent J"
+   ],
+   "abstract": "Mitochondria not only synthesize energy required for cellular functions but are also involved in numerous cellular pathways including apoptosis, calcium homoeostasis, inflammation and immunity. Mitochondria are dynamic organelles that undergo cycles of fission and fusion, and these transitions between fragmented and hyperfused networks ensure mitochondrial function, enabling adaptations to metabolic changes or cellular stress. Defects in mitochondrial morphology have been associated with numerous diseases, highlighting the importance of elucidating the molecular mechanisms regulating mitochondrial morphology. Here, we discuss recent structural insights into the assembly and mechanism of action of the core mitochondrial dynamics proteins, such as the dynamin-related protein 1 (DRP1) that controls division, and the mitofusins (MFN1 and MFN2) and optic atrophy 1 (OPA1) driving membrane fusion. Furthermore, we provide an updated view of the complex interplay between different proteins, lipids and organelles during the processes of mitochondrial membrane fusion and fission. Overall, we aim to present a valuable framework reflecting current perspectives on how mitochondrial membrane remodelling is regulated.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 373,
+   "rcr": 100.79486289173515,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32913266",
+   "doi": "10.1038/s41401-020-00518-y",
+   "title": "Drp1-dependent mitochondrial fission in cardiovascular disease.",
+   "year": 2021,
+   "journal": "Acta pharmacologica Sinica",
+   "iso": "Acta Pharmacol Sin",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jin JY",
+    "Wei XX",
+    "Zhi XL",
+    "Wang XH"
+   ],
+   "abstract": "Mitochondria are highly dynamic organelles undergoing cycles of fusion and fission to modulate their morphology, distribution, and function, which are referred as 'mitochondrial dynamics'. Dynamin-related protein 1 (Drp1) is known as the major pro-fission protein whose activity is tightly regulated to clear the damaged mitochondria via mitophagy, ensuring a strict control over the intricate process of cellular and organ dynamics in heart. Various posttranslational modifications (PTMs) of Drp1 have been identified including phosphorylation, SUMOylation, palmitoylation, ubiquitination, S-nitrosylation, and O-GlcNAcylation, which implicate a role in the regulation of mitochondrial dynamics. An intact mitochondrial homeostasis is critical for heart to fuel contractile function and cardiomyocyte metabolism, while defects in mitochondrial dynamics constitute an essential part of the pathophysiology underlying various cardiovascular diseases (CVDs). In this review, we summarize current knowledge on the critical role of Drp1 in the pathogenesis of CVDs including endothelial dysfunction, smooth muscle remodeling, cardiac hypertrophy, pulmonary arterial hypertension, myocardial ischemia-reperfusion, and myocardial infarction. We also highlight how the targeting of Drp1 could potentially contribute to CVDs treatments.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 350,
+   "rcr": 21.820479906513363,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36889315",
+   "doi": "10.1016/j.molcel.2023.02.012",
+   "title": "Determinants and outcomes of mitochondrial dynamics.",
+   "year": 2023,
+   "journal": "Molecular cell",
+   "iso": "Mol Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Quintana-Cabrera R",
+    "Scorrano L"
+   ],
+   "abstract": "Mitochondria are not only central organelles in metabolism and energy conversion but are also platforms for cellular signaling cascades. Classically, the shape and ultrastructure of mitochondria were depicted as static. The discovery of morphological transitions during cell death and of conserved genes controlling mitochondrial fusion and fission contributed to establishing the concept that mitochondrial morphology and ultrastructure are dynamically regulated by mitochondria-shaping proteins. These finely tuned, dynamic changes in mitochondrial shape can in turn control mitochondrial function, and their alterations in human diseases suggest that this space can be explored for drug discovery. Here, we review the basic tenets and molecular mechanisms of mitochondrial morphology and ultrastructure, describing how they can coordinately define mitochondrial function.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 295,
+   "rcr": 27.904127496366204,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39506109",
+   "doi": "10.1038/s41586-024-08146-w",
+   "title": "Cellular ATP demand creates metabolically distinct subpopulations of mitochondria.",
+   "year": 2024,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ryu KW",
+    "Fung TS",
+    "Baker DC",
+    "Saoi M"
+   ],
+   "abstract": "Mitochondria serve a crucial role in cell growth and proliferation by supporting both ATP synthesis and the production of macromolecular precursors. Whereas oxidative phosphorylation (OXPHOS) depends mainly on the oxidation of intermediates from the tricarboxylic acid cycle, the mitochondrial production of proline and ornithine relies on reductive synthesis1. How these competing metabolic pathways take place in the same organelle is not clear. Here we show that when cellular dependence on OXPHOS increases, pyrroline-5-carboxylate synthase (P5CS)-the rate-limiting enzyme in the reductive synthesis of proline and ornithine-becomes sequestered in a subset of mitochondria that lack cristae and ATP synthase. This sequestration is driven by both the intrinsic ability of P5CS to form filaments and the mitochondrial fusion and fission cycle. Disruption of mitochondrial dynamics, by impeding mitofusin-mediated fusion or dynamin-like-protein-1-mediated fission, impairs the separation of P5CS-containing mitochondria from mitochondria that are enriched in cristae and ATP synthase. Failure to segregate these metabolic pathways through mitochondrial fusion and fission results in cells either sacrificing the capacity for OXPHOS while sustaining the reductive synthesis of proline, or foregoing proline synthesis while preserving adaptive OXPHOS. These findings provide evidence of the key role of mitochondrial fission and fusion in maintaining both oxidative and reductive biosyntheses in response to changing nutrient availability and bioenergetic demand.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 263,
+   "rcr": 34.23319124277392,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32439975",
+   "doi": "10.1038/s41467-020-16312-7",
+   "title": "Mitochondrial phosphatase PGAM5 modulates cellular senescence by regulating mitochondrial dynamics.",
+   "year": 2020,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yu B",
+    "Ma J",
+    "Li J",
+    "Wang D"
+   ],
+   "abstract": "Mitochondria undergo dynamic fusion/fission, biogenesis and mitophagy in response to stimuli or stresses. Disruption of mitochondrial homeostasis could lead to cell senescence, although the underlying mechanism remains unclear. We show that deletion of mitochondrial phosphatase PGAM5 leads to accelerated retinal pigment epithelial (RPE) senescence in vitro and in vivo. Mechanistically, PGAM5 is required for mitochondrial fission through dephosphorylating DRP1. PGAM5 deletion leads to increased mitochondrial fusion and decreased mitochondrial turnover. As results, cellular ATP and reactive oxygen species (ROS) levels are elevated, mTOR and IRF/IFN-β signaling pathways are enhanced, leading to cellular senescence. Overexpression of Drp1 K38A or S637A mutant phenocopies or rescues mTOR activation and senescence in PGAM5-/- cells, respectively. Young but not aging Pgam5-/- mice are resistant to sodium iodate-induced RPE cell death. Our studies establish a link between defective mitochondrial fission, cellular senescence and age-dependent oxidative stress response, which have implications in age-related diseases.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 239,
+   "rcr": 10.402527018500889,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38851188",
+   "doi": "10.1016/j.cell.2024.05.017",
+   "title": "MTFP1 controls mitochondrial fusion to regulate inner membrane quality control and maintain mtDNA levels.",
+   "year": 2024,
+   "journal": "Cell",
+   "iso": "Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Tábara LC",
+    "Burr SP",
+    "Frison M",
+    "Chowdhury SR"
+   ],
+   "abstract": "Mitochondrial dynamics play a critical role in cell fate decisions and in controlling mtDNA levels and distribution. However, the molecular mechanisms linking mitochondrial membrane remodeling and quality control to mtDNA copy number (CN) regulation remain elusive. Here, we demonstrate that the inner mitochondrial membrane (IMM) protein mitochondrial fission process 1 (MTFP1) negatively regulates IMM fusion. Moreover, manipulation of mitochondrial fusion through the regulation of MTFP1 levels results in mtDNA CN modulation. Mechanistically, we found that MTFP1 inhibits mitochondrial fusion to isolate and exclude damaged IMM subdomains from the rest of the network. Subsequently, peripheral fission ensures their segregation into small MTFP1-enriched mitochondria (SMEM) that are targeted for degradation in an autophagic-dependent manner. Remarkably, MTFP1-dependent IMM quality control is essential for basal nucleoid recycling and therefore to maintain adequate mtDNA levels within the cell.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 116,
+   "rcr": 14.97037910289261,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38866638",
+   "doi": "10.1016/j.tem.2024.05.005",
+   "title": "Is mitochondrial morphology important for cellular physiology?",
+   "year": 2024,
+   "journal": "Trends in endocrinology and metabolism: TEM",
+   "iso": "Trends Endocrinol Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wai T"
+   ],
+   "abstract": "Mitochondria are double membrane-bound organelles the network morphology of which in cells is shaped by opposing events of fusion and fission executed by dynamin-like GTPases. Mutations in these genes can perturb the form and functions of mitochondria in cell and animal models of mitochondrial diseases. An expanding array of chemical, mechanical, and genetic stressors can converge on mitochondrial-shaping proteins and disrupt mitochondrial morphology. In recent years, studies aimed at disentangling the multiple roles of mitochondrial-shaping proteins beyond fission or fusion have provided insights into the homeostatic relevance of mitochondrial morphology. Here, I review the pleiotropy of mitochondrial fusion and fission proteins with the aim of understanding whether mitochondrial morphology is important for cell and tissue physiology.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 45,
+   "rcr": 6.097248851756298,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

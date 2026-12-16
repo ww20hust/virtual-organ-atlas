@@ -1,0 +1,304 @@
+{
+ "query": "islet inflammation cytokine beta cell dysfunction",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "31733822",
+   "doi": "10.1016/j.cellimm.2019.104008",
+   "title": "B7-H4, a promising target for immunotherapy.",
+   "year": 2020,
+   "journal": "Cellular immunology",
+   "iso": "Cell Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang JY",
+    "Wang WP"
+   ],
+   "abstract": "The coinhibitory molecule B7-H4, an important member of the B7 family, is abnormally expressed in tumors, inflammation and autoimmune diseases. B7-H4 negatively regulates T cell immune response and promotes immune escape by inhibiting the proliferation, cytokine secretion, and cell cycle of T cells. Moreover, B7-H4 plays an extremely important role in tumorigenesis and tumor development including cell proliferation, invasion, metastasis, anti-apoptosis, etc. In addition, B7-H4 has the other biological functions, such as protection against type 1 diabetes (T1D) and islet cell transplantation. Therefore, B7-H4 has been identified as a novel marker or a therapeutic target for the treatment of tumors, inflammation, autoimmune diseases, and organ transplantation. Here, we summarized the expression profiles, physiological and pathological functions, and regulatory mechanisms of B7-H4, the signaling pathways involved, as well as B7-H4-based immunotherapy.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 87,
+   "rcr": 3.511452052051676,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33624436",
+   "doi": "10.1002/oby.23093",
+   "title": "Changes in Circulating Cytokines and Adipokines After RYGB in Patients with and without Type 2 Diabetes.",
+   "year": 2021,
+   "journal": "Obesity (Silver Spring, Md.)",
+   "iso": "Obesity (Silver Spring)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Katsogiannos P",
+    "Kamble PG",
+    "Pereira MJ",
+    "Sundbom M"
+   ],
+   "abstract": "This study aimed to compare cytokine and adipokine levels in patients with obesity with and without type 2 diabetes (T2D) at baseline and 6 months after Roux-en-Y gastric bypass (RYGB) with healthy controls. A total of 34 patients (21 with T2D) with BMI of 30 to 45 kg/m2 were compared with 25 healthy controls without obesity. Cytokines, adipokines, and peptides of relevance for inflammation and metabolism were analyzed in plasma. Significant decreases in weight and glycated hemoglobin A1c were observed. At baseline, interleukin-6 (IL-6), IFN-β, IL-18, leptin, and hepatocyte growth factor were higher in all patients with obesity compared with healthy controls. In patients without T2D, TNF-α, IL-1α, IL-2, IL-15, and visfatin were also increased, whereas bone morphogenic protein-4 was decreased. Following RYGB, IL-6 and hepatocyte growth factor were still increased in both groups compared with controls. In T2D patients, IFN-β, IL-27, IL-1α, IL-2, regenerating islet-derived protein 3A, visfatin, and osteopontin were found to be increased. In patients without T2D, TNF-α, IL-1α, IL-2, IL-15, leptin, and visfatin remained increased. The altered cytokine profile of patients with obesity persisted after RYGB despite large weight loss and improved metabolic status, thus reflecting an inherent inflammatory state.",
+   "ptypes": [
+    "Clinical Trial",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 36,
+   "rcr": 2.463462747404643,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.5"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34394004",
+   "doi": "10.3389/fendo.2021.702823",
+   "title": "The Potential Causes of Cystic Fibrosis-Related Diabetes.",
+   "year": 2021,
+   "journal": "Frontiers in endocrinology",
+   "iso": "Front Endocrinol (Lausanne)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Coderre L",
+    "Debieche L",
+    "Plourde J",
+    "Rabasa-Lhoret R"
+   ],
+   "abstract": "Cystic fibrosis (CF) is a genetic disease caused by mutations in the cystic fibrosis transmembrane conductance regulator gene (CFTR). Cystic fibrosis-related diabetes (CFRD) is the most common comorbidity, affecting more than 50% of adult CF patients. Despite this high prevalence, the etiology of CFRD remains incompletely understood. Studies in young CF children show pancreatic islet disorganization, abnormal glucose tolerance, and delayed first-phase insulin secretion suggesting that islet dysfunction is an early feature of CF. Since insulin-producing pancreatic β-cells express very low levels of CFTR, CFRD likely results from β-cell extrinsic factors. In the vicinity of β-cells, CFTR is expressed in both the exocrine pancreas and the immune system. In the exocrine pancreas, CFTR mutations lead to the obstruction of the pancreatic ductal canal, inflammation, and immune cell infiltration, ultimately causing the destruction of the exocrine pancreas and remodeling of islets. Both inflammation and ductal cells have a direct effect on insulin secretion and could participate in CFRD development. CFTR mutations are also associated with inflammatory responses and excessive cytokine production by various immune cells, which infiltrate the pancreas and exert a negative impact on insulin secretion, causing dysregulation of glucose homeostasis in CF adults. In addition, the function of macrophages in shaping pancreatic islet development may be impaired by CFTR mutations, further contributing to the pancreatic islet structural defects as well as impaired first-phase insulin secretion o",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 35,
+   "rcr": 2.627124532462123,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 2.6"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40684438",
+   "doi": "10.1016/j.celrep.2025.115927",
+   "title": "The antigen presentation landscape of cytokine-stressed human pancreatic islets.",
+   "year": 2025,
+   "journal": "Cell reports",
+   "iso": "Cell Rep",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Nanaware PP",
+    "Calvo-Calle JM",
+    "Redick SD",
+    "Tarpley MW"
+   ],
+   "abstract": "Type 1 diabetes (T1D) arises from T cell-mediated destruction of insulin-secreting pancreatic β cells. Inflammatory triggers have been hypothesized to induce presentation of new epitopes for pathogenic T cells, but the naturally processed MHC-bound peptides presented by primary human islet β cells are largely unknown. We used mass spectrometry to identify native and post-translationally modified self-peptides presented by MHC proteins from human cadaveric islet samples treated in vitro with cytokines to identify epitopes in an inflamed pancreas. Of >4,300 islet peptides presented by 60 different MHC molecules, we identified 28 autoimmune epitopes targeted by T cells from patients with T1D, 31 additional epitopes from previously identified autoantigens, and 100 additional candidate autoantigens. The epitopes derive from inflammation, unfolded protein response, and secretory hormone processing pathways. These results identify naturally processed islet peptides targeted by autoimmune T cells in T1D and provide a resource for investigating T1D etiology and progression.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 17,
+   "rcr": 4.236418340979261,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38885342",
+   "doi": "10.1172/JCI179335",
+   "title": "Beneficial islet inflammation in health depends on pericytic TLR/MyD88 signaling.",
+   "year": 2024,
+   "journal": "The Journal of clinical investigation",
+   "iso": "J Clin Invest",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Schonblum A",
+    "Ali Naser D",
+    "Ovadia S",
+    "Egbaria M"
+   ],
+   "abstract": "While inflammation is beneficial for insulin secretion during homeostasis, its transformation adversely affects β cells and contributes to diabetes. However, the regulation of islet inflammation for maintaining glucose homeostasis remains largely unknown. Here, we identified pericytes as pivotal regulators of islet immune and β cell function in health. Islets and pancreatic pericytes express various cytokines in healthy humans and mice. To interfere with the pericytic inflammatory response, we selectively inhibited the TLR/MyD88 pathway in these cells in transgenic mice. The loss of MyD88 impaired pericytic cytokine production. Furthermore, MyD88-deficient mice exhibited skewed islet inflammation with fewer cells, an impaired macrophage phenotype, and reduced IL-1β production. This aberrant pericyte-orchestrated islet inflammation was associated with β cell dedifferentiation and impaired glucose response. Additionally, we found that Cxcl1, a pericytic MyD88-dependent cytokine, promoted immune IL-1β production. Treatment with either Cxcl1 or IL-1β restored the mature β cell phenotype and glucose response in transgenic mice, suggesting a potential mechanism through which pericytes and immune cells regulate glucose homeostasis. Our study revealed pericyte-orchestrated islet inflammation as a crucial element in glucose regulation, implicating this process as a potential therapeutic target for diabetes.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 1.6059379293473557,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32473461",
+   "doi": "10.1016/j.redox.2020.101570",
+   "title": "Paracrine regulation and improvement of β-cell function by thioredoxin.",
+   "year": 2020,
+   "journal": "Redox biology",
+   "iso": "Redox Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hanschmann EM",
+    "Petry SF",
+    "Eitner S",
+    "Maresch CC"
+   ],
+   "abstract": "The failure of insulin-producing β-cells is the underlying cause of hyperglycemia in diabetes mellitus. β-cell decay has been linked to hypoxia, chronic inflammation, and oxidative stress. Thioredoxin (Trx) proteins are major actors in redox signaling and essential for signal transduction and the cellular stress response. We have analyzed the cytosolic, mitochondrial, and extracellular Trx system proteins in hypoxic and cytokine-induced stress using β-cell culture, isolated pancreatic islets, and pancreatic islet transplantation modelling low oxygen supply. Protein levels of cytosolic Trx1 and Trx reductase (TrxR) 1 significantly decreased, while mitochondrial Trx2 and TrxR2 increased upon hypoxia and reoxygenation. Interestingly, Trx1 was secreted by β-cells during hypoxia. Moreover, murine and human pancreatic islet grafts released Trx1 upon glucose stimulation. Survival of transplanted islets was substantially impaired by the TrxR inhibitor auranofin. Since a release was prominent upon hypoxia, putative paracrine effects of Trx1 on β-cells were examined. In fact, exogenously added recombinant hTrx1 mitigated apoptosis and preserved glucose sensitivity in pancreatic islets subjected to hypoxia and inflammatory stimuli, dependent on its redox activity. Human subjects were studied, demonstrating a transient increase in extracellular Trx1 in serum after glucose challenge. This increase correlated with better pancreatic islet function. Moreover, hTrx1 inhibited the migration of primary murine macrophages. In conclusion, our study offers evidence for paracrine functions of ext",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 21,
+   "rcr": 1.098607604607463,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "31678111",
+   "doi": "10.1016/j.biochi.2019.10.015",
+   "title": "Heat shock response to exercise in pancreatic islets of obese mice.",
+   "year": 2020,
+   "journal": "Biochimie",
+   "iso": "Biochimie",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Bittencourt A",
+    "Schroeder HT",
+    "Porto RR",
+    "de Lemos Muller CH"
+   ],
+   "abstract": "Chronic obesity imposes an organismal state of low-grade inflammation because the physiological resolution of inflammation is progressively repressed giving rise to cellular senescence and its accompanying Senescence-Associated Secretory Phenotype (SASP), which avoids apoptosis but perpetuates the relay of inflammatory signals from adipose tissue toward the rest of the body. Conversely, resolution of inflammation depends on the integrity of heat shock response (HSR) pathway that leads to the expression of cytoprotective and anti-inflammatory protein chaperones of the 70 kDa family (HSP70). However, chronic exposure to the aforementioned injuring factors leads to SASP, which, in turn, suppresses the HSR. A main metabolic tissue severely jeopardized by obesity-related dysfunctions is the endocrine pancreas, particularly β-cells of the islets of Langerhans. Because exercise is a powerful inducer of HSR and predicted to alleviate negative health outcomes of obesity, we sought whether obesity influence HSP70 expression in pancreatic islets and other metabolic tissues (adipose tissue and skeletal muscle) of adult B6.129SF2/J mice fed on a high-fat diet (HFD) for 13 weeks since the weaning and whether acute exercise as well as moderate-intensity exercise training (8 weeks) could interfere with this scenario. We showed that acute exercise of moderate intensity protects pancreatic islets against cytokine-induced cell death. In addition, acute exercise challenge time-dependently increased islet HSP70 that peaked at 12 h post-exercise in both trained and untrained mice fed on a contro",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 11,
+   "rcr": 0.6180807030487832,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40977091",
+   "doi": "10.1002/pmic.70044",
+   "title": "Characterization of Cytokine Treatment on Human Pancreatic Islets by Top-Down Proteomics.",
+   "year": 2025,
+   "journal": "Proteomics",
+   "iso": "Proteomics",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ives AN",
+    "Sagendorf TJ",
+    "Nierves L",
+    "Lin TT"
+   ],
+   "abstract": "Type 1 diabetes (T1D) results from autoimmune-mediated destruction of insulin-producing β cells in the pancreatic islet. This process is modulated by pro-inflammatory cytokine signaling, which has been previously shown to alter protein expression in ex vivo islets. Herein, we applied top-down proteomics to globally evaluate proteoforms from human islets treated with proinflammatory cytokines (interferon-γ and interleukin-1β). We measured 1636 unique proteoforms across six donors and two time points (control and 24 h post-treatment) and observed consistent changes in abundance across the glicentin-related pancreatic polypeptide (GRPP) and major proglucagon fragment regions of glucagon, as well as the LF-19/catestatin and vasostatin-1/2 region of chromogranin-A. We also observe several proteoforms that increase after cytokine-treatment or are exclusively observed after cytokine-treatment, including forms of beta-2 microglobulin (B2M), high-mobility group N2 protein (HMGN2), and chemokine (C-X-C motif) ligands (CXCL). Together, our quantitative results provide a baseline proteoform profile for human islets and identify several proteoforms that may serve as interesting candidate markers for T1D progression or therapeutic intervention. SUMMARY: This work applies a top-down proteomics workflow for the characterization and label-free quantification of proteoforms from human islets in the context of inflammation. The workflow is optimized for challenges unique to the islet proteome including high disulfide-linkage content and frequent truncation events, resulting in many proteoform",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 1.075816354067801,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32328837",
+   "doi": "10.1007/s10616-020-00395-7",
+   "title": "Interleukin-4 suppresses the proliferation and alters the gene expression in enteroids.",
+   "year": 2020,
+   "journal": "Cytotechnology",
+   "iso": "Cytotechnology",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Saito Y",
+    "Iwatsuki K",
+    "Inaba A",
+    "Sato M"
+   ],
+   "abstract": "Interleukin (IL)-4 is known as a cytokine mainly involved in allergy and inflammation, but recent studies have suggested that IL-4 plays a part in the differentiation process of various cells. Since the effect of IL-4 on intestinal epithelial cells, particularly cryptic cells including stem cells, is poorly understood, we investigated IL-4-induced changes in intestinal epithelial cells using mouse jejunal organoids called enteroids. IL-4 treatment decreased cell proliferation, the expression of the stem cell markers leucine-rich repeat-containing G protein-coupled receptor 5 (Lgr5) and olfactomedin 4 (Olfm4), and Lgr5-positive cells in enteroids. Among the differentiation markers, IL-4 significantly decreased the gene expression levels of the Paneth cell markers lysozyme 1 (Lyz1) and regenerating islet-derived protein 3 gamma (Reg3γ). A fluorescent immunostaining showed that IL-4 attenuated the emission and fluorescence intensity derived from lysozyme, which is enriched in Paneth cells. These results suggest that functional changes in Paneth cells caused by IL-4 may contribute to the reduction in Lgr5-positive cells and proliferative activity. IL-4 may affects gut function by altering the proliferation and the gene expression in enteroids.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 4,
+   "rcr": 0.1612418333491006,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38027145",
+   "doi": "10.3389/fendo.2023.1236574",
+   "title": "Enteroviral infections are not associated with type 2 diabetes.",
+   "year": 2023,
+   "journal": "Frontiers in endocrinology",
+   "iso": "Front Endocrinol (Lausanne)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu H",
+    "Geravandi S",
+    "Grasso AM",
+    "Sikdar S"
+   ],
+   "abstract": "For more than a century, enteroviral infections have been associated with autoimmunity and type 1 diabetes (T1D). Uncontrolled viral response pathways repeatedly presented during childhood highly correlate with autoimmunity and T1D. Virus responses evoke chemokines and cytokines, the \"cytokine storm\" circulating through the body and attack cells especially vulnerable to inflammatory destruction. Intra-islet inflammation is a major trigger of β-cell failure in both T1D and T2D. The genetic contribution of islet inflammation pathways is apparent in T1D, with several mutations in the interferon system. In contrast, in T2D, gene mutations are related to glucose homeostasis in β cells and insulin-target tissue and rarely within viral response pathways. Therefore, the current study evaluated whether enteroviral RNA can be found in the pancreas from organ donors with T2D and its association with disease progression. Pancreases from well-characterized 29 organ donors with T2D and 15 age- and BMI-matched controls were obtained from the network for pancreatic organ donors with diabetes and were analyzed in duplicates. Single-molecule fluorescence in-situ hybridization analyses were performed using three probe sets to detect positive-strand enteroviral RNA; pancreas sections were co-stained by classical immunostaining for insulin and CD45. There was no difference in the presence or localization of enteroviral RNA in control nondiabetic and T2D pancreases; viral infiltration showed large heterogeneity in both groups ranging from 0 to 94 virus+ cells scattered throughout the pancreas, m",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.0826668057647362,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 3.5 y"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "query": "tertiary lymphoid structures T cell tumour prognosis",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "31942075",
+   "doi": "10.1038/s41586-019-1922-8",
+   "title": "B cells and tertiary lymphoid structures promote immunotherapy response.",
+   "year": 2020,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Helmink BA",
+    "Reddy SM",
+    "Gao J",
+    "Zhang S"
+   ],
+   "abstract": "Treatment with immune checkpoint blockade (ICB) has revolutionized cancer therapy. Until now, predictive biomarkers1-10 and strategies to augment clinical response have largely focused on the T cell compartment. However, other immune subsets may also contribute to anti-tumour immunity11-15, although these have been less well-studied in ICB treatment16. A previously conducted neoadjuvant ICB trial in patients with melanoma showed via targeted expression profiling17 that B cell signatures were enriched in the tumours of patients who respond to treatment versus non-responding patients. To build on this, here we performed bulk RNA sequencing and found that B cell markers were the most differentially expressed genes in the tumours of responders versus non-responders. Our findings were corroborated using a computational method (MCP-counter18) to estimate the immune and stromal composition in this and two other ICB-treated cohorts (patients with melanoma and renal cell carcinoma). Histological evaluation highlighted the localization of B cells within tertiary lymphoid structures. We assessed the potential functional contributions of B cells via bulk and single-cell RNA sequencing, which demonstrate clonal expansion and unique functional states of B cells in responders. Mass cytometry showed that switched memory B cells were enriched in the tumours of responders. Together, these data provide insights into the potential role of B cells and tertiary lymphoid structures in the response to ICB treatment, with implications for the development of biomarkers and therapeutic targets.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2341,
+   "rcr": 90.8226949991698,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "31942071",
+   "doi": "10.1038/s41586-019-1914-8",
+   "title": "Tertiary lymphoid structures improve immunotherapy and survival in melanoma.",
+   "year": 2020,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cabrita R",
+    "Lauss M",
+    "Sanna A",
+    "Donia M"
+   ],
+   "abstract": "Checkpoint blockade therapies that reactivate tumour-associated T cells can induce durable tumour control and result in the long-term survival of patients with advanced cancers1. Current predictive biomarkers for therapy response include high levels of intratumour immunological activity, a high tumour mutational burden and specific characteristics of the gut microbiota2,3. Although the role of T cells in antitumour responses has thoroughly been studied, other immune cells remain insufficiently explored. Here we use clinical samples of metastatic melanomas to investigate the role of B cells in antitumour responses, and find that the co-occurrence of tumour-associated CD8+ T cells and CD20+ B cells is associated with improved survival, independently of other clinical variables. Immunofluorescence staining of CXCR5 and CXCL13 in combination with CD20 reveals the formation of tertiary lymphoid structures in these CD8+CD20+ tumours. We derived a gene signature associated with tertiary lymphoid structures, which predicted clinical outcomes in cohorts of patients treated with immune checkpoint blockade. Furthermore, B-cell-rich tumours were accompanied by increased levels of TCF7+ naive and/or memory T cells. This was corroborated by digital spatial-profiling data, in which T cells in tumours without tertiary lymphoid structures had a dysfunctional molecular phenotype. Our results indicate that tertiary lymphoid structures have a key role in the immune microenvironment in melanoma, by conferring distinct T cell phenotypes. Therapeutic strategies to induce the formation of tertiary",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2029,
+   "rcr": 77.08652198874695,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34990248",
+   "doi": "10.1126/science.abf9419",
+   "title": "Tertiary lymphoid structures in cancer.",
+   "year": 2022,
+   "journal": "Science (New York, N.Y.)",
+   "iso": "Science",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Schumacher TN",
+    "Thommen DS"
+   ],
+   "abstract": "Ectopic lymphoid aggregates, termed tertiary lymphoid structures (TLSs), are formed in numerous cancer types, and, with few exceptions, their presence is associated with superior prognosis and response to immunotherapy. In spite of their presumed importance, the triggers that lead to TLS formation in cancer tissue and the contribution of these structures to intratumoral immune responses remain incompletely understood. Here, we discuss the present knowledge on TLSs in cancer, focusing on (i) the drivers of TLS formation, (ii) the function and contribution of TLSs to the antitumor immune response, and (iii) the potential of TLSs as therapeutic targets in human cancers.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1040,
+   "rcr": 62.332492566648924,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35231421",
+   "doi": "10.1016/j.immuni.2022.02.001",
+   "title": "Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer.",
+   "year": 2022,
+   "journal": "Immunity",
+   "iso": "Immunity",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Meylan M",
+    "Petitprez F",
+    "Becht E",
+    "Bougoüin A"
+   ],
+   "abstract": "The presence of intratumoral tertiary lymphoid structures (TLS) is associated with positive clinical outcomes and responses to immunotherapy in cancer. Here, we used spatial transcriptomics to examine the nature of B cell responses within TLS in renal cell carcinoma (RCC). B cells were enriched in TLS, and therein, we could identify all B cell maturation stages toward plasma cell (PC) formation. B cell repertoire analysis revealed clonal diversification, selection, expansion in TLS, and the presence of fully mature clonotypes at distance. In TLS+ tumors, IgG- and IgA-producing PCs disseminated into the tumor beds along fibroblastic tracks. TLS+ tumors exhibited high frequencies of IgG-producing PCs and IgG-stained and apoptotic malignant cells, suggestive of anti-tumor effector activity. Therapeutic responses and progression-free survival correlated with IgG-stained tumor cells in RCC patients treated with immune checkpoint inhibitors. Thus, intratumoral TLS sustains B cell maturation and antibody production that is associated with response to immunotherapy, potentially via direct anti-tumor effects.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 733,
+   "rcr": 41.72835961521067,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39198425",
+   "doi": "10.1038/s41392-024-01947-5",
+   "title": "Tertiary lymphoid structures in diseases: immune mechanisms and therapeutic advances.",
+   "year": 2024,
+   "journal": "Signal transduction and targeted therapy",
+   "iso": "Signal Transduct Target Ther",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhao L",
+    "Jin S",
+    "Wang S",
+    "Zhang Z"
+   ],
+   "abstract": "Tertiary lymphoid structures (TLSs) are defined as lymphoid aggregates formed in non-hematopoietic organs under pathological conditions. Similar to secondary lymphoid organs (SLOs), the formation of TLSs relies on the interaction between lymphoid tissue inducer (LTi) cells and lymphoid tissue organizer (LTo) cells, involving multiple cytokines. Heterogeneity is a distinguishing feature of TLSs, which may lead to differences in their functions. Growing evidence suggests that TLSs are associated with various diseases, such as cancers, autoimmune diseases, transplant rejection, chronic inflammation, infection, and even ageing. However, the detailed mechanisms behind these clinical associations are not yet fully understood. The mechanisms by which TLS maturation and localization affect immune function are also unclear. Therefore, it is necessary to enhance the understanding of TLS development and function at the cellular and molecular level, which may allow us to utilize them to improve the immune microenvironment. In this review, we delve into the composition, formation mechanism, associations with diseases, and potential therapeutic applications of TLSs. Furthermore, we discuss the therapeutic implications of TLSs, such as their role as markers of therapeutic response and prognosis. Finally, we summarize various methods for detecting and targeting TLSs. Overall, we provide a comprehensive understanding of TLSs and aim to develop more effective therapeutic strategies.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 219,
+   "rcr": 23.124308159718918,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 23.1"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39137726",
+   "doi": "10.1016/j.ccell.2024.07.006",
+   "title": "CCL19-producing fibroblasts promote tertiary lymphoid structure formation enhancing anti-tumor IgG response in colorectal cancer liver metastasis.",
+   "year": 2024,
+   "journal": "Cancer cell",
+   "iso": "Cancer Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang Y",
+    "Liu G",
+    "Zeng Q",
+    "Wu W"
+   ],
+   "abstract": "Tertiary lymphoid structures (TLSs) are associated with enhanced immunity in tumors. However, their formation and functions in colorectal cancer liver metastasis (CRLM) remain unclear. Here, we reveal that intra- and peri-tumor mature TLSs (TLS+) are associated with improved clinical outcomes than TLS- tumors. Using single-cell-RNA-sequencing and spatial-enhanced-resolution-omics-sequencing (Stereo-seq), we reveal that TLS+ tumors are enriched with IgG+ plasma cells (PCs), while TLS- tumors are characterized with IgA+ PCs. By generating TLS-associated PC-derived monoclonal antibodies in vitro, we show that TLS-PCs secrete tumor-targeting antibodies. As the proof-of-concept, we demonstrate the anti-tumor activities of TLS-PC-mAb6 antibody in humanized mouse model of colorectal cancer. We identify a fibroblast lineage secreting CCL19 that facilitates lymphocyte trafficking to TLSs. CCL19 treatment promotes TLS neogenesis and prevents tumor growth in mice. Our data uncover the central role of CCL19+ fibroblasts in TLS formation, which in turn generates therapeutic antibodies to restrict CRLM.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 203,
+   "rcr": 19.886530923483008,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39231979",
+   "doi": "10.1038/s41467-024-52153-4",
+   "title": "Single-cell and spatial transcriptome analyses reveal tertiary lymphoid structures linked to tumour progression and immunotherapy response in nasopharyngeal carcinoma.",
+   "year": 2024,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Liu Y",
+    "Ye SY",
+    "He S",
+    "Chi DM"
+   ],
+   "abstract": "Tertiary lymphoid structures are immune cell aggregates linked with cancer outcomes, but their interactions with tumour cell aggregates are unclear. Using nasopharyngeal carcinoma as a model, here we analyse single-cell transcriptomes of 343,829 cells from 77 biopsy and blood samples and spatially-resolved transcriptomes of 31,316 spots from 15 tumours to decipher their components and interactions with tumour cell aggregates. We identify essential cell populations in tertiary lymphoid structure, including CXCL13+ cancer-associated fibroblasts, stem-like CXCL13+CD8+ T cells, and B and T follicular helper cells. Our study shows that germinal centre reaction matures plasma cells. These plasma cells intersperse with tumour cell aggregates, promoting apoptosis of EBV-related malignant cells and enhancing immunotherapy response. CXCL13+ cancer-associated fibroblasts promote B cell adhesion and antibody production, activating CXCL13+CD8+ T cells that become exhausted in tumour cell aggregates. Tertiary lymphoid structure-related cell signatures correlate with prognosis and PD-1 blockade response, offering insights for therapeutic strategies in cancers.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 127,
+   "rcr": 12.427928399894418,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40185093",
+   "doi": "10.1016/j.ccell.2025.03.011",
+   "title": "Spatial transcriptomics reveals tryptophan metabolism restricting maturation of intratumoral tertiary lymphoid structures.",
+   "year": 2025,
+   "journal": "Cancer cell",
+   "iso": "Cancer Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Tang Z",
+    "Bai Y",
+    "Fang Q",
+    "Yuan Y"
+   ],
+   "abstract": "Tertiary lymphoid structures (TLSs) are ectopic lymphoid aggregates found in numerous cancers, often linked to enhanced immunotherapy responses and better clinical outcomes. However, the factors driving TLS maturation are not fully understood. Using near single-cell spatial transcriptomic mapping, we comprehensively profile TLSs under various maturation stages and their microenvironment in hepatocellular carcinoma (HCC). Based on their developmental trajectories, we classify immature TLSs into two groups: conforming and deviating TLSs. Our findings indicate that conforming TLSs, similar to mature TLSs, possess a niche function for immunotherapy responses, while deviating TLSs do not. We discover that the tryptophan-enriched metabolic microenvironment shaped by malignant cells contributes to the deviation of TLS maturation. Inhibiting tryptophan metabolism promotes intratumoral TLS maturation and enhances tumor control, synergizing with anti-PD-1 treatments. Therefore, promoting TLS maturation represents a potential strategy to improve antitumor responses and immunotherapy outcomes.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 118,
+   "rcr": 20.81565670588215,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41512868",
+   "doi": "10.1016/j.ccell.2025.12.011",
+   "title": "B cells disrupt tertiary lymphoid structure formation and suppress anti-tumor immunity.",
+   "year": 2026,
+   "journal": "Cancer cell",
+   "iso": "Cancer Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Chen C",
+    "An M",
+    "Zheng H",
+    "Pang M"
+   ],
+   "abstract": "Tertiary lymphoid structures (TLSs) promote antigen-specific anti-tumor immunity, but the regulators of TLSs homeostasis in cancer remain unclear. Using single-cell RNA-sequencing and spatial transcriptomics, we identify an IGLL5+ B cell subset in bladder cancer (BCa). In genetically engineered and humanized mouse models, these IGLL5+ B cells disrupt TLS's integrity and impair immunotherapy responses. Mechanistically, IGLL5+ B cells bind high endothelial venules (HEVs) via IGLL5-LTβR ligand-receptor interactions, with IGLL5 inducing a conformational change in LTβR that inhibits non-canonical NF-κB signaling, leading to TLSs disassembly. Clinically, blocking IGLL5 preserves TLSs and enhances immunotherapy efficacy in patient-derived xenograft (PDX) and pan-cancer models. Our findings suggest that targeting IGLL5+ B cells offers a promising strategy to boost TLS-dependent cancer immunotherapy.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 25,
+   "rcr": 11.907798137487719,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42207882",
+   "doi": "10.1126/science.adz2742",
+   "title": "Pan-cancer spatial atlas of tertiary lymphoid structures.",
+   "year": 2026,
+   "journal": "Science (New York, N.Y.)",
+   "iso": "Science",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cho KS",
+    "Liu Y",
+    "Pei G",
+    "Chen J"
+   ],
+   "abstract": "Tertiary lymphoid structures (TLSs) are critical regulators of antitumor immunity, yet their spatial organization, maturation, and clinical relevance remain incompletely defined across cancers. We analyzed spatial transcriptomics spanning 12 cancer types to construct a pan-cancer TLS atlas and characterized TLS spatial architecture and maturation states. TLS maturation was accompanied by coordinated remodeling of distinct niche cell populations and distance-dependent gradients in tumor programs, orthogonally supported by ultrahigh-plex single-cell spatial profiling. To enable scalable TLS profiling, we trained an artificial intelligence framework that predicts TLS maturation states directly from hematoxylin and eosin-stained images and evaluated it across TCGA and independent therapy cohorts. We further derived a maturation-aware composite score capturing intratumoral TLS state composition, which robustly stratifies patients across cancer and treatment contexts, outperforming conventional TLS metrics.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 17,
+   "rcr": 8.098394764479632,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

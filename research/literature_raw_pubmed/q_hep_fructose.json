@@ -1,0 +1,285 @@
+{
+ "query": "fructose metabolism liver de novo lipogenesis steatosis",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "35256934",
+   "doi": "10.1016/j.apsb.2021.09.019",
+   "title": "Metabolic dysregulation and emerging therapeutical targets for hepatocellular carcinoma.",
+   "year": 2022,
+   "journal": "Acta pharmaceutica Sinica. B",
+   "iso": "Acta Pharm Sin B",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Du D",
+    "Liu C",
+    "Qin M",
+    "Zhang X"
+   ],
+   "abstract": "Hepatocellular carcinoma (HCC) is an aggressive human cancer with increasing incidence worldwide. Multiple efforts have been made to explore pharmaceutical therapies to treat HCC, such as targeted tyrosine kinase inhibitors, immune based therapies and combination of chemotherapy. However, limitations exist in current strategies including chemoresistance for instance. Tumor initiation and progression is driven by reprogramming of metabolism, in particular during HCC development. Recently, metabolic associated fatty liver disease (MAFLD), a reappraisal of new nomenclature for non-alcoholic fatty liver disease (NAFLD), indicates growing appreciation of metabolism in the pathogenesis of liver disease, including HCC, thereby suggesting new strategies by targeting abnormal metabolism for HCC treatment. In this review, we introduce directions by highlighting the metabolic targets in glucose, fatty acid, amino acid and glutamine metabolism, which are suitable for HCC pharmaceutical intervention. We also summarize and discuss current pharmaceutical agents and studies targeting deregulated metabolism during HCC treatment. Furthermore, opportunities and challenges in the discovery and development of HCC therapy targeting metabolism are discussed.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 591,
+   "rcr": 43.41168810416341,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32214246",
+   "doi": "10.1038/s41586-020-2101-7",
+   "title": "Dietary fructose feeds hepatic lipogenesis via microbiota-derived acetate.",
+   "year": 2020,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhao S",
+    "Jang C",
+    "Liu J",
+    "Uehara K"
+   ],
+   "abstract": "Consumption of fructose has risen markedly in recent decades owing to the use of sucrose and high-fructose corn syrup in beverages and processed foods1, and this has contributed to increasing rates of obesity and non-alcoholic fatty liver disease2-4. Fructose intake triggers de novo lipogenesis in the liver4-6, in which carbon precursors of acetyl-CoA are converted into fatty acids. The ATP citrate lyase (ACLY) enzyme cleaves cytosolic citrate to generate acetyl-CoA, and is upregulated after consumption of carbohydrates7. Clinical trials are currently pursuing the inhibition of ACLY as a treatment for metabolic diseases8. However, the route from dietary fructose to hepatic acetyl-CoA and lipids remains unknown. Here, using in vivo isotope tracing, we show that liver-specific deletion of Acly in mice is unable to suppress fructose-induced lipogenesis. Dietary fructose is converted to acetate by the gut microbiota9, and this supplies lipogenic acetyl-CoA independently of ACLY10. Depletion of the microbiota or silencing of hepatic ACSS2, which generates acetyl-CoA from acetate, potently suppresses the conversion of bolus fructose into hepatic acetyl-CoA and fatty acids. When fructose is consumed more gradually to facilitate its absorption in the small intestine, both citrate cleavage in hepatocytes and microorganism-derived acetate contribute to lipogenesis. By contrast, the lipogenic transcriptional program is activated in response to fructose in a manner that is independent of acetyl-CoA metabolism. These data reveal a two-pronged mechanism that regulates hepatic lipogenesis",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 460,
+   "rcr": 20.632963858911335,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34044180",
+   "doi": "10.1016/j.molmet.2021.101261",
+   "title": "Insulin action, type 2 diabetes, and branched-chain amino acids: A two-way street.",
+   "year": 2021,
+   "journal": "Molecular metabolism",
+   "iso": "Mol Metab",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "White PJ",
+    "McGarrah RW",
+    "Herman MA",
+    "Bain JR"
+   ],
+   "abstract": "A strong association of obesity and insulin resistance with increased circulating levels of branched-chain and aromatic amino acids and decreased glycine levels has been recognized in human subjects for decades. More recently, human metabolomics and genetic studies have confirmed and expanded upon these observations, accompanied by a surge in preclinical studies that have identified mechanisms involved in the perturbation of amino acid homeostasis- how these events are connected to dysregulated glucose and lipid metabolism, and how elevations in branched-chain amino acids (BCAA) may participate in the development of insulin resistance, type 2 diabetes (T2D), and other cardiometabolic diseases and conditions. In human cohorts, BCAA and related metabolites are now well established as among the strongest biomarkers of obesity, insulin resistance, T2D, and cardiovascular diseases. Lowering of BCAA and branched-chain ketoacid (BCKA) levels by feeding BCAA-restricted diet or by the activation of the rate-limiting enzyme in BCAA catabolism, branched-chain ketoacid dehydrogenase (BCKDH), in rodent models of obesity have clear salutary effects on glucose and lipid homeostasis, but BCAA restriction has more modest effects in short-term studies in human T2D subjects. Feeding of rats with diets enriched in sucrose or fructose result in the induction of the ChREBP transcription factor in the liver to increase expression of the BCKDH kinase (BDK) and suppress the expression of its phosphatase (PPM1K) resulting in the inactivation of BCKDH and activation of the key lipogenic enzyme ATP-ci",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 260,
+   "rcr": 16.515475671218844,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40032040",
+   "doi": "10.1016/j.jhep.2025.02.033",
+   "title": "Integrative metabolism in MASLD and MASH: Pathophysiology and emerging mechanisms.",
+   "year": 2025,
+   "journal": "Journal of hepatology",
+   "iso": "J Hepatol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Steinberg GR",
+    "Valvano CM",
+    "De Nardo W",
+    "Watt MJ"
+   ],
+   "abstract": "The liver acts as a central metabolic hub, integrating signals from the gastrointestinal tract and adipose tissue to regulate carbohydrate, lipid, and amino acid metabolism. Gut-derived metabolites, such as acetate and ethanol, and non-esterified fatty acids from white adipose tissue influence hepatic processes, which rely on mitochondrial function to maintain systemic energy balance. Metabolic dysregulation caused by obesity, insulin resistance, and type 2 diabetes disrupts these pathways, leading to metabolic dysfunction-associated steatotic liver disease (MASLD) and steatohepatitis (MASH). In this review, we explore the metabolic fluxes within the gut-adipose tissue-liver axis, focusing on the pivotal role of de novo lipogenesis, dietary substrates like glucose and fructose, and changes in mitochondrial function during MASLD progression. We also highlight the contributions of white adipose tissue insulin resistance and impaired mitochondrial dynamics to hepatic lipid accumulation. Further understanding how the interplay between substrate flux from the gastro-intestinal tract integrates with adipose tissue and intersects with structural and functional alterations to liver mitochondria will be important to identify novel therapeutic targets and advance the treatment of MASLD and MASH.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 227,
+   "rcr": 56.93195901977978,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "31935149",
+   "doi": "10.1080/10408363.2019.1711360",
+   "title": "Fructose and hepatic insulin resistance.",
+   "year": 2020,
+   "journal": "Critical reviews in clinical laboratory sciences",
+   "iso": "Crit Rev Clin Lab Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Softic S",
+    "Stanhope KL",
+    "Boucher J",
+    "Divanovic S"
+   ],
+   "abstract": "Excessive caloric intake in a form of high-fat diet (HFD) was long thought to be the major risk factor for development of obesity and its complications, such as fatty liver disease and insulin resistance. Recently, there has been a paradigm shift and more attention is attributed to the effects of sugar-sweetened beverages (SSBs) as one of the culprits of the obesity epidemic. In this review, we present the data invoking fructose intake with development of hepatic insulin resistance in human studies and discuss the pathways by which fructose impairs hepatic insulin action in experimental animal models. First, we described well-characterized pathways by which fructose metabolism indirectly leads to hepatic insulin resistance. These include unequivocal effects of fructose to promote de novo lipogenesis (DNL), impair fatty acid oxidation (FAO), induce endoplasmic reticulum (ER) stress and trigger hepatic inflammation. Additionally, we entertained the hypothesis that fructose can directly impede insulin signaling in the liver. This appears to be mediated by reduced insulin receptor and insulin receptor substrate 2 (IRS2) expression, increased protein-tyrosine phosphatase 1B (PTP1b) activity, whereas knockdown of ketohexokinase (KHK), the rate-limiting enzyme of fructose metabolism, increased insulin sensitivity. In summary, dietary fructose intake strongly promotes hepatic insulin resistance via complex interplay of several metabolic pathways, at least some of which are independent of increased weight gain and caloric intake. The current evidence shows that the fructose, but not",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 185,
+   "rcr": 10.116430383416578,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "35995049",
+   "doi": "10.1146/annurev-nutr-062220-025831",
+   "title": "Dietary Fructose and Fructose-Induced Pathologies.",
+   "year": 2022,
+   "journal": "Annual review of nutrition",
+   "iso": "Annu Rev Nutr",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jung S",
+    "Bae H",
+    "Song WS",
+    "Jang C"
+   ],
+   "abstract": "The consumption of fructose as sugar and high-fructose corn syrup has markedly increased during the past several decades. This trend coincides with the exponential rise of metabolic diseases, including obesity, nonalcoholic fatty liver disease, cardiovascular disease, and diabetes. While the biochemical pathways of fructose metabolism were elucidated in the early 1990s, organismal-level fructose metabolism and its whole-body pathophysiological impacts have been only recently investigated. In this review, we discuss the history of fructose consumption, biochemical and molecular pathways involved in fructose metabolism in different organs and gut microbiota, the role of fructose in the pathogenesis of metabolic diseases, and the remaining questions to treat such diseases.",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 118,
+   "rcr": 9.630715815158668,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36822479",
+   "doi": "10.1016/j.jhep.2023.02.010",
+   "title": "Ketohexokinase-C regulates global protein acetylation to decrease carnitine palmitoyltransferase 1a-mediated fatty acid oxidation.",
+   "year": 2023,
+   "journal": "Journal of hepatology",
+   "iso": "J Hepatol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Helsley RN",
+    "Park SH",
+    "Vekaria HJ",
+    "Sullivan PG"
+   ],
+   "abstract": "The consumption of sugar and a high-fat diet (HFD) promotes the development of obesity and metabolic dysfunction. Despite their well-known synergy, the mechanisms by which sugar worsens the outcomes associated with a HFD are largely elusive. Six-week-old, male, C57Bl/6 J mice were fed either chow or a HFD and were provided with regular, fructose- or glucose-sweetened water. Moreover, cultured AML12 hepatocytes were engineered to overexpress ketohexokinase-C (KHK-C) using a lentivirus vector, while CRISPR-Cas9 was used to knockdown CPT1α. The cell culture experiments were complemented with in vivo studies using mice with hepatic overexpression of KHK-C and in mice with liver-specific CPT1α knockout. We used comprehensive metabolomics, electron microscopy, mitochondrial substrate phenotyping, proteomics and acetylome analysis to investigate underlying mechanisms. Fructose supplementation in mice fed normal chow and fructose or glucose supplementation in mice fed a HFD increase KHK-C, an enzyme that catalyzes the first step of fructolysis. Elevated KHK-C is associated with an increase in lipogenic proteins, such as ACLY, without affecting their mRNA expression. An increase in KHK-C also correlates with acetylation of CPT1α at K508, and lower CPT1α protein in vivo. In vitro, KHK-C overexpression lowers CPT1α and increases triglyceride accumulation. The effects of KHK-C are, in part, replicated by a knockdown of CPT1α. An increase in KHK-C correlates negatively with CPT1α protein levels in mice fed sugar and a HFD, but also in genetically obese db/db and lipodystrophic FIRKO mic",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 54,
+   "rcr": 5.024049266701151,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40985048",
+   "doi": "10.1042/CS20257571",
+   "title": "The physiology of MASLD: molecular pathways between liver and adipose tissues.",
+   "year": 2025,
+   "journal": "Clinical science (London, England : 1979)",
+   "iso": "Clin Sci (Lond)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lee WH",
+    "Kipp ZA",
+    "Bates EA",
+    "Pauss SN"
+   ],
+   "abstract": "The global prevalence of obesity has exerted a profound influence on human health. It has contributed to numerous obesity-related comorbidities, including metabolic dysfunction-associated steatotic liver disease (MASLD) and insulin-resistant diabetes. MASLD is diagnosed when there is substantial fat accumulation concomitant with five additional diagnostic criteria. If untreated, MASLD may progress to liver fibrosis and cirrhosis, conditions that can be life-threatening in the final stages. Nonetheless, the development and progression of MASLD are complex, and its underlying mechanisms remain incompletely elucidated. Typically, during fasting, adipose tissue releases fatty acids, which the liver subsequently uptakes for gluconeogenesis. However, this process, along with many others, is impaired in the liver and adipose tissue of individuals with MASLD. This review provides comprehensive details on the mechanisms underlying adiposity and insulin resistance associated with MASLD. We discuss the canonical pathways that promote lipogenesis and insulin sensitivity in the liver and adipose tissues, including bile acids, bilirubin, fatty acids, inflammation, de novo lipogenesis, oxidative stress, peroxisome proliferator-activated receptors (PPARs), fibroblast growth factor 21 (FGF21), glucagon-like peptide 1 (GLP1), and metabolism of fructose. The scope of the review is expanded to encompass biological responses to fasting and feeding, as well as their effects on fat accumulation and insulin sensitivity in these tissues. Additionally, the review elaborates on critical molecular mec",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 37,
+   "rcr": 9.804401113446708,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41325059",
+   "doi": "10.1080/19490976.2025.2592431",
+   "title": "Added sugars, gut microbiota, and host health.",
+   "year": 2025,
+   "journal": "Gut microbes",
+   "iso": "Gut Microbes",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhang Y",
+    "Walker RW",
+    "Kaplan RC",
+    "Qi Q"
+   ],
+   "abstract": "Excessive intake of added sugars is a global public health concern, given its established links with cardiometabolic disease and other chronic conditions. Emerging evidence suggests that the gut microbiota might mediate the harms of high sugar intake. In this review, we summarize evidence from animal and human studies regarding the impact of added sugar intake on gut microbiota diversity and composition, and discuss potential mechanisms linking sugar-induced microbial changes to health outcomes. Added sugars, including glucose, fructose, and sucrose, can alter gut microbial diversity, enrich sugar-utilizing taxa, and deplete short-chain fatty acid-producing bacteria. These microbial changes may impair gut barrier integrity, increase luminal oxygen and alternative electron acceptors under inflammatory conditions, reduce short-chain fatty acid production, alter bile acid and amino acid metabolism, and promote translocation of endotoxin across the gut barrier into the bloodstream. Collectively, these pathways may link added sugar intake to irritable bowel syndrome, obesity, liver steatosis, diabetes, and cardiovascular diseases. However, inconsistent results on alterations in the gut microbiota related to added sugar intake were observed across studies, which may be due to differences in sugar dose and form (liquid vs. solid), as well as population variation in background diet, host genetics, and gut microbial ecology. Future research should focus on mechanistic investigations, characterization of inter-individual variability in response to added sugar intake, and clinical stu",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 2.188925911804578,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

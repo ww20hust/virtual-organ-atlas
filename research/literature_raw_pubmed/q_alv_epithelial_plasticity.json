@@ -1,0 +1,300 @@
+{
+ "query": "alveolar epithelial plasticity differentiation fibrosis",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "38418883",
+   "doi": "10.1038/s41586-024-07113-9",
+   "title": "An atlas of epithelial cell states and plasticity in lung adenocarcinoma.",
+   "year": 2024,
+   "journal": "Nature",
+   "iso": "Nature",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Han G",
+    "Sinjab A",
+    "Rahal Z",
+    "Lynch AM"
+   ],
+   "abstract": "Understanding the cellular processes that underlie early lung adenocarcinoma (LUAD) development is needed to devise intervention strategies1. Here we studied 246,102 single epithelial cells from 16 early-stage LUADs and 47 matched normal lung samples. Epithelial cells comprised diverse normal and cancer cell states, and diversity among cancer cells was strongly linked to LUAD-specific oncogenic drivers. KRAS mutant cancer cells showed distinct transcriptional features, reduced differentiation and low levels of aneuploidy. Non-malignant areas surrounding human LUAD samples were enriched with alveolar intermediate cells that displayed elevated KRT8 expression (termed KRT8+ alveolar intermediate cells (KACs) here), reduced differentiation, increased plasticity and driver KRAS mutations. Expression profiles of KACs were enriched in lung precancer cells and in LUAD cells and signified poor survival. In mice exposed to tobacco carcinogen, KACs emerged before lung tumours and persisted for months after cessation of carcinogen exposure. Moreover, they acquired Kras mutations and conveyed sensitivity to targeted KRAS inhibition in KAC-enriched organoids derived from alveolar type 2 (AT2) cells. Last, lineage-labelling of AT2 cells or KRT8+ cells following carcinogen exposure showed that KACs are possible intermediates in AT2-to-tumour cell transformation. This study provides new insights into epithelial cell states at the root of LUAD development, and such states could harbour potential targets for prevention or intervention.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 163,
+   "rcr": 14.568869257476896,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38055803",
+   "doi": "10.1126/scitranslmed.adh0908",
+   "title": "Ex vivo tissue perturbations coupled to single-cell RNA-seq reveal multilineage cell circuit dynamics in human lung fibrogenesis.",
+   "year": 2023,
+   "journal": "Science translational medicine",
+   "iso": "Sci Transl Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Lang NJ",
+    "Gote-Schniering J",
+    "Porras-Gonzalez D",
+    "Yang L"
+   ],
+   "abstract": "Pulmonary fibrosis develops as a consequence of failed regeneration after injury. Analyzing mechanisms of regeneration and fibrogenesis directly in human tissue has been hampered by the lack of organotypic models and analytical techniques. In this work, we coupled ex vivo cytokine and drug perturbations of human precision-cut lung slices (hPCLS) with single-cell RNA sequencing and induced a multilineage circuit of fibrogenic cell states in hPCLS. We showed that these cell states were highly similar to the in vivo cell circuit in a multicohort lung cell atlas from patients with pulmonary fibrosis. Using micro-CT-staged patient tissues, we characterized the appearance and interaction of myofibroblasts, an ectopic endothelial cell state, and basaloid epithelial cells in the thickened alveolar septum of early-stage lung fibrosis. Induction of these states in the hPCLS model provided evidence that the basaloid cell state was derived from alveolar type 2 cells, whereas the ectopic endothelial cell state emerged from capillary cell plasticity. Cell-cell communication routes in patients were largely conserved in hPCLS, and antifibrotic drug treatments showed highly cell type-specific effects. Our work provides an experimental framework for perturbational single-cell genomics directly in human lung tissue that enables analysis of tissue homeostasis, regeneration, and pathology. We further demonstrate that hPCLS offer an avenue for scalable, high-resolution drug testing to accelerate antifibrotic drug development and translation.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 85,
+   "rcr": 7.45734501715661,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34115982",
+   "doi": "10.1016/j.cell.2021.05.009",
+   "title": "Cytomegalovirus subverts macrophage identity.",
+   "year": 2021,
+   "journal": "Cell",
+   "iso": "Cell",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Baasch S",
+    "Giansanti P",
+    "Kolter J",
+    "Riedl A"
+   ],
+   "abstract": "Cytomegaloviruses (CMVs) have co-evolved with their mammalian hosts for millions of years, leading to remarkable host specificity and high infection prevalence. Macrophages, which already populate barrier tissues in the embryo, are the predominant immune cells at potential CMV entry sites. Here we show that, upon CMV infection, macrophages undergo a morphological, immunophenotypic, and metabolic transformation process with features of stemness, altered migration, enhanced invasiveness, and provision of the cell cycle machinery for viral proliferation. This complex process depends on Wnt signaling and the transcription factor ZEB1. In pulmonary infection, mouse CMV primarily targets and reprograms alveolar macrophages, which alters lung physiology and facilitates primary CMV and secondary bacterial infection by attenuating the inflammatory response. Thus, CMV profoundly perturbs macrophage identity beyond established limits of plasticity and rewires specific differentiation processes, allowing viral spread and impairing innate tissue immunity.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 77,
+   "rcr": 4.008035096907032,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40258811",
+   "doi": "10.1038/s41467-025-59093-7",
+   "title": "Targeted immunotherapy rescues pulmonary fibrosis by reducing activated fibroblasts and regulating alveolar cell profile.",
+   "year": 2025,
+   "journal": "Nature communications",
+   "iso": "Nat Commun",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yan J",
+    "Wang SY",
+    "Su Q",
+    "Zou MW"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a severe lung disease occurring throughout the world; however, few clinical therapies are available for treating this disorder. Overactivated fibroblasts drive abnormal fibrosis accumulation to maintain dynamic balance between inflammation and extracellular matrix (ECM) stiffness. Given pulmonary cell can regenerate, the lung may possess self-repairing abilities if fibrosis is removed via clearance of overactivated fibroblasts. The aim of this study was to evaluate the therapeutic activity of transient antifibrotic chimeric antigen receptor (CAR) T cells (generated via a novelly-designed lipid nanoparticle-messenger RNA (LNP-mRNA) system) and explore the regeneration mechanisms of lung in a male mouse model of bleomycin-induced pulmonary fibrosis. Here we found that fibrosis-induced ECM stiffening impaired alveolar epithelial cell compensation. The proposed LNP-mRNA therapy eliminated overactivated fibroblasts to rescue pulmonary fibrosis. The restored ECM environment regulated the cellular profile. The elevated plasticity of AT2 and Pclaf+ cells increased AT1 cell population via polarization. Apoe+ macrophages and increased numbers of effector T cells were shown to reestablish pulmonary immunity. Hence, LNP-mRNA treatment for fibrosis can restore pulmonary structure and function to similar degrees to those of a healthy lung. This therapy is a potential treatment for IPF patients.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 60,
+   "rcr": 12.582611851703108,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40469306",
+   "doi": "10.3389/fimmu.2025.1567994",
+   "title": "Ferroptosis in idiopathic pulmonary fibrosis: mechanisms, impact, and therapeutic opportunities.",
+   "year": 2025,
+   "journal": "Frontiers in immunology",
+   "iso": "Front Immunol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Yao M",
+    "Liu Z",
+    "Zhao W",
+    "Song S"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a fatal interstitial lung disease characterized by progressive scarring, alveolar destruction, and limited therapeutic options. Although the exact etiology of IPF remains unclear, emerging evidence suggests that ferroptosis, an iron-dependent form of regulated cell death driven by lipid peroxidation and oxidative stress, plays a significant role in its pathogenesis. Ferroptotic stress not only compromises alveolar epithelial cell integrity, but also triggers inflammatory responses and profibrotic signaling cascades that activate and sustain fibroblast dysfunction. This review delineates the core regulatory pathways of ferroptosis, iron metabolism, lipid peroxidation, antioxidant defenses, mitochondrial remodeling, and RNA editing, with an emphasis on their relevance in IPF. We explore how epithelial injury and macrophage-derived signals initiate ferroptosis, and how fibroblast subsets, shaped by scRNA-seq-defined heterogeneity and plasticity, respond to these cues by reinforcing ECM deposition and oxidative stress. Therapeutic avenues targeting ferroptosis, including antioxidant supplementation, iron chelation, and modulation of lipid metabolism, are discussed alongside cell-specific interventions and nanodelivery strategies. By integrating recent advances in molecular profiling and ferroptosis biology, this review provides a framework for leveraging ferroptosis as a tractable target in IPF and identifies novel directions for precision antifibrotic therapy.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 41,
+   "rcr": 11.193477922141232,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 11.2"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "39927460",
+   "doi": "10.1172/jci.insight.165837",
+   "title": "Regulation of lung progenitor plasticity and repair by fatty acid oxidation.",
+   "year": 2025,
+   "journal": "JCI insight",
+   "iso": "JCI Insight",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Angeles-Lopez QD",
+    "Rodriguez-Lopez J",
+    "Agudelo Garcia P",
+    "Calyeca J"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is an age-related interstitial lung disease, characterized by inadequate alveolar regeneration and ectopic bronchiolization. While some molecular pathways regulating lung progenitor cells have been described, the role of metabolic pathways in alveolar regeneration is poorly understood. We report that expression of fatty acid oxidation (FAO) genes is significantly diminished in alveolar epithelial cells of IPF lungs by single-cell RNA sequencing and tissue staining. Genetic and pharmacological inhibition in AT2 cells of carnitine palmitoyltransferase 1a (CPT1a), the rate-limiting enzyme of FAO, promoted mitochondrial dysfunction and acquisition of aberrant intermediate states expressing basaloid, and airway secretory cell markers SCGB1A1 and SCGB3A2. Furthermore, mice with deficiency of CPT1a in AT2 cells show enhanced susceptibility to developing lung fibrosis with an accumulation of epithelial cells expressing markers of intermediate cells, airway secretory cells, and senescence. We found that deficiency of CPT1a causes a decrease in SMAD7 protein levels and TGF-β signaling pathway activation. These findings suggest that the mitochondrial FAO metabolic pathway contributes to the regulation of lung progenitor cell repair responses and deficiency of FAO contributes to aberrant lung repair and the development of lung fibrosis.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 32,
+   "rcr": 8.23726716434844,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41090357",
+   "doi": "10.1172/JCI184522",
+   "title": "Pharmacologic inhibition of IRE1α-dependent decay protects alveolar epithelial identity and prevents pulmonary fibrosis in mice.",
+   "year": 2025,
+   "journal": "The Journal of clinical investigation",
+   "iso": "J Clin Invest",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Auyeung VC",
+    "Steinberg TL",
+    "Olivier A",
+    "Suzuki L"
+   ],
+   "abstract": "Stress-induced epithelial plasticity is central to lung regeneration, fibrosis, and malignancy, but how cellular stress leads to differentiation is incompletely understood. Here, we found a central role for IRE1α, a conserved mediator of the unfolded protein response (UPR), in stimulating the plasticity of alveolar type 2 (AT2) cells. In single-cell RNA-seq, IRE1α activity was associated with loss of AT2 identity and progression toward a damage-associated transitional state unique to fibrosis. AT2 plasticity required destructive regulated IRE1α-dependent decay (RIDD), which we demonstrated by deploying PAIR2, a kinase modulator that inhibits RIDD while preserving IRE1α's adaptive XBP1 mRNA splicing activity. In vivo, selective inhibition of RIDD with PAIR2 reduced AT2 differentiation into profibrotic transitional cells and protected mice from bleomycin-induced pulmonary fibrosis. Mechanistically, we identified the Fgfr2 mRNA as a direct and regulated substrate for IRE1α's RNase in primary AT2 cells and in a biochemically reconstituted cell-free system. Loss of Fgf signaling caused AT2 differentiation, while gain of signaling protected cells from IRE1α-induced differentiation. We propose that IRE1α downregulates Fgf signaling through RIDD, provoking loss of AT2 identity and differentiation towards a profibrotic phenotype. Thus, IRE1α's RIDD activity emerges as a novel target for treatment of pulmonary fibrosis and potentially other diseases driven by aberrant epithelial cell plasticity.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 9,
+   "rcr": 2.2094161607032667,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41090359",
+   "doi": "10.1172/JCI196740",
+   "title": "Stress, plasticity, and fibrosis: unfolding the role of the IRE1α/RIDD/Fgfr2 axis.",
+   "year": 2025,
+   "journal": "The Journal of clinical investigation",
+   "iso": "J Clin Invest",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Han S"
+   ],
+   "abstract": "Recent advances in sequencing technologies have enabled the identification of intermediate cell states during alveolar epithelial differentiation, which expand during repair following injury and in fibrotic lungs. Although ER stress has been implicated in pulmonary fibrosis, the underlying mechanisms remain elusive. The featured study by Auyeung and colleagues looked for links between the unfolded protein response sensor inositol-requiring enzyme 1α (IRE1α), intermediate epithelial cell states, and fibrotic remodeling in the lung. They identified Regulated IRE1-Dependent Decay (RIDD) as a key effector of IRE1α signaling that drives differentiation of alveolar epithelial type 2 cells to damage-associated intermediate cells and contributes to pulmonary fibrosis, likely by degrading Fgfr2 mRNA. These findings unveil therapeutic targets and open new avenues for investigating the interplay between cellular stress responses, epithelial differentiation, and fibrotic disease.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 2,
+   "rcr": 0.6192416293131952,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40667263",
+   "doi": "10.1101/2025.06.10.658504",
+   "title": "Alveolar epithelial cell plasticity and injury memory in human pulmonary fibrosis.",
+   "year": 2025,
+   "journal": "bioRxiv : the preprint server for biology",
+   "iso": "bioRxiv",
+   "type": "preprint",
+   "preprint": true,
+   "authors": [
+    "Adams TS",
+    "Schupp JC",
+    "Balayev A",
+    "Khoury J"
+   ],
+   "abstract": "Acute and repetitive lung epithelial injury can lead to irreversible and even progressive pulmonary fibrosis; Idiopathic pulmonary fibrosis (IPF) is a fatal disease and quintessential example of this phenomenon. The composition of epithelial cells in human pulmonary fibrosis - irrespective of disease etiology - is marked by the presence of Aberrant Basaloid cells: an abnormal cell phenotype with pro-fibrotic and senescent features, localized to the surface of fibrotic lesions. Despite their relevance to human pulmonary fibrosis, the exotic molecular profile of Aberrant Basaloid cells has obscured their etiology, preventing insights into how or why these cells emerge with fibrosis. Here we identify cellular intermediaries between Aberrant Basaloid and normal alveolar epithelial cells in human IPF tissue. We track the emergence of Aberrant Basaloid cells from alveolar epithelial cells ex vivo and uncover a role for similar cells in epithelial regeneration under normal conditions. Lastly, we characterize the epigenetic changes that distinguish Aberrant Basaloid cells from their progenitors and identify hallmarks of AP-1 injury memory retention. This study elucidates the phenomenon of maladaptive epithelial plasticity and regeneration in pulmonary fibrosis and re-contextualizes therapeutic strategies for epithelial dysfunction.",
+   "ptypes": [
+    "Journal Article",
+    "Preprint"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 10,
+   "rcr": 1.9729339093833362,
+   "quality": "preprint",
+   "quality_reasons": [
+    "preprint"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33752819",
+   "doi": "10.1016/bs.vh.2021.02.001",
+   "title": "Wnt signaling and mammary stem cells.",
+   "year": 2021,
+   "journal": "Vitamins and hormones",
+   "iso": "Vitam Horm",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Alexander CM"
+   ],
+   "abstract": "Wnt signaling is an important morphogenetic signaling pathway best known for its essential role in determining embryonic cell fates; it is often activated to re-specify fetal cells or to maintain the lineage flexibility of somatic stem cells. In this review, we consider the role of this pathway in the remarkable process of differentiation, growth and morphogenesis of the mammary gland during embryogenesis, ductal outgrowth and pregnancy. Specifically, mammary stem cells are compared with stem cells from other tissues, to identify commonalities and differences. Wnt signaling is known to be required to maintain the bipotent basal stem cell present in adult mammary ductal trees, however, the absence of this stem cell has little effect on growth or morphogenesis, and Wnt signaling is not induced during the ductal/alveolar expansion during pregnancy. The evidence for pre-determined hierarchies of mammary epithelial cells is reviewed, together with the role of signaling between mixtures of specified mammary epithelial cells in the maintenance of Wnt-dependent clonagenic stem cells. The dazzling variety of Wnt signaling components expressed by mammary epithelial cells is presented, along with some potential stromal sources of Wnt proteins that may be important starting points for the induction of plasticity in the epithelium.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 7,
+   "rcr": 0.39638638508754037,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

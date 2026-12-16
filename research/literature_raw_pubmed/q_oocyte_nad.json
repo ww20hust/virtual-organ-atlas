@@ -1,0 +1,274 @@
+{
+ "query": "NAD sirtuin oocyte aging meiosis",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "34209765",
+   "doi": "10.3390/antiox10071047",
+   "title": "Mitochondrial Sirtuins in Reproduction.",
+   "year": 2021,
+   "journal": "Antioxidants (Basel, Switzerland)",
+   "iso": "Antioxidants (Basel)",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Di Emidio G",
+    "Falone S",
+    "Artini PG",
+    "Amicarelli F"
+   ],
+   "abstract": "Mitochondria act as hubs of numerous metabolic pathways. Mitochondrial dysfunctions contribute to altering the redox balance and predispose to aging and metabolic alterations. The sirtuin family is composed of seven members and three of them, SIRT3-5, are housed in mitochondria. They catalyze NAD+-dependent deacylation and the ADP-ribosylation of mitochondrial proteins, thereby modulating gene expression and activities of enzymes involved in oxidative metabolism and stress responses. In this context, mitochondrial sirtuins (mtSIRTs) act in synergistic or antagonistic manners to protect from aging and aging-related metabolic abnormalities. In this review, we focus on the role of mtSIRTs in the biological competence of reproductive cells, organs, and embryos. Most studies are focused on SIRT3 in female reproduction, providing evidence that SIRT3 improves the competence of oocytes in humans and animal models. Moreover, SIRT3 protects oocytes, early embryos, and ovaries against stress conditions. The relationship between derangement of SIRT3 signaling and the imbalance of ROS and antioxidant defenses in testes has also been demonstrated. Very little is known about SIRT4 and SIRT5 functions in the reproductive system. The final goal of this work is to understand whether sirtuin-based signaling may be taken into account as potential targets for therapeutic applications in female and male infertility.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 66,
+   "rcr": 4.653562070892643,
+   "quality": "established",
+   "quality_reasons": [
+    "field-normalised citation ratio 4.7"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36336229",
+   "doi": "10.1016/j.freeradbiomed.2022.10.324",
+   "title": "Sirt3 deficiency accelerates ovarian senescence without affecting spermatogenesis in aging mice.",
+   "year": 2022,
+   "journal": "Free radical biology & medicine",
+   "iso": "Free Radic Biol Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Zhu J",
+    "Yang Q",
+    "Li H",
+    "Wang Y"
+   ],
+   "abstract": "Sirtuin-3 (SIRT3), the main deacetylase in the mitochondria, maintains cellular energy metabolism and redox balance by deacetylating mitochondrial proteins in a NAD+-dependent manner. Growing evidence indicates that decreased Sirt3 expression is involved in various age-related maladies. However, the role of Sirt3 in ovarian and testicular senescence remains unclear. In this study, we observed that sirt3 expression showed age-dependent decreases in the ovary but not the testis. We generated Sirt3 null mice via CRISPR/Cas9-mediated genome editing. We observed that Sirt3 deletion accelerated ovarian aging, as shown by a decrease in offspring sizes, the follicle reserve and oocytes markers (Bmp15 and Gdf9) as well as increased expression of aging and inflammation-related genes (p16, p21, Il-1α, and Il-1β). Sirt3 deficiency led to an accumulation of superoxide and disruption of spindle assembly accompanied by mitochondrial dysfunction (uneven mitochondria distribution, decreased mitochondrial potential as well as reduced mitochondrial DNA content) in aging oocytes. Meanwhile, in ovaries of Sirt3 null mice, the impaired mitochondrial functions were shown by decreases in mitochondrial respiratory complexes, along with lower levels of mitochondrial fusion (OPA1, MFN2) and fission (DRP1, FIS1) proteins. er levels of mitochondrial fusion (OPA1, MFN2) and fission (DRP1, FIS1) proteins. Interestingly, Sirt3-/- male mice exhibited no changes on the testicular histology, serum testosterone levels, germ-cell proliferation, and differentiation of spermatogonia. Meiotic prophase I spermatoc",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 66,
+   "rcr": 5.3298158465692325,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "33184962",
+   "doi": "10.1002/mrd.23437",
+   "title": "Sirtuins in female meiosis and in reproductive longevity.",
+   "year": 2020,
+   "journal": "Molecular reproduction and development",
+   "iso": "Mol Reprod Dev",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Vazquez BN",
+    "Vaquero A",
+    "Schindler K"
+   ],
+   "abstract": "Transmission of genetic material through high-quality gametes to progeny requires accurate homologous chromosome recombination and segregation during meiosis. A failure to accomplish these processes can have major consequences in reproductive health, including infertility, and development disorders in offspring. Sirtuins, a family of NAD+ -dependent protein deacetylases and ADP-ribosyltransferases, play key roles in genome maintenance, metabolism, and aging. In recent years, Sirtuins have emerged as regulators of several reproductive processes and interventions aiming to target Sirtuin activity are of great interest in the reproductive biology field. Sirtuins are pivotal to protect germ cells against oxidative stress, a major determinant influencing ovarian aging and the quality of gametes. Sirtuins also safeguard the integrity of the genome through epigenetic programs required for regulating gene repression, DNA repair, and chromosome segregation, among others. Although these functions are relatively well characterized in many somatic tissues, how they contribute to reproductive functions is not well understood. This review summarizes our current knowledge on the role of Sirtuins in female reproductive systems and discusses the underlying molecular pathways. In addition, we highlight the importance of Sirtuins as antiaging factors in the ovary and summarize current preclinical efforts to identify treatments to extend female reproductive longevity.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 21,
+   "rcr": 1.0406494746260335,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "36426389",
+   "doi": "10.33594/000000588",
+   "title": "Sirtuins: Subtle Regulators Involved in Convoluted Mechanisms of Pregnancy.",
+   "year": 2022,
+   "journal": "Cellular physiology and biochemistry : international journal of experimental cellular physiology, biochemistry, and pharmacology",
+   "iso": "Cell Physiol Biochem",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kahmini FR",
+    "Ghaleh HD",
+    "Shahgaldi S"
+   ],
+   "abstract": "Sirtuins are Class III protein deacetylases with seven conserved isoforms. In general, Sirtuins are highly activated in starving cells in response to stringent conditions, in which levels of NAD+ are increased. Each member of the Sirtuin family is prominently involved in the regulation of myriad fundamental biological processes including inflammation, proliferation, cell survival, DNA repair and metabolism. Sirtuins can also interact with various signaling pathways and factors such as hypoxia-inducible factors (HIFs), mitogen-activated protein kinases (MAPKs), nuclear factor-κB (NF-κB) and the Notch pathway, yet these interactions are demonstrated to be rather complicated. Therefore, deficiency in each member of the Sirtuin family results in severe developmental defects and irregularities both in animals and humans. Currently, a rapidly expanding body of evidence supports that Sirtuins can improve the pregnancy outcome. In fact, each Sirtuin isoform plays distinct yet fundamental roles in controlling folliculogenesis, oocyte meiotic maturation, oocyte aging, trophoblast functions, feto-maternal inflammation and placental angiogenesis and oxidative stress. Consequently, alterations in Sirtuin levels can be a pivotal intermediary step in the pathogenesis of several pregnancy disorders such as fetal growth retardation, preeclampsia and the HELLP syndrome. Furthermore, Sirtuins also appear to be involved in the regulation of parturition and pregnancy complications caused by maternal obesity and diabetes. In this review, we shall first address Sirtuin regulation and functions in",
+   "ptypes": [
+    "Review",
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 20,
+   "rcr": 2.057627341893348,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40501366",
+   "doi": "10.1242/jcs.264015",
+   "title": "CLASP1 regulates DYNC1I1 for PLK1-mediated spindle organization and cytokinesis in oocyte meiosis.",
+   "year": 2025,
+   "journal": "Journal of cell science",
+   "iso": "J Cell Sci",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Shan MM",
+    "Lu PS",
+    "Zou YJ",
+    "Zhang KH"
+   ],
+   "abstract": "Meiotic spindle organization and cytokinesis are important for mammalian oocyte maturation. CLIP-associating protein 1 (CLASP1) is a member of the microtubule plus-end-binding proteins that has been reported to regulate cytokinesis in mitosis; however, the functions of CLASP1 in meiosis are still unclear. In this study, we found that CLASP1 plays critical roles both at metaphase and telophase in mouse oocyte meiosis. Our results indicated that CLASP1 is essential for oocyte maturation. Its knockdown caused spindle organization defects and microtubule-kinetochore-attachment defects at metaphase I, which might be due to its association with polo-like kinase 1 (PLK1) and/or phosphorylated mitogen-activated protein kinases (MAPKs), specifically phosphorylated MAPK1 and MAPK3. Furthermore, the levels of deacetylases, i.e. histone deacetylase 6 (HDAC6) and/or NAD-dependent protein deacetylase sirtuin-1 (SIRT1), were found to be increased, which further affected tubulin acetylation levels and microtubule stability after CLASP1 knockdown. We also showed that CLASP1 can associate with PLK1 and/or protein regulator of cytokinesis 1 (PRC1)-based central spindle formation and cytokinesis at telophase I. Moreover, cytoplasmic dynein 1 intermediate chain 1 (DYNC1I1) was recognized to interact closely with CLASP1 and may function as a downstream motor protein involved in the orderly transport of PLK1. Taken together, we demonstrated that CLASP1 may associate with DYNC1I1 to play multiple roles in PLK1-mediated spindle organization and cytokinesis in mouse oocyte meiosis.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 3,
+   "rcr": 1.1344872765373495,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "42547047",
+   "doi": "10.5653/cerm.2026.09488",
+   "title": "The impact of nicotinamide mononucleotide on ovarian health: A comprehensive literature review of preclinical evidence and therapeutic potential.",
+   "year": 2026,
+   "journal": "Clinical and experimental reproductive medicine",
+   "iso": "Clin Exp Reprod Med",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kang I",
+    "Lee J"
+   ],
+   "abstract": "Nicotinamide mononucleotide (NMN), a key precursor of nicotinamide adenine dinucleotide (NAD+), has recently emerged as a promising therapeutic candidate for age-related diseases. This review critically evaluates preclinical evidence regarding the effects of NMN on ovarian health, with particular emphasis on its potential to attenuate ovarian aging, improve follicular reserve, and restore endocrine function. Animal studies have demonstrated that NMN supplementation enhances mitochondrial function, reduces oxidative stress, and modulates sirtuin activity in ovarian tissue. These effects contributed to improved oocyte quality, delayed ovarian senescence, and prolonged reproductive lifespan. In models of chemotherapy-induced ovarian insufficiency and age-related ovarian decline, NMN administration was associated with increased folliculogenesis and normalization of hormonal profiles. Furthermore, the anti-inflammatory and anti-apoptotic properties of NMN suggest potential therapeutic applications in conditions such as premature ovarian insufficiency and polycystic ovary syndrome. Despite encouraging findings in rodent models, clinical translation remains limited. This review summarizes the key molecular pathways influenced by NMN, including the NAD+/sirtuin-1 (SIRT1) axis, and highlights important gaps in current knowledge. Collectively, the available evidence underscores the therapeutic potential of NMN while emphasizing the need for well-designed human studies to establish its efficacy and safety in reproductive medicine.",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "43052276",
+   "doi": "10.1038/s41514-026-00462-x",
+   "title": "Epigenetics drives oocyte aging: from mechanisms to interventions.",
+   "year": 2026,
+   "journal": "npj aging",
+   "iso": "NPJ Aging",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Jia H",
+    "Zhou J",
+    "Ma B",
+    "Gan M"
+   ],
+   "abstract": "Oocyte aging is a major cause of age-related fertility decline. This Review summarizes how DNA methylation disruption, aberrant histone modifications, RNA modifications and non-coding RNA dysregulation impair chromatin integrity, meiosis, mitochondrial function and developmental competence. We further discuss epigenetic and metabolism-oriented interventions, including NAD+ precursors, sirtuin activation and antioxidants, highlighting mechanistic opportunities and translational limitations for improving aged oocyte quality.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "31593883",
+   "doi": "10.1016/j.theriogenology.2019.09.048",
+   "title": "Cumulus cell-derived and maternal SIRT6 differentially regulates porcine oocyte meiotic maturation.",
+   "year": 2020,
+   "journal": "Theriogenology",
+   "iso": "Theriogenology",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Cao Z",
+    "Zhang D",
+    "Tong X",
+    "Wang Y"
+   ],
+   "abstract": "SIRT6, a member of the sirtuin family, is a NAD + dependent protein deacetylase and has been implicated in transcriptional regulation of somatic cells and post-transcriptional regulation of oocyte meiosis. However, the function of cumulus cell-derived and maternal SIRT6 in meiotic maturation of porcine oocytes is not yet known. Here, we report that SIRT6 mRNA and protein exists in the oocyte and its surrounding cumulus cells during meiotic maturation. Functional studies using a specific inhibitor in cumulus-enclosed oocytes revealed important roles for SIRT6 in germinal vesicle breakdown (GVBD) and cumulus expansion. Moreover, inhibitor treatment led to a significant reduction in the rate of first polar body (PB1) extrusion and early development of parthenogenetically activated embryos. In contrast, SIRT6 inhibition in cumulus-free oocytes only resulted in a significant reduction in the rate of PB1 extrusion. Furthermore, SIRT6 dysfunction regardless of the origin in both cumulus cells and oocytes severely impaired spindle organization and chromosome alignment at the metaphase stage. Molecularly, SIRT6 inhibition in cumulus cells significantly reduced expression of genes associated with cumulus expansion and gap junctional communication and even expression levels of active phosphorylated CDK1 in oocytes. Importantly, adenylate cyclase inhibition could partially rescue GVBD and PB1 extrusion in SIRT6-inhibited cumulus-enclosed oocytes. Taken together, these results demonstrate that cumulus cell-expressed and maternal SIRT6 differentially regulates porcine oocyte meiotic matu",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 16,
+   "rcr": 0.9295393896247779,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41660882",
+   "doi": "10.1093/biolre/ioag035",
+   "title": "DRP1 in reproduction and reproductive aging.",
+   "year": 2026,
+   "journal": "Biology of reproduction",
+   "iso": "Biol Reprod",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Huang CR",
+    "Cheng YH",
+    "Chang YC",
+    "Weng PL"
+   ],
+   "abstract": "Dynamin-related protein 1 (DRP1) is a central regulator of mitochondrial fission and plays a critical role in maintaining mitochondrial function, distribution, and turnover in reproductive cells. Mitochondrial integrity is essential for oocyte quality, folliculogenesis, fertilization, embryonic development, and ultimately, female reproductive longevity. In this review, we synthesize evidence from mammalian and invertebrate models to illustrate the essential roles of DRP1 in reproductive physiology and aging. Genetic deletion or pharmacologic inhibition of DRP1 results in mitochondrial clustering, energy failure, increased reactive oxygen species production, meiotic arrest, and embryo fragmentation. Furthermore, DRP1 dysfunction has been increasingly implicated in age-associated reproductive decline due to impaired mitophagy and defective organelle crosstalk. Model systems such as mice, pigs, and Caenorhabditis elegans have demonstrated that DRP1 activity is modulated by metabolic and epigenetic pathways, including NAD+/sirtuin signaling and GTP metabolism. Therapeutic interventions aimed at restoring DRP1 function-including nicotinamide mononucleotide, coenzyme Q10 (CoQ10), and dietary modulation-have shown promising effects in delaying reproductive aging and improving oocyte or embryo competence in animal models. Despite the current absence of human interventional efficacy data, DRP1 is a plausible and testable target in reproductive biology, with preclinical findings indicating potential relevance to infertility treatment and reproductive aging. This review highlights DRP",
+   "ptypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 0,
+   "rcr": null,
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

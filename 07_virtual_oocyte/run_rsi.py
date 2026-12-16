@@ -159,7 +159,7 @@ def twin_spec():
         "square[ros] x (1 - cohesin)",
         "k_err x ROS (bioriented detachment under stress)",
         "ROS x eg5 (motor oxidative damage)",
-        # --- round 3 (literature: cohesion protection loss with age, Aurora B / SAC integrity under
+        # --- literature pass (literature: cohesion protection loss with age, Aurora B / SAC integrity under
         # oxidative stress, mitochondrial ROS, KIF15/motor acetylation) ---
         # Residual diagnosis on the calibration pool: tau_sac (SAC slippage time) curvature,
         # ROS x mt0, ROS x k_bi, ROS x tau_sac, ROS x sac dominate the remaining error.
@@ -179,6 +179,12 @@ def twin_spec():
         "MT turnover under ROS (ros x cata / nuc)",
         "spindle length x ROS (L x ros)",
         "sac x tau_sac (checkpoint patience)",
+
+        # ---- pass: PubMed/iCite literature candidates ----
+        "ROS x spindle length set-point (ros x spindle_l0)",
+        "ROS x k_err x tau_sac (detachment x slippage)",
+        "MT mass x ROS quadratic (ros^2 x mt0)",
+        "cohesin x tension gain (coh x tension_gain)",
     ]
 
     def base_fn(X):
@@ -235,7 +241,7 @@ def twin_spec():
             kerr * ros,
             ros * eg5,
         ]
-        # ---- round-3 candidates ----
+        # ---- later-pass candidates ----
         tau_s = X[:, idx_map["tau_sac"]]; mt0 = np.exp(X[:, idx_map["mt0"]])
         cols += [
             tau_s ** 2,
@@ -255,6 +261,14 @@ def twin_spec():
             L * ros,
             sac * tau_s,
         ]
+
+        # ---- pass: literature (mitochondrial ROS and spindle/kinetochore stress; spindle-length scaling)
+        cols += [
+            ros * X[:, idx_map["spindle_l0"]],
+            ros * kerr * tau_s,
+            ros ** 2 * mt0,
+            coh * tg,
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -262,8 +276,7 @@ def twin_spec():
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
         base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
-        notes="Mechanochemical spindle (MT mass, Eg5/dynein balance, tension) + stochastic kinetochore attachment state machine + SAC. "
-              "Hypothesis space v2 adds latent spindle quantities and the error-load : error-correction ratio.",
+        notes="Hypothesis space adds latent spindle quantities, SAC-slippage/cohesion-fatigue and ROS-spindle terms.",
     )
 
 def main(quick=False):
@@ -290,11 +303,22 @@ def main(quick=False):
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
     print("baseline sign-constrained linear (train-fit) dev:", {k: round(v, 3) for k, v in twin.score(th0, genes0, X[idx_dev], y[idx_dev]).items()})
+    # ---- successive pass: resume from the architecture kept by the previous pass ----
+    import json as _json
+    _prev_path = os.path.join(out_dir, "prev_architecture.json")
+    prev_genes = None
+    if os.path.exists(_prev_path):
+        try:
+            prev_genes = _json.load(open(_prev_path)).get("genes")
+        except Exception:
+            prev_genes = None
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261221, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.001,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
                     milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90,
+                    sign_audit=True, dedupe_candidates=True,
+                    init_genes=prev_genes)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Oocyte RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

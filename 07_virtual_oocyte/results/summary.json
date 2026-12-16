@@ -14,7 +14,7 @@
   "rmse": 0.3664887716822442,
   "mae": 0.2760438826973572,
   "n_genes": 8,
-  "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)"
+  "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
   "delta_mean": 0.08268472150785008,
@@ -30,7 +30,7 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.8608046930461876,
+  "leakage_delta": -0.8942047156108153,
   "leakage_flag": false
  },
  "active_interactions": [
@@ -43,8 +43,8 @@
   "ROS x SAC slippage (ROS x tau_sac)",
   "MT turnover under ROS (ros x cata / nuc)"
  ],
- "brier": 0.002483751128669064,
- "ece": 0.019002213241226366,
+ "brier": 0.002491098722470121,
+ "ece": 0.019133188308279665,
  "training": {
   "train": 1320,
   "dev": 360,

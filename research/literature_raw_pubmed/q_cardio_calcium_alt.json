@@ -1,0 +1,300 @@
+{
+ "query": "sarcoplasmic reticulum calcium load spontaneous release arrhythmogenesis",
+ "error": "",
+ "results": [
+  {
+   "source": "pubmed",
+   "id": "32555383",
+   "doi": "10.1038/s41569-020-0394-8",
+   "title": "Intracellular calcium leak in heart failure and atrial fibrillation: a unifying mechanism and therapeutic target.",
+   "year": 2020,
+   "journal": "Nature reviews. Cardiology",
+   "iso": "Nat Rev Cardiol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Dridi H",
+    "Kushnir A",
+    "Zalk R",
+    "Yuan Q"
+   ],
+   "abstract": "Ca2+ is a fundamental second messenger in all cell types and is required for numerous essential cellular functions, including cardiac and skeletal muscle contraction. The intracellular concentration of free Ca2+ ([Ca2+]) is regulated primarily by ion channels, pumps (ATPases), exchangers and Ca2+-binding proteins. Defective regulation of [Ca2+] is found in a diverse spectrum of pathological states that affect all the major organs. In the heart, abnormalities in the regulation of cytosolic and mitochondrial [Ca2+] occur in heart failure (HF) and atrial fibrillation (AF), two common forms of heart disease and leading contributors to morbidity and mortality. In this Review, we focus on the mechanisms that regulate ryanodine receptor 2 (RYR2), the major sarcoplasmic reticulum (SR) Ca2+-release channel in the heart, how RYR2 becomes dysfunctional in HF and AF, and its potential as a therapeutic target. Inherited RYR2 mutations and/or stress-induced phosphorylation and oxidation of the protein destabilize the closed state of the channel, resulting in a pathological diastolic Ca2+ leak from the SR that both triggers arrhythmias and impairs contractility. On the basis of our increased understanding of SR Ca2+ leak as a shared Ca2+-dependent pathological mechanism in HF and AF, a new class of drugs developed in our laboratory, known as rycals, which stabilize RYR2 channels and prevent Ca2+ leak from the SR, are undergoing investigation in clinical trials.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 195,
+   "rcr": 9.161232808186792,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32236737",
+   "doi": "10.1007/s00401-020-02150-w",
+   "title": "Intracellular calcium leak as a therapeutic target for RYR1-related myopathies.",
+   "year": 2020,
+   "journal": "Acta neuropathologica",
+   "iso": "Acta Neuropathol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Kushnir A",
+    "Todd JJ",
+    "Witherspoon JW",
+    "Yuan Q"
+   ],
+   "abstract": "RYR1 encodes the type 1 ryanodine receptor, an intracellular calcium release channel (RyR1) on the skeletal muscle sarcoplasmic reticulum (SR). Pathogenic RYR1 variations can destabilize RyR1 leading to calcium leak causing oxidative overload and myopathy. However, the effect of RyR1 leak has not been established in individuals with RYR1-related myopathies (RYR1-RM), a broad spectrum of rare neuromuscular disorders. We sought to determine whether RYR1-RM affected individuals exhibit pathologic, leaky RyR1 and whether variant location in the channel structure can predict pathogenicity. Skeletal muscle biopsies were obtained from 17 individuals with RYR1-RM. Mutant RyR1 from these individuals exhibited pathologic SR calcium leak and increased activity of calcium-activated proteases. The increased calcium leak and protease activity were normalized by ex-vivo treatment with S107, a RyR stabilizing Rycal molecule. Using the cryo-EM structure of RyR1 and a new dataset of > 2200 suspected RYR1-RM affected individuals we developed a method for assigning pathogenicity probabilities to RYR1 variants based on 3D co-localization of known pathogenic variants. This study provides the rationale for a clinical trial testing Rycals in RYR1-RM affected individuals and introduces a predictive tool for investigating the pathogenicity of RYR1 variants of uncertain significance.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 50,
+   "rcr": 2.5184086206224015,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32574906",
+   "doi": "10.1016/j.ceca.2020.102242",
+   "title": "Calsequestrin. Structure, function, and evolution.",
+   "year": 2020,
+   "journal": "Cell calcium",
+   "iso": "Cell Calcium",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Wang Q",
+    "Michalak M"
+   ],
+   "abstract": "Calsequestrin is the major Ca2+ binding protein in the sarcoplasmic reticulum (SR), serves as the main Ca2+ storage and buffering protein and is an important regulator of Ca2+ release channels in both skeletal and cardiac muscle. It is anchored at the junctional SR membrane through interactions with membrane proteins and undergoes reversible polymerization with increasing Ca2+ concentration. Calsequestrin provides high local Ca2+ at the junctional SR and communicates changes in luminal Ca2+ concentration to Ca2+ release channels, thus it is an essential component of excitation-contraction coupling. Recent studies reveal new insights on calsequestrin trafficking, Ca2+ binding, protein evolution, protein-protein interactions, stress responses and the molecular basis of related human muscle disease, including catecholaminergic polymorphic ventricular tachycardia (CPVT). Here we provide a comprehensive overview of calsequestrin, with recent advances in structure, diverse functions, phylogenetic analysis, and its role in muscle physiology, stress responses and human pathology.",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 35,
+   "rcr": 1.7723682720915257,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32413138",
+   "doi": "10.1093/europace/euaa079",
+   "title": "Dantrolene reduces CaMKIIδC-mediated atrial arrhythmias.",
+   "year": 2020,
+   "journal": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
+   "iso": "Europace",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Pabel S",
+    "Mustroph J",
+    "Stehle T",
+    "Lebek S"
+   ],
+   "abstract": "In atrial fibrillation (AF), an increased diastolic Ca2+ leak from the sarcoplasmic reticulum (SR) mediated by calcium/calmodulin-dependent-protein-kinaseIIδC (CaMKII) can serve as a substrate for arrhythmia induction and persistence. Dantrolene has been shown to stabilize the cardiac ryanodine-receptor. This study investigated the effects of dantrolene on arrhythmogenesis in human and mouse atria with enhanced CaMKII activity. Human atrial cardiomyocytes (CMs) were isolated from patients with AF. To investigate CaMKII-mediated arrhythmogenesis, atrial CMs from mice overexpressing CaMKIIδC (TG) and the respective wildtype (WT) were studied using confocal microscopy (Fluo-4), patch-clamp technique, and in vivo atrial catheter-based burst stimulations. Dantrolene potently reduced Ca2+ spark frequency (CaSpF) and diastolic SR Ca2+ leak in AF CMs. Additional CaMKII inhibition did not further reduce CaSpF or leak compared to dantrolene alone. While the increased SR CaSpF and leak in TG mice were reduced by dantrolene, no effects could be detected in WT. Dantrolene also potently reduced the pathologically enhanced frequency of diastolic SR Ca2+ waves in TG without having effects in WT. As an increased diastolic SR Ca2+ release can induce a depolarizing transient inward current, we could demonstrate that the incidence of afterdepolarizations in TG, but not in WT, mice was significantly diminished in the presence of dantrolene. To translate these findings into an in vivo situation we could show that dantrolene strongly suppressed the inducibility of AF in vivo in TG mice. Dantrolen",
+   "ptypes": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 23,
+   "rcr": 1.1323088711925309,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38900490",
+   "doi": "10.1001/jama.2024.8599",
+   "title": "A Clinical Diagnostic Test for Calcium Release Deficiency Syndrome.",
+   "year": 2024,
+   "journal": "JAMA",
+   "iso": "JAMA",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Ni M",
+    "Dadon Z",
+    "Ormerod JOM",
+    "Saenen J"
+   ],
+   "abstract": "Sudden death and cardiac arrest frequently occur without explanation, even after a thorough clinical evaluation. Calcium release deficiency syndrome (CRDS), a life-threatening genetic arrhythmia syndrome, is undetectable with standard testing and leads to unexplained cardiac arrest. To explore the cardiac repolarization response on an electrocardiogram after brief tachycardia and a pause as a clinical diagnostic test for CRDS. An international, multicenter, case-control study including individual cases of CRDS, 3 patient control groups (individuals with suspected supraventricular tachycardia; survivors of unexplained cardiac arrest [UCA]; and individuals with genotype-positive catecholaminergic polymorphic ventricular tachycardia [CPVT]), and genetic mouse models (CRDS, wild type, and CPVT were used to define the cellular mechanism) conducted at 10 centers in 7 countries. Patient tracings were recorded between June 2005 and December 2023, and the analyses were performed from April 2023 to December 2023. Brief tachycardia and a subsequent pause (either spontaneous or mediated through cardiac pacing). Change in QT interval and change in T-wave amplitude (defined as the difference between their absolute values on the postpause sinus beat and the last beat prior to tachycardia). Among 10 case patients with CRDS, 45 control patients with suspected supraventricular tachycardia, 10 control patients who experienced UCA, and 3 control patients with genotype-positive CPVT, the median change in T-wave amplitude on the postpause sinus beat (after brief ventricular tachycardia at ≥150 b",
+   "ptypes": [
+    "Journal Article",
+    "Multicenter Study"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 20,
+   "rcr": 3.3368371305468556,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "41021670",
+   "doi": "10.1161/CIRCULATIONAHA.125.075150",
+   "title": "Targeting Calcium Regulation for Heart Failure and Arrhythmia Therapeutics: A Critical Review.",
+   "year": 2025,
+   "journal": "Circulation",
+   "iso": "Circulation",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Redel-Traub G",
+    "Marx SO",
+    "Marks AR"
+   ],
+   "abstract": "Despite advances in pharmacologic and procedural therapies, heart failure (HF) and cardiac arrhythmias remain significant global health burdens, highlighting the urgent need for novel therapeutic strategies. Defective Ca2+ handling in cardiac myocytes is recognized as a central pathogenic mechanism underlying both heart failure and atrial and ventricular arrhythmias. In this review, we critically assess the current state of research on Ca2+-handling proteins and their role in causing heart failure and arrhythmias, highlighting therapeutic implications. Recent paradigm-shifting discoveries, clinical trial outcomes, and challenges of targeting Ca2+-handling proteins are examined. As outlined in this review, an improved understanding of the relevant proteins and their differential expression and function in human health and disease is crucial for developing Ca2+ handling-targeted therapeutics that can fundamentally alter the natural history of heart failure and arrhythmias.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 10,
+   "rcr": 2.469615041125352,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "34292783",
+   "doi": "10.1161/CIRCRESAHA.121.319651",
+   "title": "RyR2 Gain-of-Function and Not So Sudden Cardiac Death.",
+   "year": 2021,
+   "journal": "Circulation research",
+   "iso": "Circ Res",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Hamilton S",
+    "Terentyev D"
+   ],
+   "abstract": "",
+   "ptypes": [
+    "Editorial",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Comment"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 6,
+   "rcr": 0.3996509612725978,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "40568844",
+   "doi": "10.1080/15548627.2025.2524290",
+   "title": "Excessive autophagic degradation of MYLK3 causes sunitinib-induced cardiotoxicity.",
+   "year": 2025,
+   "journal": "Autophagy",
+   "iso": "Autophagy",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Pan Z",
+    "Zhu L",
+    "Wang X",
+    "Huangfu N"
+   ],
+   "abstract": "Sunitinib is a receptor tyrosine kinase inhibitor used for the treatment of renal cell carcinoma and imatinib-resistant gastrointestinal stromal tumors. Clinical data have shown that patients receiving sunitinib develop reduced cardiac function, arrhythmia and heart failure, thereby largely limiting its clinical use. However, the molecular mechanisms underlying sunitinib-induced arrhythmogenesis remain unclear. Here, utilizing the human induced pluripotent stem cell-derived cardiomyocyte (iPSC-CM) model, we found that sunitinib caused a variety of deleterious phenotypes, including cardiomyocyte death, sarcomeric disorganization, irregular Ca2+ transients, impaired ATP2A2a/SERCA2a (ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2a) activity, arrhythmia, and excessive macroautophagy/autophagy. Mechanistically, SQSTM1/p62 (sequestosome 1) interacts with MYLK3 (myosin light chain kinase 3) and drives excessive autophagic degradation of MYLK3 in sunitinib-treated iPSC-CMs. Downregulation of MYLK3 suppresses the phosphorylation of CAMK2/CAMKII (calcium/calmodulin dependent protein kinase II), thereby reducing the phosphorylation level of its downstream substrate PLN (phospholamban), leading to impaired ATP2A2a/SERCA2a activity and subsequent Ca2+ dyshomeostasis and arrhythmia. Moreover, pharmacological intervention of the cardiac myosin activator omecamtiv mecarbil (OM) or overexpression of MYLK3 significantly restored the expression of MYLK3 and reversed pathogenic phenotypes in sunitinib-treated iPSC-CMs. Nanoparticle delivery of OM effectively prevented sunitinib-",
+   "ptypes": [
+    "Journal Article"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 5,
+   "rcr": 1.421913911183263,
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "32923977",
+   "doi": "10.1530/VB-20-0002",
+   "title": "Mitochondrial mechanosensor in cardiovascular diseases.",
+   "year": 2020,
+   "journal": "Vascular biology (Bristol, England)",
+   "iso": "Vasc Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Caffarra Malvezzi C",
+    "Cabassi A",
+    "Miragoli M"
+   ],
+   "abstract": "The role of mitochondria in cardiac tissue is of utmost importance due to the dynamic nature of the heart and its energetic demands, necessary to assure its proper beating function. Recently, other important mitochondrial roles have been discovered, namely its contribution to intracellular calcium handling in normal and pathological myocardium. Novel investigations support the fact that during the progression toward heart failure, mitochondrial calcium machinery is compromised due to its morphological, structural and biochemical modifications resulting in facilitated arrhythmogenesis and heart failure development. The interaction between mitochondria and sarcomere directly affect cardiomyocyte excitation-contraction and is also involved in mechano-transduction through the cytoskeletal proteins that tether together the mitochondria and the sarcoplasmic reticulum. The focus of this review is to briefly elucidate the role of mitochondria as (mechano) sensors in the heart.",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 8,
+   "rcr": 0.35980816269979865,
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "pubmed",
+   "id": "38884723",
+   "doi": "10.1007/978-3-031-44087-8_21",
+   "title": "The Contractile Machines of the Heart.",
+   "year": 2024,
+   "journal": "Advances in experimental medicine and biology",
+   "iso": "Adv Exp Med Biol",
+   "type": "article",
+   "preprint": false,
+   "authors": [
+    "Morano I"
+   ],
+   "abstract": "This chapter will describe basic structural and functional features of the contractile apparatus of muscle cells of the heart, namely, cardiomyocytes and smooth muscle cells. Cardiomyocytes form the contractile myocardium of the heart, while smooth muscle cells form the contractile coronary vessels. Both muscle types have distinct properties and will be considered with respect to their cellular appearance (brick-like cross-striated versus spindle-like smooth), arrangement of contractile proteins (sarcomeric versus non-sarcomeric organization), calcium activation mechanisms (thin-filament versus thick-filament regulation), contractile features (fast and phasic versus slow and tonic), energy metabolism (high oxygen versus low oxygen demand), molecular motors (type II myosin isoenzymes with high adenosine diphosphate [ADP]-release rate versus myosin isoenzymes with low ADP-release rates), chemomechanical energy conversion (high adenosine triphosphate [ATP] consumption and short duty ratio versus low ATP consumption and high duty ratio of myosin II cross-bridges [XBs]), and excitation-contraction coupling (calcium-induced calcium release versus pharmacomechanical coupling). Part of the work has been published (Neuroscience - From Molecules to Behavior\", Chap. 22, Galizia and Lledo eds 2013, Springer-Verlag; with kind permission from Springer Science + Business Media).",
+   "ptypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "retracted": false,
+   "retract_notes": [],
+   "cites": 1,
+   "rcr": 0.20373238085781076,
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 2.5 y"
+   ]
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-"""Shared metrics and small utilities for the Virtual Organ Atlas."""
+"""Shared metrics and small utilities for the Virtual Life Atlas."""
 from __future__ import annotations
 
 import json

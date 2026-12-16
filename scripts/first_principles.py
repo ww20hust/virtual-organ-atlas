@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""First-principles derivations for the Virtual Organ Atlas website (English).
+"""First-principles derivations for the Virtual Life Atlas website (English).
 For each organ: the conservation law / balance / rate principle the virtual organ is
 built from, how that principle becomes the candidate hypothesis library of RSI, and
 the falsifiable reading of the evolved interactions."""

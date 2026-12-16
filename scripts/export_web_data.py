@@ -1,4 +1,4 @@
-"""Export compact, web-ready data for the Virtual Organ Atlas site.
+"""Export compact, web-ready data for the Virtual Life Atlas site.
 
 Reads each organ's results/*.json and writes docs/data.json (plus copies of the
 static figures into docs/assets/figures/).

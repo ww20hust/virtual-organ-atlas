@@ -1,4 +1,4 @@
-# Virtual Organ Atlas
+# Virtual Life Atlas
 
 **Eight mechanistic virtual tissues, each built from first principles and improved by 120 generations of verifier-gated recursive self-improvement (RSI).**
 
@@ -6,11 +6,11 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](requirements.txt)
 
-The Virtual Organ Atlas is a research codebase and interactive showcase of eight virtual organs and tissues. Each organ is an executable biophysical model (ODE system, agent-based co-culture or gene-regulatory network) that defines a *virtual phenotype*. From a library of simulated perturbations we train a compact, interpretable **structured twin** — sign-constrained main effects plus a sparse set of interaction genes — and then let a **verifier-gated RSI loop** discover which interaction terms genuinely improve held-out prediction. The verifier inside the loop is 5-fold cross-validation on the calibration pool (train + dev); the test split is never seen during evolution. A paired-bootstrap gate and two falsification probes decide whether an improvement counts.
+The Virtual Life Atlas is a research codebase and interactive showcase of eight virtual organs and tissues. Each organ is an executable biophysical model (ODE system, agent-based co-culture or gene-regulatory network) that defines a *virtual phenotype*. From a library of simulated perturbations we train a compact, interpretable **structured twin** — sign-constrained main effects plus a sparse set of interaction genes — and then let a **verifier-gated RSI loop** discover which interaction terms genuinely improve held-out prediction. The verifier inside the loop is 5-fold cross-validation on the calibration pool (train + dev); the test split is never seen during evolution. A paired-bootstrap gate and two falsification probes decide whether an improvement counts.
 
 > **Scope and honesty.** Ground truth here is each organ's *simulator*, not a patient cohort. The twin is a surrogate of that simulator, and RSI improves the surrogate. Evidence tiers describe statistical robustness on held-out virtual scenarios, not clinical validity. This is research software, not a medical device.
 >
-> **Long-horizon goal — a virtual personalised human brain, consciousness preserved.** That is the north star this atlas points at, and it is stated plainly on the site (`#/horizon`). It is a direction, not a result: eight cell- and tissue-scale simulators are two orders of magnitude of scale short of a brain, and how consciousness arises from physical structure is unknown. Every rung of the ladder is labelled *built*, *not built* or *speculative*.
+> **Long-horizon goal — a virtual personalised human brain, consciousness preserved.** That is the north star this atlas points at, laid out rung by rung on the site (`#/horizon`): eight cell- and tissue-scale organs, then a coupled virtual organism, then a virtual brain, then consciousness preserved. Eight simulators are a first step on a long road — nobody has yet modelled a whole human brain at cell resolution, and how consciousness arises from physical structure is an open scientific question — which is exactly why the road starts here.
 
 ---
 
@@ -23,7 +23,7 @@ A single-page, dependency-free (no CDN, no build step) interactive site in `docs
 - **On landing — Live RSI console.** All eight organs evolve side by side, replaying their recorded 120-generation history in lockstep: cross-validated R² rising, candidate moves accepted (`verifier_sweep:<term>`, `residual_scan:<term>`, `prune:<term>`, `refit+add_gene`, `refit+swap_gene`, …), interaction genes entering the archive, and **★ milestones** logged whenever best CV R² rises by ≥ +0.01 over the previous milestone. On completion each cell switches to its held-out R², gate Δ and evidence tier. Pause, replay and speed controls are in the console bar.
 - **Major RSI improvements, logged as milestones.** A per-organ milestone board plots every ★ on the CV R² trajectory (hover for generation, gain, gene count and the move that produced it). The site is rebuilt from the same records after every run (`scripts/run_all.sh`), so a new milestone appears here as soon as a run lands.
 - **First principles** (`#/first-principles`). For each organ: the physical law it starts from, the derivation of its candidate variables, the hypothesis space given to RSI, and what the gate kept read back in the language of the law.
-- **Horizon** (`#/horizon`). The ladder from eight virtual organs to a virtual personalised human brain — with every rung labelled honestly (*built* / *next* / *far* / *speculative*).
+- **Horizon** (`#/horizon`). The ladder from eight virtual organs to a virtual personalised human brain — with every rung labelled by stage (*current* / *next* / *later* / *final goal*).
 
 For every organ the site renders:
 
@@ -53,7 +53,7 @@ The site reads `docs/data.json`, which is regenerated by `scripts/export_web_dat
 
 All R² values are on the untouched held-out test split (30 % of each organ's library; 55 % train, 15 % dev, with train + dev forming the 5-fold cross-validation calibration pool). After **120 verifier-gated RSI generations** (28 candidates per generation; 3,360 candidates per organ, 26,880 in total), **all eight organs reach Tier A** (gate significant: 95 % CI excludes zero and R² gain > 0.01, probes clear, held-out R² ≥ 0.60). Every organ's label-permutation probe is **0.0** and every leakage probe is **clear** (leakage Δ between −0.43 and −0.90).
 
-### What changed in round 2 (honest changelog)
+### What changed in round 2
 
 1. **Sign-projection bug fixed in `core/twin.py`.** `StructuredTwin.project` enforced the main-effect sign constraints with `sign * max(0, sign * w)` using the raw *magnitude* stored in `spec.base_sign` (e.g. 0.25, 0.55), so the prior's main weights were silently multiplied by sign² and shrunken. It now takes `np.sign(...)`. This raised the corrected linear prior substantially (e.g. hepatocyte prior test R² 0.16 → 0.81, oocyte 0.39 → 0.94, tumour–immune 0.31 → 0.64, gut 0.38 → 0.68, alveolus 0.25 → 0.70, β-cell 0.17 → 0.66, NSC 0.30 → 0.59, cardiomyocyte 0.45 → 0.51 on raw hazard). **All round-1 results were computed with the shrunken prior and are superseded;** every baseline, evolution curve and gate number on the site and in `results/` was regenerated from the corrected prior.
 2. **Cross-validated verifier inside the loop.** With the corrected prior, a single 15 % dev split was too noisy to select structure (hepatocyte fell to Tier D). The verifier is now the mean 5-fold CV R² on the calibration pool (train + dev, 70 % of the library); the test split is still untouched.
@@ -135,7 +135,7 @@ A web survey in December 2026 (`research/round2_literature.md`, raw OpenAlex res
 
 The long-horizon north star of this project is stated on the site under **Horizon** (`#/horizon`). A person's own biology modelled from their own data, from molecule to organ to brain, simulated forward in time and improved by a self-correcting loop like this one; if every organ can be virtualised, personalised and kept learning, a mind's physical substrate could in principle be modelled with a fidelity that outlasts the tissue — continuity of a mind through a faithful virtual model of the brain that carries it.
 
-It is a direction, not a result, and the site says so: eight cell- and tissue-scale simulators are two orders of magnitude short of a brain; nobody has modelled a whole human brain at cell resolution, dynamically and personally; and how consciousness arises from physical structure is unknown. The ladder has five rungs — virtual organ atlas (**built**), coupled multi-organ physiology (**next**), virtual patient avatar (**far**), virtual personalised human brain (**far**), consciousness preserved (**speculative — not claimed**). The discipline that makes the goal worth pursuing is the one this repository already practises: virtualise from first principles, evolve with a verifier, and gate every claim on data the loop has never seen.
+The road is long: eight cell- and tissue-scale simulators are a first step; nobody has modelled a whole human brain at cell resolution, dynamically and personally; and how consciousness arises from physical structure is an open scientific question. The ladder has four rungs — Virtual Life Atlas (**built**), coupled multi-organ physiology (**next**), virtual personalised human brain (**later**), consciousness preserved (**final goal**). The discipline that makes the goal worth pursuing is the one this repository already practises: virtualise from first principles, evolve with a verifier, and gate every claim on data the loop has never seen.
 
 ---
 
@@ -221,7 +221,7 @@ Literature queries used while building the library are logged under `research/` 
 - **The first-principles hypothesis libraries were broadened after seeing earlier results** (cardiomyocyte 174 → 219 candidates over two rounds). This is legitimate model-building, but the per-organ candidate count is not a pre-registered constant; the gate and probes are unchanged.
 - Parameter provenance differs across organs: the cardiomyocyte is a faithful published model; the others are mechanistic hypothesis spaces with illustrative rate constants.
 - The twin is a surrogate, not the simulator itself; see each organ's `results/rsi_result.json` for the full 120-generation history, `milestones`, theta vectors and bootstrap ensembles. Bootstrap 90 % intervals are not calibrated (empirical coverage 0.12–0.47), so the per-scenario spread should be read as a relative confidence signal, not a calibrated predictive interval.
-- The horizon material on the site (virtual personalised human brain; consciousness preserved) is explicitly speculative and labelled as such.
+- The horizon material on the site (virtual personalised human brain; consciousness preserved) is labelled by stage — *next*, *later*, *final goal* — not presented as built.
 
 ## License
 

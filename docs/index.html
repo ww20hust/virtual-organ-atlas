@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Virtual Organ Atlas — virtual life, from first principles with Recursive Self-Improvement</title>
+<title>Virtual Life Atlas — from first principles, with Recursive Self-Improvement</title>
 <meta name="description" content="Eight mechanistic virtual organs and tissues — cardiomyocyte, hepatocyte, tumour–immune co-culture, intestinal epithelium, alveolar niche, pancreatic β-cell, oocyte spindle, neural stem cell — each a simulation-grounded structured model improved by recursive self-improvement under a statistical gate.">
 <style>
 :root{
@@ -307,13 +307,43 @@ details.tableview td,details.tableview th{padding:7px 8px}
 .live-facts .chip{margin:0;font-size:12px;color:var(--ink-2);background:var(--surface-2)}
 .live-facts .chip b{color:var(--ink)}
 @media (max-width:900px){.traj-spine{grid-template-columns:1fr}.traj-rung{grid-template-columns:56px 1fr}.traj-rung > .tag{grid-column:2;justify-self:start;margin-top:6px}.traj-rung .rn b{font-size:24px}.live-facts{flex-direction:row;flex-wrap:wrap;align-items:flex-start}}
-footer{border-top:1px solid var(--rule);margin-top:50px;padding:30px 0 50px;font-size:13px;color:var(--ink-2)}
-footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:28px}
-footer h5{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:0 0 10px}
-footer a{color:var(--ink-2)}
-.hidden{display:none!important}
 
-
+/* ================= the route under the hero title ================= */
+.route{position:relative;display:grid;grid-template-columns:repeat(3,1fr);width:100%;max-width:900px;margin:46px auto 0}
+.route .rt-track{position:absolute;left:16.6667%;right:16.6667%;top:38px;height:2px;pointer-events:none}
+.route .rt-track .rt-base{position:absolute;inset:0;display:flex}
+.route .rt-track .rt-base i{flex:1 1 50%;display:block}
+.route .rt-track .rt-base i:first-child{background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 55%,var(--page)),var(--accent))}
+.route .rt-track .rt-base i:last-child{background:repeating-linear-gradient(90deg,color-mix(in srgb,var(--accent) 45%,var(--rule-2)) 0 5px,transparent 5px 11px)}
+.route .rt-pulse{position:absolute;top:50%;left:0;width:9px;height:9px;margin-top:-4.5px;margin-left:-4.5px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 18%,transparent),0 0 16px 3px color-mix(in srgb,var(--accent) 75%,transparent);animation:rttravel 6.4s linear infinite}
+@keyframes rttravel{0%{left:0;opacity:0}3%{opacity:1}24%{opacity:1}27%{opacity:.35}52%{opacity:.35}55%{opacity:1}97%{opacity:1}100%{left:100%;opacity:0}}
+.route .rt-stop{position:relative;display:flex;flex-direction:column;align-items:center;min-width:0}
+.route .rt-k{height:18px;line-height:18px;font-size:11.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap}
+.route .rt-on .rt-k{color:var(--accent)}
+.route .rt-dot{position:relative;width:12px;height:12px;border-radius:50%;margin:14px 0;box-sizing:border-box;z-index:1;background:var(--page)}
+.route .rt-on .rt-dot{background:var(--accent);box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 16%,transparent)}
+.route .rt-on .rt-dot::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1.5px solid var(--accent);opacity:0;animation:rtring 2.8s cubic-bezier(.2,.6,.3,1) infinite}
+.route .rt-mid .rt-dot{border:1.5px solid var(--accent);background:var(--page)}
+.route .rt-end .rt-dot{background:var(--ink);box-shadow:0 0 0 5px color-mix(in srgb,var(--ink) 9%,transparent)}
+@keyframes rtring{0%{transform:scale(.9);opacity:.75}70%{transform:scale(2.4);opacity:0}100%{transform:scale(2.4);opacity:0}}
+.route .rt-t{font-size:clamp(14px,1.35vw,17px);font-weight:450;color:var(--ink);line-height:1.3;letter-spacing:-.015em;text-align:center;white-space:nowrap}
+.route .rt-on .rt-t{font-weight:600}
+@media (prefers-reduced-motion:reduce){
+  .route .rt-pulse{animation:none;opacity:0}
+  .route .rt-on .rt-dot::after{animation:none;opacity:0}
+}
+@media (max-width:760px){
+  .route{display:flex;flex-direction:column;align-items:stretch;max-width:320px;margin:34px auto 0}
+  .route .rt-track{display:none}
+  .route .rt-stop{display:grid;grid-template-columns:12px 1fr;column-gap:16px;row-gap:2px;align-items:center;text-align:left}
+  .route .rt-k{grid-column:2;grid-row:1;height:auto;line-height:1.3}
+  .route .rt-dot{grid-column:1;grid-row:1 / span 2;margin:0;align-self:start;margin-top:4px}
+  .route .rt-t{grid-column:2;grid-row:2;text-align:left;font-size:17px;white-space:normal;max-width:none;line-height:1.35}
+  .route .rt-stop:not(:last-child)::after{content:"";position:absolute;left:5.25px;top:18px;bottom:-18px;width:1.5px;background:var(--accent);opacity:.55}
+  .route .rt-stop.rt-mid:not(:last-child)::after{background:repeating-linear-gradient(180deg,color-mix(in srgb,var(--accent) 45%,var(--rule-2)) 0 5px,transparent 5px 11px)}
+  .route .rt-stop{margin-bottom:26px}
+  .route .rt-stop:last-child{margin-bottom:0}
+}
 /* ================= DeepMind Research style layer ================= */
 :root{--fs-xs:13px;--fs-sm:14px;--fs-base:16px;--fs-lg:18px}
 body{font-size:16px;line-height:1.6;letter-spacing:-.003em}
@@ -375,38 +405,40 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 .traj-rung > .tag{margin-top:4px}
 .traj-caveat{display:none}
 
-/* live console: the only place with detail. Cards stay rich, type readable */
-.live{padding:44px 0 20px}
+/* live console: the only place with detail. 8 cards, 4 per row, 2 rows complete */
+.live{padding:40px 0 8px}
 .live .sec-head h2{font-size:clamp(30px,3.4vw,44px)}
-.live .sec-head .sub{font-size:17px;max-width:720px}
-.live-facts .chip{background:var(--surface-2);border-color:transparent;font-size:14px}
-.live-bar{margin-bottom:18px}
-.live-title{font-family:var(--font-body);font-size:16px;font-weight:500;letter-spacing:0}
-.live-sub{font-size:14px}
-.live-ctl{border-radius:999px;padding:6px 14px;gap:8px;border:1px solid var(--rule);font-size:14px}
-.live-ctl button{border-radius:999px;padding:4px 12px;font-weight:500;font-size:14px}
-.live-grid{grid-template-columns:repeat(2,1fr);gap:20px}
-@media (max-width:760px){.live-grid{grid-template-columns:1fr}}
-.lcell{border:1px solid var(--rule);border-radius:26px;padding:20px 22px 16px;transition:box-shadow .2s,transform .2s,border-color .2s;display:flex;flex-direction:column}
+.live .sec-head .sub{font-size:16px;max-width:760px}
+.live-facts .chip{background:var(--surface-2);border-color:transparent;font-size:13.5px}
+.live-bar{margin-bottom:14px}
+.live-title{font-family:var(--font-body);font-size:15px;font-weight:500;letter-spacing:0}
+.live-sub{font-size:13.5px}
+.live-ctl{border-radius:999px;padding:5px 12px;gap:6px;border:1px solid var(--rule);font-size:13.5px}
+.live-ctl button{border-radius:999px;padding:3px 11px;font-weight:500;font-size:13.5px}
+.live-grid{grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:1080px){.live-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.live-grid{grid-template-columns:1fr}}
+.lcell{border:1px solid var(--rule);border-radius:22px;padding:16px 16px 14px;transition:box-shadow .2s,transform .2s,border-color .2s;display:flex;flex-direction:column;min-width:0}
 .lcell:hover{border-color:var(--rule-2);box-shadow:var(--shadow);transform:translateY(-2px)}
 .lcell.running{border-color:var(--rule);box-shadow:var(--shadow)}
 .lcell.running::before{display:none}
-.lcell-head{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;margin-bottom:4px;min-width:0}
-.lcell-head .lcell-glyph{width:32px;height:32px}
-.lcell-name{font-size:18px;font-weight:500;white-space:normal;overflow:visible;line-height:1.2;letter-spacing:-.01em}
-.lcell-badge{font-weight:600;letter-spacing:.01em;padding:4px 11px;font-size:13px;align-self:start}
-.lcell-mid{display:block;margin:12px 0 0}
+.lcell-head{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:9px;margin-bottom:2px;min-width:0}
+.lcell-head .lcell-glyph{width:28px;height:28px;align-self:start}
+.lcell-name{font-size:15px;font-weight:500;white-space:normal;overflow:visible;line-height:1.2;letter-spacing:-.015em}
+.lcell-badge{font-weight:600;letter-spacing:.01em;padding:3px 10px;font-size:12px;align-self:flex-start;margin-top:4px;white-space:nowrap}
+.lcell-mid{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin:10px 0 0}
 .lcell-r2{margin-left:0;text-align:left}
-.lcell-r2 .v{font-family:var(--font-body);font-weight:500;letter-spacing:-.025em;font-size:42px;line-height:1}
-.lcell-r2 .l{letter-spacing:.02em;text-transform:none;font-size:13.5px;margin-top:4px}
-.lcell-r2 .up{font-size:14.5px;margin-top:3px}
-.lcell-spark{flex:none;width:100%;height:56px;margin-top:12px}
-.lcell-spark svg{height:56px}
-.lcell-meta{font-size:14px;gap:16px;margin-top:10px}
+.lcell-r2 .v{font-family:var(--font-body);font-weight:500;letter-spacing:-.03em;font-size:36px;line-height:1}
+.lcell-r2 .l{letter-spacing:.02em;text-transform:none;font-size:12.5px;margin-top:3px}
+.lcell-r2 .up{font-size:12.5px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lcell-ci{font-size:12px;color:var(--ink-3);margin-top:1px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;height:16px}
+.lcell-spark{flex:none;width:100%;height:44px;margin-top:10px}
+.lcell-spark svg{height:44px}
+.lcell-meta{font-size:12.5px;gap:4px 10px;margin-top:8px;flex-wrap:wrap;line-height:1.35}
 .lcell-meta b{font-weight:600}
-.lcell-gen{margin-top:10px}
-.lcell-chip{font-size:14px;margin-top:12px;height:auto;min-height:20px;line-height:1.45;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-.lcell-log{font-size:13px;line-height:1.55;height:64px;margin-top:8px}
+.lcell-gen{margin-top:8px}
+.lcell-chip{font-size:12.5px;margin-top:10px;height:auto;min-height:18px;line-height:1.4;white-space:normal;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+.lcell-log{font-size:11.5px;line-height:1.5;height:52px;margin-top:6px}
 
 /* closing CTA: three quiet links */
 .home-cta{padding:36px 0 12px}
@@ -521,7 +553,7 @@ footer h5{text-transform:none;letter-spacing:.02em;font-weight:600;font-size:14p
   <div class="wrap">
     <a class="brand" href="#/">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/><circle cx="12" cy="3.6" r="1.7"/><circle cx="20.2" cy="8.6" r="1.7"/><circle cx="20.2" cy="15.4" r="1.7"/><circle cx="12" cy="20.4" r="1.7"/><circle cx="3.8" cy="15.4" r="1.7"/><circle cx="3.8" cy="8.6" r="1.7"/><path d="M12 5.3v4.5M18.5 9.5l-4 2.3M18.5 14.5l-4-2.3M12 18.7v-4.5M5.5 14.5l4-2.3M5.5 9.5l4 2.3"/></svg>
-      Virtual Organ Atlas
+      Virtual Life Atlas
     </a>
     <nav class="nav" id="nav"></nav>
   </div>
@@ -533,8 +565,8 @@ footer h5{text-transform:none;letter-spacing:.02em;font-weight:600;font-size:14p
 <footer>
   <div class="wrap cols">
     <div>
-      <div style="font-family:var(--font-display);font-size:20px;color:var(--ink);margin-bottom:8px">Virtual Organ Atlas</div>
-      <p style="margin:0;max-width:420px">Eight mechanistic virtual tissues, each built from first principles and evolved by 120 generations of verifier-gated recursive self-improvement (RSI). Every major improvement is recorded as a milestone. Research software; not a medical device. Predictions are computational phenotypes, not clinical claims. Long-horizon goal: a virtual personalised human brain — see <a href="#/horizon">Horizon</a>.</p>
+      <div style="font-family:var(--font-display);font-size:20px;color:var(--ink);margin-bottom:8px">Virtual Life Atlas</div>
+      <p style="margin:0;max-width:420px">Eight mechanistic virtual tissues, each built from first principles and evolved by 120 generations of verifier-gated recursive self-improvement (RSI). Every major improvement is recorded as a milestone. Predictions are computational phenotypes. Long-horizon goal: a virtual personalised human brain — see <a href="#/horizon">Horizon</a>.</p>
     </div>
     <div>
       <h5>Method</h5>
@@ -651,9 +683,9 @@ function renderHome(app){
   // ---------- hero: one clear statement, nothing else ----------
   app.append(el('section',{class:'hero', style:'padding:56px 0 12px'},
     el('div',{class:'wrap'},
-      el('div',{class:'eyebrow'}, 'Virtual Organ Atlas'),
-      el('h1',{style:'font-size:clamp(32px,4.4vw,56px);max-width:1040px', html:'Virtual life:<br>from first principles, with<br><em>Recursive Self-Improvement</em>.'}),
-      el('p',{class:'lede', style:'margin-top:20px;max-width:760px'}, 'Eight organs and tissues, each derived from a physical law and improved by verifier-gated Recursive Self-Improvement. Virtual life is what we build now — the road leads to a virtual mind.')
+      el('h1',{style:'font-size:clamp(34px,4.6vw,60px);max-width:1040px', html:'Build virtual life:<br>from first principles, with<br><em>Recursive Self-Improvement</em>.'}),
+      buildRoute(),
+      el('p',{class:'lede', style:'margin-top:30px;max-width:760px'}, 'Eight organs and tissues, each derived from a physical law and improved by verifier-gated Recursive Self-Improvement. Virtual life is what we build now — the road leads to a virtual mind.')
     )
   ));
 
@@ -686,7 +718,7 @@ function renderHome(app){
   consoleEl.firstChild.append(grid);
 
   // per-organ state + DOM
-  const SPARK_W=300, SPARK_H=40, PAD=3;
+  const SPARK_W=300, SPARK_H=44, PAD=3;
   const cells = organs.map((o,idx)=>{
     const color = ORG_COLORS[idx];
     const hist = o.history, N = hist.length;
@@ -700,6 +732,7 @@ function renderHome(app){
     const r2v = el('div',{class:'v'}, fmt(baseDev));
     const r2lab = el('div',{class:'l', style:'margin-top:2px'}, 'CV R²');
     const r2up = el('div',{class:'up'}, '');
+    const r2ci = el('div',{class:'lcell-ci'}, '');
     const genEl = el('span',null, el('b',null,'gen 0'), ' / '+N);
     const accEl = el('span',null, el('b',null,'0'), ' accepted');
     const geneEl = el('span',null, el('b',null,'0'), ' genes');
@@ -722,10 +755,10 @@ function renderHome(app){
     const cell = el('div',{class:'lcell', style:`--lc:${color}`, role:'button', tabindex:'0', title:'Open '+o.title},
       el('div',{class:'lcell-head'},
         el('div',{class:'lcell-glyph', html:GLYPHS[o.slug]||''}),
-        el('span',{class:'lcell-name'}, o.title.replace(/^Virtual /,'')),
-        badge),
+        el('span',{class:'lcell-name'}, o.title.replace(/^Virtual /,''))),
       el('div',{class:'lcell-mid'},
-        el('div',{class:'lcell-r2'}, r2v, r2lab, r2up)
+        el('div',{class:'lcell-r2'}, r2v, r2lab, r2up, r2ci),
+        badge
       ),
       spark,
       el('div',{class:'lcell-meta'}, genEl, accEl, geneEl, msEl),
@@ -738,7 +771,7 @@ function renderHome(app){
     cell.addEventListener('click', open);
     cell.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(); } });
     grid.append(cell);
-    return {o, idx, color, hist, N, baseDev, sx, sy, badge, r2v, r2lab, r2up, genEl, accEl, geneEl, msEl, msByGen, chip, logEl, fill, genBar, area, trace, head, cell, s, lastGen:-1, lastChip:'', intD:'', done:false};
+    return {o, idx, color, hist, N, baseDev, sx, sy, badge, r2v, r2lab, r2up, r2ci, genEl, accEl, geneEl, msEl, msByGen, chip, logEl, fill, genBar, area, trace, head, cell, s, lastGen:-1, lastChip:'', intD:'', done:false};
   });
 
   // global counters
@@ -751,7 +784,7 @@ function renderHome(app){
       c.lastGen=-1; c.lastChip=''; c.intD=''; c.done=false;
       c.logEl.innerHTML=''; c.chip.textContent='prior: sign-constrained linear model'; c.chip.classList.remove('bump');
       c.badge.textContent='queued'; c.badge.className='lcell-badge'; c.cell.classList.remove('running');
-      c.r2v.textContent=fmt(c.baseDev); c.r2lab.textContent='CV R²'; c.r2lab.style.color=''; c.r2up.textContent=''; c.r2up.style.color='';
+      c.r2v.textContent=fmt(c.baseDev); c.r2lab.textContent='CV R²'; c.r2lab.style.color=''; c.r2up.textContent=''; c.r2up.style.color=''; c.r2ci.textContent='';
       c.genEl.firstChild.textContent='gen 0'; c.accEl.firstChild.textContent='0'; c.geneEl.firstChild.textContent='0'; c.msEl.firstChild.textContent='0';
       c.fill.style.width='0%'; c.trace.setAttribute('d',''); c.area.setAttribute('d',''); c.head.setAttribute('opacity',0);
     });
@@ -812,7 +845,9 @@ function renderHome(app){
     c.cell.classList.remove('running');
     c.r2v.textContent = fmt(hm.evolved_r2);
     c.r2lab.textContent = 'held-out R²'; c.r2lab.style.color = 'var(--good)';
-    c.r2up.style.color = 'var(--good)'; c.r2up.textContent = 'Δ R² '+fmt(o.gate.delta_mean,3)+' · prior '+fmt(hm.baseline_r2)+' → '+fmt(hm.evolved_r2)+' · 95% CI ['+fmt(o.gate.ci_low,3)+', '+fmt(o.gate.ci_high,3)+']';
+    c.r2up.style.color = 'var(--good)'; c.r2up.textContent = 'Δ R² '+fmt(o.gate.delta_mean,3)+' · prior '+fmt(hm.baseline_r2)+' → '+fmt(hm.evolved_r2);
+    c.r2up.title = '95% CI ['+fmt(o.gate.ci_low,3)+', '+fmt(o.gate.ci_high,3)+']';
+    c.r2ci.textContent = '95% CI ['+fmt(o.gate.ci_low,3)+', '+fmt(o.gate.ci_high,3)+']';
     c.chip.textContent = o.active_interactions.length + ' interactions kept: ' + o.active_interactions.join(' · ');
     c.chip.title = c.chip.textContent;
     c.genEl.firstChild.textContent = 'gen '+c.N;
@@ -960,7 +995,7 @@ function renderHome(app){
     el('div',{class:'cta-row'}, [
       ['Method', 'How the twin is structured and gated, and what changed in round 2.', '#/method', 'Read the method'],
       ['First principles', 'The physical law behind each of the eight organs and what the gate kept.', '#/first-principles', 'Read the derivations'],
-      ['Horizon', 'The five rungs from eight virtual organs to a virtual mind.', '#/horizon', 'See the horizon'],
+      ['Horizon', 'The four rungs from eight virtual organs to a virtual mind.', '#/horizon', 'See the horizon'],
     ].map(c=>el('a',{class:'cta-card', href:c[2]},
       el('h3',null,c[0]), el('p',null,c[1]), el('span',{class:'go'}, c[3]+' →')
     )))
@@ -968,6 +1003,24 @@ function renderHome(app){
 }
 
 /* ---------- HORIZON: the long-horizon north star ---------- */
+function buildRoute(){
+  const stops = [
+    ['Current stage','Virtual organs & tissues','rt-on'],
+    ['Next stage','Virtual brain','rt-mid'],
+    ['Final goal','Human consciousness preserved','rt-end'],
+  ];
+  const wrap = el('div',{class:'route', role:'img', 'aria-label':'Route: virtual organs and tissues (current stage) → virtual brain (next stage) → human consciousness preserved (final goal)'});
+  wrap.append(el('div',{class:'rt-track'}, el('div',{class:'rt-base'}, el('i'), el('i')), el('i',{class:'rt-pulse'})));
+  stops.forEach(st=>{
+    wrap.append(el('div',{class:'rt-stop '+st[2]},
+      el('div',{class:'rt-k'}, st[0]),
+      el('div',{class:'rt-dot'}),
+      el('div',{class:'rt-t'}, st[1])
+    ));
+  });
+  return wrap;
+}
+
 function trajectorySection(){
   const sec = el('section',{id:'trajectory', class:'traj-top'}, el('div',{class:'wrap'}));
   const pillars = [
@@ -978,7 +1031,7 @@ function trajectorySection(){
      'A structured twin evolves which interaction genes to keep. Cross-validation selects; the untouched test split, a bootstrap gate and two probes decide what is true.',
      'Method', '#/method'],
     ['III','Towards a virtual mind',
-     'Virtual life is what we build now — starting from eight organ cases. The horizon is a virtual mind: a personalised whole-brain model, with consciousness preserved as a long-term direction.',
+     'Virtual life is what we build now — starting from eight organ cases. The horizon is a virtual mind: a personalised whole-brain model, with consciousness preserved as the long-term goal.',
      'Horizon', '#/horizon'],
   ];
   sec.firstChild.append(
@@ -999,14 +1052,12 @@ function trajectorySection(){
 /* the road beyond rung 01: shown after the live console */
 function trajectoryRoadmap(){
   const rungs = [
-    ['02','Coupled multi-organ physiology','next','Not built — next',
+    ['02','Coupled multi-organ physiology','next','Next',
      'The eight organs share no blood, nerves or clock. Coupling them — liver to heart, gut to immune system, β-cell to liver — is a virtual organism.'],
-    ['03','The virtual patient avatar','far','Not built',
-     'Calibrate the organ twins to one person: their genome, labs, imaging and wearables — and let the same RSI loop run on their own data.'],
-    ['04','The virtual personalised human brain','far','Not built — far',
+    ['03','The virtual personalised human brain','far','Later',
      'A whole-brain model at cell-type resolution, personalised to one connectome. The neural-stem-cell and oocyte organs are the smallest first steps.'],
-    ['05','Consciousness preserved','far','Speculative — not claimed',
-     'If a faithful, personalised brain model existed, the substrate of a mind could in principle be maintained beyond the tissue. A direction, not a prediction.'],
+    ['04','Consciousness preserved','far','Final goal',
+     'If a faithful, personalised brain model existed, the substrate of a mind could in principle be maintained beyond the tissue. The final goal.'],
   ];
   const list = el('div',{class:'traj-rungs'});
   rungs.forEach(r=>{
@@ -1020,7 +1071,7 @@ function trajectoryRoadmap(){
   const sec = el('section',{id:'roadmap', style:'padding-top:24px'}, el('div',{class:'wrap'},
     el('div',{class:'sec-head'},
       el('h2',null,'The road beyond'),
-      el('div',{class:'sub'}, 'Rungs 02–05 are not built. The gate is the point: the same test, applied at every rung.')
+      el('div',{class:'sub'}, 'Rungs 02–04 ahead. Each will be judged by the same gate that judged the first.')
     ),
     list
   ));
@@ -1032,46 +1083,37 @@ function renderHorizon(app){
   app.append(el('section',{class:'hero', style:'padding-bottom:8px'}, el('div',{class:'wrap'},
     el('div',{class:'eyebrow'}, 'Horizon'),
     el('h1',{html:'Ultimate goal: a <em>virtual personalised human brain</em> — consciousness preserved.'}),
-    el('p',{class:'lede'}, 'A north star should be far enough to organise decades of work and honest enough to be stated for what it is. Here is the ladder from this atlas to that goal, what each rung requires, and what is — today — not known.')
+    el('p',{class:'lede'}, 'A goal far enough to organise decades of work. Here is the path from eight organs to a virtual brain — what each rung requires and the physics and computation it will take.')
   )));
   const sec = (title, sub, ...kids)=> el('section',null, el('div',{class:'wrap'}, el('div',{class:'sec-head'}, el('h2',null,title), el('div',{class:'sub'},sub)), ...kids));
 
   // the ladder, full
   const rungs = [
-    ['01','Virtual organ atlas','Eight cell- and tissue-scale virtual organs, each built from first principles, each improved by 120 verifier-gated RSI generations, each judged on untouched held-out scenarios with falsification probes.','Built — this site', 'built'],
-    ['02','Coupled multi-organ physiology','The organs of this atlas share no blood, no nerves and no clock. The next rung couples them: hepatocyte lipid export to cardiomyocyte lipotoxicity, gut barrier failure to systemic inflammation to tumour immunity, β-cell pulsatility to hepatic insulin sensitivity, alveolar injury to circulating TGF-β. A coupled simulation is a virtual organism, and it is where emergent multi-organ phenotypes (sepsis, metabolic syndrome, cachexia) would live.','Not built — next', 'next'],
-    ['03','The virtual patient avatar','Replace population-level virtual patients with one person: their genome (channel variants, HLA type, metabolic polymorphisms), their labs, their imaging, their wearables, their diet and sleep. Calibrate the organ twins to that person, keep them updated as new measurements arrive, and let the RSI loop run on the person’s own data — the same verifier-gated loop, now personalised.','Not built', 'far'],
-    ['04','The virtual personalised human brain','The hardest organ, and the one this atlas most wants to reach. A whole-brain model at cell-type resolution, personalised to one individual’s connectome and physiology, simulated in health and disease. Today’s neuroscience can simulate small circuits (a cortical column, a fly brain connectome); a whole human brain, dynamic and personal, is orders of magnitude away — in data, compute and theory. The neural-stem-cell and oocyte organs here are the smallest possible first steps: a GRN that decides a neural fate, a spindle that decides whether a neuron is born euploid.','Not built — far', 'far'],
-    ['05','Consciousness preserved','If rung 04 were achieved — a faithful, dynamic, personalised model of the brain that carries a mind — then the physical substrate of that mind would exist as information that could, in principle, be maintained independently of the original tissue. That is the sense in which this project takes “consciousness preservation” seriously as a long-horizon goal. It is also the rung about which the most must be said honestly: we do not know how consciousness arises from physical structure, whether a simulation of a brain would be a mind, or whether such a model could ever be faithful enough to count as continuity. The claim on this site is a direction of travel, not a prediction.','Speculative — not claimed', 'far'],
+    ['01','Virtual Life Atlas','Eight cell- and tissue-scale virtual organs, each built from first principles, each improved by 120 verifier-gated RSI generations, each judged on untouched held-out scenarios with falsification probes.','Built — this site', 'built'],
+    ['02','Coupled multi-organ physiology','The organs of this atlas share no blood, no nerves and no clock. The next rung couples them: hepatocyte lipid export to cardiomyocyte lipotoxicity, gut barrier failure to systemic inflammation to tumour immunity, β-cell pulsatility to hepatic insulin sensitivity, alveolar injury to circulating TGF-β. A coupled simulation is a virtual organism, and it is where emergent multi-organ phenotypes (sepsis, metabolic syndrome, cachexia) would live.','Next', 'next'],
+    ['03','The virtual personalised human brain','The hardest organ, and the one this atlas is built towards. A whole-brain model at cell-type resolution, personalised to one individual’s connectome and physiology, simulated in health and disease. Today’s neuroscience simulates small circuits — a cortical column, a fly brain connectome — and each is a stepping stone: whole-brain connectomics, large-scale spiking and biophysical simulation, and personalisation from imaging and genomics. The neural-stem-cell and oocyte organs here are the first steps at cell scale: a GRN that decides a neural fate, a spindle that decides whether a neuron is born euploid.','Later', 'far'],
+    ['04','Consciousness preserved','If rung 03 is achieved — a faithful, dynamic, personalised model of the brain that carries a mind — then the physical substrate of that mind exists as information that can be maintained independently of the original tissue. That is what “consciousness preservation” means here: a long-horizon goal that organises the work. It rests on open scientific questions — how consciousness arises from physical structure, whether a simulation of a brain would be a mind, and what fidelity counts as continuity — and it is the rung that depends on answers we do not have yet.','Final goal', 'far'],
   ];
   const ladderEl = el('div',{class:'grid', style:'grid-template-columns:1fr'}, rungs.map(r=>el('div',{class:'step', style:'display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:start'},
     el('div',{class:'k', style:'font-size:13px'}, r[0]),
     el('div',null, el('h4',null, r[1]), el('p',null, r[2])),
     el('span',{class:'tag '+(r[4]==='built'?'good':r[4]==='next'?'':'warn'), style: r[4]==='far'?'color:var(--ink-2);background:var(--surface-2)':''}, r[3]))));
-  app.append(sec('The ladder','Five rungs. Only the first is built, and even it is a research prototype.', ladderEl));
+  app.append(sec('The ladder','Four rungs. The first is live on this site; the next three are the road ahead.', ladderEl));
 
   app.append(sec('Why start with eight organs?','Because a brain cannot be modelled before the cells it is made of can be.',
     el('div',{class:'d-body', style:'grid-template-columns:1.2fr 1fr'},
       el('div',null,
         el('p',{class:'lead'}, 'A virtual brain is not a single model; it is the composition of every scale beneath it. The eight organs in this atlas are a deliberate spread of biological organisation — excitable membrane, metabolic network, immune interaction, barrier, tissue circuit, secretory cell, meiotic spindle, and a neural gene-regulatory network that decides cell fate.'),
-        el('p',null, 'Each one is small enough to be derived from first principles, simulated many thousands of times, and checked by a statistical gate that can say “not yet”. That discipline — virtualise from first principles, evolve with a verifier, refuse to call a result a success unless it survives untouched data — is a necessary habit for a project that aims at the brain, where the claims will be far larger and far easier to fool oneself about.'),
-        el('p',null, 'The neural stem cell organ is the direct ancestor of the brain rung: it models how a neural progenitor reads morphogen and transcription-factor gradients to choose a neuronal fate. Scale that principle up through proliferation, migration, synaptogenesis and circuit dynamics, across a whole connectome, personalised to one person, and you are on rung 04.')
+        el('p',null, 'Each one is small enough to be derived from first principles, simulated many thousands of times, and checked by a statistical gate on untouched data. That discipline — virtualise from first principles, evolve with a verifier, accept a result only when it survives held-out scenarios — is the method scaled up to the brain, where the questions get larger and the evidence has to be stronger.'),
+        el('p',null, 'The neural stem cell organ is the direct ancestor of the brain rung: it models how a neural progenitor reads morphogen and transcription-factor gradients to choose a neuronal fate. Scale that principle up through proliferation, migration, synaptogenesis and circuit dynamics, across a whole connectome, personalised to one person, and you are on rung 03.')
       ),
       el('div',null,
         el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'What is real today'), el('p',null,'Eight self-contained mechanistic simulators, a 120-generation verifier-gated RSI engine, held-out statistical gates with falsification probes, and a public, reproducible record of every generation and milestone.')),
-        el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'What is not known'), el('p',null,'How consciousness arises from physical structure; whether a simulation of a brain could be a mind; whether a whole-brain model at cell resolution is physically tractable; how to validate a virtual brain without a ground truth for “is this the same person”.')),
+        el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'The open problems'), el('p',null,'How consciousness arises from physical structure; whether a simulation of a brain could be a mind; whether a whole-brain model at cell resolution is physically tractable; how to validate a virtual brain without a ground truth for “is this the same person”. Solving them is what the road ahead is for.')),
         el('div',{class:'step'}, el('h4',null,'What would falsify the direction'), el('p',null,'If personalised whole-brain models cannot predict held-out clinical or cognitive outcomes better than simpler surrogates — the same paired-bootstrap test this site uses on its organs, applied at brain scale — then the direction fails. The gate is the point.'))
       )
     )));
 
-  app.append(sec('The honest caveat','Read this before repeating anything from this page.',
-    el('div',{class:'vision', style:'grid-template-columns:1fr'},
-      el('div',null,
-        el('p',{class:'lead', style:'font-size:16px;color:var(--ink)'}, 'The Virtual Organ Atlas is cell- and tissue-scale research software. It is not a brain model, not a clinical device, and not a claim about consciousness.'),
-        el('p',null, '“Virtual personalised human brain — consciousness preserved” is the long-horizon goal that gives the work its direction. It is not a deliverable of this repository and nothing in the eight organs here demonstrates it. The organs are simulated phenotypes checked against their own simulators; they have not been validated against wet-lab or patient cohorts.'),
-        el('p',null, 'We state the goal because the user and the builders of this atlas believe it is worth aiming at, and because stating it plainly makes it possible to judge each rung honestly: what was built, what was measured, what the gate said — and what remains speculation.')
-      ))
-  ));
 }
 
 /* ---------- FIRST PRINCIPLES page ---------- */
@@ -1168,7 +1210,7 @@ function renderMethod(app){
         box('Mutations (open-minded search)', el('p',null,'Weight jitter, gene toggle, closed-form ridge refit of the structure with per-structure regularisation chosen by inner CV, structure+refit add/drop/swap moves. Interleaved with exploration operators: a residual-guided hypothesis scan (beam over the top 3 elites, switch on the inactive term most correlated with the residual), elite crossover, σ-reheating every 40 generations, and a verifier-guided sweep that scores every inactive candidate by cross-validated fitness each generation, accepts the single best addition, and prunes active genes that do not earn their complexity penalty.')),
         box('Archive & milestones', el('p',null,'Elite solutions ranked by cross-validated fitness (CV R² − penalty·genes; penalty 0.003, or 0.001 for the oocyte where gains sit near the noise ceiling); parents sampled from the top 4. Every rise of ≥ +0.01 in best CV R² over the last milestone is recorded as a ★ milestone (generation, gain, genes, move). Runs last 120 generations × 28 candidates = 3,360 per organ (26,880 in total).'))
       ))));
-  app.append(sec('Round-2 correction and upgrade','What changed after the first full run — stated plainly.',
+  app.append(sec('Round-2 correction and upgrade','What changed after the first full run.',
     el('div',{class:'grid'},
       el('div',{class:'step'}, el('h4',null,'A sign-projection bug was found and fixed'), el('p',null,'The twin’s sign constraint multiplied main-effect weights by the raw magnitude of the prior instead of its sign, shrinking the prior baseline (hepatocyte prior R² 0.16 → 0.81, oocyte 0.39 → 0.94, tumour–immune 0.31 → 0.64 after the fix). Every round-1 baseline and evolution curve was superseded; all numbers on this site are from the corrected prior.')),
       el('div',{class:'step'}, el('h4',null,'The verifier moved inside the loop'), el('p',null,'With the corrected prior a single 15 % dev split was too noisy to pick structure, so the loop now scores every candidate by 5-fold cross-validation on the train + dev pool (70 % of the library). The test split is still never touched until the gate.')),
@@ -1199,14 +1241,14 @@ function renderMethod(app){
       ),
       el('div',null,
         el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'Why it works better than blind products'), el('p',null,'A pairwise product table misses ratios, reciprocals and thresholds — and, as the cardiomyocyte showed, it also misses the transmural threshold at which repolarisation fails. The first-principles library adds them. Combined with a cross-validated verifier and the verifier-guided sweep, it is what takes all eight organs to Tier A on the held-out gate.')),
-        el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'And why it is still falsifiable'), el('p',null,'Being physically motivated buys a term no immunity from the gate. Every candidate — elegant or not — is accepted only if it lifts cross-validated fitness and survives the paired-bootstrap gate and both probes on untouched scenarios.')),
-        el('div',{class:'step'}, el('h4',null,'At what scale does this aim?'), el('p',null,'From eight cell- and tissue-scale organs to a virtual personalised human brain — the long-horizon goal, with each rung labelled honestly. ', el('a',{href:'#/horizon'}, 'The horizon →')))
+        el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'Why it is falsifiable'), el('p',null,'Being physically motivated buys a term no immunity from the gate. Every candidate — elegant or not — is accepted only if it lifts cross-validated fitness and survives the paired-bootstrap gate and both probes on untouched scenarios.')),
+        el('div',{class:'step'}, el('h4',null,'At what scale does this aim?'), el('p',null,'From eight cell- and tissue-scale organs to a virtual personalised human brain — the long-horizon goal, rung by rung. ', el('a',{href:'#/horizon'}, 'The horizon →')))
       ))));
-  app.append(sec('Honest limitations','What this atlas is, and is not.',
+  app.append(sec('Scope and validation','What this atlas covers, and how it is validated.',
     el('div',{class:'grid'},
-      el('div',{class:'step'}, el('h4',null,'Simulation-grounded, not patient-grounded'), el('p',null,'Ground truth is each organ’s mechanistic simulator. The twin learns the simulator’s input→phenotype map (a surrogate with interpretable interaction terms), and RSI improves that surrogate. Validation against wet-lab or clinical cohorts is future work.')),
+      el('div',{class:'step'}, el('h4',null,'Simulation-grounded'), el('p',null,'Ground truth is each organ’s mechanistic simulator. The twin learns the simulator’s input→phenotype map (a surrogate with interpretable interaction terms), and RSI improves that surrogate. Validation against wet-lab or clinical cohorts is future work.')),
       el('div',{class:'step'}, el('h4',null,'Parameter provenance varies by organ'), el('p',null,'The cardiomyocyte is a direct re-implementation of the published ORd model (O’Hara et al. 2011). Other organs are mechanistic models calibrated to qualitative phenotypes from the literature; rate constants are not fitted to a single dataset and should be read as a hypothesis space.')),
-      el('div',{class:'step'}, el('h4',null,'Evidence tiers, not headlines'), el('p',null, DATA.organs.filter(o=>o.tier==='A').length+' organs reach Tier A (gate significant: 95% CI excludes zero and R² gain > 0.01, probes clear, held-out R² ≥ 0.60; classification organs qualify by AUROC ≥ 0.80). A tier means “the interaction structure is statistically real on held-out scenarios”, not “the model is complete”. The two hardest phenotypes remain the cardiomyocyte (R² '+fmt(DATA.organs.find(o=>o.slug==='cardiomyocyte').headline_metrics.evolved_r2)+' on log(1 + hazard)) and the neural stem cell ('+fmt(DATA.organs.find(o=>o.slug==='neural_stem_cell').headline_metrics.evolved_r2)+' on the logit of neuron probability, which is nearly bimodal). Round 2 also corrected a sign-projection bug in the twin, which had been shrinking the prior’s main-effect weights by their prior magnitude squared; all prior baselines were therefore re-estimated from the corrected prior, and the round-2 numbers supersede the round-1 table.')),
+      el('div',{class:'step'}, el('h4',null,'Evidence tiers'), el('p',null, DATA.organs.filter(o=>o.tier==='A').length+' organs reach Tier A (gate significant: 95% CI excludes zero and R² gain > 0.01, probes clear, held-out R² ≥ 0.60; classification organs qualify by AUROC ≥ 0.80). A tier means the interaction structure is statistically real on held-out scenarios. The two hardest phenotypes are the cardiomyocyte (R² '+fmt(DATA.organs.find(o=>o.slug==='cardiomyocyte').headline_metrics.evolved_r2)+' on log(1 + hazard)) and the neural stem cell ('+fmt(DATA.organs.find(o=>o.slug==='neural_stem_cell').headline_metrics.evolved_r2)+' on the logit of neuron probability, which is nearly bimodal). Round 2 also corrected a sign-projection bug in the twin, which had been shrinking the prior’s main-effect weights by their prior magnitude squared; all prior baselines were therefore re-estimated from the corrected prior and are the numbers shown here.')),
       el('div',{class:'step'}, el('h4',null,'Reproducibility'), el('p',null,'Every number on this site is regenerated by running each organ’s run_rsi.py; seeds are fixed; the full RSI history, theta vectors and bootstrap ensembles are in each organ’s results/rsi_result.json.'))
     )));
 }

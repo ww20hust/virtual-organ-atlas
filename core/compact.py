@@ -24,6 +24,12 @@ from __future__ import annotations
 import json
 import os
 import sys
+
+try:  # line-buffered logs when stdout is redirected to a file
+    sys.stdout.reconfigure(line_buffering=True)
+except Exception:
+    pass
+import sys
 import time
 
 import numpy as np
@@ -74,7 +80,14 @@ def build_spec(model, notes="", max_active_genes=8, task="regression"):
         cols = [X[:, i] * X[:, j] for i, j in pairs]
         t = model.TERMS_FN(X)
         cols += [np.asarray(t[nm], float) for nm in model.TERMS_ORDER]
-        return np.stack(cols, axis=1)
+        M_ = np.stack(cols, axis=1)
+        # a candidate term can leave its domain at synthetic corners (log of a non-positive
+        # intermediate, a negative base raised to a fractional power).  Such entries are
+        # non-physical values of that hypothesis, never evidence: replace them by 0 on the
+        # normalised scale (the term carries no information there) instead of poisoning a fit.
+        if not np.all(np.isfinite(M_)):
+            M_ = np.nan_to_num(M_, nan=0.0, posinf=0.0, neginf=0.0)
+        return M_
 
     # the engine calls inter_fn on the same matrices (calibration pool, folds, splits)
     # thousands of times inside the CV sweeps; memoise exact array contents.
@@ -107,6 +120,8 @@ def _config(seed, init_genome=None, init_genes=None, sign_audit=False, dedupe=Fa
         milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
         ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90,
         sign_audit=sign_audit, dedupe_candidates=dedupe, init_genes=init_genes,
+        # benchmark-regime verifier: PC-block grouped folds + synthetic corner folds + CVaR objective
+        group_cv=True, cvar_weight=0.5, cvar_alpha=0.2, aug_weight=1.0, aug_fold_weight=0.25,
     )
 
 
@@ -170,8 +185,15 @@ def run_compact(HERE, model, index, seed, headline, summary, mechanism, data_sou
     data = {"X_train": X[idx_tr], "y_train": y[idx_tr], "X_dev": X[idx_dev], "y_dev": y[idx_dev],
             "X_test": X[idx_te], "y_test": y[idx_te]}
 
+    # ---------------- verifier-only synthetic corners (never part of the frozen benchmark) ----------------
+    from core import benchmark as _bench
+    n_aug = 12 if quick else int(AUG_CORNERS)
+    X_aug, y_aug = _bench.compact_aug_dataset(model, n=n_aug, seed=seed + 7717)
+    data["X_aug"] = X_aug; data["y_aug"] = y_aug
+    print(f"verifier corners: {len(X_aug)} synthetic scenarios beyond the library range (seed {seed + 7717})")
+
     # ---------------- pass 1: fresh verifier-gated search (no audit, no de-duplication) ----------------
-    spec1 = build_spec(model, notes=notes)
+    spec1 = _bench.extend_spec(build_spec(model, notes=notes), X[idx_tr])
     twin1 = StructuredTwin(spec1, X[idx_tr])
     genes0 = np.zeros(twin1.q)
     th0 = twin1.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
@@ -195,7 +217,7 @@ def run_compact(HERE, model, index, seed, headline, summary, mechanism, data_sou
     prev_genes = res1["architecture"]["genes"]
 
     # ---------------- pass 2: prior-sign audit, candidate de-duplication, resume ----------------
-    spec2 = build_spec(model, notes=notes)
+    spec2 = _bench.extend_spec(build_spec(model, notes=notes), X[idx_tr])
     twin2 = StructuredTwin(spec2, X[idx_tr])
     cfg2 = _config(seed + 500, init_genome=(th0, genes0), init_genes=prev_genes,
                    sign_audit=True, dedupe=True, complexity_penalty=complexity_penalty, quick=quick)
@@ -265,6 +287,18 @@ def run_compact(HERE, model, index, seed, headline, summary, mechanism, data_sou
     if extra_metrics is not None:
         hm.update(extra_metrics(res, X, y, raw, out, idx_te, pred_all))
 
+    # ---------------- frozen held-out benchmark (multi-regime, multi-output, baselines) ----------------
+    bm = _evaluate_benchmark(HERE, model, twin2, best, th0b, g0b, th_boot, X, y, idx_tr, idx_dev, out_dir, res, seed)
+    if bm is not None:
+        from core.benchmark import summarise_for_web
+        hm["benchmark"] = summarise_for_web(bm)
+        # the frozen benchmark decides the shipped tier; evolve() may have read a previous run's
+        # benchmark_result.json before it was overwritten, so sync the in-memory result here.
+        res["library_tier"] = res.get("library_tier", res.get("tier"))
+        res["tier"] = bm.get("tier") or res.get("tier")
+        res["benchmark"] = {"B": bm["headline"]["B"], "tier": bm.get("tier")}
+        hm["tier"] = res["tier"]
+
     res_public = {k: v for k, v in res.items() if not k.startswith("_")}
     payload = {
         "slug": model.SLUG, "title": model.TITLE, "index": index,
@@ -280,3 +314,73 @@ def run_compact(HERE, model, index, seed, headline, summary, mechanism, data_sou
                "training": {"train": len(idx_tr), "dev": len(idx_dev), "test": len(idx_te)}},
               os.path.join(out_dir, "summary.json"))
     return res
+
+
+AUG_CORNERS = 240   # synthetic corner scenarios for the verifier (fixed count, independent seed)
+
+
+def _evaluate_benchmark(HERE, model, twin, best, th0, g0, th_boot, X, y, idx_tr, idx_dev, out, res, seed):
+    """Score the evolved twin, the prior and black-box baselines on the frozen benchmark suite."""
+    import numpy as np
+    path = os.path.join(HERE, "data", "benchmark_suite.npz")
+    if not os.path.exists(path):
+        print("benchmark suite not found (run scripts/build_benchmarks.py); skipping benchmark evaluation")
+        return None
+    from core import benchmark as B
+    try:
+        cal = np.concatenate([idx_tr, idx_dev])
+        out_cal = model.simulate(X[cal])
+        aux_cal = {k: np.asarray(v, float) for k, v in (out_cal.get("extra") or {}).items() if np.ndim(v) == 1}
+        rft = getattr(model, "raw_from_target", None)
+        if rft is None:
+            rft = B.raw_from_target(model.SLUG)
+        q_hat = (res.get("conformal") or {}).get("q_hat")
+        rng = np.random.default_rng(seed + 5)
+        y_perm = rng.permutation(y[idx_tr])
+        try:
+            th_leak = twin.fit_closed_form(best["genes"], X[idx_tr], y_perm, ridge=1e-2)
+        except Exception:
+            th_leak = None
+        kw = {}
+        if getattr(model, "PROTOCOLS", None) is not None:
+            from core.benchmark import load_protocols
+            _pr = load_protocols(HERE)
+            if _pr is not None:
+                import importlib.util
+                _sp = importlib.util.spec_from_file_location("pfx_" + model.SLUG, os.path.join(HERE, "jellyfish_model.py"))
+                _JM = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_JM)
+                _G = []
+                for _p in _pr["protocols"]:
+                    try:
+                        _G.append(float(_JM.replay(_p, dt=0.25)["G_end"]))
+                    except Exception:
+                        _G.append(float("nan"))
+                _pr = dict(_pr); _pr["G_end"] = _G
+                kw["protocols"] = _pr
+        bm = B.evaluate(HERE, twin, best["theta"], best["genes"], th0, g0, X[cal], y[cal], aux_cal=aux_cal,
+                        q_hat=q_hat, th_boot=th_boot, leak_theta=th_leak, seed=seed, rft=rft, **kw)
+        bm["library_iid"] = {"baseline_r2": float(res["baseline"]["r2"]), "evolved_r2": float(res["evolved"]["r2"]),
+                             "gate_delta": float(res["gate"]["delta_mean"])}
+        from core.metrics import save_json
+        save_json(bm, os.path.join(out, "benchmark_result.json"))
+        save_json(B.summarise_for_web(bm), os.path.join(out, "benchmark_summary.json"))
+        # the frozen benchmark decides the shipped tier; keep the library-split tier beside it
+        _rp = os.path.join(out, "rsi_result.json")
+        if os.path.exists(_rp):
+            _r = json.load(open(_rp))
+            _r["library_tier"] = _r.get("library_tier", _r.get("tier"))
+            _r["tier"] = bm.get("tier") or _r.get("tier")
+            _r["benchmark"] = {"B": bm["headline"]["B"], "tier": bm.get("tier")}
+            save_json(_r, _rp)
+        tw = bm["twin"]
+        print(f"[benchmark] B={bm['headline']['B']:.4f}  R2 iid={tw['r2_iid']:.3f}  non-iid mean={tw['r2_mean_non_iid']:.3f}  "
+              f"extrap={tw['r2_extrap']:.3f}  worst={tw['r2_worst']:.3f} ({tw['worst_regime']})  aux best={tw['aux_best_spearman']}  "
+              f"prior B={bm['headline']['prior_B']:.4f}  baselines B={ {k: round(v,3) for k,v in bm['headline']['baselines_B'].items()} }  "
+              f"benchmark tier={bm.get('tier')}")
+        bm["_twin"] = twin
+        return bm
+    except Exception as exc:  # keep the RSI result even if the benchmark step fails
+        import traceback
+        traceback.print_exc()
+        print("benchmark evaluation failed:", exc)
+        return None

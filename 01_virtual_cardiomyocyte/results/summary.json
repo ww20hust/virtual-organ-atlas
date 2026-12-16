@@ -9,35 +9,36 @@
   "n_test": 540
  },
  "evolved": {
-  "score": 0.8720516356827891,
-  "r2": 0.8720516356827891,
-  "rmse": 0.20497524768051958,
-  "mae": 0.12042835980306758,
-  "n_genes": 4,
-  "origin": "resume: architecture from the previous pass, refitted"
+  "score": 0.8834083779207796,
+  "r2": 0.8834083779207796,
+  "rmse": 0.1956670615323437,
+  "mae": 0.12055905758073684,
+  "n_genes": 5,
+  "origin": "gen13:refit+add_gene"
  },
  "gate": {
-  "delta_mean": 0.025797995326409185,
-  "delta_median": 0.0025228196558631875,
-  "ci_low": 0.01500854711111321,
-  "ci_high": 0.03884824297427771,
+  "delta_mean": 0.029527248519397552,
+  "delta_median": 0.0011793682877366683,
+  "ci_low": 0.01965488461831482,
+  "ci_high": 0.04048883596838921,
   "p_one_sided": 0.0,
-  "frac_improved": 0.6703703703703704,
+  "frac_improved": 0.5703703703703704,
   "significant": true,
   "n": 540
  },
- "tier": "A",
+ "tier": "B",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.7828853634875054,
+  "leakage_delta": -0.7154071535646533,
   "leakage_flag": false
  },
  "active_interactions": [
   "gkr x M-cell",
-  "M-cell x I_Kr share",
   "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-  "M-cell x square[gkr]"
+  "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+  "hinge_tail_hi[log2_mult_gkr]",
+  "hinge_tail_lo[log2_mult_gkr]"
  ],
  "training": {
   "train": 990,

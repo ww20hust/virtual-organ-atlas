@@ -316,7 +316,24 @@ def main(quick=False):
     y_cls = np.array([r["self_sustaining"] for r in results]).astype(float)
     data = {"X_train": X[idx_tr], "y_train": y[idx_tr], "X_dev": X[idx_dev], "y_dev": y[idx_dev],
             "X_test": X[idx_te], "y_test": y[idx_te]}
-    spec = twin_spec()
+
+    # ---- benchmark-regime verifier (added): synthetic corner scenarios for the verifier ONLY.
+    # Drawn from the public simulator outside the library range with an independent seed; they are
+    # never written to the benchmark files (data/benchmark_*.npz) and never enter the test split.
+    from core import benchmark as _bench
+    _cache_path = os.path.join(data_dir, "verifier_corners.npz")
+    _aug_seed = 7717 + 5
+    try:
+        if os.path.exists(_cache_path):
+            _z = np.load(_cache_path); X_aug, y_aug = _z["X"], _z["y"]
+        else:
+            X_aug, y_aug = _bench.dynamic_aug_dataset(HERE, "05", tasks, n=200, seed=_aug_seed)
+            np.savez(_cache_path, X=X_aug, y=y_aug)
+        data["X_aug"] = X_aug; data["y_aug"] = y_aug
+        print(f"verifier corners: {len(X_aug)} synthetic scenarios beyond the library range")
+    except Exception as _exc:
+        print("corner augmentation skipped:", _exc)
+    spec = _bench.extend_spec(twin_spec(), X[idx_tr])
     twin = StructuredTwin(spec, X[idx_tr])
     genes0 = np.zeros(twin.q)
     th0 = twin.fit_closed_form(genes0, X[idx_tr], y[idx_tr], ridge=1e-2)
@@ -336,8 +353,30 @@ def main(quick=False):
                     milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
                     ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90,
                     sign_audit=True, dedupe_candidates=True,
-                    init_genes=prev_genes)
+                    init_genes=prev_genes,
+                    group_cv=True, cvar_weight=0.5, cvar_alpha=0.2, aug_weight=1.0, aug_fold_weight=0.25)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
+    # ---- frozen held-out benchmark (multi-regime, multi-output, black-box baselines) ----
+    _bm = None
+    if os.path.exists(os.path.join(data_dir, "benchmark_suite.npz")):
+        try:
+            _bm = _bench.evaluate_dynamic(HERE, "05", None, tasks, results, X, y, idx_tr, idx_dev,
+                                          twin, best, th0, g0, th_boot, res, seed=20261215 + 5)
+            from core.metrics import save_json as _sj
+            _sj(_bm, os.path.join(out_dir, "benchmark_result.json"))
+            _sj(_bench.summarise_for_web(_bm), os.path.join(out_dir, "benchmark_summary.json"))
+            _rp = os.path.join(out_dir, "rsi_result.json")
+            if os.path.exists(_rp):
+                _r = _json.load(open(_rp)) if "_json" in dir() else __import__("json").load(open(_rp))
+                _r["library_tier"] = _r.get("library_tier", _r.get("tier"))
+                _r["tier"] = _bm.get("tier") or _r.get("tier")
+                _r["benchmark"] = {"B": _bm["headline"]["B"], "tier": _bm.get("tier")}
+                _sj(_r, _rp)
+                res["tier"] = _r["tier"]; res["library_tier"] = _r["library_tier"]
+            print(f"[benchmark] B={_bm['headline']['B']:.4f}  R2 iid={_bm['twin']['r2_iid']:.3f}  non-iid mean={_bm['twin']['r2_mean_non_iid']:.3f}  extrap={_bm['twin']['r2_extrap']:.3f}  worst={_bm['twin']['r2_worst']:.3f} ({_bm['twin']['worst_regime']})  aux best={_bm['twin']['aux_best_spearman']}  prior B={_bm['headline']['prior_B']:.4f}  baselines B={ {k: round(v,3) for k,v in _bm['headline']['baselines_B'].items()} }  benchmark tier={_bm.get('tier')}")
+        except Exception as _exc:
+            import traceback; traceback.print_exc()
+            _bm = None
     print("\n== Alveolar niche RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),
           "| gate delta:", round(res["gate"]["delta_mean"], 4), "| perm pass rate:", res["probes"]["permutation_pass_rate"])
@@ -430,6 +469,8 @@ def main(quick=False):
     fig.tight_layout(); fig.savefig(os.path.join(fig_dir, "pred_vs_true.png")); plt.close(fig)
 
     res_public = {k: v for k, v in res.items() if not k.startswith("_")}
+    if _bm is not None:
+        _bench_summary = _bench.summarise_for_web(_bm)
     payload = {
         "slug": "alveolus", "title": "Virtual Alveolar Niche", "index": 5,
         "headline": "When injury crosses the threshold, fibrosis sustains itself",
@@ -446,6 +487,8 @@ def main(quick=False):
                              "self_sustaining_auroc": cls_auroc},
         "curves": {"bistability": curves, "interventions": icurves}, "breakpoints": bp,
     }
+    if _bm is not None:
+        payload["headline_metrics"]["benchmark"] = _bench_summary
     save_json({**payload, "result": res_public}, os.path.join(out_dir, "web_payload.json"))
     save_json({"curves": {"bistability": curves, "interventions": icurves}, "history": hist, "breakpoints": bp}, os.path.join(out_dir, "traces.json"))
     save_json({"baseline": res["baseline"], "evolved": res["evolved"], "gate": res["gate"], "tier": res["tier"],

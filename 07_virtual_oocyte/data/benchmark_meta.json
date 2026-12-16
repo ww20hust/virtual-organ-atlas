@@ -1,0 +1,92 @@
+{
+ "target_label": "logit aneuploidy probability",
+ "raw_label": "",
+ "decision_threshold_raw_p90": 1.0,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "n_lib": 2400,
+ "n_bench": 1920,
+ "index": 7,
+ "slug": "oocyte",
+ "regimes": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_high_ros": {
+   "kind": "regime_switch",
+   "description": "maternal-age oxidative stress: high ROS, high catastrophe, weaker error correction and cohesion",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_sac_weak": {
+   "kind": "regime_switch",
+   "description": "weak spindle checkpoint: low SAC and Aurora B, low tension sensitivity",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_cohesin_loss": {
+   "kind": "regime_switch",
+   "description": "cohesin loss: low cohesin protection, high merotelic and syntelic error rates",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_antioxidant": {
+   "kind": "intervention",
+   "description": "antioxidant protection: low ROS with strong error correction",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_spindle_stabiliser": {
+   "kind": "intervention",
+   "description": "spindle stabiliser: high microtubule nucleation, low catastrophe and low detachment",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 720,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "bi_time",
+  "mean_mis",
+  "mero_at_anaphase",
+  "spindle_len",
+  "tension"
+ ],
+ "decision_names": [
+  "aneuploidy_above_0.5",
+  "extreme_top_decile"
+ ],
+ "feature_dim": 19,
+ "n_total": 2640,
+ "protocol_regime": false
+}

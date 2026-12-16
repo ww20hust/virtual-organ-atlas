@@ -1,28 +1,28 @@
 {
  "baseline": {
-  "score": 0.6196395734796503,
-  "r2": 0.6196395734796503,
-  "rmse": 0.5657478885222372,
-  "mae": 0.44297719673186947,
+  "score": 0.5685261965729778,
+  "r2": 0.5685261965729778,
+  "rmse": 0.6025630483270986,
+  "mae": 0.44573558487822384,
   "n_calibration": 1320,
   "n_dev": 360,
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9555441957942951,
-  "r2": 0.9555441957942951,
-  "rmse": 0.19341471601163532,
-  "mae": 0.16913016279904888,
+  "score": 0.9519291822826212,
+  "r2": 0.9519291822826212,
+  "rmse": 0.2011249892137796,
+  "mae": 0.17668050050228137,
   "n_genes": 3,
   "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
-  "delta_mean": 0.28266142099750824,
-  "delta_median": 0.09734442640189887,
-  "ci_low": 0.2521595463161775,
-  "ci_high": 0.31336796843573755,
+  "delta_mean": 0.32263096592300244,
+  "delta_median": 0.07108860501293149,
+  "ci_low": 0.28023464863238207,
+  "ci_high": 0.3663610885319374,
   "p_one_sided": 0.0,
-  "frac_improved": 0.7486111111111111,
+  "frac_improved": 0.7,
   "significant": true,
   "n": 720
  },
@@ -30,7 +30,7 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.5789791466508397,
+  "leakage_delta": -0.6463818227685225,
   "leakage_flag": false
  },
  "active_interactions": [
@@ -38,8 +38,8 @@
   "logit tyrosinase activation",
   "square[tyr_act] (Hill saturation)"
  ],
- "spearman_all": 0.9319828310734082,
- "spearman_test": 0.9336317199685956,
+ "spearman_all": 0.9516102120851062,
+ "spearman_test": 0.9514973665715661,
  "training": {
   "train": 1320,
   "dev": 360,

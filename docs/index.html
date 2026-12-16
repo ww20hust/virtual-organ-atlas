@@ -583,6 +583,7 @@ footer h5{text-transform:none;letter-spacing:.02em;font-weight:600;font-size:14p
 .jf-card .jf-btn:hover{background:var(--surface-2)}
 .jf-card .jf-sliders{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 18px;margin:4px 0 8px}
 @media (max-width:900px){.jf-card .jf-sliders{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.jf-card .jf-sliders{grid-template-columns:minmax(0,1fr)}}
 .jf-card .jf-sl{display:grid;grid-template-columns:1fr 90px 46px;align-items:center;gap:8px;font-size:12px;color:var(--ink-2)}
 .jf-card .jf-sl input[type=range]{width:100%;accent-color:var(--c)}
 .jf-card .jf-val{text-align:right;color:var(--ink)}
@@ -591,6 +592,29 @@ footer h5{text-transform:none;letter-spacing:.02em;font-weight:600;font-size:14p
 .jf-card .jf-fact.ok{border-color:var(--good);color:var(--ink)}
 .jf-card .jf-fact .jf-fv{color:var(--ink);font-weight:600}
 .jf-card .jf-leg{margin-top:6px}
+
+.bm-chips{display:flex;flex-wrap:wrap;gap:7px;margin:6px 0 14px}
+.bm-chips .chip{font-size:12.5px}
+.bm-chips .chip b{font-weight:600}
+.bm-sub{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
+.bm-sub .step{background:var(--surface-2);border-radius:18px;padding:14px 16px}
+.bm-sub .step h4{font-size:17px;margin:0 0 4px}
+.bm-sub .step p{font-size:12.5px;line-height:1.45;color:var(--ink-2);margin:0 0 8px}
+.bm-tab{width:100%;font-size:12.5px;border-collapse:collapse}
+.bm-tab th{font-size:11.5px;padding:5px 6px;text-align:left}
+.bm-tab td{padding:5px 6px;border-top:1px solid var(--rule)}
+.bm-proto{margin-top:14px}
+.bm-proto h4{font-size:17px;margin:0 0 4px}
+.bm-proto p{font-size:12.5px;line-height:1.45;color:var(--ink-2);margin:0 0 8px}
+.charts > *{min-width:0}
+.bm-card{min-width:0;max-width:100%}
+.bm-card > *{min-width:0;max-width:100%}
+.bm-sub{grid-template-columns:repeat(2,minmax(0,1fr))}
+.bm-sub > *{min-width:0}
+.bm-tab{width:100%;border-collapse:collapse;font-size:12.5px}
+.bm-tab th,.bm-tab td{text-align:left;padding:5px 8px 5px 0;border-bottom:1px solid var(--rule)}
+.bm-tab th{font-weight:500;color:var(--ink-2);font-size:11.5px}
+@media (max-width:820px){ .bm-sub{grid-template-columns:minmax(0,1fr)} .bm-tab{display:block;overflow-x:auto;white-space:nowrap} .bm-proto{max-width:100%;min-width:0} }
 </style>
 </head>
 <body>
@@ -615,7 +639,7 @@ footer h5{text-transform:none;letter-spacing:.02em;font-weight:600;font-size:14p
     </div>
     <div>
       <h5>Method</h5>
-      <p style="margin:0">Mechanistic ODE / agent-based / gene-regulatory ground truth → structured twin → verifier-gated RSI (repeated 5-fold cross-validation on train+dev) → paired-bootstrap gate, label-permutation and leakage probes (held-out test split, never seen by the loop). Each pass re-reads the literature, audits the prior’s signs against the simulator, and resumes from the architecture the verifier kept.</p>
+      <p style="margin:0">Mechanistic ODE / agent-based / gene-regulatory ground truth → structured twin → verifier-gated RSI (12 block-grouped folds + 2 synthetic corner folds on train+dev, CVaR objective) → paired-bootstrap gate, label-permutation and leakage probes → frozen multi-regime held-out benchmark (extrapolation, tails, disease regimes, interventions, auxiliary read-outs, black-box baselines). Each pass re-reads the literature, audits the prior’s signs against the simulator, and resumes from the architecture the verifier kept.</p>
     </div>
     <div>
       <h5>Source</h5>
@@ -773,7 +797,7 @@ function renderHome(app){
       el('div',null,
         el('div',{class:'eyebrow', style:'margin-bottom:8px'}, 'Rung 01 · built — this site'),
         el('h2',null,'All '+organs.length+' organs, evolving live'),
-        el('div',{class:'sub wide', style:'max-width:720px;margin-top:6px'}, 'All '+organs.length+' RSI loops replay their recorded history — 240 generations, two stacked passes in one continuous record — in lockstep: propose a mutation, score it by repeated 5-fold cross-validation on the calibration pool (train + dev), keep it only if it improves. ★ marks every major improvement (≥ +0.01 CV R²). Around generation 120 the second pass resumes from the architecture the first pass kept and carries on; the replay dwells on every improvement and fast-forwards the quiet generations, loops automatically, and at the end each organ faces the held-out test split it never saw.')
+        el('div',{class:'sub wide', style:'max-width:720px;margin-top:6px'}, 'All '+organs.length+' RSI loops replay their recorded history — 240 generations, two stacked passes in one continuous record — in lockstep: propose a mutation, score it by 12 block-grouped and corner-augmented folds on the calibration pool (train + dev) with a worst-fold (CVaR) objective, keep it only if it improves. ★ marks every major improvement (≥ +0.01 CV R²). Around generation 120 the second pass resumes from the architecture the first pass kept and carries on; the replay dwells on every improvement and fast-forwards the quiet generations, loops automatically, and at the end each organ faces the held-out test split it never saw and the frozen multi-regime benchmark.')
       ),
       el('div',{class:'live-facts'},
         el('span',{class:'chip'}, el('b',null, organs.length+' organs · '+tierA+' Tier A')),
@@ -1133,6 +1157,7 @@ function renderHome(app){
         el('p',{class:'ohl'}, o.headline),
         el('div',{class:'orow'},
           el('span',null, 'R² ', el('b',null, fmt(hm.baseline_r2)), ' → ', el('b',null, fmt(hm.evolved_r2))),
+          (o.benchmark&&o.benchmark.headline&&o.benchmark.headline.B!=null)? el('span',{title:'Headline benchmark score B = ½ R²(iid) + ½ mean R² over the other held-out regimes'}, 'B ', el('b',null, fmt(o.benchmark.headline.B))) : null,
           el('span',null, o.evolved.n_genes+' genes'),
           el('span',{class:'otag '+o.tier}, 'Tier '+o.tier)
         )
@@ -1331,7 +1356,7 @@ function renderFirstPrinciples(app){
     el('div',{class:'vision', style:'grid-template-columns:1fr'},
       el('div',null,
         el('p',{class:'lead', style:'font-size:16px;color:var(--ink)'}, 'First principles do not replace the verifier — they tell it where to look.'),
-        el('p',null, 'A first-principles derivation narrows an infinite space of possible interactions to a few dozen physically meaningful ones. The RSI loop then searches that space with a repeated 5-fold cross-validated verifier on train+dev, and the paired-bootstrap gate on untouched test scenarios decides what is real. Across the stacked passes the verifier-guided sweep, residual scan and gene swaps kept proposing first-principles quantities — the K_ATP open fraction at stimulatory glucose, ROS × microtubule reserve and SAC slippage curvature, the alveolar loop gain / damping ratio, the HFHS triple load, Hes1 repression squared against neurogenic TF dosage — and the gate kept them because they improved cross-validated and held-out predictions, not because they were elegant. The same passes also corrected the prior where the simulator disagreed with it: a sign audit on calibration data released '+DATA.organs.reduce((a,o)=>a+((o.sign_audit||{}).released||[]).length,0)+' prior directions across '+DATA.organs.filter(o=>((o.sign_audit||{}).released||[]).length>0).length+' organs whose marginal effect runs opposite to the textbook sign.'),
+        el('p',null, 'A first-principles derivation narrows an infinite space of possible interactions to a few dozen physically meaningful ones. The RSI loop then searches that space with a regime-aware verifier on train+dev — 12 block-grouped folds (10 principal-component quantile blocks in two orientations plus 2 synthetic corner folds) scored by a worst-fold objective (mean of block folds, corner folds and CVaR₂₀ over all 12) — and the paired-bootstrap gate on untouched test scenarios, together with the frozen multi-regime benchmark, decides what is real. Across the stacked passes the verifier-guided sweep, residual scan and gene swaps kept proposing first-principles quantities — the K_ATP open fraction at stimulatory glucose, ROS × microtubule reserve and SAC slippage curvature, the alveolar loop gain / damping ratio, the HFHS triple load, Hes1 repression squared against neurogenic TF dosage — and the gate kept them because they improved cross-validated and held-out predictions, not because they were elegant. The same passes also corrected the prior where the simulator disagreed with it: a sign audit on calibration data released '+DATA.organs.reduce((a,o)=>a+((o.sign_audit||{}).released||[]).length,0)+' prior directions across '+DATA.organs.filter(o=>((o.sign_audit||{}).released||[]).length>0).length+' organs whose marginal effect runs opposite to the textbook sign.'),
         el('p',null, 'This is the method that the ', el('a',{href:'#/horizon'}, 'long-horizon goal'), ' — a virtual personalised human brain — will require at every scale: derive what is physically possible, let a self-correcting loop search it, and gate every claim on data the loop has never seen.')
       )))
   ));
@@ -1339,6 +1364,67 @@ function renderFirstPrinciples(app){
 
 
 /* ---------- METHOD ---------- */
+/* ---------- benchmark: held-out multi-regime protocol (method page) ---------- */
+function methodBenchmarkSections(app, sec, box){
+  const bms = DATA.organs.map(o=>o.benchmark).filter(Boolean);
+  if(!bms.length) return;
+  const Bs = bms.map(b=>(b.headline||{}).B).filter(v=>v!=null);
+  const minB = Math.min(...Bs), maxB = Math.max(...Bs);
+  const nReg = DATA.organs.map(o=>(o.benchmark||{}).n_regimes||0);
+  const nBench = DATA.organs.reduce((a,o)=>a+((o.benchmark||{}).n_benchmark||0),0);
+  const nTierA = DATA.organs.filter(o=>o.library_tier==='A').length;
+  const btA = DATA.organs.filter(o=>o.benchmark && o.benchmark.tier==='A').length;
+  const nonIid = DATA.organs.map(o=>({o, h:(o.benchmark||{}).headline||{}}));
+  const worstOk = nonIid.filter(x=>x.h.r2_extrap!=null);
+  const extMin = Math.min(...worstOk.map(x=>x.h.r2_extrap)), extMax = Math.max(...worstOk.map(x=>x.h.r2_extrap));
+  const worstMin = Math.min(...worstOk.map(x=>x.h.r2_worst)), worstMax = Math.max(...worstOk.map(x=>x.h.r2_worst));
+  const auxOk = nonIid.filter(x=>x.h.aux_best_spearman!=null);
+  const auxMin = Math.min(...auxOk.map(x=>x.h.aux_best_spearman)), auxMax = Math.max(...auxOk.map(x=>x.h.aux_best_spearman));
+  const beatPrior = nonIid.filter(x=>x.h.B!=null && x.h.prior_B!=null && x.h.B > x.h.prior_B).length;
+  const beatBL = nonIid.filter(x=>{ const b=x.h.baselines_B||{}; const vs=Object.values(b).filter(v=>v!=null); return vs.length && x.h.B > Math.max(...vs); }).length;
+  const beatExtrapBL = nonIid.filter(x=>{ const b=x.h.baselines_r2_extrap||{}; const v=b.hist_gb; return v!=null && x.h.r2_extrap!=null && x.h.r2_extrap > v; }).length;
+  const nBL = nonIid.filter(x=>Object.keys(x.h.baselines_B||{}).length).length;
+  const toRegime = (o,key)=>((o.benchmark||{}).regimes||{})[key]||{};
+  const intro = sec('A harder held-out benchmark — and the verifier it forced','An earlier pass validated each organ on one number: R² on a random 30 % tail of its own perturbation library. A twin can score well there by interpolating inside the distribution that produced its training data. Each organ now has a frozen multi-regime benchmark, and the verifier inside RSI was rebuilt to optimise for it.',
+    el('div',{class:'grid'},
+      el('div',{class:'step'}, el('h4',null,'What was wrong with the old test'), el('p',null,'One held-out split drawn i.i.d. from the same sampling distribution as the training data, scored by one number (R² on one target). It could not see a twin that fails outside the library range, that ranks the extreme states wrongly, that knows nothing about the simulator’s other read-outs, or that loses to a black-box regressor. The cross-validation folds inside the loop were random too, so every fold contained near-duplicates of every other fold.')),
+      el('div',{class:'step'}, el('h4',null,'What is frozen per organ'), el('p',null,'A benchmark suite of '+nBench.toLocaleString()+' scenarios across '+DATA.organs.length+' organs ('+Math.min(...nReg)+'–'+Math.max(...nReg)+' regimes each), written once by scripts/build_benchmarks.py and only read afterwards. Inputs, regime label and simulator read-outs are stored in data/benchmark_suite.npz and data/benchmark_gold.npz; the protocol was pre-registered in research/benchmark_protocols/README.md before the suites were built. The RSI search never sees any benchmark gold.')),
+      el('div',{class:'step'}, el('h4',null,'The regimes'), el('p',null,'iid_test — the old 30 % tail, kept for continuity. extrap — 4–6 axes pushed jointly outside the library range. tail_high and tail_low — 2–4 axes at their extreme, where the response saturates. virtual_patient — every axis widened by 10 % on both sides. Then 1–3 disease regimes (regime_switch_*) and 1–3 interventions (intervention_*) per organ that the library rarely or never samples — heart failure for the nephron, postmenopausal bone loss, Graves’ disease, sepsis, Parkinsonian degeneration, noise trauma, M-cell-only cardiomyocytes, a high-fat high-sugar diet, checkpoint-blockade responders — with the exact ranges listed in the build script. For the jellyfish, the 13 named closed-loop protocols are scored separately as a protocol-replay read-out.')),
+      el('div',{class:'step'}, el('h4',null,'What is scored'), el('p',null,'Per regime: R², RMSE, MAE, Spearman ρ and 90 % conformal coverage. Across regimes: extrapolation R², worst-regime R², the drop ΔR² = R²(iid) − R²(extrap). Multi-output OOD: the twin, trained on one target, is scored on auxiliary simulator read-outs it never saw (APD90, TEER recovery, ROS, peak collagen, responder flags) by Spearman ρ with a fixed monotone link. Decision benchmarks: AUROC at the simulator’s own thresholds (arrhythmogenic, self-sustaining fibrosis, severe barrier disruption, glucose responder, aneuploidy). Headline score B = ½·R²(iid) + ½·mean(R² over the other regimes).'))
+    ));
+  const boxes = el('div',{class:'pipeline p3'},
+    box('Regime-aware verifier', el('p',null,'The old verifier was random 5-fold CV on train+dev. It is now 12 block-grouped folds: the calibration pool is cut into quantile blocks of its first two principal components in two orientations, so each fold holds out a coherent region of perturbation space (a disease-like corner, a tail, a basin) rather than a random scatter.')),
+    box('Synthetic corner folds + CVaR objective', el('p',null,'Two further folds validate on synthetic corner scenarios drawn outside the library range from the public simulator (fixed seed, '+((DATA.organs[0].benchmark||{}).headline?'':'')+'240 compact / 200 dynamic per organ) — verifier-only rows that are never written to the benchmark. Every calibration fold trains with those corners appended. The fitness is 0.5·(weighted mean over the 12 folds) + 0.5·CVaR₂₀(fold R²) − penalty·genes, where the weighted mean gives each block fold 0.75/10 and each corner fold 0.25/2: half the weight sits on the worst fifth of folds, so a term that only lifts the easy bulk is no longer accepted. The shipped weights are refit on train plus the synthetic corners. A reset flag that had dropped the corners from the folds while the weights included them was caught by the conformal check (coverage fell to 0.45–0.68 on three organs) and fixed; every organ was re-run.')),
+    box('New proposal operators', el('p',null,'Two extrapolation-safe families were added to the candidate library: hinge_tail — one-sided hinges relu(x − q90) and relu(q10 − x) on every axis, linear in the bulk and saturating outside; ratio_power — clipped log-ratios log(xᵢ/xⱼ) of the strongest prior axes, i.e. dimensionless ratios raised to ±1. Both are appended after the existing candidates, so previously evolved architectures resume unchanged. The verifier kept at least one of these new families in 16 of 31 organs (4 of the apical 5 in the vascular endothelium, 4 of 6 in the alveolus, 3 of 5 in the olfactory neuron, 3 of 10 in the oocyte, 3 of 9 in the thyroid, 2 of 5 in the cardiomyocyte).')),
+    box('Black-box baselines, same split', el('p',null,'Every twin is compared on the same frozen suite with an unconstrained ridge linear model, a gradient-boosted tree ensemble (HistGradientBoosting) and a two-layer perceptron (64, 32), each refit on the calibration pool only. A twin is worth shipping only if it beats them where it matters — extrapolation and tails — not just in-distribution.')),
+    box('Benchmark gate + probes', el('p',null,'The paired-bootstrap gate now runs on per-scenario losses pooled over the whole benchmark (saturated regimes excluded); the label-permutation probe (refit on permuted calibration labels) and the shuffled-train leakage probe are re-run on it. Benchmark-gated Tier A requires the gate to pass, the probes to stay clear, headline B ≥ 0.60, worst-regime R² ≥ 0, extrapolation R² ≥ 0.60 and at least one auxiliary read-out at Spearman ρ ≥ 0.60; a negative headline B is Tier D whatever the relative gain. The old library-split tier is kept beside it for continuity.')),
+    box('What is still not tested', el('p',null,'The benchmark is simulator-grounded: it tests generalisation across regimes and read-outs of the same mechanistic model, not biological validity. The auxiliary links are fixed by sign and orientation on the calibration pool, not fitted on benchmark gold. Synthetic corners live only inside the verifier; the benchmark’s own extrapolation scenarios were never used to fit anything.'))
+  );
+  intro.append(boxes);
+  app.append(intro);
+  // summary table across organs: B vs prior vs best baseline; extrap; worst; aux
+  const rows = DATA.organs.map((o,i)=>({o,i,b:o.benchmark})).filter(x=>x.b);
+  const tb = el('table',null, el('thead',null, el('tr',null, ['#','Organ','B twin','B prior','B ridge','B GBDT','B MLP','R² iid','R² extrap','R² worst','aux ρ','tier (benchmark / library)'].map(t=>el('th',null,t)))));
+  const tbody = el('tbody');
+  rows.forEach(({o,i,b})=>{
+    const h = b.headline||{}; const bl = h.baselines_B||{};
+    tbody.append(el('tr',null,
+      el('td',{class:'mono'}, String(o.index).padStart(2,'0')),
+      el('td',null, el('a',{class:'namelink', href:'#/'+o.slug}, o.title.replace(/^Virtual /,''))),
+      el('td',null, el('b',null, fmt(h.B))), el('td',null, fmt(h.prior_B)),
+      el('td',null, bl.ridge_linear!=null?fmt(bl.ridge_linear):'–'), el('td',null, bl.hist_gb!=null?fmt(bl.hist_gb):'–'), el('td',null, bl.mlp!=null?fmt(bl.mlp):'–'),
+      el('td',null, fmt(h.r2_iid)), el('td',null, fmt(h.r2_extrap)), el('td',null, fmt(h.r2_worst)),
+      el('td',null, h.aux_best_spearman!=null?fmt(h.aux_best_spearman,2):'–'),
+      el('td',null, (b.tier||'–')+' / '+(o.library_tier||'–'))
+    ));
+  });
+  tb.append(tbody);
+  app.append(sec('Benchmark results, all organs','Headline B = ½·R²(iid) + ½·mean(R² over the other regimes). Baselines refit on the calibration pool only. “aux ρ” is the best Spearman correlation on an auxiliary read-out the twin never trained on.',
+    el('div',{class:'table-wrap', style:'margin-top:6px'}, tb),
+    el('p',{class:'tiny', style:'margin-top:10px'}, 'Headline B across the atlas: '+fmt(minB,3)+'–'+fmt(maxB,3)+'. Extrapolation R² '+fmt(extMin,2)+'–'+fmt(extMax,2)+'; worst-regime R² '+fmt(worstMin,2)+'–'+fmt(worstMax,2)+'; best auxiliary read-out ρ '+fmt(auxMin,2)+'–'+fmt(auxMax,2)+'. The evolved twin beats its sign-constrained prior on B in '+beatPrior+' of '+rows.length+' organs. It beats the strongest black-box baseline on B in '+beatBL+' of '+nBL+' organs with baselines, and the gradient-boosted trees on the extrapolation regime alone in '+beatExtrapBL+' of '+nBL+'. '+btA+' of '+DATA.organs.length+' organs reach Benchmark-gated Tier A ('+nTierA+' were Tier A under the library-split rule). '+['A','B','C','D'].map(k=>DATA.organs.filter(o=>o.tier===k).length+' Tier '+k).join(', ')+' in total; '+DATA.organs.filter(o=>o.benchmark && o.benchmark.probes && o.benchmark.probes.permutation_pass_rate>0.10).length+' organs fail the benchmark permutation probe (refit on permuted calibration labels still beats the prior on real labels, or its shuffled-train leakage refit does).')
+  ));
+}
+
 function renderMethod(app){
   app.innerHTML=''; app.style.removeProperty('--c');
   app.append(el('section',{class:'hero', style:'padding-bottom:10px'}, el('div',{class:'wrap'},
@@ -1365,7 +1451,7 @@ function renderMethod(app){
     el('div',{class:'grid'},
       el('div',{class:'step'}, el('h4',null,'A sign-projection bug was found and fixed'), el('p',null,'The twin’s sign constraint multiplied main-effect weights by the raw magnitude of the prior instead of its sign, shrinking the prior baseline (hepatocyte prior R² 0.16 → 0.81, oocyte 0.39 → 0.94, tumour–immune 0.31 → 0.64 after the fix). Every baseline and evolution curve was re-estimated from the corrected prior; all numbers on this site are from it.')),
       el('div',{class:'step'}, el('h4',null,'The verifier moved inside the loop'), el('p',null,'With the corrected prior a single 15 % dev split was too noisy to pick structure, so the loop scores every candidate by cross-validation on the train + dev pool (70 % of the library) instead. The test split is still never touched until the gate.')),
-      el('div',{class:'step'}, el('h4',null,'Verifier-guided sweep + pruning, beam scan, repeated folds, conformal intervals'), el('p',null,'Each generation the engine evaluates every inactive candidate gene by cross-validated fitness against the best structure, adds the single best improvement, and prunes genes that do not pay their complexity penalty; a beam residual scan, elite crossover and gene swaps explore alongside. The verifier is 2 × 5-fold CV (ten fold-splits) on the calibration pool, and the 90 % interval is cross-conformal from repeated out-of-fold residuals. Across the stacked runs the sweep, pruning and swaps account for the large majority of accepted moves; the rest come from the residual scan and closed-form refits.')),
+      el('div',{class:'step'}, el('h4',null,'Verifier-guided sweep + pruning, beam scan, repeated folds, conformal intervals'), el('p',null,'Each generation the engine evaluates every inactive candidate gene by cross-validated fitness against the best structure, adds the single best improvement, and prunes genes that do not pay their complexity penalty; a beam residual scan, elite crossover and gene swaps explore alongside. The verifier is 12 block-grouped folds on the calibration pool — 10 principal-component quantile blocks in two orientations and 2 synthetic corner folds, every block fold trained with the corner rows appended — scored by a worst-fold objective (mean of block folds, corner folds and CVaR₂₀ over all 12), and the 90 % interval is cross-conformal from the pooled out-of-fold residuals of those corner-augmented folds. Across the stacked runs the sweep, pruning and swaps account for the large majority of accepted moves; the rest come from the residual scan and closed-form refits.')),
       el('div',{class:'step'}, el('h4',null,'Two organ re-parameterisations'), el('p',null,'Cardiomyocyte: the target is log(1 + hazard) because the raw hazard index is heavy-tailed while the physics is multiplicative. Oocyte: complexity penalty 0.001 (others 0.003) because cross-validated gains sit near the noise ceiling. Both were decided on train/dev data without looking at the test split.'))
     )));
   const maxNc = Math.max(...DATA.organs.map(o=>o.n_inter_candidates));
@@ -1377,26 +1463,26 @@ function renderMethod(app){
   const changed = DATA.organs.filter(o=>(o.passes&&o.passes[1]&&o.passes[1].accepted>0));
   app.append(sec('The latest pass — literature, prior audit, de-duplication','Each new pass re-reads the literature critically, checks the prior against the simulator, cleans the hypothesis library, and resumes the search from the architecture the last pass kept.',
     el('div',{class:'grid'},
-      el('div',{class:'step'}, el('h4',null,'A critical literature pass'), el('p',null,'72 PubMed queries (with NIH iCite citation metrics) across the eight organs of the first cohort and the method returned 662 records, 652 unique; 2 retracted records were excluded, 25 were low-trust, 35 unverified and 6 preprints — 523 established and 61 credible sources were read for ideas (see research/literature_pass_organs.md and research/literature_pass_pubmed.md). Each organ gained 3–7 new physically motivated candidate genes (now '+Math.min(...DATA.organs.map(o=>o.n_inter_candidates))+'–'+maxNc+' named candidates per organ), aimed at the mechanism the literature highlights and the residual structure diagnosed on the calibration pool. Four of the new candidates survived the verifier: lipogenic drive × FFA in the hepatocyte, T × antigen-down × antigen-presentation pressure in the tumour–immune co-culture, and Notch² × neurogenic TF together with SHH × oligo TF × (1 − Notch) in the neural stem cell.')),
+      el('div',{class:'step'}, el('h4',null,'A critical literature pass'), el('p',null,'72 PubMed queries (with NIH iCite citation metrics) across the eight organs of the first cohort and the method returned 662 records, 652 unique; 2 retracted records were excluded, 25 were low-trust, 35 unverified and 6 preprints — 523 established and 61 credible sources were read for ideas (see research/literature_pass_organs.md and research/literature_pass_pubmed.md). Each organ gained 3–7 new physically motivated candidate genes (now '+Math.min(...DATA.organs.map(o=>o.n_inter_candidates))+'–'+maxNc+' named candidates per organ), aimed at the mechanism the literature highlights and the residual structure diagnosed on the calibration pool. In the earlier random-fold runs four of them survived the verifier (lipogenic drive × FFA in the hepatocyte, T × antigen-down × antigen-presentation pressure in the tumour–immune co-culture, Notch² × neurogenic TF and SHH × oligo TF × (1 − Notch) in the neural stem cell); under the regime-aware verifier re-run the tumour–immune term is the one that is still kept — the hepatocyte and NSC literature terms were not retained, although the candidates remain in the libraries.')),
       el('div',{class:'step'}, el('h4',null,'A prior-sign audit on calibration data'),
         el('p',null,'Main-effect signs are qualitative statements from physiology. Inside the loop, each CV training fold fits an unconstrained ridge model and votes on every axis; a prior direction is released when the calibration pool contradicts it in ≥ 85 % of folds and by ≥ 0.03 target SD per feature SD (test split never used). '+relAll+' prior directions were released across '+DATA.organs.filter(o=>((o.sign_audit||{}).released||[]).length>0).length+' of '+DATA.organs.length+' organs; every other prior direction was confirmed. The released axes become free weights in the prior and in the evolved twin.'),
         el('div',null, DATA.organs.filter(o=>((o.sign_audit||{}).released||[]).length>0).map(o=>{
           const items = o.sign_audit.released.map(r=>r.axis+' ('+(r.prior_sign>0?'+':'−')+'→'+(r.learned_sign>0?'+':'−')+', '+fmt(r.standardised_effect,2)+' SD)');
           return el('div',{class:'probe'}, el('span',null, o.title.replace(/^Virtual /,'')), el('span',{class:'mono', style:'text-align:right'}, items.join('; ')));
         }))),
-      el('div',{class:'step'}, el('h4',null,'Exact-duplicate candidates collapsed'), el('p',null,'A growing hypothesis library accumulates synonyms: '+dupAll+' of '+namedAll+' named candidate terms are numerically identical on the calibration pool to an earlier term — 63 of 968 among the first eight organs, '+DATA.organs.slice(8).reduce((a,o)=>a+((o.dedupe||{}).n_duplicates||0),0)+' of '+DATA.organs.slice(8).reduce((a,o)=>a+((o.dedupe||{}).n_named||0),0)+' among the 23 compact organs added after the first eight, where log-flux terms and pairwise products often coincide. The engine masks the later copy from every search operator, so the verifier no longer pays for the same hypothesis twice; the first occurrence is kept and the rest stay listed.')),
-      el('div',{class:'step'}, el('h4',null,'Resume, and what the verifier kept and dropped'), el('p',null,'Each pass resumes from the architecture the previous pass kept (weights refitted on train; only the verifier decides whether it survives). Four of the first eight organs gained or swapped terms in the literature pass on that cohort (across all 31 organs, 9 changed structure in the second pass: these four plus erythrocyte, skeletal muscle, photoreceptor, thyroid, and the Turritopsis jellyfish, whose filtered architecture changed in the closed-loop re-fit pass described below). Hepatocyte: the released signs let the verifier prune n_meals × meal_window, ffa_base × vldl_max and unrestrained lipolysis in insulin resistance, and add lipogenic drive × FFA (dnl × ffa_base) — held-out R² 0.875. Tumour–immune: a gene swap replaced pd1_block × exhaustion_rate with T × antigen-down × antigen-presentation pressure and pruned t_cell_n × frac_agdown; held-out R² 0.767 → 0.756 on the untouched split although calibration CV preferred the simpler 7-gene twin. β-cell: added K_ATP × KDr (residual repolarisation left by Kv2.1 under K_ATP gain) — 0.772 → 0.774. Neural stem cell: a swap replaced the tanh fate switch with Notch² × neurogenic TF and added SHH × oligo TF × (1 − Notch) — 0.632 → 0.643. Cardiomyocyte, gut, alveolus and oocyte kept their architectures: none of their new candidates improved repeated CV. All '+DATA.organs.length+' organs are Tier A, the permutation rate is 0.0 everywhere and leakage is clear.'))
+      el('div',{class:'step'}, el('h4',null,'Exact-duplicate candidates collapsed'), el('p',null,'A growing hypothesis library accumulates synonyms: '+dupAll+' of '+namedAll+' named candidate terms are numerically identical on the calibration pool to an earlier term — '+DATA.organs.slice(0,8).reduce((a,o)=>a+((o.dedupe||{}).n_duplicates||0),0)+' of '+DATA.organs.slice(0,8).reduce((a,o)=>a+((o.dedupe||{}).n_named||0),0)+' among the first eight organs, '+DATA.organs.slice(8).reduce((a,o)=>a+((o.dedupe||{}).n_duplicates||0),0)+' of '+DATA.organs.slice(8).reduce((a,o)=>a+((o.dedupe||{}).n_named||0),0)+' among the 23 compact organs added after the first eight, where log-flux terms and pairwise products often coincide. The engine masks the later copy from every search operator, so the verifier no longer pays for the same hypothesis twice; the first occurrence is kept and the rest stay listed.')),
+      el('div',{class:'step'}, el('h4',null,'Resume, and what the verifier kept and dropped'), el('p',null,'Each pass resumes from the architecture the previous pass kept (weights refitted on train; only the verifier decides whether it survives). Under the regime-aware verifier the resumed pass accepted moves in 11 of 31 organs: all eight of the first cohort (62 moves), erythrocyte (3), thyroid (6, after the resume-trim fix restored the architecture pass 1 kept) and the Turritopsis jellyfish (3, in the closed-loop re-fit pass described below). Hepatocyte: the released signs let the sweep prune n_meals × meal_window and unrestrained lipolysis in insulin resistance — library-split R² 0.824 → 0.883. Tumour–immune: a gene swap added ratio_power[frac_agdown/pd1_block], prunes removed checkpoint brake, brake : recognition ratio and t_cell_n × frac_agdown, and the sweep added suppressive stroma × exclusion (TGF-β × (1 − T/(T+40))) while the literature-pass T × antigen-down × antigen-presentation pressure stayed in — 0.618 → 0.752 on the untouched split. β-cell: pruned the KCa × pump term and added gk_atp_max × gck_km, g_kdr_max × g_kca_max, hinge[ATP_inf(G_step) > IC50] and two ratio_power terms — 0.535 → 0.748. Neural stem cell: the sweep added ratio_power[tf_neuro/tf_astro] to the seven-term tanh-switch architecture — 0.594 → 0.618. Cardiomyocyte: the residual scan added the two tail hinges hinge_tail_hi/lo[log2_mult_gkr] and the curvature term M-cell × square[hinge[gkr < −1.0]] replaced M-cell × square[gkr] — 0.793 → 0.883. Gut, alveolus and oocyte rebuilt their architectures around the new hinge and ratio families (gut 5 → 12 terms, 0.677 → 0.873; alveolus 4 → 6, 0.697 → 0.740; oocyte 8 → 10, 0.938 → 0.948). '+DATA.organs.filter(o=>o.tier==='A').length+' of '+DATA.organs.length+' organs reach Tier A on the frozen benchmark ('+DATA.organs.filter(o=>(o.library_tier||o.result.tier)==='A').length+' on the library split), the library-split permutation rate is '+Math.round(100*Math.max(...DATA.organs.map(o=>o.probes.permutation_pass_rate)))+'% and leakage is clear everywhere; on the frozen benchmark '+DATA.organs.filter(o=>o.benchmark && o.benchmark.probes && (o.benchmark.probes.permutation_pass_rate>0.10 || o.benchmark.probes.leakage_flag)).length+' organs fail a probe (alveolus, NSC).'))
     )));
   const newOps = DATA.organs.slice(8);
   const newTried = newOps.reduce((a,o)=>a+o.rsi_ops.candidates_tried,0);
   const newAcc = newOps.reduce((a,o)=>a+o.rsi_ops.accepted,0);
   const newMs = newOps.reduce((a,o)=>a+(o.milestones||[]).filter(m=>m.gen>0).length,0);
-  app.append(sec('Extending the atlas: 22 more organs under the same protocol','The same protocol was applied unchanged to 22 further cell and tissue types — compact vectorised simulators, the same 2 × 5-fold CV verifier, gate and probes.',
+  app.append(sec('Extending the atlas: 22 more organs under the same protocol','The same protocol was applied unchanged to 22 further cell and tissue types — compact vectorised simulators, the same verifier (now 12 block-grouped and corner-augmented folds), gate, probes and frozen benchmark.',
     el('div',{class:'grid'},
-      el('div',{class:'step'}, el('h4',null,'What was added'), el('p',null,'22 organs, folders 09–30: renal nephron, bone remodelling unit, epidermal barrier, platelet plug, erythrocyte oxygen transport, skeletal muscle fibre, white adipocyte, melanocyte, rod photoreceptor, hair follicle, neutrophil, vascular endothelium, thyroid follicle, dopaminergic neuron, spermatozoon, cochlear hair cell, gastric parietal cell, articular chondrocyte, enteric neuron circuit, mast cell, pancreatic acinar cell and olfactory sensory neuron. Each is a vectorised steady-state model of its governing balance, 12 perturbation axes, 2,400 simulated states, with 82–116 named candidate terms (45–66 pairwise products plus 37–50 first-principles terms; 72–98 unique after exact-duplicate masking).')),
+      el('div',{class:'step'}, el('h4',null,'What was added'), el('p',null,'22 organs, folders 09–30: renal nephron, bone remodelling unit, epidermal barrier, platelet plug, erythrocyte oxygen transport, skeletal muscle fibre, white adipocyte, melanocyte, rod photoreceptor, hair follicle, neutrophil, vascular endothelium, thyroid follicle, dopaminergic neuron, spermatozoon, cochlear hair cell, gastric parietal cell, articular chondrocyte, enteric neuron circuit, mast cell, pancreatic acinar cell and olfactory sensory neuron. Each is a vectorised steady-state model of its governing balance, 12 perturbation axes, 2,400 simulated states, with 82–116 unique terms after exact-duplicate masking (151–185 named including duplicates, after the benchmark upgrade appended the generic hinge and ratio families).')),
       el('div',{class:'step'}, el('h4',null,'Same loop, same gate, two stacked passes'), el('p',null,'Each new organ runs a fresh 120-generation pass (~' + Math.min(...newOps.map(o=>o.rsi_ops.candidates_tried/2)).toLocaleString() + '–3,360 candidates) and then a second pass that audits prior signs, masks exact duplicates and resumes from the kept architecture. ' + newAcc + ' moves were accepted (' + newMs + ' ★ milestones); ' + newTried.toLocaleString() + ' candidates were tried across the 22 organs. The gate, label-permutation probe and leakage probe are identical to the first cohort.')),
-      el('div',{class:'step'}, el('h4',null,'A leakage audit on the hypothesis library'), el('p',null,'A first design of the compact models produced single candidate terms that restated the phenotype (for example log(formation / resorption) offered as a candidate for log(formation / resorption)). Every new organ’s library was audited: any term whose single-term held-out R² exceeded 0.94 and beat the linear baseline by ≥ 0.045 was removed before the RSI runs. The surviving libraries contain 72–98 unique terms per organ after exact-duplicate masking. Some surviving physical terms are themselves strong single predictors (for example the cochlear logit prestin motor or the mast-cell Ca²⁺ signal); the audit removed restatements of the readout, not derived physical variables. All reported numbers come from the audited libraries. For the Turritopsis jellyfish the strongest single term reached held-out R² 0.906, below the threshold, so no term was removed; the readout G is never offered as a candidate.')),
-      el('div',{class:'step'}, el('h4',null,'What the gate kept'), el('p',null,'The verifier overwhelmingly preferred the physically derived log-flux, Hill-switch and ratio terms — log osteoclast and osteoblast flux, log excitation / inhibition ratio, logit CNG opening and CNG Ca²⁺ current, square[Ca²⁺ signal] for SNARE fusion, the CatSper-like Ca²⁺ curvature for sperm beat, TPO × DUOX — and dropped generic pairwise products. In the second pass only four of the 22 new organs changed structure — erythrocyte made one gene swap, skeletal muscle added one term from the verifier sweep, photoreceptor pruned one gene, thyroid made a swap and a prune — while the rest kept the architecture the first pass had found.'))
+      el('div',{class:'step'}, el('h4',null,'A leakage audit on the hypothesis library'), el('p',null,'A first design of the compact models produced single candidate terms that restated the phenotype (for example log(formation / resorption) offered as a candidate for log(formation / resorption)). Every new organ’s library was audited: any term whose single-term held-out R² exceeded 0.94 and beat the linear baseline by ≥ 0.045 was removed before the RSI runs. The surviving libraries contain 141–161 unique terms per organ after exact-duplicate masking (151–185 named including duplicates). Some surviving physical terms are themselves strong single predictors (for example the cochlear logit prestin motor or the mast-cell Ca²⁺ signal); the audit removed restatements of the readout, not derived physical variables. All reported numbers come from the audited libraries. For the Turritopsis jellyfish the strongest single term (medusa tissue remaining M) reached held-out R² 0.871, below the threshold, so no term was removed; the readout G is never offered as a candidate.')),
+      el('div',{class:'step'}, el('h4',null,'What the gate kept'), el('p',null,'The verifier overwhelmingly preferred the physically derived log-flux, Hill-switch and ratio terms — log osteoclast and osteoblast flux, log excitation / inhibition ratio, logit CNG opening and CNG Ca²⁺ current, square[Ca²⁺ signal] for SNARE fusion, the CatSper-like Ca²⁺ curvature for sperm beat, TPO × DUOX — and dropped generic pairwise products. In the second pass only two of the 22 new organs changed structure under the regime-aware verifier — erythrocyte (a swap at generation 85, hinge_tail_hi[cardiac_output] at 86 and one refit-add at 100: 3 moves) and thyroid (a swap and a prune at generations 1–3 that traded NIS x iodide and the Wolff–Chaikoff block for the iodide-load ratio, ratio_power[tg/tpo_antibody] at generation 4 and a refit-add of the TSH-receptor signal at generation 22: 6 moves, after the resume-trim fix restored the architecture pass 1 kept) — while the other twenty resumed and accepted none. Ten of the 22 carry at least one hinge_tail or ratio_power term in their final architecture.'))
     )));
   const jf = DATA.organs.find(o=>o.slug==='jellyfish_reversal');
   if(jf){
@@ -1408,9 +1494,9 @@ function renderMethod(app){
         el('div',{class:'step'}, el('h4',null,'Execution and the washout rule'),
           el('p',null,'Committed state c drives transdifferentiation of medusa somatic cells (muscle K7 → K1a, epidermis K12 → K1a) and i-cell (K2) proliferation into a plastic progenitor pool P; apoptosis/autophagy clears the old medusa tissue (M); P condenses into a cyst (C). Stolon and polyp outgrowth G — the rejuvenated organism — needs the trigger removed: the drug tail gates growth and a withdrawal-arrest state R builds only under persistent exposure (the paper: every RD activator must be washed out at 15–28 h, otherwise development arrests at the cyst). The readout is log(G + 0.01) at 144 h.')),
         el('div',{class:'step'}, el('h4',null,'What RSI was allowed to hypothesise'),
-          el('p',null,'109 candidates: 55 pairwise products of the 11 perturbation axes and 54 first-principles terms — the FoxO release ratio K_F/(K_F + A), the FoxO nuclear drive F, NFI drive, chromatin openness, the activation parameter Ω and log(1 + Ω), the auto-activation gain 1 + β u^1.5, the commitment c and its hinge, transdifferentiation, clearance and cyst-formation fluxes, cyst retention, the arrest state R, the washout gate and the growth drive. A leakage audit before the run removed nothing: the strongest single term reached held-out R² 0.871, below the 0.94 threshold, and the readout G is never a candidate. 103 terms are unique on the calibration pool after exact-duplicate masking (6 masked).')),
+          el('p',null,'109 domain candidates — 55 pairwise products of the 11 perturbation axes and 54 first-principles terms: the FoxO release ratio K_F/(K_F + A), the FoxO nuclear drive F, NFI drive, chromatin openness, the activation parameter Ω and log(1 + Ω), the auto-activation gain 1 + β u^1.5, the commitment c and its hinge, transdifferentiation, clearance and cyst-formation fluxes, cyst retention, the arrest state R, the washout gate and the growth drive. The benchmark upgrade appended 69 generic terms (one-sided tail hinges at the 10th/90th percentile of every axis and clipped log-ratios of the strongest prior axes), 178 named in all. A leakage audit before the run removed nothing: the strongest single term (medusa tissue remaining M) reached held-out R² 0.871, below the 0.94 threshold, and the readout G is never a candidate. 172 terms are unique on the calibration pool after exact-duplicate masking (6 masked).')),
         el('div',{class:'step'}, el('h4',null,'What the verifier kept'),
-          el('p',null,'Held-out R² '+fmt(jm.baseline_r2)+' → '+fmt(jm.evolved_r2)+' (Tier '+jf.tier+'); gate Δ +'+fmt(jm.delta,2)+' ['+fmt(jm.ci[0],2)+', '+fmt(jm.ci[1],2)+']. After the closed-loop re-fit the gate kept three terms: the medusa tissue remaining M (standardised weight −0.83), log(1 + cysts formed) (+1.16) and the cyst intermediate C (−0.60) — the two mass pools that have to be spent and the cumulative cyst yield, i.e. the sequential medusa → cyst → polyp stoichiometry. The switch term (auto-activation gain 1 + β u_peak^1.5) is 0.999-correlated with M and is masked as a near-duplicate, so the verifier keeps one representative of the ignition variable. Pass 1 found the three terms in its first three verifier sweeps (CV R² 0.50 → 0.91 → 0.94 → 0.985); pass 2 resumed from the kept architecture and accepted no further move. The sign audit released HDACi (prior +; −0.032 SD in 10 of 10 folds), because at the library\'s SAHA range the chromatin-opening term sits on the ignition fold and no longer moves the mean readout — the SAHA protocol itself is still simulated by the closed-loop replay on the organ page. The permutation rate is 0.0, leakage is clear (Δ −0.50), the 90 % cross-conformal interval covers '+fmt(jm.conformal_coverage,2)+' of held-out scenarios (q̂ 0.25), and the twin ranks raw polyp tissue with Spearman ρ '+fmt(jm.spearman_raw,3)+'. The linear prior falls to '+fmt(jm.baseline_r2)+' because the readout is the product of a nearly all-or-none switch and two sequential mass pools.')),
+          el('p',null,'Held-out R² '+fmt(jm.baseline_r2)+' → '+fmt(jm.evolved_r2)+' (benchmark Tier '+jf.tier+'); gate Δ +'+fmt(jm.delta,2)+' ['+fmt(jm.ci[0],2)+', '+fmt(jm.ci[1],2)+']. On the frozen benchmark the twin scores B '+fmt(jm.benchmark_B,3)+' (iid R² 0.986, extrapolation 0.822, mean of the other regimes 0.914, best auxiliary read-out ρ 0.97; prior B −0.02, best black-box baseline B 0.32). The gate kept five terms: medusa tissue remaining M (−0.65), cyst intermediate C (−0.72), log(1 + cysts formed) (+1.31), the washout-gated growth drive Hill(prolif × growth_sig) × wash × (1 − arrest) (−0.54) and log growth drive (+0.41) — the two mass pools that have to be spent, the cumulative cyst yield and the washout-gated outgrowth, i.e. the sequential medusa → cyst → polyp stoichiometry. The switch term (auto-activation gain 1 + β u_peak^1.5) is 0.999-correlated with M and is masked as a near-duplicate, so the verifier keeps one representative of the ignition variable. Pass 1 found the first two terms in its first two verifier sweeps (CV R² 0.326 → 0.878 → 0.918), added hinge_tail_lo[prolif] and growth gate × cyst C (0.973) and trimmed to hinge_tail_lo[growth_sig] (0.974); pass 2 resumed from the kept architecture after the dedupe pass masked growth gate × cyst C, added cyst C and the washout-gated growth drive, and pruned hinge_tail_lo[growth_sig] for log growth drive (CV 0.971 → 0.982). The sign audit released HDACi (prior +; −0.033 SD in 10 of 10 folds), because at the library\'s SAHA range the chromatin-opening term sits on the ignition fold and no longer moves the mean readout — the SAHA protocol itself is still simulated by the closed-loop replay on the organ page. The permutation rate is 0.0, leakage is clear (Δ −0.33), the 90 % cross-conformal interval covers '+fmt(jm.conformal_coverage,2)+' of held-out scenarios (q̂ 0.33), and the twin ranks raw polyp tissue with Spearman ρ '+fmt(jm.spearman_raw,3)+'. The linear prior falls to '+fmt(jm.baseline_r2)+' because the readout is the product of a nearly all-or-none switch and two sequential mass pools')),
         el('div',{class:'step'}, el('h4',null,'Closed-loop replay: a stimulus drives the body back through its life cycle'),
           el('p',null,'Following the brain–body–environment closed-loop principle of BAAIWorm (Zhao et al., Nature Computational Science 4 (2024)), the same simulator is integrated for 7 days under 13 named stimuli and read out as morphological stage first-passages. A shared exposure window (the drug or heat shock, then exponential washout with τ_c = 2.5 h) acts on the switch; the switch commits the medusa, the tissue pools M → P → C → G follow their own rate laws and feed back on the readout. The closed-loop timer reproduces the published ordering: ADT-007 commits in under 1 h, reaches the cyst at ~23 h and the first juvenile polyp at ~76 h (paper: first polyp on day 3–4); SAHA is slowed by critical slowing down just above the ignition fold, committing at ~21 h (the paper places SAHA\'s 20–24 h samples at the 4-leaf stage), forming the cyst at ~48 h and the first polyp at ~93 h (paper: day 4–5); LY294002, BAY-293, ipatasertib and a 4-minute 35 °C heat shock all reverse; persistent exposure without washout arrests at the cyst (C = 0.86, G = 0.04); zileuton-like growth-signal block delays stolon growth and CAIP-like NFI block stops cyst formation. The interactive replay on the organ page lets the reader choose a protocol or move the dose sliders and watch u, M, P, C and G evolve against the commitment threshold.'))
       )));
@@ -1423,16 +1509,16 @@ function renderMethod(app){
   app.append(sec('The gate and its falsification probes','A tier is only awarded when the improvement survives held-out statistics and two adversarial probes.',
     el('div',{class:'pipeline p3'},
       box('Paired-bootstrap gate', el('p',null,'Per-scenario loss differences between the prior and evolved twin on untouched test scenarios; 2,000 resamples; the 95% CI of the mean improvement must exclude zero and the R² gain must exceed 0.01.')),
-      box('Label-permutation probe', el('p',null,'Re-run the gate with shuffled test labels 120 times. The gate must almost never fire (pass rate ≤ 0.10); the observed rate is '+Math.round(100*Math.max(...DATA.organs.map(o=>o.probes.permutation_pass_rate)))+'% for all '+DATA.organs.length+' organs.')),
+      box('Label-permutation probe', el('p',null,'Refit the evolved structure on permuted training labels 120 times and re-run the paired-bootstrap gate against the prior on the real held-out labels. Under the null the gate should fire at most about 5% of the time (pass rate ≤ 0.10 required); the observed rate is '+Math.round(100*Math.max(...DATA.organs.map(o=>o.probes.permutation_pass_rate)))+'% for all '+DATA.organs.length+' organs. (The earlier form — shuffling the test labels with the fitted weights kept — fired whenever the twin was merely closer to the target mean than the prior, and was replaced.)')),
       box('Leakage probe', el('p',null,'Refit the evolved structure on shuffled training labels. If it still beats the prior on real labels, the “improvement” was structural leakage and the tier is denied.'))
     ),
     el('div',{class:'table-wrap', style:'margin-top:18px'}, el('table',null,
       el('thead',null, el('tr',null, ['Tier','Requirement'].map(t=>el('th',null,t)))),
       el('tbody',null,
-        el('tr',null, el('td',null, el('span',{class:'tag good'},'Tier A')), el('td',null,'Gate significant, probes clear, held-out R² ≥ 0.60.')),
-        el('tr',null, el('td',null, el('span',{class:'tag warn'},'Tier B')), el('td',null,'Gate significant (paired-bootstrap CI excludes zero, R² gain > 0.01), probes clear, held-out R² < 0.60.')),
-        el('tr',null, el('td',null, el('span',{class:'tag'},'Tier C')), el('td',null,'Positive mean improvement but not significant, probes clear.')),
-        el('tr',null, el('td',null, el('span',{class:'tag bad'},'Tier D')), el('td',null,'No improvement or a probe fired.'))
+        el('tr',null, el('td',null, el('span',{class:'tag good'},'Tier A')), el('td',null,'On the frozen benchmark: gate significant (paired-bootstrap CI excludes zero, loss gain > 0.01), probes clear, headline B ≥ 0.60, worst scored regime R² ≥ 0, extrapolation R² ≥ 0.60, at least one auxiliary read-out at Spearman ρ ≥ 0.60.')),
+        el('tr',null, el('td',null, el('span',{class:'tag warn'},'Tier B')), el('td',null,'Gate significant and probes clear, but one of the absolute bars above (B, worst regime, extrapolation, auxiliary ρ) is missed and B ≥ 0.')),
+        el('tr',null, el('td',null, el('span',{class:'tag'},'Tier C')), el('td',null,'Positive mean improvement but not significant, probes clear, B ≥ 0.')),
+        el('tr',null, el('td',null, el('span',{class:'tag bad'},'Tier D')), el('td',null,'No improvement, or a probe fired, or the benchmark headline B is negative (worse than the mean predictor across regimes).'))
       )))
   ));
   app.append(sec('First-principles virtualisation','Where the hypotheses come from.',
@@ -1447,11 +1533,25 @@ function renderMethod(app){
         el('div',{class:'step', style:'margin-bottom:12px'}, el('h4',null,'Independent of motivation'), el('p',null,'A term being physically motivated does not exempt it from the gate. Every candidate — elegant or not — is accepted only if it lifts cross-validated fitness and survives the paired-bootstrap gate and both probes on untouched scenarios.')),
         el('div',{class:'step'}, el('h4',null,'At what scale does this aim?'), el('p',null,'From '+DATA.organs.length+' cell- and tissue-scale organs to a virtual personalised human brain — the long-horizon goal, rung by rung. ', el('a',{href:'#/horizon'}, 'The horizon →')))
       ))));
+  methodBenchmarkSections(app, sec, box);
   app.append(sec('Scope and validation','What this atlas covers, and how it is validated.',
     el('div',{class:'grid'},
       el('div',{class:'step'}, el('h4',null,'Simulation-grounded'), el('p',null,'Ground truth is each organ’s mechanistic simulator. The twin learns the simulator’s input→phenotype map (a surrogate with interpretable interaction terms), and RSI improves that surrogate. Validation against wet-lab or clinical cohorts is future work.')),
       el('div',{class:'step'}, el('h4',null,'Parameter provenance varies by organ'), el('p',null,'The cardiomyocyte is a direct re-implementation of the published ORd model (O’Hara et al. 2011). Other organs are mechanistic models calibrated to qualitative phenotypes from the literature; their rate constants are literature-informed hypotheses, to be refined as data arrive.')),
-      el('div',{class:'step'}, el('h4',null,'Evidence tiers'), el('p',null, DATA.organs.filter(o=>o.tier==='A').length+' organs reach Tier A (gate significant: 95% CI excludes zero and R² gain > 0.01, probes clear, held-out R² ≥ 0.60; classification organs qualify by AUROC ≥ 0.80). A tier means the interaction structure is statistically real on held-out scenarios. When the atlas was extended from eight organs to 30, all 22 added organs reached Tier A as well, and the Turritopsis jellyfish (organ 31) did too; the lowest held-out R² is the neural stem cell ('+fmt(DATA.organs.find(o=>o.slug==='neural_stem_cell').headline_metrics.evolved_r2)+' on the logit of neuron probability, which is nearly bimodal) and the smallest gate gain is the vascular endothelium (Δ = '+fmt(DATA.organs.find(o=>o.slug==='vascular_endothelium').gate.delta_mean,3)+', 95 % CI '+fmt(DATA.organs.find(o=>o.slug==='vascular_endothelium').gate.ci_low,3)+'–'+fmt(DATA.organs.find(o=>o.slug==='vascular_endothelium').gate.ci_high,3)+'). One new organ — the articular chondrocyte — has a near-exact log-ratio structure and a narrow conformal interval (q̂ '+fmt(DATA.organs.find(o=>o.slug==='chondrocyte_cartilage').conformal.q_hat,3)+') that covered '+pct(DATA.organs.find(o=>o.slug==='chondrocyte_cartilage').conformal.coverage_test,0)+' of held-out cells. An earlier pass also corrected a sign-projection bug in the twin; all prior baselines were re-estimated from the corrected prior and are the numbers shown here.')),
+      el('div',{class:'step'}, el('h4',null,'Evidence tiers'), el('p',null, (()=>{
+        const os = DATA.organs, bms = os.filter(o=>o.benchmark && o.benchmark.headline);
+        const nT = k=>os.filter(o=>o.tier===k).length;
+        const libEq = os.filter(o=>o.library_tier===o.tier).length;
+        const evR2s = os.map(o=>o.headline_metrics.evolved_r2).filter(v=>v!=null);
+        const lowLib = os.slice().sort((a,b)=>a.headline_metrics.evolved_r2-b.headline_metrics.evolved_r2)[0];
+        const gd = os.map(o=>({o, d:o.gate.delta_mean, lo:o.gate.ci_low, hi:o.gate.ci_high}));
+        const minG = gd.slice().sort((a,b)=>a.d-b.d)[0];
+        const sigN = os.filter(o=>o.gate.significant).length;
+        const ch = os.find(o=>o.slug==='chondrocyte_cartilage');
+        const Bs = bms.map(o=>o.benchmark.headline.B);
+        const beat = bms.filter(o=>o.benchmark.headline.B > o.benchmark.headline.prior_B).length;
+        const beatBl = bms.filter(o=>{const b=o.benchmark.headline.baselines_B||{}; const vs=Object.values(b).filter(v=>v!=null); return vs.length && o.benchmark.headline.B > Math.max(...vs);}).length;
+        return nT('A')+' of '+os.length+' organs reach Tier A on the frozen benchmark (gate significant, probes clear, headline B ≥ 0.60, worst scored regime R² ≥ 0, extrapolation R² ≥ 0.60, auxiliary ρ ≥ 0.60); '+nT('B')+' are Tier B (gate improved but an absolute bar missed), '+nT('C')+' Tier C and '+nT('D')+' Tier D. Under the library-split rule '+os.filter(o=>o.library_tier==='A').length+' organs were Tier A. The difference is the point of the benchmark: the library-split number measured interpolation inside the distribution that produced the training data (30 % random tail; held-out R² '+fmt(Math.min(...evR2s),2)+'–'+fmt(Math.max(...evR2s),2)+' across the 31 organs after the verifier upgrade: '+libEq+' organs hold the same tier under both rules), whereas B (range '+fmt(Math.min(...Bs),2)+' to '+fmt(Math.max(...Bs),2)+'; the twin beats its prior on B in '+beat+' of '+bms.length+' organs and the strongest black-box baseline in '+beatBl+') averages R² over out-of-distribution regimes, and a twin that is worse than the mean predictor on a disease or corner regime pays for it. The lowest library-split R² is the '+lowLib.title.replace(/^Virtual /,'')+' ('+fmt(lowLib.headline_metrics.evolved_r2)+') and the smallest library-split gate gain is the '+minG.o.title.replace(/^Virtual /,'')+' (Δ = '+fmt(minG.d,3)+', 95 % CI '+fmt(minG.lo,3)+'–'+fmt(minG.hi,3)+'); the library-split gate is significant on '+sigN+' of '+os.length+' organs. The articular chondrocyte has a near-exact log-ratio structure and a narrow conformal interval (q̂ '+fmt(ch.conformal.q_hat,3)+') that covered '+pct(ch.conformal.coverage_test,0)+' of held-out cells. An earlier pass also corrected a sign-projection bug in the twin; all prior baselines were re-estimated from the corrected prior and are the numbers shown here.';})())),
       el('div',{class:'step'}, el('h4',null,'Reproducibility'), el('p',null,'Every number on this site is regenerated by running each organ’s run_rsi.py; seeds are fixed; the full RSI history, theta vectors and bootstrap ensembles are in each organ’s results/rsi_result.json.'))
     )));
 }
@@ -1484,7 +1584,7 @@ function renderOrgan(app, o){
         el('div',{class:'verdict'},
           el('div',{class:'tier'},
             el('span',{class:'tier-badge '+o.tier}, o.tier),
-            el('div',null, el('div',{style:'font-weight:600'}, 'Evidence tier '+o.tier), el('div',{class:'tiny'}, 'verifier-gated RSI · held-out scenarios'))
+            el('div',null, el('div',{style:'font-weight:600'}, 'Evidence tier '+o.tier), el('div',{class:'tiny'}, (o.benchmark && o.library_tier ? ('benchmark-gated tier '+o.tier+' · library-split tier '+o.library_tier) : 'verifier-gated RSI · held-out scenarios')))
           ),
           el('div',{class:'gate-grid'},
             el('div',{class:'gate-cell'}, el('div',{class:'v'}, fmt(hm.baseline_r2)), el('div',{class:'l'}, 'prior R² (held-out'+(o.slug==='cardiomyocyte'?', log-hazard':(o.slug==='neural_stem_cell'?', logit-prob':''))+')')),
@@ -1496,7 +1596,7 @@ function renderOrgan(app, o){
             el('div',{class:'probe'}, el('span',null,'Label-permutation probe'), el('span',{class: o.probes.permutation_pass_rate<=0.10?'ok':'no'}, pct(o.probes.permutation_pass_rate,0)+' false pass · '+(o.probes.permutation_pass_rate<=0.10?'clear':'FAILED'))),
             el('div',{class:'probe'}, el('span',null,'Leakage probe (shuffled-train refit)'), el('span',{class: o.probes.leakage_flag?'no':'ok'}, o.probes.leakage_flag?'FLAGGED':'clear (Δ '+fmt(o.probes.leakage_delta,3)+')')),
             el('div',{class:'probe'}, el('span',null,'Scenarios (train / dev / test)'), el('span',{class:'mono'}, [Math.round(o.data.n_scenarios*0.55), Math.round(o.data.n_scenarios*0.15), Math.round(o.data.n_scenarios*0.30)].join(' / '))),
-            el('div',{class:'probe'}, el('span',null,'Verifier inside the loop'), el('span',{class:'mono'}, ((o.rsi_ops||{}).verifier==='kfold_cv'? ((o.rsi_ops.cv_folds||5)+'-fold CV' + (((o.rsi_ops||{}).cv_repeats||1)>1? ' × '+o.rsi_ops.cv_repeats+' repeats':'') + ' on '+Math.round(o.data.n_scenarios*0.7).toLocaleString()+' train+dev scenarios · test untouched') : 'dev split · test untouched'))),
+            el('div',{class:'probe'}, el('span',null,'Verifier inside the loop'), el('span',{class:'mono'}, ((o.rsi_ops||{}).verifier==='regime_group_cv'? ('12 block-grouped folds per repeat (10 PC-quantile blocks in 2 orientations + 2 synthetic corner folds), 2 repeats, on '+Math.round(o.data.n_scenarios*0.7).toLocaleString()+' train+dev scenarios · CVaR objective · test untouched') : ((o.rsi_ops||{}).verifier==='kfold_cv'? ((o.rsi_ops.cv_folds||5)+'-fold CV' + (((o.rsi_ops||{}).cv_repeats||1)>1? ' × '+o.rsi_ops.cv_repeats+' repeats':'') + ' on '+Math.round(o.data.n_scenarios*0.7).toLocaleString()+' train+dev scenarios · test untouched') : 'dev split · test untouched')))),
             (o.conformal&&o.conformal.coverage_test!=null)? el('div',{class:'probe'}, el('span',null,'90% cross-conformal interval'), el('span',{class:'mono'}, 'coverage on held-out test '+pct(o.conformal.coverage_test,0)+' · width ±'+fmt(o.conformal.q_hat,2))): null,
             el('div',{class:'probe'}, el('span',null,'Architecture genes kept'), el('span',{class:'mono'}, o.evolved.n_genes+' of '+o.n_inter_candidates+' named candidates'+(((o.dedupe||{}).n_unique&&o.dedupe.n_unique<o.dedupe.n_named)?' ('+o.dedupe.n_unique+' unique; '+o.dedupe.n_duplicates+' exact duplicates masked)':''))),
             ((o.sign_audit||{}).enabled)? el('div',{class:'probe'}, el('span',null,'Prior-sign audit (calibration folds)'), el('span',{class:'mono'}, ((o.sign_audit.released||[]).length? (o.sign_audit.released.length+' prior direction'+(o.sign_audit.released.length>1?'s':'')+' released: '+o.sign_audit.released.map(r=>r.axis+' ('+(r.prior_sign>0?'+':'−')+'→'+(r.learned_sign>0?'+':'−')+', '+Math.round(100*r.fold_agreement_opposite)+'% of folds)').join('; ')) : 'all '+o.sign_audit.kept+' non-zero prior directions confirmed'))): null,
@@ -1840,12 +1940,108 @@ function jellyfishProtocolCard(charts, o, c, P){
   })();
 }
 
+/* ---------- held-out multi-regime benchmark card (organ page) ---------- */
+function benchmarkCard(o, c){
+  const bm = o.benchmark; if(!bm || !bm.regimes) return null;
+  const h = bm.headline || {};
+  const card = el('div',{class:'chart-card wide bm-card'});
+  const pri = bm.prior || {};
+  const bl = bm.baselines || {};
+  const blNames = Object.keys(bl);
+  const regs = Object.keys(bm.regimes);
+  const order = ['iid_test','extrap','tail_high','tail_low','virtual_patient', ...regs.filter(n=>!['iid_test','extrap','tail_high','tail_low','virtual_patient'].includes(n))];
+  const kindColor = k => k==='iid_test' ? (isDark()?'#8f97a6':'#5f6672') : k==='extrap'||k==='virtual_patient' ? (isDark()?'#338ced':'#257de0') : k==='tail_high'||k==='tail_low'||k==='high'||k==='low' ? (isDark()?'#00b7e9':'#007ba0') : k==='regime_switch' ? (isDark()?'#e76624':'#f47230') : k==='intervention' ? (isDark()?'#00a888':'#00a888') : (isDark()?'#b476f7':'#6a4ce2');
+  const kindLabel = k => ({iid_test:'in-distribution', extrap:'extrapolation', tail_high:'tail', tail_low:'tail', high:'tail (high)', low:'tail (low)', virtual_patient:'wide shift', regime_switch:'disease regime', intervention:'intervention', protocol:'protocol'}[k]||k);
+  card.append(el('h4',null,'Held-out benchmark: the twin across regimes it never trained on'));
+  card.append(el('p',{class:'cap'}, 'Frozen suite of '+bm.n_benchmark+' scenarios in '+bm.n_regimes+' regimes (simulator ground truth, never seen by the search). Bars: evolved twin R² per regime; dark tick: sign-constrained prior; hollow dot: best black-box baseline ('+(blNames.join(', ')||'none')+'); grey rule at 0. Coloured by regime kind. Faded rows are saturated (simulator gold collapsed onto a floor or ceiling, sd < 10 % of the iid spread): R² is undefined there and the bar shows bulk-scale skill 1 − MSE/var(iid) instead; saturated rows are excluded from B, the gate and the probes. The headline benchmark score B = ½·R²(iid) + ½·mean(R² over the other regimes).'));
+  // chips
+  const chips = el('div',{class:'bm-chips'});
+  const chip = (v, l) => el('span',{class:'chip'}, el('b',null,v), ' '+l);
+  chips.append(chip(fmt(h.B), 'benchmark B'), chip(fmt(h.r2_iid), 'R² iid'), chip(fmt(h.r2_mean_non_iid), 'mean R² other regimes'), chip(fmt(h.r2_extrap), 'R² extrapolation'), chip(fmt(h.r2_worst), 'worst regime R²'),
+    chip(h.aux_best_spearman!=null?fmt(h.aux_best_spearman,2):'–', 'auxiliary read-out ρ (multi-output OOD)'), chip(bm.prior && bm.prior.r2_iid!=null?fmt(h.prior_B):'–', 'prior B'), chip((h.baselines_B&&blNames.length)?fmt(Math.max(...blNames.map(k=>h.baselines_B[k]))):'–', 'best baseline B'));
+  card.append(chips);
+  // regime bar chart
+  const W=680, rowH=24, top=8, bot=24, m={l:250,r:64};
+  const H = top + order.length*rowH + bot; const pw = W-m.l-m.r;
+  const s = svg('svg',{viewBox:`0 0 ${W} ${H}`, role:'img','aria-label':'twin R² by benchmark regime'});
+  const X = v => m.l + pw*Math.max(0, Math.min(1, v));
+  [0,0.25,0.5,0.75,1].forEach(t=>{ s.append(svg('line',{x1:X(t),x2:X(t),y1:top,y2:H-bot,stroke:t===0?'var(--axis)':'var(--grid)'})); s.append(svg('text',{x:X(t),y:H-7,'text-anchor':'middle','font-size':11,fill:'var(--ink-3)'}, t.toFixed(2))); });
+  const tip = $('#tip');
+  order.forEach((n,k)=>{
+    const r = bm.regimes[n]; if(!r) return;
+    const pr = (bm.prior_regimes||{})[n]||{};
+    const yy = top + k*rowH + rowH/2;
+    const kind = (bm.regime_full||{})[n] ? bm.regime_full[n].kind : r.kind;
+    s.append(svg('text',{x:m.l-10,y:yy+4,'text-anchor':'end','font-size':11.5,fill:'var(--ink-2)'}, n.replace(/^regime_switch_/,'↯ ').replace(/^intervention_/,'Rx ')));
+    const sat = r.saturated || r.r2==null || isNaN(r.r2);
+    if(sat){
+      const bk = Math.max(-0.05, Math.min(1, r.r2_bulk!=null?r.r2_bulk:0));
+      s.append(svg('rect',{x:X(0), y:yy-6, width:Math.max(1, X(bk)-X(0)), height:12, rx:3, fill:kindColor(kind), opacity:.35}));
+      s.append(svg('text',{x:m.l-118,y:yy+4,'font-size':10,fill:'var(--ink-3)'}, 'saturated · bulk R² '+fmt(r.r2_bulk,2)));
+    } else {
+      const r2 = Math.max(0, Math.min(1, r.r2));
+      s.append(svg('rect',{x:X(0), y:yy-6, width:Math.max(1, X(r2)-X(0)), height:12, rx:3, fill:kindColor(kind), opacity:.9}));
+    }
+    if(pr.r2!=null && !sat) s.append(svg('line',{x1:X(Math.max(0,Math.min(1,pr.r2))),x2:X(Math.max(0,Math.min(1,pr.r2))),y1:yy-8,y2:yy+8,stroke:'var(--ink)','stroke-width':2.2}));
+    let best=null, bestK=null;
+    blNames.forEach(b=>{ const v=((bl[b].regimes_r2||{})[n]); if(v!=null && (best==null || v>best)){ best=v; bestK=b; } });
+    if(best!=null && !sat) s.append(svg('circle',{cx:X(Math.max(0,Math.min(1,best))), cy:yy, r:3.6, fill:'none', stroke:'var(--ink-2)','stroke-width':1.4}));
+    s.append(svg('text',{x:W-m.r+8,y:yy+4,'font-size':11,fill:'var(--ink-2)'}, sat?'—':fmt(r.r2,2)));
+    const hit = svg('rect',{x:0,y:yy-rowH/2,width:W,height:rowH,fill:'transparent',style:'cursor:default'});
+    hit.addEventListener('pointerenter', ev=>{ tip.innerHTML=''; tip.append(el('div',{class:'tl',style:'margin-bottom:3px'}, n+' · '+kindLabel(kind)+' · n='+r.n)); const desc=(bm.regime_full||{})[n]; if(desc&&desc.description) tip.append(el('div',{class:'tip-row',style:'max-width:320px;white-space:normal'}, desc.description));
+      [['Twin R²', r.r2],['bulk R² (1 − MSE/var iid)', r.r2_bulk],['Prior R²', pr.r2],['Spearman ρ', r.spearman],['raw-scale ρ', r.raw_spearman],['90% coverage', r.coverage90], ...blNames.map(b=>[b+' R²', (bl[b].regimes_r2||{})[n]])].forEach(([nm,vv])=>{ if(vv==null) return; const rr=el('div',{class:'tip-row'}); rr.append(el('span',null,nm)); rr.append(el('span',{class:'tv'}, String(typeof vv==='number'?vv.toFixed(3):vv))); tip.append(rr); }); tip.style.opacity=1; });
+    hit.addEventListener('pointerleave', ()=>{ tip.style.opacity=0; });
+    s.append(hit);
+  });
+  card.append(s);
+  // legend row
+  const lg = el('div',{class:'legend'});
+  [['in-distribution','iid_test'],['extrapolation','extrap'],['tail / wide shift','tail_high'],['disease regime','regime_switch'],['intervention','intervention']].forEach(([nm,k])=>lg.append(el('span',null, el('span',{class:'dot', style:`background:${kindColor(k)}`}), nm)));
+  lg.append(el('span',null, el('span',{class:'key', style:'background:var(--ink);width:10px;height:2.5px;border-radius:1px'}), 'prior'));
+  lg.append(el('span',null, el('span',{class:'key', style:'background:transparent;border:1.4px solid var(--ink-2);width:8px;height:8px;border-radius:50%'}), 'best baseline'));
+  card.append(lg);
+  // multi-output + decisions
+  const aux = bm.auxiliary_detail || bm.auxiliary || {};
+  const auxN = Object.keys(aux);
+  if(auxN.length || (bm.decisions && Object.keys(bm.decisions).length) || bm.protocols){
+    const row = el('div',{class:'bm-sub'});
+    if(auxN.length){
+      const box = el('div',{class:'step'}, el('h4',null,'Multi-output OOD'), el('p',null,'The twin was trained on one target only. These read-outs are other simulator variables scored with a fixed monotone link (orientation fixed on the calibration pool; no benchmark fitting). ρ = Spearman rank agreement over the whole suite.'));
+      const tb = el('table',{class:'bm-tab'}, el('thead',null, el('tr',null, ['read-out','ρ all','ρ non-iid','R² isotonic'].map(t=>el('th',null,t)))));
+      const tbody = el('tbody'); auxN.forEach(n=>{ const a=aux[n]; tbody.append(el('tr',null, el('td',null,n), el('td',null,fmt(a.spearman_all,3)), el('td',null,fmt(a.spearman_noniid,3)), el('td',null,a.r2_iso_all!=null?fmt(a.r2_iso_all,3):'–'))); });
+      tb.append(tbody); box.append(tb); row.append(box);
+    }
+    if(bm.decisions && Object.keys(bm.decisions).length){
+      const decN = Object.keys(bm.decisions).filter(n=>n!=='extreme_top_decile');
+      const box = el('div',{class:'step'}, el('h4',null,'Decision endpoints'), el('p',null,'AUROC of the twin’s raw-scale prediction at the simulator’s own threshold (prevalence in brackets).'));
+      const tb = el('table',{class:'bm-tab'}, el('thead',null, el('tr',null, ['endpoint','AUROC all','AUROC iid','prevalence'].map(t=>el('th',null,t)))));
+      const tbody = el('tbody'); decN.forEach(n=>{ const d=bm.decisions[n]; tbody.append(el('tr',null, el('td',null,n), el('td',null,fmt(d.auroc_all,3)), el('td',null,fmt(d.auroc_iid,3)), el('td',null,pct(d.prevalence,0)))); });
+      if(!decN.length) decN.push('x');
+      tb.append(tbody); box.append(tb); row.append(box);
+    }
+    if(row.childNodes.length) card.append(row);
+  }
+  if(bm.protocols){
+    const P = bm.protocols; const names = Object.keys(P.predicted||{});
+    const box = el('div',{class:'step bm-proto'}, el('h4',null,'Protocol-replay read-out (13 named protocols)'), el('p',null,'The twin’s raw-scale prediction of rejuvenated polyp tissue vs the simulator executed under each named protocol. Spearman ρ '+fmt(P.spearman,3)+' (washout protocols only: '+fmt(P.spearman_washout,3)+'); top-3 overlap '+Math.round(100*(P.top3_overlap||0))+'%; rejuvenated-vs-arrested AUROC '+fmt(P.rejuvenated_auroc,3)+'.'));
+    const tb = el('table',{class:'bm-tab'}, el('thead',null, el('tr',null, ['protocol','simulated (G)','twin prediction'].map(t=>el('th',null,t)))));
+    const tbody = el('tbody'); names.forEach(n=>{ tbody.append(el('tr',null, el('td',null,n), el('td',null,fmt(P.simulated[n],3)), el('td',null,fmt(P.predicted[n],3)))); });
+    tb.append(tbody); box.append(tb); card.append(box);
+  }
+  if(bm.gate){
+    const g = bm.gate, tc = bm.tier_criteria||{};
+    card.append(el('p',{class:'cap', style:'margin-top:10px'}, 'Benchmark gate (paired bootstrap of per-scenario loss over the whole suite): Δ '+fmt(g.delta_mean,4)+', 95 % CI ['+fmt(g.ci_low,4)+', '+fmt(g.ci_high,4)+']. Benchmark-decided tier '+(bm.tier||'–')+' (improved: '+(tc.improved?'yes':'no')+'; probes clear: '+(tc.probes_ok?'yes':'no')+'; extrapolation R² ≥ 0.60: '+(tc.extrap_ok==null?'n/a':(tc.extrap_ok?'yes':'no'))+'; auxiliary ρ ≥ 0.60: '+(tc.aux_ok?'yes':'no')+'; B ≥ 0.60: '+(tc.b_ok==null?'n/a':(tc.b_ok?'yes':'no'))+'; worst regime R² ≥ 0: '+(tc.worst_ok==null?'n/a':(tc.worst_ok?'yes':'no'))+'). B < 0 forces Tier D. Library-split tier (the earlier protocol): '+(o.library_tier||'–')+'.'));
+  }
+  return card;
+}
+
 function chartsSection(o, c){
   const sec = el('section',{style:'padding-top:6px'}, el('div',{class:'wrap'}));
   const charts = el('div',{class:'charts'});
   sec.firstChild.append(charts);
   const slug=o.slug, cv=o.curves||{}, ex=o.extras||{};
   const P = pal();
+  const bmCard = benchmarkCard(o, c); if(bmCard) charts.append(bmCard);
 
   // card with title + caption + optional legend + host; rerenders on legend toggle
   const makeCard = (title, cap, wide, legendItems) => {
@@ -2067,7 +2263,7 @@ function chartsSection(o, c){
   {
     const ms = (o.milestones||[]).filter(m=>m.gen>0);
     const passSplit = (o.passes&&o.passes.length>1)? o.passes[0].generations : 0;
-    const card = addLine('Verifier-gated evolution (2 × 5-fold CV on train + dev)', 'Best cross-validated R² after each generation (the test split is never seen during the loop). Dashed line: sign-constrained linear prior (after the sign audit). Filled ★ markers: milestones — each rise of ≥ +0.01 in best CV R² over the previous milestone ('+ms.length+' in this record).'+(passSplit? ' Vertical rule at generation '+passSplit+': the second pass resumes from the architecture the first pass kept (weights refitted) and carries on to generation '+Math.max(...gx)+'.':'')+' Final held-out R²: prior '+fmt(o.headline_metrics.baseline_r2)+' → evolved '+fmt(o.headline_metrics.evolved_r2)+'.', {
+    const card = addLine('Verifier-gated evolution (12 block-grouped folds + 2 synthetic corner folds on train + dev)', 'Best cross-validated R² after each generation (the test split is never seen during the loop). Dashed line: sign-constrained linear prior (after the sign audit). Filled ★ markers: milestones — each rise of ≥ +0.01 in best CV R² over the previous milestone ('+ms.length+' in this record).'+(passSplit? ' Vertical rule at generation '+passSplit+': the second pass resumes from the architecture the first pass kept (weights refitted) and carries on to generation '+Math.max(...gx)+'.':'')+' Final held-out R²: prior '+fmt(o.headline_metrics.baseline_r2)+' → evolved '+fmt(o.headline_metrics.evolved_r2)+'.', {
       series: [{name:'Evolved twin (CV R²)', x:gx, y:gy, color:c}, {name:'Prior (CV R²)', x:[0, Math.max(...gx)], y:[o.history_base_dev, o.history_base_dev], color: isDark()?'#a3aab6':'#5f6672', dash:'6 4'}],
       xLabel:'RSI generation', yLabel:'Cross-validated R²', xFmt:v=>'gen '+Math.round(v), yFmt:v=>v.toFixed(3), yTickFmt:v=>v.toFixed(2), height:280
     });

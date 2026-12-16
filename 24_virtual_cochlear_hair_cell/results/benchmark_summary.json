@@ -1,0 +1,519 @@
+{
+ "headline": {
+  "B": 0.9221684135189593,
+  "r2_iid": 0.9757510452239221,
+  "r2_mean_non_iid": 0.8685857818139965,
+  "r2_extrap": 0.9660656804138871,
+  "r2_worst": 0.5412458218201287,
+  "worst_regime": "intervention_antioxidant",
+  "aux_best_spearman": 0.598064478546289,
+  "prior_B": 0.010173789744243822,
+  "prior_r2_iid": 0.6206678711615201,
+  "prior_r2_extrap": -0.8067684951382494,
+  "baselines_B": {
+   "ridge_linear": 0.03540312004157986,
+   "hist_gb": 0.6793038322193814,
+   "mlp": 0.8698510974082321
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": -0.7156323096203712,
+   "hist_gb": 0.6309895826173255,
+   "mlp": 0.7087552000630455
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.6193127036609944,
+   "hist_gb": 0.8388156250888582,
+   "mlp": 0.9575958726735451
+  }
+ },
+ "tier": "B",
+ "gate": {
+  "delta_mean": 0.7192112940923068,
+  "ci_low": 0.6684589813697603,
+  "ci_high": 0.7719685353294946,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.8681818181818182,
+  "significant": true,
+  "n": 2200,
+  "n_saturated_excluded": 540
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.4022456696481689,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.9221684135189593,
+  "worst_ok": true,
+  "worst_r2": 0.5412458218201287,
+  "extrap_ok": true,
+  "aux_ok": false,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.9757510452239221,
+   "rmse": 0.17353457835965866,
+   "mae": 0.14284394341275639,
+   "spearman": 0.8986349960808824,
+   "raw_spearman": 0.8986349960808824,
+   "coverage90": 0.8944444444444445,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.9757510452239221,
+   "y_sd": 1.1143959193413993
+  },
+  "extrap": {
+   "r2": 0.9660656804138871,
+   "rmse": 0.17590044490398632,
+   "mae": 0.10784606252324774,
+   "spearman": 0.3250792385952484,
+   "raw_spearman": 0.32719995696754656,
+   "coverage90": 0.9125,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.9750853466170414,
+   "y_sd": 0.9548768514525362
+  },
+  "tail_high": {
+   "r2": 0.9733445780987586,
+   "rmse": 0.22522943505497756,
+   "mae": 0.17130217858077593,
+   "spearman": 0.9705680654178024,
+   "raw_spearman": 0.9705680654178024,
+   "coverage90": 0.8291666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.9591519556763031,
+   "y_sd": 1.3795338680453
+  },
+  "tail_low": {
+   "r2": 0.9759309986073474,
+   "rmse": 0.14307019294165493,
+   "mae": 0.1043359775757958,
+   "spearman": 0.3480944956303563,
+   "raw_spearman": 0.34835587423392766,
+   "coverage90": 0.9291666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.9835176436495371,
+   "y_sd": 0.9221894017952207
+  },
+  "virtual_patient": {
+   "r2": 0.9744898087719573,
+   "rmse": 0.1743810386559427,
+   "mae": 0.1321765538129478,
+   "spearman": 0.6902836854806507,
+   "raw_spearman": 0.6902836854806507,
+   "coverage90": 0.9,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.9755139070401322,
+   "y_sd": 1.091798273037948
+  },
+  "regime_switch_noise_trauma": {
+   "r2": NaN,
+   "rmse": 0.0342274372253936,
+   "mae": 0.027788804820067684,
+   "spearman": -0.14584194985441937,
+   "raw_spearman": -0.14584194985441937,
+   "coverage90": 1.0,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": true,
+   "r2_bulk": 0.9990566567658095,
+   "y_sd": 5.931018379040113e-07
+  },
+  "regime_switch_aminoglycoside": {
+   "r2": NaN,
+   "rmse": 0.0858213890433413,
+   "mae": 0.06882183051829995,
+   "spearman": -0.8639834562795148,
+   "raw_spearman": -0.8639834562795148,
+   "coverage90": 1.0,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": true,
+   "r2_bulk": 0.994069216746407,
+   "y_sd": 0.005036424828463323
+  },
+  "regime_switch_cisplatin": {
+   "r2": NaN,
+   "rmse": 0.13125528812212256,
+   "mae": 0.11598749593176128,
+   "spearman": -0.3921005792359846,
+   "raw_spearman": -0.3921005792359846,
+   "coverage90": 0.9777777777777777,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": true,
+   "r2_bulk": 0.9861275044866008,
+   "y_sd": 0.06800121159901988
+  },
+  "regime_switch_meniere_like": {
+   "r2": 0.7804378031719001,
+   "rmse": 0.141443077573046,
+   "mae": 0.12823096829611136,
+   "spearman": 0.07669989814500447,
+   "raw_spearman": 0.07669989814500447,
+   "coverage90": 0.9944444444444445,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9838904144178627,
+   "y_sd": 0.30185815523626036
+  },
+  "intervention_antioxidant": {
+   "r2": 0.5412458218201287,
+   "rmse": 0.5471697506847372,
+   "mae": 0.46994164766181046,
+   "spearman": 0.9102009321275348,
+   "raw_spearman": 0.9102009321275348,
+   "coverage90": 0.34444444444444444,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.7589178066067482,
+   "y_sd": 0.8078524823887145
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_noise_trauma": {
+   "kind": "regime_switch",
+   "description": "acoustic trauma: high noise and ROS, stereocilia and tip-link damage, synaptopathy",
+   "n": 180
+  },
+  "regime_switch_aminoglycoside": {
+   "kind": "regime_switch",
+   "description": "aminoglycoside ototoxicity: high drug and ROS, low MET conductance, hair-cell loss",
+   "n": 180
+  },
+  "regime_switch_cisplatin": {
+   "kind": "regime_switch",
+   "description": "cisplatin ototoxicity: high cisplatin, low endocochlear potential, ROS high",
+   "n": 180
+  },
+  "regime_switch_meniere_like": {
+   "kind": "regime_switch",
+   "description": "endolymphatic hydrops-like: low endocochlear potential, low connexin26, low calcium",
+   "n": 180
+  },
+  "intervention_antioxidant": {
+   "kind": "intervention",
+   "description": "antioxidant / steroid rescue: ROS low, noise low, prestin and support cells restored",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.6206678711615201,
+   "spearman": 0.9167018390596176,
+   "r2_bulk": 0.6206678711615201
+  },
+  "extrap": {
+   "r2": -0.8067684951382494,
+   "spearman": 0.5811224261884613,
+   "r2_bulk": -0.32653347256271403
+  },
+  "tail_high": {
+   "r2": 0.6941973397880647,
+   "spearman": 0.927963159082623,
+   "r2_bulk": 0.5313733669299066
+  },
+  "tail_low": {
+   "r2": 0.26963395785628674,
+   "spearman": 0.6810191772348431,
+   "r2_bulk": 0.4998482414577975
+  },
+  "virtual_patient": {
+   "r2": 0.47495836372697553,
+   "spearman": 0.8592145696973906,
+   "r2_bulk": 0.4960359881798979
+  },
+  "regime_switch_noise_trauma": {
+   "r2": NaN,
+   "spearman": 0.5621264030782843,
+   "r2_bulk": -1.4894840701150356
+  },
+  "regime_switch_aminoglycoside": {
+   "r2": NaN,
+   "spearman": 0.8861117112668087,
+   "r2_bulk": -0.164808765750718
+  },
+  "regime_switch_cisplatin": {
+   "r2": NaN,
+   "spearman": 0.9128697387779459,
+   "r2_bulk": 0.4742661652532483
+  },
+  "regime_switch_meniere_like": {
+   "r2": -3.6621184278622527,
+   "spearman": 0.9277138183277261,
+   "r2_bulk": 0.6579338479360031
+  },
+  "intervention_antioxidant": {
+   "r2": -0.5718244884090198,
+   "spearman": 0.7952694013189707,
+   "r2_bulk": 0.17398268327859134
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.6193127036609944,
+    "r2_mean_non_iid": -0.5485064635778347,
+    "r2_worst": -3.4055351889574004,
+    "worst_regime": "regime_switch_meniere_like",
+    "r2_extrap": -0.7156323096203712,
+    "r2_tail_high": 0.687819457317483,
+    "r2_tail_low": 0.2896714028333708,
+    "r2_virtual_patient": 0.4812688928820581,
+    "drop_delta_r2": 1.3349450132813656,
+    "headline_B": 0.03540312004157986,
+    "spearman_mean_non_iid": 0.7977148834219343,
+    "raw_spearman_mean": 0.8066220996673523,
+    "raw_spearman_iid": 0.9183326935430045,
+    "n_regimes_scored": 6,
+    "n_saturated": 3,
+    "saturated_regimes": [
+     "regime_switch_noise_trauma",
+     "regime_switch_aminoglycoside",
+     "regime_switch_cisplatin"
+    ],
+    "r2_bulk_mean_saturated": -0.3548552857579142
+   },
+   "regimes_r2": {
+    "iid_test": 0.6193127036609944,
+    "extrap": -0.7156323096203712,
+    "tail_high": 0.687819457317483,
+    "tail_low": 0.2896714028333708,
+    "virtual_patient": 0.4812688928820581,
+    "regime_switch_noise_trauma": NaN,
+    "regime_switch_aminoglycoside": NaN,
+    "regime_switch_cisplatin": NaN,
+    "regime_switch_meniere_like": -3.4055351889574004,
+    "intervention_antioxidant": -0.6286310359221488
+   },
+   "regimes_bulk": {
+    "iid_test": 0.6193127036609944,
+    "extrap": -0.25962108119853977,
+    "tail_high": 0.5215995945688875,
+    "tail_low": 0.5135698040219141,
+    "virtual_patient": 0.5020931832097592,
+    "regime_switch_noise_trauma": -1.4454465323293682,
+    "regime_switch_aminoglycoside": -0.14165517670144068,
+    "regime_switch_cisplatin": 0.5225358517570661,
+    "regime_switch_meniere_like": 0.6767597191733721,
+    "intervention_antioxidant": 0.1441299915213221
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.8388156250888582,
+    "r2_mean_non_iid": 0.5197920393499047,
+    "r2_worst": 0.09258107477094779,
+    "worst_regime": "intervention_antioxidant",
+    "r2_extrap": 0.6309895826173255,
+    "r2_tail_high": 0.802334515347356,
+    "r2_tail_low": 0.6398352422958498,
+    "r2_virtual_patient": 0.7745592553994245,
+    "drop_delta_r2": 0.2078260424715327,
+    "headline_B": 0.6793038322193814,
+    "spearman_mean_non_iid": 0.8103566644858197,
+    "raw_spearman_mean": 0.7489052941436256,
+    "raw_spearman_iid": 0.9458439348841337,
+    "n_regimes_scored": 6,
+    "n_saturated": 3,
+    "saturated_regimes": [
+     "regime_switch_noise_trauma",
+     "regime_switch_aminoglycoside",
+     "regime_switch_cisplatin"
+    ],
+    "r2_bulk_mean_saturated": 0.9712721308105453
+   },
+   "regimes_r2": {
+    "iid_test": 0.8388156250888582,
+    "extrap": 0.6309895826173255,
+    "tail_high": 0.802334515347356,
+    "tail_low": 0.6398352422958498,
+    "virtual_patient": 0.7745592553994245,
+    "regime_switch_noise_trauma": NaN,
+    "regime_switch_aminoglycoside": NaN,
+    "regime_switch_cisplatin": NaN,
+    "regime_switch_meniere_like": 0.17845256566852485,
+    "intervention_antioxidant": 0.09258107477094779
+   },
+   "regimes_bulk": {
+    "iid_test": 0.8388156250888582,
+    "extrap": 0.7290717257359527,
+    "tail_high": 0.6970879505013492,
+    "tail_low": 0.7533606075086229,
+    "virtual_patient": 0.7836095002234507,
+    "regime_switch_noise_trauma": 0.9852218630979804,
+    "regime_switch_aminoglycoside": 0.9853046935122269,
+    "regime_switch_cisplatin": 0.9432898358214287,
+    "regime_switch_meniere_like": 0.9397219152734658,
+    "intervention_antioxidant": 0.5231377604260354
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.9575958726735451,
+    "r2_mean_non_iid": 0.7821063221429192,
+    "r2_worst": 0.5110945116593155,
+    "worst_regime": "intervention_antioxidant",
+    "r2_extrap": 0.7087552000630455,
+    "r2_tail_high": 0.9412423054744115,
+    "r2_tail_low": 0.8690163832388185,
+    "r2_virtual_patient": 0.9120021178906773,
+    "drop_delta_r2": 0.24884067261049958,
+    "headline_B": 0.8698510974082321,
+    "spearman_mean_non_iid": 0.6738547372731033,
+    "raw_spearman_mean": 0.46016172506788483,
+    "raw_spearman_iid": 0.8862751471357005,
+    "n_regimes_scored": 6,
+    "n_saturated": 3,
+    "saturated_regimes": [
+     "regime_switch_noise_trauma",
+     "regime_switch_aminoglycoside",
+     "regime_switch_cisplatin"
+    ],
+    "r2_bulk_mean_saturated": 0.9881980156894183
+   },
+   "regimes_r2": {
+    "iid_test": 0.9575958726735451,
+    "extrap": 0.7087552000630455,
+    "tail_high": 0.9412423054744115,
+    "tail_low": 0.8690163832388185,
+    "virtual_patient": 0.9120021178906773,
+    "regime_switch_noise_trauma": NaN,
+    "regime_switch_aminoglycoside": NaN,
+    "regime_switch_cisplatin": NaN,
+    "regime_switch_meniere_like": 0.7505274145312463,
+    "intervention_antioxidant": 0.5110945116593155
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9575958726735451,
+    "extrap": 0.786167416099073,
+    "tail_high": 0.9099568966031745,
+    "tail_low": 0.910302940603539,
+    "virtual_patient": 0.9155347640345507,
+    "regime_switch_noise_trauma": 0.9874162941718748,
+    "regime_switch_aminoglycoside": 0.990279363467185,
+    "regime_switch_cisplatin": 0.9868983894291954,
+    "regime_switch_meniere_like": 0.9816958473541216,
+    "intervention_antioxidant": 0.743072841409725
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.6206678711615201,
+  "r2_mean_non_iid": -0.6003202916730325,
+  "r2_worst": -3.6621184278622527,
+  "worst_regime": "regime_switch_meniere_like",
+  "r2_extrap": -0.8067684951382494,
+  "r2_tail_high": 0.6941973397880647,
+  "r2_tail_low": 0.26963395785628674,
+  "r2_virtual_patient": 0.47495836372697553,
+  "drop_delta_r2": 1.4274363662997696,
+  "headline_B": 0.010173789744243822,
+  "spearman_mean_non_iid": 0.7953837586416692,
+  "raw_spearman_mean": 0.8044359611272522,
+  "raw_spearman_iid": 0.9167018390596176,
+  "n_regimes_scored": 6,
+  "n_saturated": 3,
+  "saturated_regimes": [
+   "regime_switch_noise_trauma",
+   "regime_switch_aminoglycoside",
+   "regime_switch_cisplatin"
+  ],
+  "r2_bulk_mean_saturated": -0.39334222353750176
+ },
+ "auxiliary": {
+  "met": {
+   "orientation": 1.0,
+   "spearman_cal": 0.8559436974411788,
+   "spearman_all": 0.5758238409885241,
+   "spearman_iid": 0.8657663305677673,
+   "spearman_noniid": 0.4249920995460786,
+   "r2_iso_all": 0.829598393705417
+  },
+  "motor": {
+   "orientation": 1.0,
+   "spearman_cal": 0.8938599675564753,
+   "spearman_all": 0.598064478546289,
+   "spearman_iid": 0.8981100786588452,
+   "spearman_noniid": 0.4433508756178267,
+   "r2_iso_all": 0.9989314522358981
+  },
+  "injury": {
+   "orientation": -1.0,
+   "spearman_cal": 0.6731719717871215,
+   "spearman_all": 0.5919003268807752,
+   "spearman_iid": 0.6788126520305787,
+   "spearman_noniid": 0.5351748150604928,
+   "r2_iso_all": 0.5502505162811058
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.9992170896454555,
+   "auroc_iid": 0.9975267081172066,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2740,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.6206678711615201,
+  "evolved_r2": 0.9757510452239221,
+  "gate_delta": 0.4409700761512031
+ }
+}

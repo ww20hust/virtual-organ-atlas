@@ -9,20 +9,20 @@
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9998825172048404,
-  "r2": 0.9998825172048404,
-  "rmse": 0.005213474626906225,
-  "mae": 0.0039154169844220306,
+  "score": 0.9997844811236569,
+  "r2": 0.9997844811236569,
+  "rmse": 0.007061269481318774,
+  "mae": 0.005727424205722463,
   "n_genes": 3,
   "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
-  "delta_mean": 0.059098810455756476,
-  "delta_median": 0.02582939688038487,
-  "ci_low": 0.05283026020341086,
-  "ci_high": 0.06605938348732276,
+  "delta_mean": 0.05907612924675406,
+  "delta_median": 0.025763191059788478,
+  "ci_low": 0.05280417332152331,
+  "ci_high": 0.06603137522463018,
   "p_one_sided": 0.0,
-  "frac_improved": 0.9930555555555556,
+  "frac_improved": 0.9833333333333333,
   "significant": true,
   "n": 720
  },
@@ -30,16 +30,16 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.726965174375469,
+  "leakage_delta": -0.6665371852454544,
   "leakage_flag": false
  },
  "active_interactions": [
   "log anabolic flux (synthesis)",
   "log catabolic flux (MMP + ADAMTS)",
-  "log mechanical load window"
+  "mechanical load window (sigmoid x overload penalty)"
  ],
- "spearman_all": 0.9999253237717576,
- "spearman_test": 0.9998902389858005,
+ "spearman_all": 0.999856085912515,
+ "spearman_test": 0.9998043013200257,
  "training": {
   "train": 1320,
   "dev": 360,

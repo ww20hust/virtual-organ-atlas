@@ -1,0 +1,524 @@
+{
+ "headline": {
+  "B": 0.49984699884438694,
+  "r2_iid": 0.947551415654266,
+  "r2_mean_non_iid": 0.05214258203450787,
+  "r2_extrap": 0.6865100915850861,
+  "r2_worst": -3.2148004929022296,
+  "worst_regime": "tail_low",
+  "aux_best_spearman": 0.9685465151703697,
+  "prior_B": 0.12335349493424613,
+  "prior_r2_iid": 0.9377263916975138,
+  "prior_r2_extrap": 0.37852916017264926,
+  "baselines_B": {
+   "ridge_linear": 0.09933091231042274,
+   "hist_gb": -2.4137861161550314,
+   "mlp": -0.15102434013431426
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": 0.37083821404530515,
+   "hist_gb": 0.5474946764914401,
+   "mlp": 0.6022908494969781
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.9378932335101057,
+   "hist_gb": 0.935051919489656,
+   "mlp": 0.959433633744358
+  }
+ },
+ "tier": "B",
+ "gate": {
+  "delta_mean": 0.9988698581090293,
+  "ci_low": 0.8690508485275134,
+  "ci_high": 1.13587545612994,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.6333333333333333,
+  "significant": true,
+  "n": 2640,
+  "n_saturated_excluded": 0
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.829502597674455,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": false,
+  "headline_B": 0.49984699884438694,
+  "worst_ok": false,
+  "worst_r2": -3.2148004929022296,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.947551415654266,
+   "rmse": 0.4275072431571094,
+   "mae": 0.3160792017243794,
+   "spearman": 0.9875369088858458,
+   "raw_spearman": 0.9875328893222015,
+   "coverage90": 0.8875,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.947551415654266,
+   "y_sd": 1.8667088738995343
+  },
+  "extrap": {
+   "r2": 0.6865100915850861,
+   "rmse": 1.7485461956149506,
+   "mae": 1.306207715092175,
+   "spearman": 0.9110957000526381,
+   "raw_spearman": 0.9152473417405138,
+   "coverage90": 0.3475,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.12259311659028127,
+   "y_sd": 3.122952136510239
+  },
+  "tail_high": {
+   "r2": 0.8000143287185361,
+   "rmse": 1.1204532639906521,
+   "mae": 0.8164215842829103,
+   "spearman": 0.882179743091175,
+   "raw_spearman": 0.881660179211387,
+   "coverage90": 0.5083333333333333,
+   "width90": null,
+   "n": 240,
+   "kind": "high",
+   "saturated": false,
+   "r2_bulk": 0.6397248496041913,
+   "y_sd": 2.5054994169920493
+  },
+  "tail_low": {
+   "r2": -3.2148004929022296,
+   "rmse": 0.9884148342737173,
+   "mae": 0.7825101050308593,
+   "spearman": 0.4468840685016455,
+   "raw_spearman": 0.544379948255379,
+   "coverage90": 0.48333333333333334,
+   "width90": null,
+   "n": 240,
+   "kind": "low",
+   "saturated": false,
+   "r2_bulk": 0.7196340129993658,
+   "y_sd": 0.48144950403066333
+  },
+  "virtual_patient": {
+   "r2": 0.7312563390892648,
+   "rmse": 1.140288296410522,
+   "mae": 0.8203245875657237,
+   "spearman": 0.8951431147228851,
+   "raw_spearman": 0.8956864552428937,
+   "coverage90": 0.5291666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.6268562689492181,
+   "y_sd": 2.1996093261808896
+  },
+  "regime_switch_high_ros": {
+   "r2": 0.8522215673148681,
+   "rmse": 0.7619594516267857,
+   "mae": 0.5354693106106648,
+   "spearman": 0.9652481075530643,
+   "raw_spearman": 0.9687413467687693,
+   "coverage90": 0.7,
+   "width90": null,
+   "n": 160,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.8333863659010213,
+   "y_sd": 1.9821035185930709
+  },
+  "regime_switch_sac_weak": {
+   "r2": 0.7753203995004418,
+   "rmse": 1.308069059693412,
+   "mae": 1.0121316898168478,
+   "spearman": 0.921251961398601,
+   "raw_spearman": 0.9212666524129246,
+   "coverage90": 0.43125,
+   "width90": null,
+   "n": 160,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.5089698464392689,
+   "y_sd": 2.759617254687761
+  },
+  "regime_switch_cohesin_loss": {
+   "r2": 0.8412395295212922,
+   "rmse": 0.7378608089244768,
+   "mae": 0.5736961548889623,
+   "spearman": 0.960432335972331,
+   "raw_spearman": 0.9604927887444374,
+   "coverage90": 0.6625,
+   "width90": null,
+   "n": 160,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.8437587505723116,
+   "y_sd": 1.8518391230424216
+  },
+  "intervention_antioxidant": {
+   "r2": -1.1190452503228125,
+   "rmse": 1.0868620099416018,
+   "mae": 0.8259091401761236,
+   "spearman": 0.735227223851944,
+   "raw_spearman": 0.7659417084357477,
+   "coverage90": 0.50625,
+   "width90": null,
+   "n": 160,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.6610031728415854,
+   "y_sd": 0.7466280353526685
+  },
+  "intervention_spindle_stabiliser": {
+   "r2": 0.1165667258061237,
+   "rmse": 0.982013638619936,
+   "mae": 0.7211423410780758,
+   "spearman": 0.6429659762227277,
+   "raw_spearman": 0.6510954333757414,
+   "coverage90": 0.5875,
+   "width90": null,
+   "n": 160,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.7232536797804673,
+   "y_sd": 1.0447939355673008
+  }
+ },
+ "regime_descriptions": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_high_ros": {
+   "kind": "regime_switch",
+   "description": "maternal-age oxidative stress: high ROS, high catastrophe, weaker error correction and cohesion",
+   "n": 160
+  },
+  "regime_switch_sac_weak": {
+   "kind": "regime_switch",
+   "description": "weak spindle checkpoint: low SAC and Aurora B, low tension sensitivity",
+   "n": 160
+  },
+  "regime_switch_cohesin_loss": {
+   "kind": "regime_switch",
+   "description": "cohesin loss: low cohesin protection, high merotelic and syntelic error rates",
+   "n": 160
+  },
+  "intervention_antioxidant": {
+   "kind": "intervention",
+   "description": "antioxidant protection: low ROS with strong error correction",
+   "n": 160
+  },
+  "intervention_spindle_stabiliser": {
+   "kind": "intervention",
+   "description": "spindle stabiliser: high microtubule nucleation, low catastrophe and low detachment",
+   "n": 160
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 720
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.9377263916975138,
+   "spearman": 0.9869536023282363,
+   "r2_bulk": 0.9377263916975138
+  },
+  "extrap": {
+   "r2": 0.37852916017264926,
+   "spearman": 0.9061613470187179,
+   "r2_bulk": -0.7393950429218834
+  },
+  "tail_high": {
+   "r2": 0.5510553368569816,
+   "spearman": 0.8674142583251314,
+   "r2_bulk": 0.19122402621733148
+  },
+  "tail_low": {
+   "r2": -3.860711646388596,
+   "spearman": 0.5386132615547871,
+   "r2_bulk": 0.6766683925941097
+  },
+  "virtual_patient": {
+   "r2": 0.4419483034863765,
+   "spearman": 0.8894154908905784,
+   "r2_bulk": 0.22515942720048732
+  },
+  "regime_switch_high_ros": {
+   "r2": 0.8609438196643935,
+   "spearman": 0.9666601418146467,
+   "r2_bulk": 0.843220318901316
+  },
+  "regime_switch_sac_weak": {
+   "r2": 0.7653250728357679,
+   "spearman": 0.9209734085531776,
+   "r2_bulk": 0.4871253764645497
+  },
+  "regime_switch_cohesin_loss": {
+   "r2": 0.6516057686773133,
+   "spearman": 0.9617305501594687,
+   "r2_bulk": 0.65713411007713
+  },
+  "intervention_antioxidant": {
+   "r2": -4.87540371173585,
+   "spearman": 0.726840293787501,
+   "r2_bulk": 0.06007518421335911
+  },
+  "intervention_spindle_stabiliser": {
+   "r2": -1.1324667200302287,
+   "spearman": 0.5832285042580581,
+   "r2_bulk": 0.33197861683725893
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.9378932335101057,
+    "r2_mean_non_iid": -0.7392314088892602,
+    "r2_worst": -4.948612243399325,
+    "worst_regime": "intervention_antioxidant",
+    "r2_extrap": 0.37083821404530515,
+    "r2_tail_high": 0.5576085318704762,
+    "r2_tail_low": -4.2786042507162625,
+    "r2_virtual_patient": 0.4271039047950246,
+    "drop_delta_r2": 0.5670550194648005,
+    "headline_B": 0.09933091231042274,
+    "spearman_mean_non_iid": 0.8164065547004788,
+    "raw_spearman_mean": 0.8525278605428129,
+    "raw_spearman_iid": 0.9869766921072879,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9378932335101057,
+    "extrap": 0.37083821404530515,
+    "tail_high": 0.5576085318704762,
+    "tail_low": -4.2786042507162625,
+    "virtual_patient": 0.4271039047950246,
+    "regime_switch_high_ros": 0.8627931439265631,
+    "regime_switch_sac_weak": 0.764474979130142,
+    "regime_switch_cohesin_loss": 0.6407288759164718,
+    "intervention_antioxidant": -4.948612243399325,
+    "intervention_spindle_stabiliser": -1.049413835571738
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9378932335101057,
+    "extrap": -0.7609207408500405,
+    "tail_high": 0.20302963860911605,
+    "tail_low": 0.6488704285695028,
+    "virtual_patient": 0.2045483575509739,
+    "regime_switch_high_ros": 0.845305350054705,
+    "regime_switch_sac_weak": 0.4852675235847759,
+    "regime_switch_cohesin_loss": 0.646429812529254,
+    "intervention_antioxidant": 0.048363560806042205,
+    "intervention_spindle_stabiliser": 0.35799595264394857
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.935051919489656,
+    "r2_mean_non_iid": -5.762624151799719,
+    "r2_worst": -56.22669127260815,
+    "worst_regime": "tail_low",
+    "r2_extrap": 0.5474946764914401,
+    "r2_tail_high": 0.5832908486340276,
+    "r2_tail_low": -56.22669127260815,
+    "r2_virtual_patient": 0.6556280571334118,
+    "drop_delta_r2": 0.3875572429982159,
+    "headline_B": -2.4137861161550314,
+    "spearman_mean_non_iid": 0.7417063192120718,
+    "raw_spearman_mean": 0.7739260902751063,
+    "raw_spearman_iid": 0.9780652871158584,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.935051919489656,
+    "extrap": 0.5474946764914401,
+    "tail_high": 0.5832908486340276,
+    "tail_low": -56.22669127260815,
+    "virtual_patient": 0.6556280571334118,
+    "regime_switch_high_ros": 0.580882032448176,
+    "regime_switch_sac_weak": 0.5671804048512488,
+    "regime_switch_cohesin_loss": 0.7496083674778191,
+    "intervention_antioxidant": 0.24542350383790623,
+    "intervention_spindle_stabiliser": 0.4335660155366463
+   },
+   "regimes_bulk": {
+    "iid_test": 0.935051919489656,
+    "extrap": -0.2664882503983781,
+    "tail_high": 0.2492964560026426,
+    "tail_low": -2.8066849921946098,
+    "virtual_patient": 0.5218483249242947,
+    "regime_switch_high_ros": 0.5274630646626631,
+    "regime_switch_sac_weak": 0.05408647782243725,
+    "regime_switch_cohesin_loss": 0.7535815975252419,
+    "intervention_antioxidant": 0.8792857122761795,
+    "intervention_spindle_stabiliser": 0.8225575995079406
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.959433633744358,
+    "r2_mean_non_iid": -1.2614823140129865,
+    "r2_worst": -16.493579302149204,
+    "worst_regime": "tail_low",
+    "r2_extrap": 0.6022908494969781,
+    "r2_tail_high": 0.7887315652941713,
+    "r2_tail_low": -16.493579302149204,
+    "r2_virtual_patient": 0.7684267274480772,
+    "drop_delta_r2": 0.3571427842473799,
+    "headline_B": -0.15102434013431426,
+    "spearman_mean_non_iid": 0.8301072910688369,
+    "raw_spearman_mean": 0.8635315635695238,
+    "raw_spearman_iid": 0.9853674995408185,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.959433633744358,
+    "extrap": 0.6022908494969781,
+    "tail_high": 0.7887315652941713,
+    "tail_low": -16.493579302149204,
+    "virtual_patient": 0.7684267274480772,
+    "regime_switch_high_ros": 0.8729674886340422,
+    "regime_switch_sac_weak": 0.745919328124925,
+    "regime_switch_cohesin_loss": 0.8048595073702232,
+    "intervention_antioxidant": 0.1785154669363508,
+    "intervention_spindle_stabiliser": 0.37852754272755906
+   },
+   "regimes_bulk": {
+    "iid_test": 0.959433633744358,
+    "extrap": -0.11312274136918354,
+    "tail_high": 0.6193988969319504,
+    "tail_low": -0.16366234546103287,
+    "virtual_patient": 0.6784664068397666,
+    "regime_switch_high_ros": 0.8567764728395886,
+    "regime_switch_sac_weak": 0.4447147357827125,
+    "regime_switch_cohesin_loss": 0.8079560088825763,
+    "intervention_antioxidant": 0.8685820181396007,
+    "intervention_spindle_stabiliser": 0.8053161221203966
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.9377263916975138,
+  "r2_mean_non_iid": -0.6910194018290216,
+  "r2_worst": -4.87540371173585,
+  "worst_regime": "intervention_antioxidant",
+  "r2_extrap": 0.37852916017264926,
+  "r2_tail_high": 0.5510553368569816,
+  "r2_tail_low": -3.860711646388596,
+  "r2_virtual_patient": 0.4419483034863765,
+  "drop_delta_r2": 0.5591972315248646,
+  "headline_B": 0.12335349493424613,
+  "spearman_mean_non_iid": 0.8178930284846742,
+  "raw_spearman_mean": 0.8541107693732115,
+  "raw_spearman_iid": 0.9869456341859835,
+  "n_regimes_scored": 9,
+  "n_saturated": 0,
+  "saturated_regimes": [],
+  "r2_bulk_mean_saturated": null
+ },
+ "auxiliary": {
+  "mean_mis": {
+   "orientation": 1.0,
+   "spearman_cal": 0.979981757806351,
+   "spearman_all": 0.9685465151703697,
+   "spearman_iid": 0.9796767393015737,
+   "spearman_noniid": 0.9590856959760404,
+   "r2_iso_all": 0.9310281887654062
+  },
+  "mero_at_anaphase": {
+   "orientation": 1.0,
+   "spearman_cal": 0.8890174150067282,
+   "spearman_all": 0.7984903882334791,
+   "spearman_iid": 0.8857644784499419,
+   "spearman_noniid": 0.7866411903974089,
+   "r2_iso_all": 0.20725878740469306
+  },
+  "bi_time": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9241964153621829,
+   "spearman_all": 0.9087384611844848,
+   "spearman_iid": 0.920295973460074,
+   "spearman_noniid": 0.8963351135538888,
+   "r2_iso_all": 0.880622266616461
+  },
+  "spindle_len": {
+   "orientation": -1.0,
+   "spearman_cal": 0.025557612007171406,
+   "spearman_all": 0.26766428351577654,
+   "spearman_iid": -0.036589062350300315,
+   "spearman_noniid": 0.2867113018015684,
+   "r2_iso_all": -0.07943982865435628
+  },
+  "tension": {
+   "orientation": -1.0,
+   "spearman_cal": 0.7963527861024813,
+   "spearman_all": 0.8294748175742835,
+   "spearman_iid": 0.7919551349443189,
+   "spearman_noniid": 0.8380702838325422,
+   "r2_iso_all": 0.5983813597039823
+  }
+ },
+ "decisions": {
+  "aneuploidy_above_0.5": {
+   "auroc_all": 0.9932551428414184,
+   "auroc_iid": 0.996215387563476,
+   "prevalence": 0.39924242424242423
+  },
+  "extreme_top_decile": {
+   "auroc_all": 0.9835304054054054,
+   "auroc_iid": 0.9928195922554174,
+   "prevalence": 0.11212121212121212
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2640,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.9377263916975138,
+  "evolved_r2": 0.947551415654266,
+  "gate_delta": 0.03423629832521833
+ }
+}

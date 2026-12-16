@@ -1,0 +1,92 @@
+{
+ "target_label": "log collagen burden at day 28",
+ "raw_label": "",
+ "decision_threshold_raw_p90": 29.96082024177705,
+ "iid_split": {
+  "n_train": 1980,
+  "n_dev": 540,
+  "n_test": 1080
+ },
+ "aux_links": {},
+ "task": "regression",
+ "n_lib": 3600,
+ "n_bench": 1920,
+ "index": 5,
+ "slug": "alveolus",
+ "regimes": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_senescent_epithelium": {
+   "kind": "regime_switch",
+   "description": "aged senescent epithelium with high SASP TGF-\u03b2 gain and slow regeneration",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_autocrine_loop": {
+   "kind": "regime_switch",
+   "description": "self-sustaining autocrine loop: high latent activation, stiffness mechanotransduction and ECM deposition",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_slow_resolution": {
+   "kind": "regime_switch",
+   "description": "slow resolution: low MMP degradation, high cross-link inhibition, weak apoptosis",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_antifibrotic": {
+   "kind": "intervention",
+   "description": "antifibrotic therapy: latent activation and stiffness loop blocked, apoptosis boosted",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_early_depletion": {
+   "kind": "intervention",
+   "description": "early intervention: injury cleared quickly, TGF-\u03b2 clearance high, regeneration strong",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 1080,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "c_14",
+  "c_off",
+  "c_peak",
+  "m_end",
+  "t_end"
+ ],
+ "decision_names": [
+  "extreme_top_decile",
+  "self_sustaining"
+ ],
+ "feature_dim": 15,
+ "n_total": 3000,
+ "protocol_regime": false
+}

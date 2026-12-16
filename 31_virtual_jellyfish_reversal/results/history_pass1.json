@@ -1,13 +1,13 @@
 {
  "note": "Recorded history of the first pass (fresh search, no prior-sign audit, no de-duplication) of this organ. The exporter stitches it before results/rsi_result.json history to form one continuous RSI record; generations are renumbered 1..N.",
  "n_gens": 120,
- "prior_cv": 0.4980578575108436,
+ "prior_cv": 0.3259215353997654,
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.909213701392437,
-   "best_dev_score": 0.912213701392437,
-   "best_dev_split_score": 0.9087472045936225,
+   "best_dev_fitness": 0.8753594202116192,
+   "best_dev_score": 0.8783594202116192,
+   "best_dev_split_score": 0.8869219751323398,
    "n_genes": 1,
    "accepted": 1,
    "tried": 28,
@@ -19,9 +19,9 @@
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.9358601203346755,
-   "best_dev_score": 0.9418601203346755,
-   "best_dev_split_score": 0.9366177580207947,
+   "best_dev_fitness": 0.9117903140590681,
+   "best_dev_score": 0.9177903140590681,
+   "best_dev_split_score": 0.9325199257147054,
    "n_genes": 2,
    "accepted": 1,
    "tried": 28,
@@ -34,1890 +34,2008 @@
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
-   "accepted": 1,
+   "best_dev_fitness": 0.9613358604875415,
+   "best_dev_score": 0.9733358604875415,
+   "best_dev_split_score": 0.9773409033748264,
+   "n_genes": 4,
+   "accepted": 2,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen3:residual_scan:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[prolif]"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
-   "accepted": 0,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
+   "accepted": 1,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 46,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 47,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 48,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 49,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 50,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 51,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 52,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 53,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 54,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 55,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 56,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 57,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 58,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 59,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 60,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 61,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 62,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 63,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 64,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 65,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 66,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 67,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 68,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 69,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 70,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 71,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 72,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 73,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 74,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 75,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 76,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 77,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 78,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 79,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 80,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 81,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 82,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 83,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 84,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 85,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 86,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 87,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 88,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 89,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 90,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 91,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 92,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 93,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 94,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 95,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 96,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 97,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 98,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 99,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 100,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 101,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 102,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 103,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 104,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 105,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 106,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 107,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 108,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 109,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 110,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 111,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 112,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 113,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 114,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 115,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 116,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 117,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 118,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 119,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   },
   {
    "gen": 120,
-   "best_dev_fitness": 0.9758288127009848,
-   "best_dev_score": 0.9848288127009848,
-   "best_dev_split_score": 0.9859358156395172,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9617042491365612,
+   "best_dev_score": 0.9737042491365612,
+   "best_dev_split_score": 0.9767824660052725,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen3:verifier_sweep:cyst intermediate C",
+   "origin": "gen4:prune:hinge_tail_lo[prolif]",
    "active_interactions": [
     "medusa tissue remaining M",
-    "cyst intermediate C",
-    "log(1 + cysts formed)"
+    "log(1 + cysts formed)",
+    "growth gate x cyst C",
+    "hinge_tail_lo[growth_sig]"
    ]
   }
  ]

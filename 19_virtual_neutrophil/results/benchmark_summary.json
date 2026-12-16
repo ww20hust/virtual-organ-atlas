@@ -1,0 +1,503 @@
+{
+ "headline": {
+  "B": 0.9483878426557402,
+  "r2_iid": 0.97463763490252,
+  "r2_mean_non_iid": 0.9221380504089604,
+  "r2_extrap": 0.8350885026547702,
+  "r2_worst": 0.7591996661316126,
+  "worst_regime": "tail_low",
+  "aux_best_spearman": 0.8529494392504849,
+  "prior_B": 0.5681697459295628,
+  "prior_r2_iid": 0.7975688610634005,
+  "prior_r2_extrap": -0.01235870587920096,
+  "baselines_B": {
+   "ridge_linear": 0.31199543083615666,
+   "hist_gb": 0.8641616563468809,
+   "mlp": 0.8841447248851781
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": -0.2834471730905048,
+   "hist_gb": 0.39882438557512867,
+   "mlp": 0.5893553582164263
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.8257926924602293,
+   "hist_gb": 0.9513240235214316,
+   "mlp": 0.9596592075753549
+  }
+ },
+ "tier": "A",
+ "gate": {
+  "delta_mean": 0.27299241717746736,
+  "ci_low": 0.24079126807255619,
+  "ci_high": 0.30582539564556255,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.8405109489051095,
+  "significant": true,
+  "n": 2740,
+  "n_saturated_excluded": 0
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.6378331538940267,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.9483878426557402,
+  "worst_ok": true,
+  "worst_r2": 0.7591996661316126,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.97463763490252,
+   "rmse": 0.11740450201961854,
+   "mae": 0.08003915267827628,
+   "spearman": 0.9939753613207845,
+   "raw_spearman": 0.9939753613207845,
+   "coverage90": 0.9152777777777777,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.97463763490252,
+   "y_sd": 0.7372077221883264
+  },
+  "extrap": {
+   "r2": 0.8350885026547702,
+   "rmse": 0.44832336013243707,
+   "mae": 0.28579126698599966,
+   "spearman": 0.9483816650959314,
+   "raw_spearman": 0.9483816650959314,
+   "coverage90": 0.515,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.6301692777282859,
+   "y_sd": 1.1039919359507142
+  },
+  "tail_high": {
+   "r2": 0.9792806902779101,
+   "rmse": 0.09846160080874575,
+   "mae": 0.06851811825548987,
+   "spearman": 0.993877497873227,
+   "raw_spearman": 0.993877497873227,
+   "coverage90": 0.9208333333333333,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.9821616766023644,
+   "y_sd": 0.6840364604984009
+  },
+  "tail_low": {
+   "r2": 0.7591996661316126,
+   "rmse": 0.396536899103983,
+   "mae": 0.2613619103140503,
+   "spearman": 0.9731583881664613,
+   "raw_spearman": 0.9731583881664613,
+   "coverage90": 0.5208333333333334,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.7106740014473446,
+   "y_sd": 0.8080813129717082
+  },
+  "virtual_patient": {
+   "r2": 0.9734264577974141,
+   "rmse": 0.13343349746391084,
+   "mae": 0.09739064576423999,
+   "spearman": 0.9926352888070974,
+   "raw_spearman": 0.9926352888070974,
+   "coverage90": 0.8083333333333333,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.9672395402678698,
+   "y_sd": 0.8185404485600587
+  },
+  "regime_switch_sepsis": {
+   "r2": 0.9481338291340194,
+   "rmse": 0.06445878340143929,
+   "mae": 0.05441911983443523,
+   "spearman": 0.9916993322839183,
+   "raw_spearman": 0.9916993322839183,
+   "coverage90": 0.9944444444444445,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9923548773495737,
+   "y_sd": 0.2830349137165115
+  },
+  "regime_switch_chronic_granulomatous_disease": {
+   "r2": 0.9388287598497963,
+   "rmse": 0.12322336493353017,
+   "mae": 0.10053751916121369,
+   "spearman": 0.9889296994763213,
+   "raw_spearman": 0.9889296994763213,
+   "coverage90": 0.8055555555555556,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9720612882633846,
+   "y_sd": 0.4982180086492139
+  },
+  "regime_switch_sterile_inflammation": {
+   "r2": 0.9358539695264878,
+   "rmse": 0.17772999589660293,
+   "mae": 0.15008225188676108,
+   "spearman": 0.9915635256232188,
+   "raw_spearman": 0.9915635256232188,
+   "coverage90": 0.6555555555555556,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9418778447474054,
+   "y_sd": 0.7017393620917285
+  },
+  "intervention_steroid": {
+   "r2": 0.9709767999561487,
+   "rmse": 0.10299775208722012,
+   "mae": 0.06790806648660806,
+   "spearman": 0.9952261901087482,
+   "raw_spearman": 0.9952261901087482,
+   "coverage90": 0.9611111111111111,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9804801830253578,
+   "y_sd": 0.6045818410556573
+  },
+  "intervention_gcsf_priming": {
+   "r2": 0.9584537783524841,
+   "rmse": 0.11819353082220231,
+   "mae": 0.0989449911515841,
+   "spearman": 0.9956294947374918,
+   "raw_spearman": 0.9956294947374918,
+   "coverage90": 0.9333333333333333,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9742955887061722,
+   "y_sd": 0.5798663936010763
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_sepsis": {
+   "kind": "regime_switch",
+   "description": "septic inflammation: high bacterial load, strong CXCL8/CXCR2 and NOX2/MPO, no steroids",
+   "n": 180
+  },
+  "regime_switch_chronic_granulomatous_disease": {
+   "kind": "regime_switch",
+   "description": "NADPH-oxidase deficiency (CGD): NOX2 very low, high bacterial load, MPO intact",
+   "n": 180
+  },
+  "regime_switch_sterile_inflammation": {
+   "kind": "regime_switch",
+   "description": "sterile injury: low bacteria, high complement/CXCL8, high oxygen",
+   "n": 180
+  },
+  "intervention_steroid": {
+   "kind": "intervention",
+   "description": "high-dose glucocorticoid: suppressed recruitment and oxidative burst, IL-10 up",
+   "n": 180
+  },
+  "intervention_gcsf_priming": {
+   "kind": "intervention",
+   "description": "G-CSF priming: high actin polarisation, integrin, NOX2 and MPO",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.7975688610634005,
+   "spearman": 0.918160657460116,
+   "r2_bulk": 0.7975688610634005
+  },
+  "extrap": {
+   "r2": -0.01235870587920096,
+   "spearman": 0.6747737101445451,
+   "r2_bulk": -1.2703168512840652
+  },
+  "tail_high": {
+   "r2": 0.6155492395699469,
+   "spearman": 0.8950190107467143,
+   "r2_bulk": 0.6690064926387697
+  },
+  "tail_low": {
+   "r2": 0.2782656962568626,
+   "spearman": 0.7506918522891023,
+   "r2_bulk": 0.13282305399825522
+  },
+  "virtual_patient": {
+   "r2": 0.7492875805104514,
+   "spearman": 0.8797730863383045,
+   "r2_bulk": 0.6909160976577289
+  },
+  "regime_switch_sepsis": {
+   "r2": -1.151269864080493,
+   "spearman": 0.7782647612580635,
+   "r2_bulk": 0.6829007869588339
+  },
+  "regime_switch_chronic_granulomatous_disease": {
+   "r2": 0.7368053601297192,
+   "spearman": 0.8792370134880706,
+   "r2_bulk": 0.8797912359484246
+  },
+  "regime_switch_sterile_inflammation": {
+   "r2": 0.5766600023801034,
+   "spearman": 0.7833122421473914,
+   "r2_bulk": 0.6164153434801087
+  },
+  "intervention_steroid": {
+   "r2": 0.7035778490396078,
+   "spearman": 0.8958321758902024,
+   "r2_bulk": 0.8006385882592411
+  },
+  "intervention_gcsf_priming": {
+   "r2": 0.5524185192345286,
+   "spearman": 0.9162607899420764,
+   "r2_bulk": 0.7230838807267552
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.8257926924602293,
+    "r2_mean_non_iid": -0.20180183078791605,
+    "r2_worst": -4.31215242670396,
+    "worst_regime": "regime_switch_sepsis",
+    "r2_extrap": -0.2834471730905048,
+    "r2_tail_high": 0.2311502254342207,
+    "r2_tail_low": 0.2147336004991487,
+    "r2_virtual_patient": 0.6797594336016133,
+    "drop_delta_r2": 1.1092398655507343,
+    "headline_B": 0.31199543083615666,
+    "spearman_mean_non_iid": 0.832032181292668,
+    "raw_spearman_mean": 0.8405379202923051,
+    "raw_spearman_iid": 0.9170895712890392,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.8257926924602293,
+    "extrap": -0.2834471730905048,
+    "tail_high": 0.2311502254342207,
+    "tail_low": 0.2147336004991487,
+    "virtual_patient": 0.6797594336016133,
+    "regime_switch_sepsis": -4.31215242670396,
+    "regime_switch_chronic_granulomatous_disease": 0.6528872088757329,
+    "regime_switch_sterile_inflammation": 0.3279650859485369,
+    "intervention_steroid": 0.8077381797663077,
+    "intervention_gcsf_priming": -0.13485061142233956
+   },
+   "regimes_bulk": {
+    "iid_test": 0.8257926924602293,
+    "extrap": -1.8782601738676226,
+    "tail_high": 0.33805753633378643,
+    "tail_low": 0.05648808074489531,
+    "virtual_patient": 0.6052002363814339,
+    "regime_switch_sepsis": 0.21698370707083015,
+    "regime_switch_chronic_granulomatous_disease": 0.8414633382043568,
+    "regime_switch_sterile_inflammation": 0.39107506230191,
+    "intervention_steroid": 0.8706925653786296,
+    "intervention_gcsf_priming": 0.29787437422011676
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.9513240235214316,
+    "r2_mean_non_iid": 0.7769992891723302,
+    "r2_worst": 0.39882438557512867,
+    "worst_regime": "extrap",
+    "r2_extrap": 0.39882438557512867,
+    "r2_tail_high": 0.9423272587766105,
+    "r2_tail_low": 0.5223300988699455,
+    "r2_virtual_patient": 0.8752475161705958,
+    "drop_delta_r2": 0.552499637946303,
+    "headline_B": 0.8641616563468809,
+    "spearman_mean_non_iid": 0.9270438356478251,
+    "raw_spearman_mean": 0.9320506134343056,
+    "raw_spearman_iid": 0.977111613512629,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9513240235214316,
+    "extrap": 0.39882438557512867,
+    "tail_high": 0.9423272587766105,
+    "tail_low": 0.5223300988699455,
+    "virtual_patient": 0.8752475161705958,
+    "regime_switch_sepsis": 0.9112114693739272,
+    "regime_switch_chronic_granulomatous_disease": 0.6962987724888167,
+    "regime_switch_sterile_inflammation": 0.8122163448982727,
+    "intervention_steroid": 0.9113311396006923,
+    "intervention_gcsf_priming": 0.923206616796983
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9513240235214316,
+    "extrap": -0.3481971558929806,
+    "tail_high": 0.950346559660039,
+    "tail_low": 0.4260708907549212,
+    "virtual_patient": 0.8462023356984485,
+    "regime_switch_sepsis": 0.986912486592823,
+    "regime_switch_chronic_granulomatous_disease": 0.8612906812309744,
+    "regime_switch_sterile_inflammation": 0.8298508781423483,
+    "intervention_steroid": 0.9403649520476887,
+    "intervention_gcsf_priming": 0.9524883701039778
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.9596592075753549,
+    "r2_mean_non_iid": 0.8086302421950013,
+    "r2_worst": 0.5893553582164263,
+    "worst_regime": "extrap",
+    "r2_extrap": 0.5893553582164263,
+    "r2_tail_high": 0.9031427224905879,
+    "r2_tail_low": 0.6724932013728778,
+    "r2_virtual_patient": 0.8939499306895125,
+    "drop_delta_r2": 0.3703038493589287,
+    "headline_B": 0.8841447248851781,
+    "spearman_mean_non_iid": 0.9070212274642829,
+    "raw_spearman_mean": 0.914355131664923,
+    "raw_spearman_iid": 0.9803602694706844,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9596592075753549,
+    "extrap": 0.5893553582164263,
+    "tail_high": 0.9031427224905879,
+    "tail_low": 0.6724932013728778,
+    "virtual_patient": 0.8939499306895125,
+    "regime_switch_sepsis": 0.7775850597459226,
+    "regime_switch_chronic_granulomatous_disease": 0.8806705879556095,
+    "regime_switch_sterile_inflammation": 0.7402359863695416,
+    "intervention_steroid": 0.9360987009084959,
+    "intervention_gcsf_priming": 0.8841406320060373
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9596592075753549,
+    "extrap": 0.07908783248810092,
+    "tail_high": 0.9166105694252278,
+    "tail_low": 0.6064946006371992,
+    "virtual_patient": 0.8692590924179555,
+    "regime_switch_sepsis": 0.9672158274046612,
+    "regime_switch_chronic_granulomatous_disease": 0.9454987337738823,
+    "regime_switch_sterile_inflammation": 0.7646301069946794,
+    "intervention_steroid": 0.9570226005118863,
+    "intervention_gcsf_priming": 0.9283184672621647
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.7975688610634005,
+  "r2_mean_non_iid": 0.3387706307957251,
+  "r2_worst": -1.151269864080493,
+  "worst_regime": "regime_switch_sepsis",
+  "r2_extrap": -0.01235870587920096,
+  "r2_tail_high": 0.6155492395699469,
+  "r2_tail_low": 0.2782656962568626,
+  "r2_virtual_patient": 0.7492875805104514,
+  "drop_delta_r2": 0.8099275669426015,
+  "headline_B": 0.5681697459295628,
+  "spearman_mean_non_iid": 0.8281294046938301,
+  "raw_spearman_mean": 0.8371325299704585,
+  "raw_spearman_iid": 0.918160657460116,
+  "n_regimes_scored": 9,
+  "n_saturated": 0,
+  "saturated_regimes": [],
+  "r2_bulk_mean_saturated": null
+ },
+ "auxiliary": {
+  "recruit": {
+   "orientation": 1.0,
+   "spearman_cal": 0.8359942020954514,
+   "spearman_all": 0.8529494392504849,
+   "spearman_iid": 0.8491429060112642,
+   "spearman_noniid": 0.8607082104907269,
+   "r2_iso_all": 0.7317519944533948
+  },
+  "hocl": {
+   "orientation": 1.0,
+   "spearman_cal": 0.5559195386619681,
+   "spearman_all": 0.6817136438183239,
+   "spearman_iid": 0.47219435865681325,
+   "spearman_noniid": 0.7130785109948115,
+   "r2_iso_all": 0.4779272527749897
+  },
+  "netosis": {
+   "orientation": 1.0,
+   "spearman_cal": 0.5700932560259148,
+   "spearman_all": 0.6691142962536585,
+   "spearman_iid": 0.5041961243495197,
+   "spearman_noniid": 0.6933804654108003,
+   "r2_iso_all": 0.5174509025826229
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.9985244581786752,
+   "auroc_iid": 0.9982591665759982,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2740,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.7975688610634005,
+  "evolved_r2": 0.97463763490252,
+  "gate_delta": 0.0962324918185104
+ }
+}

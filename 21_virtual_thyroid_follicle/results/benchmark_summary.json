@@ -1,0 +1,503 @@
+{
+ "headline": {
+  "B": 0.7771451462862864,
+  "r2_iid": 0.9037580122414527,
+  "r2_mean_non_iid": 0.65053228033112,
+  "r2_extrap": 0.36491354576494905,
+  "r2_worst": 0.07182300264463237,
+  "worst_regime": "regime_switch_hashimoto",
+  "aux_best_spearman": 0.9429564120793885,
+  "prior_B": 0.49799247085267784,
+  "prior_r2_iid": 0.7326844006249627,
+  "prior_r2_extrap": -0.854429866651575,
+  "baselines_B": {
+   "ridge_linear": 0.3683009725199207,
+   "hist_gb": 0.7573029815126722,
+   "mlp": 0.7070362896085739
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": -1.6906448649354955,
+   "hist_gb": 0.16119684474137852,
+   "mlp": -0.21976290262237486
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.7786381709456597,
+   "hist_gb": 0.9156187242393209,
+   "mlp": 0.9258928242130059
+  }
+ },
+ "tier": "B",
+ "gate": {
+  "delta_mean": 0.3334619695684335,
+  "ci_low": 0.29450164988371,
+  "ci_high": 0.3727758444082753,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.6496350364963503,
+  "significant": true,
+  "n": 2740,
+  "n_saturated_excluded": 0
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.7125474209966433,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.7771451462862864,
+  "worst_ok": true,
+  "worst_r2": 0.07182300264463237,
+  "extrap_ok": false,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.9037580122414527,
+   "rmse": 0.2972648265865206,
+   "mae": 0.24286639321137113,
+   "spearman": 0.9762646790085114,
+   "raw_spearman": 0.9762646790085114,
+   "coverage90": 0.8875,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.9037580122414527,
+   "y_sd": 0.9582111781695741
+  },
+  "extrap": {
+   "r2": 0.36491354576494905,
+   "rmse": 0.7120661191172698,
+   "mae": 0.5534759765818151,
+   "spearman": 0.5947223607583865,
+   "raw_spearman": 0.5947223607583865,
+   "coverage90": 0.5175,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.44777231134492723,
+   "y_sd": 0.8935192166282512
+  },
+  "tail_high": {
+   "r2": 0.8620797758484888,
+   "rmse": 0.3623656056574478,
+   "mae": 0.2861687090030801,
+   "spearman": 0.9554940189933853,
+   "raw_spearman": 0.9554940189933853,
+   "coverage90": 0.825,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.8569883316624188,
+   "y_sd": 0.9757374908653513
+  },
+  "tail_low": {
+   "r2": 0.5044702462710514,
+   "rmse": 0.49288566242064824,
+   "mae": 0.38796862229194673,
+   "spearman": 0.8610375180124655,
+   "raw_spearman": 0.8610375180124655,
+   "coverage90": 0.7083333333333334,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.7354121456303735,
+   "y_sd": 0.7001826045308849
+  },
+  "virtual_patient": {
+   "r2": 0.8446369894733736,
+   "rmse": 0.3699191755646889,
+   "mae": 0.30213978250013346,
+   "spearman": 0.9671704369867532,
+   "raw_spearman": 0.9671704369867532,
+   "coverage90": 0.775,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.8509639872079833,
+   "y_sd": 0.9384973062929155
+  },
+  "regime_switch_graves": {
+   "r2": 0.6203578601416828,
+   "rmse": 0.5200433182717901,
+   "mae": 0.40903691682720683,
+   "spearman": 0.9540212146465425,
+   "raw_spearman": 0.9540212146465425,
+   "coverage90": 0.6555555555555556,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.7054516625527902,
+   "y_sd": 0.8440191771415845
+  },
+  "regime_switch_hashimoto": {
+   "r2": 0.07182300264463237,
+   "rmse": 0.40825402239229525,
+   "mae": 0.35124055931860676,
+   "spearman": 0.95979094004959,
+   "raw_spearman": 0.95979094004959,
+   "coverage90": 0.7388888888888889,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.818474150008516,
+   "y_sd": 0.423755230425851
+  },
+  "regime_switch_iodine_deficiency": {
+   "r2": 0.901726988786352,
+   "rmse": 0.33302712010195346,
+   "mae": 0.27192653719604093,
+   "spearman": 0.984752615821476,
+   "raw_spearman": 0.984752615821476,
+   "coverage90": 0.8611111111111112,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.8792083989388754,
+   "y_sd": 1.0623373968485201
+  },
+  "regime_switch_wolff_chaikoff_excess": {
+   "r2": 0.8142294104312511,
+   "rmse": 0.2611132224452737,
+   "mae": 0.2109240555746798,
+   "spearman": 0.959220963609988,
+   "raw_spearman": 0.959220963609988,
+   "coverage90": 0.9222222222222223,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9257433652881002,
+   "y_sd": 0.6058155057126067
+  },
+  "intervention_thyroxine_suppression": {
+   "r2": 0.8705527036182985,
+   "rmse": 0.29377592736292496,
+   "mae": 0.24041539621362942,
+   "spearman": 0.9479325493585193,
+   "raw_spearman": 0.9479325493585193,
+   "coverage90": 0.8777777777777778,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9060038758969876,
+   "y_sd": 0.8165254276184629
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_graves": {
+   "kind": "regime_switch",
+   "description": "Graves' disease: suppressed TSH, stimulating antibody and receptor sensitivity high, low iodine",
+   "n": 180
+  },
+  "regime_switch_hashimoto": {
+   "kind": "regime_switch",
+   "description": "Hashimoto thyroiditis: TPO antibodies high, TPO and Tg low, TSH high",
+   "n": 180
+  },
+  "regime_switch_iodine_deficiency": {
+   "kind": "regime_switch",
+   "description": "iodine deficiency goitre: low iodide, high TSH, NIS up, goitrogen exposure",
+   "n": 180
+  },
+  "regime_switch_wolff_chaikoff_excess": {
+   "kind": "regime_switch",
+   "description": "acute iodine excess: very high iodide with NIS partially suppressed, TPO high",
+   "n": 180
+  },
+  "intervention_thyroxine_suppression": {
+   "kind": "intervention",
+   "description": "levothyroxine: suppressed TSH, iodine replete, TPO and Tg replete",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.7326844006249627,
+   "spearman": 0.8967971903237982,
+   "r2_bulk": 0.7326844006249627
+  },
+  "extrap": {
+   "r2": -0.854429866651575,
+   "spearman": 0.4777269649447619,
+   "r2_bulk": -0.6124852170991479
+  },
+  "tail_high": {
+   "r2": 0.7339586714793,
+   "spearman": 0.8685350440111808,
+   "r2_bulk": 0.7241375260767011
+  },
+  "tail_low": {
+   "r2": -0.0668194016835797,
+   "spearman": 0.7475416239865276,
+   "r2_bulk": 0.43037233512774
+  },
+  "virtual_patient": {
+   "r2": 0.6296587755707235,
+   "spearman": 0.8669421344120558,
+   "r2_bulk": 0.6447405384694609
+  },
+  "regime_switch_graves": {
+   "r2": 0.49916550489406375,
+   "spearman": 0.8531971151372985,
+   "r2_bulk": 0.6114236214011415
+  },
+  "regime_switch_hashimoto": {
+   "r2": 0.2923921477814848,
+   "spearman": 0.9131722172495036,
+   "r2_bulk": 0.8616113982563656
+  },
+  "regime_switch_iodine_deficiency": {
+   "r2": -0.22314696908122422,
+   "spearman": 0.7724394785847299,
+   "r2_bulk": -0.5034227495805512
+  },
+  "regime_switch_wolff_chaikoff_excess": {
+   "r2": 0.6887831842870411,
+   "spearman": 0.9009743099066844,
+   "r2_bulk": 0.8755997197713289
+  },
+  "intervention_thyroxine_suppression": {
+   "r2": 0.6701428231273028,
+   "spearman": 0.8388859738469294,
+   "r2_bulk": 0.7604793842725771
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.7786381709456597,
+    "r2_mean_non_iid": -0.04203622590581825,
+    "r2_worst": -1.6906448649354955,
+    "worst_regime": "extrap",
+    "r2_extrap": -1.6906448649354955,
+    "r2_tail_high": 0.5720167109428269,
+    "r2_tail_low": -0.3554303664357583,
+    "r2_virtual_patient": 0.5136498525669031,
+    "drop_delta_r2": 2.4692830358811553,
+    "headline_B": 0.3683009725199207,
+    "spearman_mean_non_iid": 0.8038238156812783,
+    "raw_spearman_mean": 0.8133120132102037,
+    "raw_spearman_iid": 0.898705790970533,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.7786381709456597,
+    "extrap": -1.6906448649354955,
+    "tail_high": 0.5720167109428269,
+    "tail_low": -0.3554303664357583,
+    "virtual_patient": 0.5136498525669031,
+    "regime_switch_graves": 0.7191130868090875,
+    "regime_switch_hashimoto": -0.10565861191260306,
+    "regime_switch_iodine_deficiency": -1.1030924095694017,
+    "regime_switch_wolff_chaikoff_excess": 0.601861272779866,
+    "intervention_thyroxine_suppression": 0.4698592966022108
+   },
+   "regimes_bulk": {
+    "iid_test": 0.7786381709456596,
+    "extrap": -1.3396005139877287,
+    "tail_high": 0.5562173382097065,
+    "tail_low": 0.27626866055182964,
+    "virtual_patient": 0.5334559587346831,
+    "regime_switch_graves": 0.7820716811839203,
+    "regime_switch_hashimoto": 0.783763635707731,
+    "regime_switch_iodine_deficiency": -1.58500168249761,
+    "regime_switch_wolff_chaikoff_excess": 0.8408550992895183,
+    "intervention_thyroxine_suppression": 0.6150466425988567
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.9156187242393209,
+    "r2_mean_non_iid": 0.5989872387860234,
+    "r2_worst": 0.16119684474137852,
+    "worst_regime": "extrap",
+    "r2_extrap": 0.16119684474137852,
+    "r2_tail_high": 0.8923675877730255,
+    "r2_tail_low": 0.23486000398661444,
+    "r2_virtual_patient": 0.8239433650362143,
+    "drop_delta_r2": 0.7544218794979424,
+    "headline_B": 0.7573029815126722,
+    "spearman_mean_non_iid": 0.8600741225479805,
+    "raw_spearman_mean": 0.870806181241236,
+    "raw_spearman_iid": 0.9673947094805353,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9156187242393209,
+    "extrap": 0.16119684474137852,
+    "tail_high": 0.8923675877730255,
+    "tail_low": 0.23486000398661444,
+    "virtual_patient": 0.8239433650362143,
+    "regime_switch_graves": 0.5940178653710124,
+    "regime_switch_hashimoto": 0.5375032274134665,
+    "regime_switch_iodine_deficiency": 0.5434602821512211,
+    "regime_switch_wolff_chaikoff_excess": 0.7519331198269892,
+    "intervention_thyroxine_suppression": 0.8516028527742883
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9156187242393208,
+    "extrap": 0.2706342190482107,
+    "tail_high": 0.8883942443214973,
+    "tail_low": 0.5914538969373305,
+    "virtual_patient": 0.8311130891990193,
+    "regime_switch_graves": 0.6850155706295791,
+    "regime_switch_hashimoto": 0.9095483727766365,
+    "regime_switch_iodine_deficiency": 0.4388473214984838,
+    "regime_switch_wolff_chaikoff_excess": 0.9008421529592504,
+    "intervention_thyroxine_suppression": 0.8922437389033583
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.9258928242130059,
+    "r2_mean_non_iid": 0.48817975500414185,
+    "r2_worst": -0.21976290262237486,
+    "worst_regime": "extrap",
+    "r2_extrap": -0.21976290262237486,
+    "r2_tail_high": 0.9093572424695379,
+    "r2_tail_low": 0.30980709886042646,
+    "r2_virtual_patient": 0.8271105218818864,
+    "drop_delta_r2": 1.1456557268353809,
+    "headline_B": 0.7070362896085739,
+    "spearman_mean_non_iid": 0.878920999831402,
+    "raw_spearman_mean": 0.8877321953150098,
+    "raw_spearman_iid": 0.9670329546674794,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9258928242130059,
+    "extrap": -0.21976290262237486,
+    "tail_high": 0.9093572424695379,
+    "tail_low": 0.30980709886042646,
+    "virtual_patient": 0.8271105218818864,
+    "regime_switch_graves": 0.8681817287134772,
+    "regime_switch_hashimoto": 0.31790009251254214,
+    "regime_switch_iodine_deficiency": -0.040118522987313776,
+    "regime_switch_wolff_chaikoff_excess": 0.594892705603842,
+    "intervention_thyroxine_suppression": 0.8262498306052533
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9258928242130059,
+    "extrap": -0.060622288399582835,
+    "tail_high": 0.906011086793842,
+    "tail_low": 0.6314718592789939,
+    "virtual_patient": 0.8341512668615525,
+    "regime_switch_graves": 0.8977277583908342,
+    "regime_switch_hashimoto": 0.8666000495179613,
+    "regime_switch_iodine_deficiency": -0.27845458415668767,
+    "regime_switch_wolff_chaikoff_excess": 0.8380696080637189,
+    "intervention_thyroxine_suppression": 0.8738340394751057
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.7326844006249627,
+  "r2_mean_non_iid": 0.263300541080393,
+  "r2_worst": -0.854429866651575,
+  "worst_regime": "extrap",
+  "r2_extrap": -0.854429866651575,
+  "r2_tail_high": 0.7339586714793,
+  "r2_tail_low": -0.0668194016835797,
+  "r2_virtual_patient": 0.6296587755707235,
+  "drop_delta_r2": 1.5871142672765377,
+  "headline_B": 0.49799247085267784,
+  "spearman_mean_non_iid": 0.8043794291199635,
+  "raw_spearman_mean": 0.8136212052403469,
+  "raw_spearman_iid": 0.8967971903237982,
+  "n_regimes_scored": 9,
+  "n_saturated": 0,
+  "saturated_regimes": [],
+  "r2_bulk_mean_saturated": null
+ },
+ "auxiliary": {
+  "organ": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9765462871428576,
+   "spearman_all": 0.9409152883667374,
+   "spearman_iid": 0.9713629205817655,
+   "spearman_noniid": 0.9251349788799608,
+   "r2_iso_all": 0.8658712595913423
+  },
+  "wc": {
+   "orientation": -1.0,
+   "spearman_cal": 0.13904079472817274,
+   "spearman_all": 0.030931271988579073,
+   "spearman_iid": 0.09220574628166078,
+   "spearman_noniid": 0.008027835605621468,
+   "r2_iso_all": 0.0058611724626277395
+  },
+  "output": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9804171431061711,
+   "spearman_all": 0.9429564120793885,
+   "spearman_iid": 0.9762646790085114,
+   "spearman_noniid": 0.9265895733442892,
+   "r2_iso_all": 0.8910334511838712
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.9826102142421606,
+   "auroc_iid": 0.9822959533607681,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2740,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.7326844006249627,
+  "evolved_r2": 0.9037580122414527,
+  "gate_delta": 0.15707442907613817
+ }
+}

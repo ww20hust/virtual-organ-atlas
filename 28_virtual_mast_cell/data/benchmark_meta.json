@@ -1,0 +1,85 @@
+{
+ "target_label": "log mast-cell mediator output",
+ "raw_label": "degranulation output (relative units)",
+ "decision_threshold_raw_p90": 2.1711023219606487,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "index": 28,
+ "slug": "mast_cell",
+ "regimes": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)"
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_anaphylaxis": {
+   "kind": "regime_switch",
+   "description": "anaphylaxis: high allergen, IgE, Fc\u03b5RI, Syk, Ca influx; no stabiliser",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_cytokine_priming": {
+   "kind": "regime_switch",
+   "description": "IL-33-primed mast cell: IL-33 high with moderate allergen, PI3K up, SHIP-1 down",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_non_ige_pseudoallergy": {
+   "kind": "regime_switch",
+   "description": "non-IgE pseudoallergy (MRGPRX2-like): low IgE and Fc\u03b5RI but strong Ca influx and PI3K",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_stabiliser": {
+   "kind": "intervention",
+   "description": "mast-cell stabiliser + steroid: cromolyn and glucocorticoid high, SHIP-1 restored",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_anti_ige": {
+   "kind": "intervention",
+   "description": "anti-IgE (omalizumab-like): free IgE low, Fc\u03b5RI down-regulated",
+   "n": 180,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "ca",
+  "degran",
+  "output"
+ ],
+ "decision_names": [
+  "extreme_top_decile"
+ ],
+ "feature_dim": 12,
+ "n_total": 2740,
+ "protocol_regime": false
+}

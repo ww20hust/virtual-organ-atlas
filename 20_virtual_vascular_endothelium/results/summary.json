@@ -9,38 +9,39 @@
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9536915225271662,
-  "r2": 0.9536915225271662,
-  "rmse": 0.09476048555085186,
-  "mae": 0.07262373234053864,
-  "n_genes": 4,
+  "score": 0.962865373796653,
+  "r2": 0.962865373796653,
+  "rmse": 0.0848567812833854,
+  "mae": 0.06587420240846507,
+  "n_genes": 5,
   "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
-  "delta_mean": 0.007105962909550308,
-  "delta_median": 0.0025201930821000507,
-  "ci_low": 0.005646462268754655,
-  "ci_high": 0.008643943401268313,
+  "delta_mean": 0.008884839201607207,
+  "delta_median": 0.0027247910532910463,
+  "ci_low": 0.00735223399603122,
+  "ci_high": 0.010482848571146761,
   "p_one_sided": 0.0,
-  "frac_improved": 0.6513888888888889,
+  "frac_improved": 0.6694444444444444,
   "significant": true,
   "n": 720
  },
- "tier": "A",
+ "tier": "B",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.7856904170700215,
+  "leakage_delta": -0.7377824339842275,
   "leakage_flag": false
  },
  "active_interactions": [
-  "VEGF x ROS",
-  "eNOS uncoupling (1 / (1 + 0.85 Hill ROS))",
-  "log Tie2 signalling",
-  "albumin x leak"
+  "VEGF x glycocalyx",
+  "hinge_tail_lo[glycocalyx]",
+  "ratio_power[vegf/glycocalyx]",
+  "ratio_power[glycocalyx/ros]",
+  "ratio_power[ang2/tie2]"
  ],
- "spearman_all": 0.9766799230347089,
- "spearman_test": 0.9792753908347303,
+ "spearman_all": 0.9806797336249538,
+ "spearman_test": 0.9817812470060063,
  "training": {
   "train": 1320,
   "dev": 360,

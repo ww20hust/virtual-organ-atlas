@@ -9,28 +9,28 @@
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9760749262961781,
-  "r2": 0.9760749262961781,
-  "rmse": 0.1723717755967329,
-  "mae": 0.13896732226214514,
+  "score": 0.9757510452239221,
+  "r2": 0.9757510452239221,
+  "rmse": 0.17353457835965866,
+  "mae": 0.14284394341275639,
   "n_genes": 3,
   "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
-  "delta_mean": 0.4413722970152972,
-  "delta_median": 0.21925902237751646,
-  "ci_low": 0.39789895181556784,
-  "ci_high": 0.4887346780387954,
+  "delta_mean": 0.4409700761512031,
+  "delta_median": 0.21774815001821374,
+  "ci_low": 0.3973508512505955,
+  "ci_high": 0.4881940081043015,
   "p_one_sided": 0.0,
-  "frac_improved": 0.8819444444444444,
+  "frac_improved": 0.8722222222222222,
   "significant": true,
   "n": 720
  },
- "tier": "A",
+ "tier": "B",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.6295723988128445,
+  "leakage_delta": -0.6538904734780522,
   "leakage_flag": false
  },
  "active_interactions": [
@@ -38,8 +38,8 @@
   "logit prestin motor",
   "log MET current"
  ],
- "spearman_all": 0.8644148827109172,
- "spearman_test": 0.8682322239561934,
+ "spearman_all": 0.896280405604237,
+ "spearman_test": 0.8986349960808824,
  "training": {
   "train": 1320,
   "dev": 360,

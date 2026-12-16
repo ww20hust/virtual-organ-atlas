@@ -1,0 +1,90 @@
+{
+ "target_label": "immune escape index",
+ "raw_label": "",
+ "decision_threshold_raw_p90": 1.985601440848879,
+ "iid_split": {
+  "n_train": 1650,
+  "n_dev": 450,
+  "n_test": 900
+ },
+ "aux_links": {},
+ "task": "regression",
+ "n_lib": 3000,
+ "n_bench": 1920,
+ "index": 3,
+ "slug": "tumor_immune",
+ "regimes": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_checkpoint_responder": {
+   "kind": "regime_switch",
+   "description": "checkpoint-blockade responder: full PD-1 blockade with high avidity and T-cell number",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_immunosuppressive_niche": {
+   "kind": "regime_switch",
+   "description": "immunosuppressive niche: high suppressive and mesenchymal fractions, TGF-\u03b2 high, blockade off or low",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_antigen_loss": {
+   "kind": "regime_switch",
+   "description": "antigen-loss escape: high antigen-down and stem-like fractions, low antigen presentation and MHC-I",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_combination_blockade": {
+   "kind": "intervention",
+   "description": "combination blockade: PD-1 blocked, TGF-\u03b2 sequestered, suppressive fraction minimal",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_t_cell_boost": {
+   "kind": "intervention",
+   "description": "adoptive T-cell boost: very high T-cell numbers at moderate avidity",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 900,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "alive_frac",
+  "escape_sd",
+  "exhaustion"
+ ],
+ "decision_names": [
+  "escape_above_1.5",
+  "extreme_top_decile"
+ ],
+ "feature_dim": 16,
+ "n_total": 2820,
+ "protocol_regime": false
+}

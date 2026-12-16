@@ -9,20 +9,20 @@
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9493085890250734,
-  "r2": 0.9493085890250734,
-  "rmse": 0.06593221979444447,
-  "mae": 0.040358762706536495,
-  "n_genes": 3,
+  "score": 0.9411065053747079,
+  "r2": 0.9411065053747079,
+  "rmse": 0.07106637618544229,
+  "mae": 0.046871720567720224,
+  "n_genes": 4,
   "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
-  "delta_mean": 0.022187582388340087,
-  "delta_median": 0.006000443471177643,
-  "ci_low": 0.01611938627249715,
-  "ci_high": 0.029272426820476143,
+  "delta_mean": 0.021484210171232226,
+  "delta_median": 0.005728787224745858,
+  "ci_low": 0.015725107789575036,
+  "ci_high": 0.02822326156382638,
   "p_one_sided": 0.0,
-  "frac_improved": 0.7875,
+  "frac_improved": 0.7569444444444444,
   "significant": true,
   "n": 720
  },
@@ -30,16 +30,17 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.5444198557617576,
+  "leakage_delta": -0.6777276792822706,
   "leakage_flag": false
  },
  "active_interactions": [
   "logit anagen gate (n=3)",
   "log anagen gate",
-  "Wnt : (BMP + TGF-β) ratio"
+  "log Wnt / (BMP + TGF-β) ratio",
+  "square[log ratio] (switch curvature)"
  ],
- "spearman_all": 0.9807592891943211,
- "spearman_test": 0.9776845312844611,
+ "spearman_all": 0.9711961686104459,
+ "spearman_test": 0.9681520411883511,
  "training": {
   "train": 1320,
   "dev": 360,

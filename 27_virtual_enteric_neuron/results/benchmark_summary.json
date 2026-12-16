@@ -1,0 +1,503 @@
+{
+ "headline": {
+  "B": 0.7582462344734593,
+  "r2_iid": 0.9817797199459123,
+  "r2_mean_non_iid": 0.5347127490010064,
+  "r2_extrap": 0.911736752225299,
+  "r2_worst": -1.2224164015105248,
+  "worst_regime": "regime_switch_postop_ileus",
+  "aux_best_spearman": 0.9421165606408547,
+  "prior_B": -0.8446963029417668,
+  "prior_r2_iid": 0.7113586276415729,
+  "prior_r2_extrap": -0.11583621146550915,
+  "baselines_B": {
+   "ridge_linear": -0.7844775187968849,
+   "hist_gb": 0.4041862356969915,
+   "mlp": 0.18920169004548604
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": -0.06867746269397701,
+   "hist_gb": 0.7712294765801098,
+   "mlp": 0.38151451259201874
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.7132467166037224,
+   "hist_gb": 0.9288790230070308,
+   "mlp": 0.9243687823055948
+  }
+ },
+ "tier": "B",
+ "gate": {
+  "delta_mean": 1.2002760887432846,
+  "ci_low": 1.122039385014353,
+  "ci_high": 1.2881116179657413,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.8248175182481752,
+  "significant": true,
+  "n": 2740,
+  "n_saturated_excluded": 0
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.5928328251109276,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.7582462344734593,
+  "worst_ok": false,
+  "worst_r2": -1.2224164015105248,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.9817797199459123,
+   "rmse": 0.21001707738692216,
+   "mae": 0.16741953167685075,
+   "spearman": 0.9833608052858958,
+   "raw_spearman": 0.983348990513742,
+   "coverage90": 0.9222222222222223,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.9817797199459123,
+   "y_sd": 1.5558835406353535
+  },
+  "extrap": {
+   "r2": 0.911736752225299,
+   "rmse": 0.48785354673194514,
+   "mae": 0.35962357575426895,
+   "spearman": 0.8302546906376261,
+   "raw_spearman": 0.8239659433902581,
+   "coverage90": 0.6525,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.9016838733520969,
+   "y_sd": 1.6420996734876183
+  },
+  "tail_high": {
+   "r2": 0.9682019248478977,
+   "rmse": 0.25977506008834705,
+   "mae": 0.20793487628737298,
+   "spearman": 0.9764084445910519,
+   "raw_spearman": 0.9764084445910519,
+   "coverage90": 0.8583333333333333,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.9721233402139052,
+   "y_sd": 1.4567902905368961
+  },
+  "tail_low": {
+   "r2": 0.9297796642633718,
+   "rmse": 0.37479187053371377,
+   "mae": 0.2786740356573874,
+   "spearman": 0.7661966203481604,
+   "raw_spearman": 0.7563325752183198,
+   "coverage90": 0.7458333333333333,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.9419735299983397,
+   "y_sd": 1.414355916133188
+  },
+  "virtual_patient": {
+   "r2": 0.966279051858027,
+   "rmse": 0.2952962042666133,
+   "mae": 0.22094513256669748,
+   "spearman": 0.9643272949618441,
+   "raw_spearman": 0.9641990312331812,
+   "coverage90": 0.8291666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.9639785197005946,
+   "y_sd": 1.6080812047389128
+  },
+  "regime_switch_postop_ileus": {
+   "r2": -1.2224164015105248,
+   "rmse": 0.3439619198651262,
+   "mae": 0.2623202979035761,
+   "spearman": 0.045574686331900954,
+   "raw_spearman": 0.045855324752821586,
+   "coverage90": 0.7222222222222222,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9511272748896024,
+   "y_sd": 0.23072659004399274
+  },
+  "regime_switch_hirschsprung_like": {
+   "r2": 0.8653156281234496,
+   "rmse": 0.6088404230881893,
+   "mae": 0.565930874112756,
+   "spearman": 0.9689125887764923,
+   "raw_spearman": 0.9688879286397728,
+   "coverage90": 0.20555555555555555,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.8468726435185178,
+   "y_sd": 1.6589942335409886
+  },
+  "regime_switch_enteric_neuropathy": {
+   "r2": -0.36910403635746314,
+   "rmse": 0.39417079004426997,
+   "mae": 0.37133295793150517,
+   "spearman": 0.5660003469450773,
+   "raw_spearman": 0.5652005720341163,
+   "coverage90": 0.3888888888888889,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.935817784762566,
+   "y_sd": 0.33687300640057105
+  },
+  "intervention_prokinetic": {
+   "r2": 0.8452099678062165,
+   "rmse": 0.5494763072742435,
+   "mae": 0.5135262856051601,
+   "spearman": 0.7395619206354106,
+   "raw_spearman": 0.7395619206354106,
+   "coverage90": 0.20555555555555555,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.8752777982827384,
+   "y_sd": 1.3966174873964519
+  },
+  "intervention_opioid_antagonist": {
+   "r2": 0.9174121897527835,
+   "rmse": 0.20860352155136627,
+   "mae": 0.17433144842649187,
+   "spearman": 0.9325699352860685,
+   "raw_spearman": 0.9325699352860685,
+   "coverage90": 0.9555555555555556,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.982024163950285,
+   "y_sd": 0.7258780436672768
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_postop_ileus": {
+   "kind": "regime_switch",
+   "description": "post-operative ileus: high opioid and inflammation, nitrergic brake up, cholinergic drive down",
+   "n": 180
+  },
+  "regime_switch_hirschsprung_like": {
+   "kind": "regime_switch",
+   "description": "aganglionic segment: absent nitrergic neurons, low ICC pacing, unopposed excitation",
+   "n": 180
+  },
+  "regime_switch_enteric_neuropathy": {
+   "kind": "regime_switch",
+   "description": "diabetic enteric neuropathy: low ICC, low glia, low IPAN sensitivity, inflammation",
+   "n": 180
+  },
+  "intervention_prokinetic": {
+   "kind": "intervention",
+   "description": "prokinetic rescue: cholinergic drive, M3 sensitivity and ICC restored, opioid cleared",
+   "n": 180
+  },
+  "intervention_opioid_antagonist": {
+   "kind": "intervention",
+   "description": "peripheral opioid antagonist: opioid blocked with inflammation resolving",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.7113586276415729,
+   "spearman": 0.883728409307724,
+   "r2_bulk": 0.7113586276415729
+  },
+  "extrap": {
+   "r2": -0.11583621146550915,
+   "spearman": 0.7622406122655728,
+   "r2_bulk": -0.24292609948808463
+  },
+  "tail_high": {
+   "r2": 0.24498508407544983,
+   "spearman": 0.7911361308356047,
+   "r2_bulk": 0.3380953455837056
+  },
+  "tail_low": {
+   "r2": 0.469523246616006,
+   "spearman": 0.8267446428524701,
+   "r2_bulk": 0.5616413237859509
+  },
+  "virtual_patient": {
+   "r2": 0.5715961111318233,
+   "spearman": 0.8566042414495579,
+   "r2_bulk": 0.5423692661878168
+  },
+  "regime_switch_postop_ileus": {
+   "r2": -14.251393811705865,
+   "spearman": 0.8728256676024599,
+   "r2_bulk": 0.6646095768536875
+  },
+  "regime_switch_hirschsprung_like": {
+   "r2": 0.6851723303034695,
+   "spearman": 0.9121124233390872,
+   "r2_bulk": 0.6420614497720467
+  },
+  "regime_switch_enteric_neuropathy": {
+   "r2": -8.117554081410097,
+   "spearman": 0.8976846247921952,
+   "r2_bulk": 0.5725782680117528
+  },
+  "intervention_prokinetic": {
+   "r2": -0.05851482705772626,
+   "spearman": 0.6252641542434437,
+   "r2_bulk": 0.14710076669712013
+  },
+  "intervention_opioid_antagonist": {
+   "r2": -1.0347389422135067,
+   "spearman": 0.6658477113491157,
+   "r2_bulk": 0.5571243078159551
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.7132467166037224,
+    "r2_mean_non_iid": -2.282201754197492,
+    "r2_worst": -13.587654286659184,
+    "worst_regime": "regime_switch_postop_ileus",
+    "r2_extrap": -0.06867746269397701,
+    "r2_tail_high": 0.28342224678076955,
+    "r2_tail_low": 0.4797417142216406,
+    "r2_virtual_patient": 0.5845776124483537,
+    "drop_delta_r2": 0.7819241792976994,
+    "headline_B": -0.7844775187968849,
+    "spearman_mean_non_iid": 0.8017417223677733,
+    "raw_spearman_mean": 0.8084938103259901,
+    "raw_spearman_iid": 0.8835213480993083,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.7132467166037224,
+    "extrap": -0.06867746269397701,
+    "tail_high": 0.28342224678076955,
+    "tail_low": 0.4797417142216406,
+    "virtual_patient": 0.5845776124483537,
+    "regime_switch_postop_ileus": -13.587654286659184,
+    "regime_switch_hirschsprung_like": 0.6892979509080915,
+    "regime_switch_enteric_neuropathy": -7.8657165682719175,
+    "intervention_prokinetic": 0.03961284938327614,
+    "intervention_opioid_antagonist": -1.0944198438944777
+   },
+   "regimes_bulk": {
+    "iid_test": 0.7132467166037223,
+    "extrap": -0.19039613221774876,
+    "tail_high": 0.37179234462385424,
+    "tail_low": 0.5700853392945809,
+    "virtual_patient": 0.5562363998152982,
+    "regime_switch_postop_ileus": 0.6792057431393864,
+    "regime_switch_hirschsprung_like": 0.6467520116258774,
+    "regime_switch_enteric_neuropathy": 0.584384156420422,
+    "intervention_prokinetic": 0.2261672264792275,
+    "intervention_opioid_antagonist": 0.5441343265983279
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.9288790230070308,
+    "r2_mean_non_iid": -0.12050655161304785,
+    "r2_worst": -3.261368912039077,
+    "worst_regime": "regime_switch_postop_ileus",
+    "r2_extrap": 0.7712294765801098,
+    "r2_tail_high": 0.9070195450071898,
+    "r2_tail_low": 0.7956535875317102,
+    "r2_virtual_patient": 0.8708859440584932,
+    "drop_delta_r2": 0.15764954642692108,
+    "headline_B": 0.4041862356969915,
+    "spearman_mean_non_iid": 0.8427009157069336,
+    "raw_spearman_mean": 0.8536701993353446,
+    "raw_spearman_iid": 0.9672998661905855,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9288790230070308,
+    "extrap": 0.7712294765801098,
+    "tail_high": 0.9070195450071898,
+    "tail_low": 0.7956535875317102,
+    "virtual_patient": 0.8708859440584932,
+    "regime_switch_postop_ileus": -3.261368912039077,
+    "regime_switch_hirschsprung_like": 0.8802303308779434,
+    "regime_switch_enteric_neuropathy": -3.1671088727933157,
+    "intervention_prokinetic": 0.6489707746001361,
+    "intervention_opioid_antagonist": 0.4699291616593797
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9288790230070308,
+    "extrap": 0.7451733046208628,
+    "tail_high": 0.9184861191065051,
+    "tail_low": 0.8311386459684355,
+    "virtual_patient": 0.8620774421023978,
+    "regime_switch_postop_ileus": 0.9062890683804676,
+    "regime_switch_hirschsprung_like": 0.8638296888956611,
+    "regime_switch_enteric_neuropathy": 0.8046501423638993,
+    "intervention_prokinetic": 0.7171578993913135,
+    "intervention_opioid_antagonist": 0.8846262365326834
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.9243687823055948,
+    "r2_mean_non_iid": -0.5459654022146228,
+    "r2_worst": -5.517382714245639,
+    "worst_regime": "regime_switch_enteric_neuropathy",
+    "r2_extrap": 0.38151451259201874,
+    "r2_tail_high": 0.8396035649635156,
+    "r2_tail_low": 0.5476438026384074,
+    "r2_virtual_patient": 0.7992696215729133,
+    "drop_delta_r2": 0.5428542697135761,
+    "headline_B": 0.18920169004548604,
+    "spearman_mean_non_iid": 0.8524393173287218,
+    "raw_spearman_mean": 0.8630865309271687,
+    "raw_spearman_iid": 0.9715299090726127,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9243687823055948,
+    "extrap": 0.38151451259201874,
+    "tail_high": 0.8396035649635156,
+    "tail_low": 0.5476438026384074,
+    "virtual_patient": 0.7992696215729133,
+    "regime_switch_postop_ileus": -4.368527261499525,
+    "regime_switch_hirschsprung_like": 0.898858918562075,
+    "regime_switch_enteric_neuropathy": -5.517382714245639,
+    "intervention_prokinetic": 0.7863783800566903,
+    "intervention_opioid_antagonist": 0.7189525554279382
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9243687823055948,
+    "extrap": 0.3110711531360345,
+    "tail_high": 0.8593840404167071,
+    "tail_low": 0.6261961290712574,
+    "virtual_patient": 0.7855752649195696,
+    "regime_switch_postop_ileus": 0.8819417653142714,
+    "regime_switch_hirschsprung_like": 0.8850091794877037,
+    "regime_switch_enteric_neuropathy": 0.6944716770660153,
+    "intervention_prokinetic": 0.8278741957984572,
+    "intervention_opioid_antagonist": 0.9388279847752832
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.7113586276415729,
+  "r2_mean_non_iid": -2.4007512335251064,
+  "r2_worst": -14.251393811705865,
+  "worst_regime": "regime_switch_postop_ileus",
+  "r2_extrap": -0.11583621146550915,
+  "r2_tail_high": 0.24498508407544983,
+  "r2_tail_low": 0.469523246616006,
+  "r2_virtual_patient": 0.5715961111318233,
+  "drop_delta_r2": 0.827194839107082,
+  "headline_B": -0.8446963029417668,
+  "spearman_mean_non_iid": 0.8011622454143897,
+  "raw_spearman_mean": 0.8079707986690343,
+  "raw_spearman_iid": 0.8837278492692565,
+  "n_regimes_scored": 9,
+  "n_saturated": 0,
+  "saturated_regimes": [],
+  "r2_bulk_mean_saturated": null
+ },
+ "auxiliary": {
+  "excit": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9726963530973878,
+   "spearman_all": 0.933366176290303,
+   "spearman_iid": 0.9773339969148603,
+   "spearman_noniid": 0.9022493252690746,
+   "r2_iso_all": 0.9559681045135159
+  },
+  "inhib": {
+   "orientation": 1.0,
+   "spearman_cal": 0.6054841921965777,
+   "spearman_all": 0.5574714254429818,
+   "spearman_iid": 0.6389350352399085,
+   "spearman_noniid": 0.527854069042413,
+   "r2_iso_all": 0.3642751786165941
+  },
+  "force": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9826828498937049,
+   "spearman_all": 0.9421165606408547,
+   "spearman_iid": 0.983348990513742,
+   "spearman_noniid": 0.9144638263276028,
+   "r2_iso_all": 0.9452911436950313
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.9843210731643787,
+   "auroc_iid": 0.9913669064748202,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2740,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.7113586276415729,
+  "evolved_r2": 0.9817797199459123,
+  "gate_delta": 0.6546282389755488
+ }
+}

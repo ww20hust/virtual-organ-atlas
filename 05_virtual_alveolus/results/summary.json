@@ -9,37 +9,39 @@
   "n_test": 1080
  },
  "evolved": {
-  "score": 0.733207004253374,
-  "r2": 0.733207004253374,
-  "rmse": 0.7853676117990208,
-  "mae": 0.6427887910882817,
-  "n_genes": 4,
-  "origin": "resume: architecture from the previous pass, refitted"
+  "score": 0.739618366801487,
+  "r2": 0.739618366801487,
+  "rmse": 0.775873553528976,
+  "mae": 0.6277044478733446,
+  "n_genes": 6,
+  "origin": "gen5:prune:bistable switch, upper threshold: tanh[log(loop gain / damping) - 1.2]"
  },
  "gate": {
-  "delta_mean": 0.08431378482412176,
-  "delta_median": 0.03067260812679041,
-  "ci_low": 0.054184384629292544,
-  "ci_high": 0.11480145838563939,
+  "delta_mean": 0.09913629942133834,
+  "delta_median": 0.03125307852995485,
+  "ci_low": 0.0625650151557293,
+  "ci_high": 0.1355586914611897,
   "p_one_sided": 0.0,
-  "frac_improved": 0.5592592592592592,
+  "frac_improved": 0.5685185185185185,
   "significant": true,
   "n": 1080
  },
- "tier": "A",
+ "tier": "D",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.595434929498847,
+  "leakage_delta": -0.5822159860477164,
   "leakage_flag": false
  },
  "active_interactions": [
-  "log(duration)",
-  "ECM turnover ratio (deposit / degrad)",
-  "loop gain / damping ratio",
-  "TGF drive x MMP inhibition"
+  "injury-dose x loop gain (dose x autocrine x TGF->Myo)",
+  "TGF drive x MMP inhibition",
+  "ratio_power[latent_act/tgf_clear]",
+  "ratio_power[myo_apop/k_tgf_myo]",
+  "ratio_power[injury_dur/tgf_clear]",
+  "ratio_power[ecm_deposit/ecm_degrad]"
  ],
- "self_sustaining_auroc": 0.9581101897563804,
+ "self_sustaining_auroc": 0.9653731486659416,
  "breakpoints": [
   {
    "target": "Block autocrine latent-TGF-β activation",

@@ -16,19 +16,522 @@
  },
  "headline_metrics": {
   "baseline_r2": 0.7444368846956511,
-  "evolved_r2": 0.9998825172048404,
-  "delta": 0.059098810455756476,
+  "evolved_r2": 0.9997844811236569,
+  "delta": 0.05907612924675406,
   "ci": [
-   0.05283026020341086,
-   0.06605938348732276
+   0.05280417332152331,
+   0.06603137522463018
   ],
   "tier": "A",
   "n_genes": 3,
   "n_scenarios": 2400,
-  "spearman_all": 0.9999253237717576,
-  "spearman_test": 0.9998902389858005,
-  "spearman_raw": 0.996329653876676,
-  "spearman_raw_test": 0.9955885331568927
+  "spearman_all": 0.999856085912515,
+  "spearman_test": 0.9998043013200257,
+  "spearman_raw": 0.9962997215798127,
+  "spearman_raw_test": 0.9954653011804935,
+  "benchmark": {
+   "headline": {
+    "B": 0.9993532452216559,
+    "r2_iid": 0.9997844811236569,
+    "r2_mean_non_iid": 0.9989220093196549,
+    "r2_extrap": 0.9997563027166616,
+    "r2_worst": 0.9934764383277067,
+    "worst_regime": "regime_switch_oa_flare",
+    "aux_best_spearman": 0.839680238467362,
+    "prior_B": -2.2858371264723347,
+    "prior_r2_iid": 0.7444368846956511,
+    "prior_r2_extrap": 0.5490323492673592,
+    "baselines_B": {
+     "ridge_linear": -2.0174737850480353,
+     "hist_gb": 0.8152439197955649,
+     "mlp": 0.6807036452777988
+    },
+    "baselines_r2_extrap": {
+     "ridge_linear": 0.5611833892698497,
+     "hist_gb": 0.7856044366456028,
+     "mlp": 0.7792323185261725
+    },
+    "baselines_r2_iid": {
+     "ridge_linear": 0.7441823703290341,
+     "hist_gb": 0.9401069109561082,
+     "mlp": 0.9504776954782262
+    }
+   },
+   "tier": "A",
+   "gate": {
+    "delta_mean": 0.1468737151375015,
+    "ci_low": 0.13755905961118117,
+    "ci_high": 0.1565664724733185,
+    "p_one_sided": 0.0,
+    "frac_improved": 0.9875912408759124,
+    "significant": true,
+    "n": 2740,
+    "n_saturated_excluded": 0
+   },
+   "probes": {
+    "permutation_pass_rate": 0.0,
+    "permutation_n": 100,
+    "leakage_delta": -0.7391027779188745,
+    "leakage_flag": false
+   },
+   "tier_criteria": {
+    "improved": true,
+    "probes_ok": true,
+    "b_ok": true,
+    "headline_B": 0.9993532452216559,
+    "worst_ok": true,
+    "worst_r2": 0.9934764383277067,
+    "extrap_ok": true,
+    "aux_ok": true,
+    "headline_gate": 0.6,
+    "worst_gate": 0.0,
+    "extrap_gate": 0.6,
+    "aux_gate": 0.6
+   },
+   "regimes": {
+    "iid_test": {
+     "r2": 0.9997844811236569,
+     "rmse": 0.007061269481318774,
+     "mae": 0.005727424205722463,
+     "spearman": 0.9998043013200257,
+     "raw_spearman": 0.9954653011804935,
+     "coverage90": 0.8986111111111111,
+     "width90": null,
+     "n": 720,
+     "kind": "iid_test",
+     "saturated": false,
+     "r2_bulk": 0.9997844811236569,
+     "y_sd": 0.48099452046063446
+    },
+    "extrap": {
+     "r2": 0.9997563027166616,
+     "rmse": 0.012319890809709735,
+     "mae": 0.009353246200790357,
+     "spearman": 0.9998783117394484,
+     "raw_spearman": 0.9959994749967187,
+     "coverage90": 0.65,
+     "width90": null,
+     "n": 400,
+     "kind": "extrap",
+     "saturated": false,
+     "r2_bulk": 0.9993439552570952,
+     "y_sd": 0.7891898932140848
+    },
+    "tail_high": {
+     "r2": 0.9998219454722721,
+     "rmse": 0.00742879717798872,
+     "mae": 0.00595223368556622,
+     "spearman": 0.9997621486484141,
+     "raw_spearman": 0.9951084220212156,
+     "coverage90": 0.8791666666666667,
+     "width90": null,
+     "n": 240,
+     "kind": "tail_high",
+     "saturated": false,
+     "r2_bulk": 0.999761462455161,
+     "y_sd": 0.5567266235539001
+    },
+    "tail_low": {
+     "r2": 0.9998523082754611,
+     "rmse": 0.008703777392063726,
+     "mae": 0.00697787872000376,
+     "spearman": 0.9998237816628761,
+     "raw_spearman": 0.9970476918002049,
+     "coverage90": 0.8416666666666667,
+     "width90": null,
+     "n": 240,
+     "kind": "tail_low",
+     "saturated": false,
+     "r2_bulk": 0.9996725573154728,
+     "y_sd": 0.7161923770120829
+    },
+    "virtual_patient": {
+     "r2": 0.9997904414528814,
+     "rmse": 0.007821452439959657,
+     "mae": 0.006376317401531575,
+     "spearman": 0.9997291619646175,
+     "raw_spearman": 0.9957230160245838,
+     "coverage90": 0.8708333333333333,
+     "width90": null,
+     "n": 240,
+     "kind": "virtual_patient",
+     "saturated": false,
+     "r2_bulk": 0.9997355798423025,
+     "y_sd": 0.54029969132663
+    },
+    "regime_switch_oa_flare": {
+     "r2": 0.9934764383277067,
+     "rmse": 0.0063187993360766985,
+     "mae": 0.005058512975266525,
+     "spearman": 0.9976583639412739,
+     "raw_spearman": 0.9595337304649321,
+     "coverage90": 0.9111111111111111,
+     "width90": null,
+     "n": 180,
+     "kind": "regime_switch",
+     "saturated": false,
+     "r2_bulk": 0.9998274206337069,
+     "y_sd": 0.0782333950728766
+    },
+    "regime_switch_posttraumatic": {
+     "r2": 0.999597981131449,
+     "rmse": 0.006508246234114676,
+     "mae": 0.005256026665831535,
+     "spearman": 0.9996275605214152,
+     "raw_spearman": 0.99771392121156,
+     "coverage90": 0.9333333333333333,
+     "width90": null,
+     "n": 180,
+     "kind": "regime_switch",
+     "saturated": false,
+     "r2_bulk": 0.9998169171376068,
+     "y_sd": 0.3245942014109021
+    },
+    "regime_switch_immobilisation": {
+     "r2": 0.9992334353063539,
+     "rmse": 0.006232839089310029,
+     "mae": 0.0049918764902854235,
+     "spearman": 0.9999814809099046,
+     "raw_spearman": 0.9996748870849923,
+     "coverage90": 0.9333333333333333,
+     "width90": null,
+     "n": 180,
+     "kind": "regime_switch",
+     "saturated": false,
+     "r2_bulk": 0.9998320841963615,
+     "y_sd": 0.22511866709594855
+    },
+    "intervention_anabolic": {
+     "r2": 0.999176426092128,
+     "rmse": 0.015080178723493163,
+     "mae": 0.01283587537391111,
+     "spearman": 0.9997078099118285,
+     "raw_spearman": 0.9969525808409725,
+     "coverage90": 0.4888888888888889,
+     "width90": null,
+     "n": 180,
+     "kind": "intervention",
+     "saturated": false,
+     "r2_bulk": 0.9990170470746612,
+     "y_sd": 0.5254787995666929
+    },
+    "intervention_mmp_inhibition": {
+     "r2": 0.9995928051019789,
+     "rmse": 0.010654960507024781,
+     "mae": 0.009118143214957068,
+     "spearman": 0.999751021122051,
+     "raw_spearman": 0.9990966799386812,
+     "coverage90": 0.6833333333333333,
+     "width90": null,
+     "n": 180,
+     "kind": "intervention",
+     "saturated": false,
+     "r2_bulk": 0.999509291669423,
+     "y_sd": 0.5280203740276281
+    }
+   },
+   "regime_descriptions": {
+    "iid_test": {
+     "kind": "iid_test",
+     "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+     "n": null
+    },
+    "extrap": {
+     "kind": "extrap",
+     "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+     "n": 400
+    },
+    "tail_high": {
+     "kind": "tail_high",
+     "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+     "n": 240
+    },
+    "tail_low": {
+     "kind": "tail_low",
+     "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+     "n": 240
+    },
+    "virtual_patient": {
+     "kind": "virtual_patient",
+     "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+     "n": 240
+    },
+    "regime_switch_oa_flare": {
+     "kind": "regime_switch",
+     "description": "osteoarthritis flare: IL-1β/TNF-α high, MMP-13 and ADAMTS up, TIMP-3 down, overloaded joint",
+     "n": 180
+    },
+    "regime_switch_posttraumatic": {
+     "kind": "regime_switch",
+     "description": "post-traumatic overload: high mechanical load beyond the window, high RUNX2, senescence start",
+     "n": 180
+    },
+    "regime_switch_immobilisation": {
+     "kind": "regime_switch",
+     "description": "immobilisation: minimal load, low TGF-β/IGF-1, catabolic drift",
+     "n": 180
+    },
+    "intervention_anabolic": {
+     "kind": "intervention",
+     "description": "chondro-anabolic therapy: high TGF-β, IGF-1, SOX9, TIMP-3; inflammation suppressed",
+     "n": 180
+    },
+    "intervention_mmp_inhibition": {
+     "kind": "intervention",
+     "description": "MMP-13 selective inhibition: high TIMP-3 equivalent, modest inflammation",
+     "n": 180
+    }
+   },
+   "prior_regimes": {
+    "iid_test": {
+     "r2": 0.7444368846956511,
+     "spearman": 0.872802191619454,
+     "r2_bulk": 0.7444368846956511
+    },
+    "extrap": {
+     "r2": 0.5490323492673592,
+     "spearman": 0.8137027731423322,
+     "r2_bulk": -0.2140264857712506
+    },
+    "tail_high": {
+     "r2": 0.6532537178230444,
+     "spearman": 0.8297505165020226,
+     "r2_bulk": 0.535468106944267
+    },
+    "tail_low": {
+     "r2": 0.7051947660540172,
+     "spearman": 0.850679699300335,
+     "r2_bulk": 0.34639657355624953
+    },
+    "virtual_patient": {
+     "r2": 0.7428624972650391,
+     "spearman": 0.8778815604437578,
+     "r2_bulk": 0.6755449016132806
+    },
+    "regime_switch_oa_flare": {
+     "r2": -51.17175140887907,
+     "spearman": 0.7254544893360906,
+     "r2_bulk": -0.38019202528397833
+    },
+    "regime_switch_posttraumatic": {
+     "r2": -0.10943023522373085,
+     "spearman": 0.8640966284967643,
+     "r2_bulk": 0.49475589585518276
+    },
+    "regime_switch_immobilisation": {
+     "r2": 0.47683484477563676,
+     "spearman": 0.8345381030278712,
+     "r2_bulk": 0.8854008041287509
+    },
+    "intervention_anabolic": {
+     "r2": -0.06274960823168918,
+     "spearman": 0.7955780528205603,
+     "r2_bulk": -0.26841419613831485
+    },
+    "intervention_mmp_inhibition": {
+     "r2": 0.3717528383865055,
+     "spearman": 0.9096823976048644,
+     "r2_bulk": 0.24290280314588175
+    }
+   },
+   "baselines": {
+    "ridge_linear": {
+     "summary": {
+      "r2_iid": 0.7441823703290341,
+      "r2_mean_non_iid": -4.779129940425105,
+      "r2_worst": -46.317986936212606,
+      "worst_regime": "regime_switch_oa_flare",
+      "r2_extrap": 0.5611833892698497,
+      "r2_tail_high": 0.6622278165464474,
+      "r2_tail_low": 0.7017910683287282,
+      "r2_virtual_patient": 0.7480019096126576,
+      "drop_delta_r2": 0.18299898105918444,
+      "headline_B": -2.0174737850480353,
+      "spearman_mean_non_iid": 0.8346380845843608,
+      "raw_spearman_mean": 0.8598158096549543,
+      "raw_spearman_iid": 0.8908368843304096,
+      "n_regimes_scored": 9,
+      "n_saturated": 0,
+      "saturated_regimes": [],
+      "r2_bulk_mean_saturated": null
+     },
+     "regimes_r2": {
+      "iid_test": 0.7441823703290341,
+      "extrap": 0.5611833892698497,
+      "tail_high": 0.6622278165464474,
+      "tail_low": 0.7017910683287282,
+      "virtual_patient": 0.7480019096126576,
+      "regime_switch_oa_flare": -46.317986936212606,
+      "regime_switch_posttraumatic": -0.051160290460585456,
+      "regime_switch_immobilisation": 0.5182646725196809,
+      "intervention_anabolic": -0.17499920118922474,
+      "intervention_mmp_inhibition": 0.3405081077591081
+     },
+     "regimes_bulk": {
+      "iid_test": 0.7441823703290341,
+      "extrap": -0.18131530489447623,
+      "tail_high": 0.5474906008619492,
+      "tail_low": 0.3388503422154745,
+      "virtual_patient": 0.6820297920752341,
+      "regime_switch_oa_flare": -0.2517867707760604,
+      "regime_switch_posttraumatic": 0.5212925316036093,
+      "regime_switch_immobilisation": 0.894475997491955,
+      "intervention_anabolic": -0.4023864659140619,
+      "intervention_mmp_inhibition": 0.2052499502245697
+     }
+    },
+    "hist_gb": {
+     "summary": {
+      "r2_iid": 0.9401069109561082,
+      "r2_mean_non_iid": 0.6903809286350215,
+      "r2_worst": -0.0028919404612564037,
+      "worst_regime": "intervention_anabolic",
+      "r2_extrap": 0.7856044366456028,
+      "r2_tail_high": 0.902715245348437,
+      "r2_tail_low": 0.8807145634802992,
+      "r2_virtual_patient": 0.9197013598164905,
+      "drop_delta_r2": 0.15450247431050546,
+      "headline_B": 0.8152439197955649,
+      "spearman_mean_non_iid": 0.9433357412386515,
+      "raw_spearman_mean": 0.9531825889691671,
+      "raw_spearman_iid": 0.9733467850053723,
+      "n_regimes_scored": 9,
+      "n_saturated": 0,
+      "saturated_regimes": [],
+      "r2_bulk_mean_saturated": null
+     },
+     "regimes_r2": {
+      "iid_test": 0.9401069109561082,
+      "extrap": 0.7856044366456028,
+      "tail_high": 0.902715245348437,
+      "tail_low": 0.8807145634802992,
+      "virtual_patient": 0.9197013598164905,
+      "regime_switch_oa_flare": 0.3158732821846607,
+      "regime_switch_posttraumatic": 0.7715269323198604,
+      "regime_switch_immobilisation": 0.9535576262243639,
+      "intervention_anabolic": -0.0028919404612564037,
+      "intervention_mmp_inhibition": 0.6866268521567356
+     },
+     "regimes_bulk": {
+      "iid_test": 0.9401069109561082,
+      "extrap": 0.4228368888073609,
+      "tail_high": 0.8696687648385794,
+      "tail_low": 0.7355360046002422,
+      "virtual_patient": 0.8986794888962024,
+      "regime_switch_oa_flare": 0.9819015805543431,
+      "regime_switch_posttraumatic": 0.8959513931238845,
+      "regime_switch_immobilisation": 0.9898268096873589,
+      "intervention_anabolic": -0.1969728001973854,
+      "intervention_mmp_inhibition": 0.6223557442071688
+     }
+    },
+    "mlp": {
+     "summary": {
+      "r2_iid": 0.9504776954782262,
+      "r2_mean_non_iid": 0.4109295950773715,
+      "r2_worst": -3.3378179823498044,
+      "worst_regime": "regime_switch_oa_flare",
+      "r2_extrap": 0.7792323185261725,
+      "r2_tail_high": 0.9381564923280907,
+      "r2_tail_low": 0.9416692543801688,
+      "r2_virtual_patient": 0.944297586727705,
+      "drop_delta_r2": 0.17124537695205377,
+      "headline_B": 0.6807036452777988,
+      "spearman_mean_non_iid": 0.9324291368183252,
+      "raw_spearman_mean": 0.9277729290716763,
+      "raw_spearman_iid": 0.9642264613421965,
+      "n_regimes_scored": 9,
+      "n_saturated": 0,
+      "saturated_regimes": [],
+      "r2_bulk_mean_saturated": null
+     },
+     "regimes_r2": {
+      "iid_test": 0.9504776954782262,
+      "extrap": 0.7792323185261725,
+      "tail_high": 0.9381564923280907,
+      "tail_low": 0.9416692543801688,
+      "virtual_patient": 0.944297586727705,
+      "regime_switch_oa_flare": -3.3378179823498044,
+      "regime_switch_posttraumatic": 0.838710985032483,
+      "regime_switch_immobilisation": 0.8781623497438193,
+      "intervention_anabolic": 0.7682268014777396,
+      "intervention_mmp_inhibition": 0.9477285498299686
+     },
+     "regimes_bulk": {
+      "iid_test": 0.9504776954782262,
+      "extrap": 0.40568284204838956,
+      "tail_high": 0.9171489842322872,
+      "tail_low": 0.8706767356405684,
+      "virtual_patient": 0.9297149121135067,
+      "regime_switch_oa_flare": 0.8852439946006162,
+      "regime_switch_posttraumatic": 0.9265475905664049,
+      "regime_switch_immobilisation": 0.9733114933080493,
+      "intervention_anabolic": 0.7233737721351127,
+      "intervention_mmp_inhibition": 0.937007963080019
+     }
+    }
+   },
+   "prior": {
+    "r2_iid": 0.7444368846956511,
+    "r2_mean_non_iid": -5.316111137640321,
+    "r2_worst": -51.17175140887907,
+    "worst_regime": "regime_switch_oa_flare",
+    "r2_extrap": 0.5490323492673592,
+    "r2_tail_high": 0.6532537178230444,
+    "r2_tail_low": 0.7051947660540172,
+    "r2_virtual_patient": 0.7428624972650391,
+    "drop_delta_r2": 0.19540453542829184,
+    "headline_B": -2.2858371264723347,
+    "spearman_mean_non_iid": 0.8334849134082888,
+    "raw_spearman_mean": 0.8588190600209611,
+    "raw_spearman_iid": 0.8908481047738647,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "auxiliary": {
+    "synth": {
+     "orientation": 1.0,
+     "spearman_cal": 0.7507060786636779,
+     "spearman_all": 0.6708357870874628,
+     "spearman_iid": 0.7116633776942728,
+     "spearman_noniid": 0.6609955817543991,
+     "r2_iso_all": 0.6293092422158482
+    },
+    "catab": {
+     "orientation": -1.0,
+     "spearman_cal": 0.6602725376532517,
+     "spearman_all": 0.839680238467362,
+     "spearman_iid": 0.6513197041918162,
+     "spearman_noniid": 0.879316223116339,
+     "r2_iso_all": 0.6888279456729831
+    },
+    "inflam": {
+     "orientation": -1.0,
+     "spearman_cal": 0.3376580424768332,
+     "spearman_all": 0.430899353665143,
+     "spearman_iid": 0.33911777736196763,
+     "spearman_noniid": 0.4592479943978401,
+     "r2_iso_all": 0.19546555727114534
+    }
+   },
+   "decisions": {
+    "extreme_top_decile": {
+     "auroc_all": 0.99976764286264,
+     "auroc_iid": 1.0,
+     "prevalence": 0.1
+    }
+   },
+   "protocols": null,
+   "n_benchmark": 2740,
+   "n_regimes": 10,
+   "library_iid": {
+    "baseline_r2": 0.7444368846956511,
+    "evolved_r2": 0.9997844811236569,
+    "gate_delta": 0.05907612924675406
+   }
+  }
  },
  "curves": {
   "IL1b = 0.2": {
@@ -283,7 +786,12 @@
    "sign_audit_min_effect": 0.03,
    "sign_audit_exclude": [],
    "dedupe_candidates": true,
-   "dedupe_corr": 0.9995
+   "dedupe_corr": 0.9995,
+   "group_cv": true,
+   "cvar_weight": 0.5,
+   "cvar_alpha": 0.2,
+   "aug_weight": 1.0,
+   "aug_fold_weight": 0.25
   },
   "baseline": {
    "score": 0.7444368846956511,
@@ -295,52 +803,57 @@
    "n_test": 720
   },
   "baseline_dev": {
-   "score": 0.7540475446129237,
-   "r2": 0.7540475446129237
+   "score": 0.7024823164503308,
+   "r2": 0.7024823164503308
   },
   "verifier": {
-   "type": "kfold_cv",
-   "folds": 5,
+   "type": "regime_group_cv",
+   "folds": 12,
    "repeats": 2,
+   "cvar_weight": 0.5,
+   "cvar_alpha": 0.2,
+   "n_aug_corners": 240,
    "n_calibration": 1680
   },
   "evolved": {
-   "score": 0.9998825172048404,
-   "r2": 0.9998825172048404,
-   "rmse": 0.005213474626906225,
-   "mae": 0.0039154169844220306,
+   "score": 0.9997844811236569,
+   "r2": 0.9997844811236569,
+   "rmse": 0.007061269481318774,
+   "mae": 0.005727424205722463,
    "n_genes": 3,
    "origin": "resume: architecture from the previous pass, refitted"
   },
   "gate": {
-   "delta_mean": 0.059098810455756476,
-   "delta_median": 0.02582939688038487,
-   "ci_low": 0.05283026020341086,
-   "ci_high": 0.06605938348732276,
+   "delta_mean": 0.05907612924675406,
+   "delta_median": 0.025763191059788478,
+   "ci_low": 0.05280417332152331,
+   "ci_high": 0.06603137522463018,
    "p_one_sided": 0.0,
-   "frac_improved": 0.9930555555555556,
+   "frac_improved": 0.9833333333333333,
    "significant": true,
    "n": 720
   },
   "tier": "A",
+  "library_tier": "A",
   "improved": true,
+  "tier_rule": "benchmark gate (B>=0.60, worst regime R2>=0, extrap R2>=0.60, aux rho>=0.60, probes clear; B<0 -> D) when benchmark_result.json exists, else library-split rule",
   "probes": {
    "permutation_pass_rate": 0.0,
    "permutation_n": 120,
-   "leakage_delta": -0.726965174375469,
+   "leakage_delta": -0.6665371852454544,
    "leakage_flag": false
   },
   "calibration": {
-   "mean_uncertainty": 0.0005407996941382826,
-   "coverage90": 0.12222222222222222
+   "mean_uncertainty": 0.0008881202851374992,
+   "coverage90": 0.1486111111111111
   },
   "conformal": {
    "level": 0.9,
-   "q_hat": 0.007881525102674425,
-   "coverage_calibration_oof": 0.9011904761904762,
-   "coverage_test": 0.8541666666666666,
-   "mean_width": 0.01576305020534885,
-   "method": "cross-conformal (repeated out-of-fold residuals)"
+   "q_hat": 0.01152812599722415,
+   "coverage_calibration_oof": 0.9005952380952381,
+   "coverage_test": 0.8986111111111111,
+   "mean_width": 0.0230562519944483,
+   "method": "cross-conformal (block-grouped out-of-fold residuals, pooled)"
   },
   "slices": {},
   "sign_audit": {
@@ -352,8 +865,8 @@
    "method": "fold-wise ridge sign vote on the calibration pool; test split never used"
   },
   "dedupe": {
-   "n_named": 104,
-   "n_unique": 86,
+   "n_named": 173,
+   "n_unique": 155,
    "n_duplicates": 18,
    "duplicates": [
     "IL-1β x TNF-α (synergistic catabolism)",
@@ -379,22 +892,22 @@
   },
   "resumed": true,
   "resume_block": {
-   "dev_score": 0.9998929443303043,
-   "delta": 0.24584539971738062,
+   "dev_score": 0.999769399425378,
+   "delta": 0.29728708297504725,
    "n_genes": 3,
    "active_interactions": [
     "log anabolic flux (synthesis)",
     "log catabolic flux (MMP + ADAMTS)",
-    "log mechanical load window"
+    "mechanical load window (sigmoid x overload penalty)"
    ],
    "origin": "resume: architecture from the previous pass, refitted"
   },
   "history": [
    {
     "gen": 1,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -403,14 +916,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 2,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -419,14 +932,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 3,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -435,14 +948,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 4,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -451,14 +964,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 5,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -467,14 +980,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 6,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -483,14 +996,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 7,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -499,14 +1012,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 8,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -515,14 +1028,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 9,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -531,14 +1044,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 10,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -547,14 +1060,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 11,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -563,14 +1076,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 12,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -579,14 +1092,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 13,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -595,14 +1108,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 14,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -611,14 +1124,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 15,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -627,14 +1140,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 16,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -643,14 +1156,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 17,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -659,14 +1172,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 18,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -675,14 +1188,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 19,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -691,14 +1204,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 20,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -707,14 +1220,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 21,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -723,14 +1236,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 22,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -739,14 +1252,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 23,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -755,14 +1268,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 24,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -771,14 +1284,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 25,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -787,14 +1300,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 26,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -803,14 +1316,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 27,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -819,14 +1332,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 28,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -835,14 +1348,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 29,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -851,14 +1364,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 30,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -867,14 +1380,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 31,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -883,14 +1396,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 32,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -899,14 +1412,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 33,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -915,14 +1428,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 34,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -931,14 +1444,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 35,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -947,14 +1460,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 36,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -963,14 +1476,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 37,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -979,14 +1492,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 38,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -995,14 +1508,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 39,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1011,14 +1524,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 40,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1027,14 +1540,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 41,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1043,14 +1556,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 42,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1059,14 +1572,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 43,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1075,14 +1588,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 44,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1091,14 +1604,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 45,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1107,14 +1620,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 46,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1123,14 +1636,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 47,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1139,14 +1652,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 48,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1155,14 +1668,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 49,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1171,14 +1684,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 50,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1187,14 +1700,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 51,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1203,14 +1716,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 52,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1219,14 +1732,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 53,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1235,14 +1748,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 54,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1251,14 +1764,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 55,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1267,14 +1780,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 56,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1283,14 +1796,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 57,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1299,14 +1812,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 58,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1315,14 +1828,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 59,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1331,14 +1844,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 60,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1347,14 +1860,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 61,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1363,14 +1876,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 62,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1379,14 +1892,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 63,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1395,14 +1908,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 64,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1411,14 +1924,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 65,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1427,14 +1940,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 66,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1443,14 +1956,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 67,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1459,14 +1972,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 68,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1475,14 +1988,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 69,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1491,14 +2004,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 70,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1507,14 +2020,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 71,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1523,14 +2036,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 72,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1539,14 +2052,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 73,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1555,14 +2068,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 74,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1571,14 +2084,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 75,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1587,14 +2100,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 76,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1603,14 +2116,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 77,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1619,14 +2132,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 78,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1635,14 +2148,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 79,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1651,14 +2164,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 80,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1667,14 +2180,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 81,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1683,14 +2196,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 82,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1699,14 +2212,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 83,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1715,14 +2228,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 84,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1731,14 +2244,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 85,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1747,14 +2260,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 86,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1763,14 +2276,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 87,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1779,14 +2292,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 88,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1795,14 +2308,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 89,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1811,14 +2324,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 90,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1827,14 +2340,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 91,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1843,14 +2356,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 92,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1859,14 +2372,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 93,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1875,14 +2388,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 94,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1891,14 +2404,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 95,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1907,14 +2420,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 96,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1923,14 +2436,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 97,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1939,14 +2452,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 98,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1955,14 +2468,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 99,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1971,14 +2484,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 100,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -1987,14 +2500,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 101,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2003,14 +2516,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 102,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2019,14 +2532,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 103,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2035,14 +2548,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 104,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2051,14 +2564,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 105,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2067,14 +2580,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 106,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2083,14 +2596,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 107,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2099,14 +2612,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 108,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2115,14 +2628,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 109,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2131,14 +2644,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 110,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2147,14 +2660,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 111,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2163,14 +2676,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 112,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2179,14 +2692,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 113,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2195,14 +2708,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 114,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2211,14 +2724,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 115,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2227,14 +2740,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 116,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2243,14 +2756,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 117,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2259,14 +2772,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 118,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2275,14 +2788,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 119,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2291,14 +2804,14 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    },
    {
     "gen": 120,
-    "best_dev_fitness": 0.9908929443303043,
-    "best_dev_score": 0.9998929443303043,
-    "best_dev_split_score": 0.9998834209478927,
+    "best_dev_fitness": 0.990769399425378,
+    "best_dev_score": 0.999769399425378,
+    "best_dev_split_score": 0.9997884570030774,
     "n_genes": 3,
     "accepted": 0,
     "tried": 28,
@@ -2307,7 +2820,7 @@
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ]
    }
   ],
@@ -2315,7 +2828,7 @@
    {
     "gen": 0,
     "gen_label": "prior",
-    "dev_score": 0.7540475446129237,
+    "dev_score": 0.7024823164503308,
     "delta": 0.0,
     "n_genes": 0,
     "active_interactions": [],
@@ -2325,13 +2838,13 @@
    {
     "gen": 1,
     "gen_label": "gen 1",
-    "dev_score": 0.9998929443303043,
-    "delta": 0.24584539971738062,
+    "dev_score": 0.999769399425378,
+    "delta": 0.29728708297504725,
     "n_genes": 3,
     "active_interactions": [
      "log anabolic flux (synthesis)",
      "log catabolic flux (MMP + ADAMTS)",
-     "log mechanical load window"
+     "mechanical load window (sigmoid x overload penalty)"
     ],
     "origin": "resume: architecture from the previous pass, refitted",
     "candidates_tried": 28
@@ -2341,22 +2854,22 @@
    "active_interactions": [
     "log anabolic flux (synthesis)",
     "log catabolic flux (MMP + ADAMTS)",
-    "log mechanical load window"
+    "mechanical load window (sigmoid x overload penalty)"
    ],
    "theta": [
-    -1.0197613993147563,
-    0.002799027214690353,
-    0.0005378276999995444,
-    0.0025909229403641544,
-    -0.0,
-    -3.567788318819373e-05,
+    -1.020373672151939,
+    0.0017131731050071108,
+    0.0004456422902170815,
+    0.0014195430847180873,
     -0.0,
     -0.0,
-    0.0,
-    0.0,
-    -0.00044737262384091905,
     -0.0,
-    -0.00034433689233019844,
+    -0.0,
+    0.0,
+    0.0005095067373380914,
+    -4.820554838881727e-05,
+    -0.0,
+    -0.0,
     0.0,
     0.0,
     0.0,
@@ -2412,15 +2925,84 @@
     0.0,
     0.0,
     0.0,
-    0.3533526838338591,
-    -0.31315514504518527,
+    0.3541514421146679,
+    -0.31556346290117576,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.036587880536009774,
     0.0,
     0.0,
     0.0,
     0.0,
     0.0,
     0.0,
-    0.03620780271755477,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -2525,8 +3107,77 @@
     0.0,
     0.0,
     0.0,
-    0.0,
     1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -2570,19 +3221,19 @@
    ],
    "theta_boot": [
     [
-     -1.0199591475187386,
-     0.0019011000777089187,
-     0.000395003820206739,
-     0.0016219932116978743,
+     -1.0202322106196062,
+     0.0021297220116059503,
+     0.0005499120686449652,
+     0.001870053307475549,
      -0.0,
      -0.0,
      -0.0,
      -0.0,
      0.0,
-     0.0,
-     -0.00035433253552653507,
+     0.0002975221256507319,
+     -0.00016986570180226778,
      -0.0,
-     -0.0,
+     -5.156150633028879e-05,
      0.0,
      0.0,
      0.0,
@@ -2638,15 +3289,84 @@
      0.0,
      0.0,
      0.0,
-     0.35508740329351884,
-     -0.3141923620981275,
+     0.3538672383597344,
+     -0.31611668054323777,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.03651533947921792,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.03618924272036498,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -2689,19 +3409,19 @@
      0.0
     ],
     [
-     -1.019832444974019,
-     0.002587400093264485,
-     0.00045837287464535475,
-     0.0021300193853859705,
+     -1.020379515590281,
+     0.0015671622444466849,
+     0.0006504474105822331,
+     0.0007979739337084638,
      -0.0,
      -0.0,
      -0.0,
      -0.0,
      0.0,
-     0.0,
-     -0.00032726384572730725,
+     0.00047353162302657734,
+     -7.240754903755991e-05,
      -0.0,
-     -7.431689710690996e-05,
+     -0.0,
      0.0,
      0.0,
      0.0,
@@ -2757,15 +3477,84 @@
      0.0,
      0.0,
      0.0,
-     0.35414095563652187,
-     -0.3145867766078589,
+     0.354211297777519,
+     -0.3158330063393855,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0363314400370423,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.0360634665660263,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -2808,19 +3597,19 @@
      0.0
     ],
     [
-     -1.019759420377319,
-     0.0023841852419354526,
-     0.0005127506156597852,
-     0.00195466589055658,
+     -1.020595441770077,
+     0.0019560924919754773,
+     0.00031639839666099416,
+     0.0013744372034868268,
      -0.0,
      -0.0,
      -0.0,
      -0.0,
      0.0,
      0.0,
-     -0.0003050171201445358,
      -0.0,
-     -0.00023909986823195947,
+     -3.650990564522982e-05,
+     -0.00017663506488630116,
      0.0,
      0.0,
      0.0,
@@ -2876,15 +3665,84 @@
      0.0,
      0.0,
      0.0,
-     0.3543171931056204,
-     -0.31324267474789896,
+     0.35367749040399854,
+     -0.31611117192295796,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.03638435627705873,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.035917411689219816,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -2927,19 +3785,19 @@
      0.0
     ],
     [
-     -1.0197247604005866,
-     0.0020067131223482047,
-     0.00031344378808419583,
-     0.0018682080376821212,
+     -1.0203255736944576,
+     0.0016900861622026538,
+     0.00030156571733200933,
+     0.0017455315996755302,
      -0.0,
      -0.0,
      -0.0,
      -0.0,
      0.0,
-     0.0,
-     -0.00019459785173963278,
+     0.0008475558509974319,
      -0.0,
-     -0.00014391639407380783,
+     -0.0,
+     -0.00021765166286875071,
      0.0,
      0.0,
      0.0,
@@ -2995,15 +3853,84 @@
      0.0,
      0.0,
      0.0,
-     0.35445830883385243,
-     -0.3141856414146615,
+     0.35397459458268343,
+     -0.31445242152684844,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.03666537459338983,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.03596375121779006,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -3046,19 +3973,19 @@
      0.0
     ],
     [
-     -1.0197154257595928,
-     0.0025203647624391055,
-     0.0005418287941891736,
-     0.0020145076654679134,
+     -1.0207254006449171,
+     0.001778147142575105,
+     0.00039419768407309824,
+     0.0018022615218628306,
      -0.0,
      -0.0,
      -0.0,
      -0.0,
      0.0,
-     0.0,
-     -0.00026361300920909177,
+     0.0007066072359401154,
      -0.0,
-     -4.67282290363557e-05,
+     -0.0,
+     -0.00040533907175210003,
      0.0,
      0.0,
      0.0,
@@ -3114,15 +4041,84 @@
      0.0,
      0.0,
      0.0,
-     0.35448359669659774,
-     -0.3151959592648029,
+     0.35331053159507875,
+     -0.3152772824605897,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.03678975010615562,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.03588631935136125,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -3165,21 +4161,19 @@
      0.0
     ],
     [
-     -1.0196505699610667,
-     0.0022517135842479467,
-     0.0002707678888039995,
-     0.0019238748737493714,
+     -1.0204101153831686,
+     0.0014734996785871835,
+     0.0003311475812597022,
+     0.0014642313238442488,
      -0.0,
      -0.0,
      -0.0,
      -0.0,
      0.0,
-     0.0,
-     -9.974639373789868e-05,
-     -6.509043108504504e-06,
-     -0.00024022832825662004,
-     0.0,
-     0.0,
+     0.00043503362385961564,
+     -0.0,
+     -0.0,
+     -0.0,
      0.0,
      0.0,
      0.0,
@@ -3233,15 +4227,86 @@
      0.0,
      0.0,
      0.0,
-     0.3544206873315599,
-     -0.3147104643249335,
+     0.0,
+     0.0,
+     0.3545018066673631,
+     -0.31630732466299866,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.036790657428559304,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.03575453028963732,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -3284,19 +4349,19 @@
      0.0
     ],
     [
-     -1.0194801560075206,
-     0.0020594652046485077,
-     0.0002276613369824855,
-     0.0016905804784710238,
+     -1.0200383624304266,
+     0.002117875025919961,
+     0.0007019523674818603,
+     0.0015483092468936029,
      -0.0,
      -0.0,
      -0.0,
      -0.0,
      0.0,
-     0.0,
-     -0.00030077962882648317,
+     0.0006350041415145765,
+     -0.00017583402590301892,
      -0.0,
-     -1.8829275252112748e-05,
+     -8.697100144161468e-05,
      0.0,
      0.0,
      0.0,
@@ -3352,15 +4417,84 @@
      0.0,
      0.0,
      0.0,
-     0.3549212791238692,
-     -0.3143024475683004,
+     0.3541112987404107,
+     -0.31715719087979755,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.03690253805137713,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.03536749363793766,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -3403,21 +4537,19 @@
      0.0
     ],
     [
-     -1.0196911596045493,
-     0.002129862388703742,
-     0.00022141084628038427,
-     0.0020153331545747577,
+     -1.020405292630569,
+     0.0022193664873746068,
+     0.0008307398910622944,
+     0.0020208240672999196,
      -0.0,
      -0.0,
      -0.0,
      -0.0,
      0.0,
-     0.0,
-     -0.00018239434049140328,
-     -0.0,
-     -0.00013577280543434068,
-     0.0,
-     0.0,
+     0.0003199505321379869,
+     -0.00010316049182530075,
+     -3.0372959277707334e-05,
+     -2.1016027296555783e-05,
      0.0,
      0.0,
      0.0,
@@ -3471,15 +4603,86 @@
      0.0,
      0.0,
      0.0,
-     0.354464586284259,
-     -0.314522912539412,
+     0.0,
+     0.0,
+     0.3530597915593128,
+     -0.31691355458663706,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.036824926363926064,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.03563941864285211,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -3522,19 +4725,19 @@
      0.0
     ],
     [
-     -1.0199753061851955,
-     0.0019811367663036096,
-     8.946076105962363e-05,
-     0.0016595806449246982,
+     -1.020306638239507,
+     0.001913174113123455,
+     0.0006023490406613244,
+     0.0012890480268927123,
      -0.0,
      -0.0,
      -0.0,
      -0.0,
      0.0,
-     0.0,
-     -0.0002898859165496542,
+     0.00031843919877926915,
+     -0.00010939146667624284,
      -0.0,
-     -0.00025879719774618966,
+     -0.0,
      0.0,
      0.0,
      0.0,
@@ -3590,15 +4793,84 @@
      0.0,
      0.0,
      0.0,
-     0.35493458205293804,
-     -0.313968475276613,
+     0.35385334643431615,
+     -0.31598324496289254,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.03673117833155062,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.036026781976939926,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -3641,19 +4913,19 @@
      0.0
     ],
     [
-     -1.0198637265014727,
-     0.002470650467499606,
-     0.0002987630025559173,
-     0.002320020186591771,
+     -1.0201176954858333,
+     0.0018509002290036684,
+     0.0006263105881815196,
+     0.0015013680313128975,
      -0.0,
      -0.0,
      -0.0,
      -0.0,
      0.0,
-     0.0,
-     -0.00036941640845262433,
+     0.00023329320069280518,
      -0.0,
-     -0.0004013050987577191,
+     -2.7223543772774218e-05,
+     -0.0,
      0.0,
      0.0,
      0.0,
@@ -3709,15 +4981,84 @@
      0.0,
      0.0,
      0.0,
-     0.35392386077718807,
-     -0.3141185804347445,
+     0.3539288296292111,
+     -0.3165941911896751,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.03704369740881422,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.036126881699298424,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -3760,19 +5101,19 @@
      0.0
     ],
     [
-     -1.0200856599140071,
-     0.0022745924715146955,
-     0.0003515492412597483,
-     0.001823131976971626,
+     -1.020233158652603,
+     0.001264632770056906,
+     0.00016779367539654372,
+     0.0017158226581704505,
      -0.0,
      -0.0,
      -0.0,
      -0.0,
      0.0,
-     0.0,
-     -0.00029869544819806083,
+     0.00035249002755132847,
      -0.0,
-     -6.544008529088458e-05,
+     -0.0,
+     -0.0,
      0.0,
      0.0,
      0.0,
@@ -3828,15 +5169,84 @@
      0.0,
      0.0,
      0.0,
-     0.35417306997850995,
-     -0.3139472388403361,
+     0.35429680240554895,
+     -0.3175525751510406,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.03619148188928291,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.03615519509312096,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -3879,21 +5289,19 @@
      0.0
     ],
     [
-     -1.0198430819562458,
-     0.002075351067014485,
-     0.0002860081351955125,
-     0.0016930728957743472,
+     -1.0201898965784535,
+     0.0020368821760815533,
+     0.0007207870894750391,
+     0.001690092828052328,
      -0.0,
      -0.0,
      -0.0,
      -0.0,
      0.0,
-     0.0,
-     -0.0,
-     -1.3418801379719873e-06,
-     -2.2969374469703516e-05,
-     0.0,
-     0.0,
+     0.0004757251254408506,
+     -0.00020501389181824326,
+     -0.00019591916049988237,
+     -0.00023776080024106103,
      0.0,
      0.0,
      0.0,
@@ -3947,15 +5355,86 @@
      0.0,
      0.0,
      0.0,
-     0.3546320045203786,
-     -0.31419106594074897,
+     0.0,
+     0.0,
+     0.3536103937423671,
+     -0.31512804616752,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.03684823852212117,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.0360799794625976,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -4001,6 +5480,75 @@
   },
   "architecture_base": {
    "genes": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -4223,10 +5771,111 @@
     0.0,
     0.0,
     0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
     0.0
    ]
   },
-  "runtime_sec": 15.861132144927979,
-  "seed": 20261740
+  "verifier_folds_final": [
+   0.9997934826017812,
+   0.9998529349637396,
+   0.9997016192663692,
+   0.9997847345558384,
+   0.9997747697868526,
+   0.9998500985054674,
+   0.9997954016200146,
+   0.9997422982294594,
+   0.9997793184531429,
+   0.9998068304176638,
+   0.9998240876596002,
+   0.9998409106857671
+  ],
+  "verifier_prior_folds": [
+   0.7552942017692302,
+   0.7636427805246412,
+   0.6246025928664551,
+   0.7228714763011628,
+   0.7323177681884507,
+   0.7559699501040527,
+   0.7475990111816131,
+   0.7224560347403988,
+   0.7563499334736724,
+   0.7067731689177222,
+   0.693435447124434,
+   0.7740589081507875
+  ],
+  "runtime_sec": 502.2997410297394,
+  "seed": 20261740,
+  "benchmark": {
+   "B": 0.9993532452216559,
+   "tier": "A"
+  }
  }
 }

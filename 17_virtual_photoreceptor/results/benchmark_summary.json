@@ -1,0 +1,503 @@
+{
+ "headline": {
+  "B": 0.9263990194682822,
+  "r2_iid": 0.9833618883028072,
+  "r2_mean_non_iid": 0.8694361506337571,
+  "r2_extrap": 0.8623874104379643,
+  "r2_worst": 0.3217633127383598,
+  "worst_regime": "intervention_dark_adaptation",
+  "aux_best_spearman": 0.976062714080492,
+  "prior_B": -0.22516599641849233,
+  "prior_r2_iid": 0.7784394941861861,
+  "prior_r2_extrap": 0.46281158776328857,
+  "baselines_B": {
+   "ridge_linear": -0.27468825892757726,
+   "hist_gb": 0.6142761252804034,
+   "mlp": 0.735781587852742
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": 0.2133365927347779,
+   "hist_gb": 0.606608011031742,
+   "mlp": 0.655336880825013
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.8024894573155087,
+   "hist_gb": 0.9460973631997459,
+   "mlp": 0.9506662742251739
+  }
+ },
+ "tier": "A",
+ "gate": {
+  "delta_mean": 0.3659528266576803,
+  "ci_low": 0.33953707186869053,
+  "ci_high": 0.3930293472937677,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.8711678832116788,
+  "significant": true,
+  "n": 2740,
+  "n_saturated_excluded": 0
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.7231228419172195,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.9263990194682822,
+  "worst_ok": true,
+  "worst_r2": 0.3217633127383598,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.9833618883028072,
+   "rmse": 0.1286961334316902,
+   "mae": 0.09393878933175173,
+   "spearman": 0.9950013406661664,
+   "raw_spearman": 0.9950013406661664,
+   "coverage90": 0.9222222222222223,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.9833618883028072,
+   "y_sd": 0.9977310347869309
+  },
+  "extrap": {
+   "r2": 0.8623874104379643,
+   "rmse": 0.5386406293064967,
+   "mae": 0.3401641266120536,
+   "spearman": 0.9208294700692548,
+   "raw_spearman": 0.9208294700692548,
+   "coverage90": 0.575,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.7085451711934796,
+   "y_sd": 1.452011396873287
+  },
+  "tail_high": {
+   "r2": 0.9759562200569967,
+   "rmse": 0.144254355397288,
+   "mae": 0.1047994846567466,
+   "spearman": 0.9880023958749283,
+   "raw_spearman": 0.9880023958749283,
+   "coverage90": 0.8791666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.9790959273399712,
+   "y_sd": 0.9303097278333171
+  },
+  "tail_low": {
+   "r2": 0.9411829967631431,
+   "rmse": 0.2892551864685848,
+   "mae": 0.2070838245849713,
+   "spearman": 0.9855509644264657,
+   "raw_spearman": 0.9855509644264657,
+   "coverage90": 0.7208333333333333,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.9159504588349802,
+   "y_sd": 1.1926958502075966
+  },
+  "virtual_patient": {
+   "r2": 0.9763817137419482,
+   "rmse": 0.16233583362789267,
+   "mae": 0.11965907972156745,
+   "spearman": 0.9918496848903626,
+   "raw_spearman": 0.9918496848903626,
+   "coverage90": 0.85,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.9735270811443574,
+   "y_sd": 1.0563071136373672
+  },
+  "regime_switch_bleach": {
+   "r2": 0.8511751620354218,
+   "rmse": 0.09473017264273775,
+   "mae": 0.07173175465393708,
+   "spearman": 0.9350247435620441,
+   "raw_spearman": 0.9350247435620441,
+   "coverage90": 0.9666666666666667,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9909853328681556,
+   "y_sd": 0.2455560391865078
+  },
+  "regime_switch_retinitis_pigmentosa_like": {
+   "r2": 0.9549285176824742,
+   "rmse": 0.14421724404105377,
+   "mae": 0.11684762312709095,
+   "spearman": 0.9846867701678035,
+   "raw_spearman": 0.9846867701678035,
+   "coverage90": 0.9111111111111111,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9791066816592487,
+   "y_sd": 0.6793072838305129
+  },
+  "regime_switch_congenital_stationary_night_blindness": {
+   "r2": 0.959946770676742,
+   "rmse": 0.12856963530374813,
+   "mae": 0.09948651726581982,
+   "spearman": 0.98177927302283,
+   "raw_spearman": 0.98177927302283,
+   "coverage90": 0.9277777777777778,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9833945801258502,
+   "y_sd": 0.64242087327398
+  },
+  "intervention_dark_adaptation": {
+   "r2": 0.3217633127383598,
+   "rmse": 0.16301117611338217,
+   "mae": 0.12614983144576183,
+   "spearman": 0.9729683014907867,
+   "raw_spearman": 0.9729683014907867,
+   "coverage90": 0.8833333333333333,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9733063600052968,
+   "y_sd": 0.1979368897839696
+  },
+  "intervention_gene_augmentation": {
+   "r2": 0.9812032515707639,
+   "rmse": 0.09157327875043592,
+   "mae": 0.06247116839924609,
+   "spearman": 0.9902322088130292,
+   "raw_spearman": 0.9902322088130292,
+   "coverage90": 0.9777777777777777,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9915761511465628,
+   "y_sd": 0.6679245395582284
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_bleach": {
+   "kind": "regime_switch",
+   "description": "bleaching light: high light, transducin/PDE6 activation, low Ca feedback, recovering dark current",
+   "n": 180
+  },
+  "regime_switch_retinitis_pigmentosa_like": {
+   "kind": "regime_switch",
+   "description": "retinitis-like degeneration: low rhodopsin/RPE65/retinal, oxidative loss of GC",
+   "n": 180
+  },
+  "regime_switch_congenital_stationary_night_blindness": {
+   "kind": "regime_switch",
+   "description": "CNSNB-like: constitutively low cGMP synthesis with high CNG density",
+   "n": 180
+  },
+  "intervention_dark_adaptation": {
+   "kind": "intervention",
+   "description": "dark adaptation: no light, high cyclase, high Ca feedback, CNG open",
+   "n": 180
+  },
+  "intervention_gene_augmentation": {
+   "kind": "intervention",
+   "description": "RPE65/rhodopsin gene augmentation: visual cycle restored with moderate light",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.7784394941861861,
+   "spearman": 0.9237664103004314,
+   "r2_bulk": 0.7784394941861861
+  },
+  "extrap": {
+   "r2": 0.46281158776328857,
+   "spearman": 0.7807169682878676,
+   "r2_bulk": -0.1377313458280447
+  },
+  "tail_high": {
+   "r2": 0.7032480183135328,
+   "spearman": 0.9209899477421483,
+   "r2_bulk": 0.7419987621793809
+  },
+  "tail_low": {
+   "r2": 0.727175398152115,
+   "spearman": 0.8794779423253876,
+   "r2_bulk": 0.6101334419997327
+  },
+  "virtual_patient": {
+   "r2": 0.7891847569468938,
+   "spearman": 0.9311767565409121,
+   "r2_bulk": 0.7637044973584883
+  },
+  "regime_switch_bleach": {
+   "r2": -0.4337155567670614,
+   "spearman": 0.7469057686965647,
+   "r2_bulk": 0.9131565088007813
+  },
+  "regime_switch_retinitis_pigmentosa_like": {
+   "r2": -0.5861259575537461,
+   "spearman": 0.8146979845056946,
+   "r2_bulk": 0.2647360846436304
+  },
+  "regime_switch_congenital_stationary_night_blindness": {
+   "r2": -0.08541988389601474,
+   "spearman": 0.8000226344434499,
+   "r2_bulk": 0.5500025037587118
+  },
+  "intervention_dark_adaptation": {
+   "r2": -13.329068178031676,
+   "spearman": 0.566243814109489,
+   "r2_bulk": 0.43604497576170975
+  },
+  "intervention_gene_augmentation": {
+   "r2": 0.6929664318641331,
+   "spearman": 0.9440455981151682,
+   "r2_bulk": 0.8624015009486853
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.8024894573155087,
+    "r2_mean_non_iid": -1.3518659751706632,
+    "r2_worst": -9.552723217044583,
+    "worst_regime": "intervention_dark_adaptation",
+    "r2_extrap": 0.2133365927347779,
+    "r2_tail_high": 0.5214996165960082,
+    "r2_tail_low": 0.7088844302760691,
+    "r2_virtual_patient": 0.7409938155724204,
+    "drop_delta_r2": 0.5891528645807308,
+    "headline_B": -0.27468825892757726,
+    "spearman_mean_non_iid": 0.7972105985157423,
+    "raw_spearman_mean": 0.8103449003964759,
+    "raw_spearman_iid": 0.9285536173230787,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.8024894573155087,
+    "extrap": 0.2133365927347779,
+    "tail_high": 0.5214996165960082,
+    "tail_low": 0.7088844302760691,
+    "virtual_patient": 0.7409938155724204,
+    "regime_switch_bleach": -5.097566480833183,
+    "regime_switch_retinitis_pigmentosa_like": -0.4884900576688582,
+    "regime_switch_congenital_stationary_night_blindness": 0.041697351769512614,
+    "intervention_dark_adaptation": -9.552723217044583,
+    "intervention_gene_augmentation": 0.7455741720618689
+   },
+   "regimes_bulk": {
+    "iid_test": 0.8024894573155087,
+    "extrap": -0.6661037294809526,
+    "tail_high": 0.5839835996569505,
+    "tail_low": 0.5839956353648919,
+    "virtual_patient": 0.7096889406561665,
+    "regime_switch_bleach": 0.6306561936114069,
+    "regime_switch_retinitis_pigmentosa_like": 0.30999614339673387,
+    "regime_switch_congenital_stationary_night_blindness": 0.6027032499190624,
+    "intervention_dark_adaptation": 0.584672136128684,
+    "intervention_gene_augmentation": 0.8859779005379533
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.9460973631997459,
+    "r2_mean_non_iid": 0.2824548873610609,
+    "r2_worst": -2.1836110472800048,
+    "worst_regime": "intervention_dark_adaptation",
+    "r2_extrap": 0.606608011031742,
+    "r2_tail_high": 0.9264847427868698,
+    "r2_tail_low": 0.7693132468022311,
+    "r2_virtual_patient": 0.9111703618088769,
+    "drop_delta_r2": 0.3394893521680039,
+    "headline_B": 0.6142761252804034,
+    "spearman_mean_non_iid": 0.8254762570261399,
+    "raw_spearman_mean": 0.8406658440367707,
+    "raw_spearman_iid": 0.9773721271324469,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9460973631997459,
+    "extrap": 0.606608011031742,
+    "tail_high": 0.9264847427868698,
+    "tail_low": 0.7693132468022311,
+    "virtual_patient": 0.9111703618088769,
+    "regime_switch_bleach": 0.6599981545164052,
+    "regime_switch_retinitis_pigmentosa_like": -0.08455427563954321,
+    "regime_switch_congenital_stationary_night_blindness": 0.006189964487798849,
+    "intervention_dark_adaptation": -2.1836110472800048,
+    "intervention_gene_augmentation": 0.9304948277351723
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9460973631997459,
+    "extrap": 0.16682045470183304,
+    "tail_high": 0.9360845806255529,
+    "tail_low": 0.6703484589134807,
+    "virtual_patient": 0.900433935886944,
+    "regime_switch_bleach": 0.9794052961644958,
+    "regime_switch_retinitis_pigmentosa_like": 0.4972444531750243,
+    "regime_switch_congenital_stationary_night_blindness": 0.5879824624966978,
+    "intervention_dark_adaptation": 0.8747013118350092,
+    "intervention_gene_augmentation": 0.9688509388793891
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.9506662742251739,
+    "r2_mean_non_iid": 0.52089690148031,
+    "r2_worst": -1.150074565700991,
+    "worst_regime": "intervention_dark_adaptation",
+    "r2_extrap": 0.655336880825013,
+    "r2_tail_high": 0.9270705256618544,
+    "r2_tail_low": 0.7938189046526101,
+    "r2_virtual_patient": 0.9316645384699893,
+    "drop_delta_r2": 0.29532939340016096,
+    "headline_B": 0.735781587852742,
+    "spearman_mean_non_iid": 0.8679670104049622,
+    "raw_spearman_mean": 0.8791581302000256,
+    "raw_spearman_iid": 0.9798782083555974,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9506662742251739,
+    "extrap": 0.655336880825013,
+    "tail_high": 0.9270705256618544,
+    "tail_low": 0.7938189046526101,
+    "virtual_patient": 0.9316645384699893,
+    "regime_switch_bleach": 0.8053970004913891,
+    "regime_switch_retinitis_pigmentosa_like": 0.4269162482350414,
+    "regime_switch_congenital_stationary_night_blindness": 0.3601387897130104,
+    "intervention_dark_adaptation": -1.150074565700991,
+    "intervention_gene_augmentation": 0.9378037909748739
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9506662742251739,
+    "extrap": 0.27002514294099034,
+    "tail_high": 0.9365938702551664,
+    "tail_low": 0.7053670621220958,
+    "virtual_patient": 0.9234051485242654,
+    "regime_switch_bleach": 0.988212442980478,
+    "regime_switch_retinitis_pigmentosa_like": 0.734341524931797,
+    "regime_switch_congenital_stationary_night_blindness": 0.7347239102184621,
+    "intervention_dark_adaptation": 0.9153786318308526,
+    "intervention_gene_augmentation": 0.9721264842131134
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.7784394941861861,
+  "r2_mean_non_iid": -1.2287714870231707,
+  "r2_worst": -13.329068178031676,
+  "worst_regime": "intervention_dark_adaptation",
+  "r2_extrap": 0.46281158776328857,
+  "r2_tail_high": 0.7032480183135328,
+  "r2_tail_low": 0.727175398152115,
+  "r2_virtual_patient": 0.7891847569468938,
+  "drop_delta_r2": 0.3156279064228975,
+  "headline_B": -0.22516599641849233,
+  "spearman_mean_non_iid": 0.820475268307409,
+  "raw_spearman_mean": 0.8308043825067115,
+  "raw_spearman_iid": 0.9237664103004314,
+  "n_regimes_scored": 9,
+  "n_saturated": 0,
+  "saturated_regimes": [],
+  "r2_bulk_mean_saturated": null
+ },
+ "auxiliary": {
+  "cgmp": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9517318574932683,
+   "spearman_all": 0.9507011577635672,
+   "spearman_iid": 0.9584756464936597,
+   "spearman_noniid": 0.9476592866016891,
+   "r2_iso_all": 0.7415736126359487
+  },
+  "pde": {
+   "orientation": -1.0,
+   "spearman_cal": 0.6706847740926374,
+   "spearman_all": 0.6600270317448859,
+   "spearman_iid": 0.7215830534652523,
+   "spearman_noniid": 0.6491572524903746,
+   "r2_iso_all": 0.4325609729873434
+  },
+  "current": {
+   "orientation": 1.0,
+   "spearman_cal": 0.993769679623611,
+   "spearman_all": 0.976062714080492,
+   "spearman_iid": 0.9950013406661664,
+   "spearman_noniid": 0.971873779692664,
+   "r2_iso_all": 0.9662734817394609
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.9987331356077693,
+   "auroc_iid": 0.9993138294554301,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2740,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.7784394941861861,
+  "evolved_r2": 0.9833618883028072,
+  "gate_delta": 0.2039935255314748
+ }
+}

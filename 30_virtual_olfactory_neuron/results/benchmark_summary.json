@@ -1,0 +1,503 @@
+{
+ "headline": {
+  "B": 0.7593479569407164,
+  "r2_iid": 0.9366721784266522,
+  "r2_mean_non_iid": 0.5820237354547806,
+  "r2_extrap": 0.8886065726237781,
+  "r2_worst": -0.5962119166894653,
+  "worst_regime": "regime_switch_anosmia",
+  "aux_best_spearman": 0.9907154207501558,
+  "prior_B": 0.2528098230257483,
+  "prior_r2_iid": 0.7165069943489604,
+  "prior_r2_extrap": 0.02775645661236581,
+  "baselines_B": {
+   "ridge_linear": 0.257562718676222,
+   "hist_gb": 0.5583796623156632,
+   "mlp": 0.7477554696402855
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": 0.01810626463883569,
+   "hist_gb": 0.44602158751313026,
+   "mlp": 0.5734965932070343
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.7146561164642748,
+   "hist_gb": 0.8754358240141569,
+   "mlp": 0.933620916592188
+  }
+ },
+ "tier": "B",
+ "gate": {
+  "delta_mean": 0.4656528966562761,
+  "ci_low": 0.41392838626817413,
+  "ci_high": 0.5182574536417562,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.7145985401459855,
+  "significant": true,
+  "n": 2740,
+  "n_saturated_excluded": 0
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.378455643680478,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.7593479569407164,
+  "worst_ok": false,
+  "worst_r2": -0.5962119166894653,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.9366721784266522,
+   "rmse": 0.1941935661210495,
+   "mae": 0.14889554777719868,
+   "spearman": 0.9907983361593419,
+   "raw_spearman": 0.9907983361593419,
+   "coverage90": 0.8986111111111111,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.9366721784266522,
+   "y_sd": 0.7716805651409384
+  },
+  "extrap": {
+   "r2": 0.8886065726237781,
+   "rmse": 0.4699473345363002,
+   "mae": 0.3273259052360777,
+   "spearman": 0.9691519885655314,
+   "raw_spearman": 0.9691519885655314,
+   "coverage90": 0.58,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.6291286747883869,
+   "y_sd": 1.4080543135929326
+  },
+  "tail_high": {
+   "r2": 0.8917771482052137,
+   "rmse": 0.1999338399221306,
+   "mae": 0.15382597067268697,
+   "spearman": 0.987041441691696,
+   "raw_spearman": 0.987041441691696,
+   "coverage90": 0.8875,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.932872961270434,
+   "y_sd": 0.607752592593795
+  },
+  "tail_low": {
+   "r2": 0.9118083120164433,
+   "rmse": 0.3063635406590542,
+   "mae": 0.23253790422384665,
+   "spearman": 0.9773806836924253,
+   "raw_spearman": 0.9773806836924253,
+   "coverage90": 0.6875,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.84238445978987,
+   "y_sd": 1.031628312270603
+  },
+  "virtual_patient": {
+   "r2": 0.9310999397264068,
+   "rmse": 0.23518883266844087,
+   "mae": 0.17279925732634852,
+   "spearman": 0.9899260403826455,
+   "raw_spearman": 0.9899260403826455,
+   "coverage90": 0.8416666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.9071122875059396,
+   "y_sd": 0.8959977016316933
+  },
+  "regime_switch_anosmia": {
+   "r2": -0.5962119166894653,
+   "rmse": 0.33872966897075196,
+   "mae": 0.3157546002551219,
+   "spearman": 0.9136701750054014,
+   "raw_spearman": 0.9136701750054014,
+   "coverage90": 0.45,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.8073223458521939,
+   "y_sd": 0.26810688283344136
+  },
+  "regime_switch_cng_channelopathy": {
+   "r2": 0.8667619093331062,
+   "rmse": 0.17350434824478858,
+   "mae": 0.14515790288952182,
+   "spearman": 0.9662006028992665,
+   "raw_spearman": 0.9662006028992665,
+   "coverage90": 0.9,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9494471550580985,
+   "y_sd": 0.4753310263517015
+  },
+  "regime_switch_ano2_loss": {
+   "r2": 0.8923705065418224,
+   "rmse": 0.10321504450452294,
+   "mae": 0.08633347709241702,
+   "spearman": 0.9700011317221725,
+   "raw_spearman": 0.9700011317221725,
+   "coverage90": 0.9944444444444445,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9821099776530821,
+   "y_sd": 0.31461350131795957
+  },
+  "intervention_sensitisation": {
+   "r2": -0.45754053573408515,
+   "rmse": 0.4168306980598484,
+   "mae": 0.35194193589856193,
+   "spearman": 0.9615523112853277,
+   "raw_spearman": 0.9615523112853277,
+   "coverage90": 0.43333333333333335,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.7082275607974969,
+   "y_sd": 0.34526247130174786
+  },
+  "intervention_mucus_clearance": {
+   "r2": 0.9095416830698064,
+   "rmse": 0.16215272930440894,
+   "mae": 0.1249339806582821,
+   "spearman": 0.9904194573906602,
+   "raw_spearman": 0.9904194573906602,
+   "coverage90": 0.9222222222222223,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9558456596757643,
+   "y_sd": 0.539138084727553
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_anosmia": {
+   "kind": "regime_switch",
+   "description": "post-viral / chronic anosmia: strong desensitisation, phosphodiesterase high, CNG and ANO2 lost",
+   "n": 180
+  },
+  "regime_switch_cng_channelopathy": {
+   "kind": "regime_switch",
+   "description": "CNGA2 channelopathy: very low CNG with intact transduction and ANO2",
+   "n": 180
+  },
+  "regime_switch_ano2_loss": {
+   "kind": "regime_switch",
+   "description": "ANO2 (TMEM16B) loss: Cl- amplification missing, CNG intact, high odorant",
+   "n": 180
+  },
+  "intervention_sensitisation": {
+   "kind": "intervention",
+   "description": "desensitisation blockade: GRK3, PDE1C and CaM low, ACIII and CNG up",
+   "n": 180
+  },
+  "intervention_mucus_clearance": {
+   "kind": "intervention",
+   "description": "mucociliary clearance restored: support cell and mucus flow normalised, moderate odorant",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.7165069943489604,
+   "spearman": 0.887407961820914,
+   "r2_bulk": 0.7165069943489603
+  },
+  "extrap": {
+   "r2": 0.02775645661236581,
+   "spearman": 0.7365750070872583,
+   "r2_bulk": -2.2369706171871977
+  },
+  "tail_high": {
+   "r2": 0.5151277792379412,
+   "spearman": 0.8594862758033993,
+   "r2_bulk": 0.6992498737355077
+  },
+  "tail_low": {
+   "r2": 0.11866464971448476,
+   "spearman": 0.6292114446431362,
+   "r2_bulk": -0.5751160967395907
+  },
+  "virtual_patient": {
+   "r2": 0.594863707280354,
+   "spearman": 0.8353704057362107,
+   "r2_bulk": 0.45381494109555987
+  },
+  "regime_switch_anosmia": {
+   "r2": 0.04779701623840249,
+   "spearman": 0.7358334104962088,
+   "r2_bulk": 0.8850602258600861
+  },
+  "regime_switch_cng_channelopathy": {
+   "r2": -3.8169180634899975,
+   "spearman": 0.6353426546086813,
+   "r2_bulk": -0.8276223469026307
+  },
+  "regime_switch_ano2_loss": {
+   "r2": -0.05294940172016216,
+   "spearman": 0.8347870819058202,
+   "r2_bulk": 0.8249802380212138
+  },
+  "intervention_sensitisation": {
+   "r2": -0.12278706347425294,
+   "spearman": 0.8065207773902486,
+   "r2_bulk": 0.7752389644176141
+  },
+  "intervention_mucus_clearance": {
+   "r2": 0.7904587849236906,
+   "spearman": 0.9040073253289711,
+   "r2_bulk": 0.8977191436186782
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.7146561164642748,
+    "r2_mean_non_iid": -0.19953067911183087,
+    "r2_worst": -3.8357396217923103,
+    "worst_regime": "regime_switch_cng_channelopathy",
+    "r2_extrap": 0.01810626463883569,
+    "r2_tail_high": 0.5170973678130375,
+    "r2_tail_low": 0.10463637816244176,
+    "r2_virtual_patient": 0.5900321994340942,
+    "drop_delta_r2": 0.6965498518254392,
+    "headline_B": 0.257562718676222,
+    "spearman_mean_non_iid": 0.7773902076606664,
+    "raw_spearman_mean": 0.7883996348404226,
+    "raw_spearman_iid": 0.8874844794582294,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.7146561164642748,
+    "extrap": 0.01810626463883569,
+    "tail_high": 0.5170973678130375,
+    "tail_low": 0.10463637816244176,
+    "virtual_patient": 0.5900321994340942,
+    "regime_switch_anosmia": 0.02314711096331401,
+    "regime_switch_cng_channelopathy": -3.8357396217923103,
+    "regime_switch_ano2_loss": -0.007975479144144426,
+    "intervention_sensitisation": -0.003572197724875714,
+    "intervention_mucus_clearance": 0.7984918656431295
+   },
+   "regimes_bulk": {
+    "iid_test": 0.7146561164642748,
+    "extrap": -2.2690997972480815,
+    "tail_high": 0.7004715440793322,
+    "tail_low": -0.6001873211309632,
+    "virtual_patient": 0.44730133704421216,
+    "regime_switch_anosmia": 0.8820847525700357,
+    "regime_switch_cng_channelopathy": -0.8347635729113443,
+    "regime_switch_ano2_loss": 0.8324557398939988,
+    "intervention_sensitisation": 0.7991035577624408,
+    "intervention_mucus_clearance": 0.9016402355865054
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.8754358240141569,
+    "r2_mean_non_iid": 0.2413235006171695,
+    "r2_worst": -2.3907576556905745,
+    "worst_regime": "regime_switch_cng_channelopathy",
+    "r2_extrap": 0.44602158751313026,
+    "r2_tail_high": 0.8869338110333592,
+    "r2_tail_low": 0.43819108572506116,
+    "r2_virtual_patient": 0.7798307540366488,
+    "drop_delta_r2": 0.4294142365010266,
+    "headline_B": 0.5583796623156632,
+    "spearman_mean_non_iid": 0.8625250141373825,
+    "raw_spearman_mean": 0.8720135763959634,
+    "raw_spearman_iid": 0.9574106367231933,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.8754358240141569,
+    "extrap": 0.44602158751313026,
+    "tail_high": 0.8869338110333592,
+    "tail_low": 0.43819108572506116,
+    "virtual_patient": 0.7798307540366488,
+    "regime_switch_anosmia": 0.10733641544970007,
+    "regime_switch_cng_channelopathy": -2.3907576556905745,
+    "regime_switch_ano2_loss": 0.40354980286435904,
+    "intervention_sensitisation": 0.5656188242668472,
+    "intervention_mucus_clearance": 0.9351868803559941
+   },
+   "regimes_bulk": {
+    "iid_test": 0.8754358240141569,
+    "extrap": -0.8444060194298992,
+    "tail_high": 0.9298688001665304,
+    "tail_low": -0.004060785579035775,
+    "virtual_patient": 0.7031785235329331,
+    "regime_switch_anosmia": 0.8922471862188305,
+    "regime_switch_cng_channelopathy": -0.2865123265105627,
+    "regime_switch_ano2_loss": 0.9008588908789528,
+    "intervention_sensitisation": 0.9130449877172845,
+    "intervention_mucus_clearance": 0.968363544233912
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.933620916592188,
+    "r2_mean_non_iid": 0.561890022688383,
+    "r2_worst": -0.5033583425029289,
+    "worst_regime": "regime_switch_cng_channelopathy",
+    "r2_extrap": 0.5734965932070343,
+    "r2_tail_high": 0.9045415173308781,
+    "r2_tail_low": 0.6260888892488556,
+    "r2_virtual_patient": 0.8231057708377093,
+    "drop_delta_r2": 0.36012432338515377,
+    "headline_B": 0.7477554696402855,
+    "spearman_mean_non_iid": 0.8904056801220513,
+    "raw_spearman_mean": 0.8985434309980642,
+    "raw_spearman_iid": 0.9717831888821802,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.933620916592188,
+    "extrap": 0.5734965932070343,
+    "tail_high": 0.9045415173308781,
+    "tail_low": 0.6260888892488556,
+    "virtual_patient": 0.8231057708377093,
+    "regime_switch_anosmia": 0.35281385686670863,
+    "regime_switch_cng_channelopathy": -0.5033583425029289,
+    "regime_switch_ano2_loss": 0.74367146944553,
+    "intervention_sensitisation": 0.5934536057170761,
+    "intervention_mucus_clearance": 0.9431968440445837
+   },
+   "regimes_bulk": {
+    "iid_test": 0.933620916592188,
+    "extrap": -0.4199929691573492,
+    "tail_high": 0.9407902752798789,
+    "tail_low": 0.33174879561666115,
+    "virtual_patient": 0.7615197978776981,
+    "regime_switch_anosmia": 0.9218786011104888,
+    "regime_switch_cng_channelopathy": 0.42959974283428937,
+    "regime_switch_ano2_loss": 0.9573934337844485,
+    "intervention_sensitisation": 0.9186169919801447,
+    "intervention_mucus_clearance": 0.9722733523609379
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.7165069943489604,
+  "r2_mean_non_iid": -0.21088734829746375,
+  "r2_worst": -3.8169180634899975,
+  "worst_regime": "regime_switch_cng_channelopathy",
+  "r2_extrap": 0.02775645661236581,
+  "r2_tail_high": 0.5151277792379412,
+  "r2_tail_low": 0.11866464971448476,
+  "r2_virtual_patient": 0.594863707280354,
+  "drop_delta_r2": 0.6887505377365946,
+  "headline_B": 0.2528098230257483,
+  "spearman_mean_non_iid": 0.7752371536666594,
+  "raw_spearman_mean": 0.7864542344820848,
+  "raw_spearman_iid": 0.887407961820914,
+  "n_regimes_scored": 9,
+  "n_saturated": 0,
+  "saturated_regimes": [],
+  "r2_bulk_mean_saturated": null
+ },
+ "auxiliary": {
+  "camp": {
+   "orientation": 1.0,
+   "spearman_cal": 0.49201828707726,
+   "spearman_all": 0.5223997206926626,
+   "spearman_iid": 0.4899192835377126,
+   "spearman_noniid": 0.5463995121798575,
+   "r2_iso_all": 0.13184583078511591
+  },
+  "cng": {
+   "orientation": 1.0,
+   "spearman_cal": 0.5379193475378317,
+   "spearman_all": 0.5771479858591155,
+   "spearman_iid": 0.5535785820060095,
+   "spearman_noniid": 0.5925364146644352,
+   "r2_iso_all": 0.11607856660826621
+  },
+  "current": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9908244571879656,
+   "spearman_all": 0.9907154207501558,
+   "spearman_iid": 0.9907983361593419,
+   "spearman_noniid": 0.9893488874868224,
+   "r2_iso_all": 0.9755347193873689
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.9958456911810847,
+   "auroc_iid": 0.9983873048638885,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2740,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.7165069943489604,
+  "evolved_r2": 0.9366721784266522,
+  "gate_delta": 0.13110636242977347
+ }
+}

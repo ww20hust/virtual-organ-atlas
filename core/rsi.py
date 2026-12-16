@@ -9,12 +9,24 @@ The engine runs a closed loop:
 The test split is never touched during the loop.  After evolution a statistical
 gate compares the evolved twin against the literature-prior baseline using a
 *paired bootstrap* over held-out scenarios.  Two falsification probes run on the
-gate itself: a label-permutation probe and a leakage probe (evolved twin refit on
-shuffled training labels).  A tier is assigned only if the gate passes.
+gate itself: a label-permutation probe (the evolved structure refit on permuted
+training labels, gate re-run on the real held-out labels) and a leakage probe
+(evolved twin refit on shuffled training labels).  A tier is assigned only if the
+gate passes.
+
+Upgraded (benchmark-regime) verifier, enabled by RSIConfig.group_cv=True:
+  * distribution-block grouped folds on the calibration pool (core.benchmark.calibration_folds)
+  * two synthetic corner folds drawn outside the library range (data["X_aug"], data["y_aug"])
+    appended to every calibration fold's training rows
+  * fitness = (1 - aug_fold_weight) * mean(block folds) + aug_fold_weight * mean(corner folds),
+    then (1 - cvar_weight) * fitness + cvar_weight * CVaR_alpha(folds) - penalty * genes
+When out_dir/results/benchmark_result.json exists, the frozen multi-regime benchmark
+(core.benchmark) decides the shipped tier; the library-split rule is kept as library_tier.
 """
 from __future__ import annotations
 
 import copy
+import os
 import time
 from dataclasses import dataclass, field
 from typing import Optional
@@ -66,6 +78,13 @@ class RSIConfig:
     init_genes: Optional[list] = None     # resume from a previously evolved architecture (gene vector); theta is refitted on train
     dedupe_candidates: bool = True        # collapse candidate terms that are numerically identical on the calibration pool
     dedupe_corr: float = 0.9995
+    # --- benchmark-regime verifier (see research/benchmark_protocols/README.md) ---
+    group_cv: bool = False            # verifier folds = distribution blocks of the calibration pool (PC quantile blocks, 2 orientations)
+                                      #   + synthetic corner folds (data["X_aug"], data["y_aug"]: public simulator, fixed seed, never in the benchmark)
+    cvar_weight: float = 0.0          # weight of the worst-fold CVaR term in the verifier objective: (1-w)*mean + w*CVaR_alpha
+    cvar_alpha: float = 0.2           # bottom fraction of folds averaged by the CVaR term
+    aug_weight: float = 1.0           # sample weight of synthetic corner scenarios when fitting the twin
+    aug_fold_weight: float = 0.25     # weight of the synthetic-corner folds in the verifier objective (group_cv)
 
 
 def _bucket_metric(task, y, p):
@@ -174,6 +193,50 @@ def _mutate(twin: StructuredTwin, theta, genes, rng, sigma, refit_prob, X, y, ri
     return th_p, g_p, move
 
 
+def library_split_probes(twin: StructuredTwin, theta0, genes0, genes, X_tr, y_tr, X_te, y_te, *, ridge=0.01,
+                         n_perm=120, alpha=0.05, rng=None, weights=None):
+    """Falsification probes for the library-split gate (shared by evolve() and scripts/reprobe_library.py).
+
+    permutation: refit the evolved structure on permuted training labels (n_perm times) and run the
+    paired-bootstrap gate against the prior (theta0) on the real held-out labels; the gate should
+    fire at most ~alpha of the time.  Returns the fire rate (<= 0.10 required).
+    leakage: refit the evolved structure on permuted training labels and compare its held-out
+    score with the prior's; a structure that still beats the prior was leaking, not learning.
+    """
+    rng = rng if rng is not None else np.random.default_rng(0)
+    task = twin.spec.task
+    X_tr = np.asarray(X_tr, float); y_tr = np.asarray(y_tr, float)
+    X_te = np.asarray(X_te, float); y_te = np.asarray(y_te, float)
+    genes = np.asarray(genes, float); genes0 = np.asarray(genes0, float)
+    n_te = len(y_te)
+    p0 = np.asarray(twin.predict(theta0, genes0, X_te), float)
+    fires = 0
+    for _ in range(int(n_perm)):
+        yp = rng.permutation(y_tr)
+        try:
+            th_p = twin.fit_closed_form(genes, X_tr, yp, ridge=ridge, weights=weights)
+        except np.linalg.LinAlgError:
+            continue
+        pe = np.asarray(twin.predict(th_p, genes, X_te), float)
+        if task == "classification":
+            lpe = -(y_te * np.log(np.clip(pe, 1e-9, 1)) + (1 - y_te) * np.log(np.clip(1 - pe, 1e-9, 1)))
+            lp0 = -(y_te * np.log(np.clip(p0, 1e-9, 1)) + (1 - y_te) * np.log(np.clip(1 - p0, 1e-9, 1)))
+        else:
+            lpe = (y_te - pe) ** 2; lp0 = (y_te - p0) ** 2
+        idx = rng.integers(0, n_te, size=(300, n_te))
+        d = (lp0 - lpe)[idx].mean(axis=1)
+        if np.percentile(d, 100 * alpha / 2) > 0:
+            fires += 1
+    perm_rate = fires / max(1, int(n_perm))
+    y_tr_perm = rng.permutation(y_tr)
+    leak_theta = twin.fit_closed_form(genes, X_tr, y_tr_perm, ridge=ridge, weights=weights)
+    leak_metrics = twin.score(leak_theta, genes, X_te, y_te)
+    base_metrics = twin.score(theta0, genes0, X_te, y_te)
+    leak_delta = float(leak_metrics["score"] - base_metrics["score"])
+    leak_flag = bool(task == "regression" and leak_delta > 0.05) or bool(task == "classification" and leak_delta > 0.03)
+    return {"permutation_pass_rate": float(perm_rate), "permutation_n": int(n_perm),
+            "leakage_delta": float(leak_delta), "leakage_flag": bool(leak_flag)}
+
 def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[str] = None):
     """Run the RSI loop. `data` must contain X_train,y_train,X_dev,y_dev,X_test,y_test."""
     rng = np.random.default_rng(cfg.seed)
@@ -188,6 +251,10 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
     use_cv = bool(cfg.cv_folds and cfg.cv_folds > 1)
     _repeats = 1
     _folds = []
+    _aug_folds = False
+    _aug_idx = np.arange(0)
+    _fit_X, _fit_y, _fit_sw = X_tr, y_tr, sw
+    _X_cv, _y_cv, _sw_cv = X_tr, y_tr, sw
     if use_cv:
         # Verifier = k-fold cross-validation on calibration data (train + dev).  Weights are
         # always closed-form ridge/logistic refits inside each fold, so selection is at the
@@ -196,12 +263,51 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         sw_cal = np.concatenate([sw, sw]) if sw is not None else None
         _repeats = max(1, int(cfg.cv_repeats))
         _folds = []
-        for _r in range(_repeats):
-            _fold_id = np.arange(len(X_cal)) % cfg.cv_folds
-            np.random.default_rng(cfg.seed + 17 + 101 * _r).shuffle(_fold_id)
-            _folds += [(np.where(_fold_id != f)[0], np.where(_fold_id == f)[0]) for f in range(cfg.cv_folds)]
+        if cfg.group_cv:
+            # ---- regime-aware verifier ----
+            # (i) distribution-block folds: the calibration pool is cut into PC-quantile blocks in
+            #     two orientations (each scenario is held out exactly twice, every fold is a coherent
+            #     region of perturbation space); (ii) synthetic corner folds: scenarios drawn outside
+            #     the library range from the public simulator (data["X_aug"], data["y_aug"], fixed
+            #     seed, never part of the benchmark).  The corners are appended to EVERY calibration
+            #     fold's training part as weighted rows, and the last two folds validate on held-out
+            #     corners (training part = calibration pool + the other half of the corners).
+            from .benchmark import calibration_folds, cvar
+            _n_cal = len(X_cal)
+            for fid in calibration_folds(X_cal, cfg.cv_folds):
+                for f in range(cfg.cv_folds):
+                    _folds.append((np.where(fid != f)[0], np.where(fid == f)[0]))
+            X_aug = data.get("X_aug"); y_aug = data.get("y_aug")
+            if X_aug is not None and y_aug is not None and len(X_aug) >= 10:
+                X_aug = np.asarray(X_aug, float); y_aug = np.asarray(y_aug, float)
+                n_a = len(X_aug); half = n_a // 2
+                _X_cv = np.vstack([X_cal, X_aug]); _y_cv = np.concatenate([y_cal, y_aug])
+                _sw_cv = np.concatenate([np.ones(_n_cal), np.full(n_a, float(cfg.aug_weight))])
+                _aug_idx = np.arange(_n_cal, _n_cal + n_a)
+                _aug_folds = True
+                for h in range(2):
+                    va = np.arange(h * half, half if h == 0 else n_a)
+                    tr = np.concatenate([np.arange(_n_cal), np.arange(half, n_a) if h == 0 else np.arange(0, half)])
+                    _folds.append((tr, va))
+                # final twin: library training split + all synthetic corners
+                _fit_X = np.vstack([X_tr, X_aug]); _fit_y = np.concatenate([y_tr, y_aug])
+                _fit_sw = np.concatenate([np.ones(len(X_tr)), np.full(n_a, float(cfg.aug_weight))])
+            else:
+                _X_cv, _y_cv, _sw_cv = X_cal, y_cal, (sw_cal if sw_cal is not None else np.ones(len(y_cal)))
+                _fit_X, _fit_y, _fit_sw = X_tr, y_tr, sw
+        else:
+            for _r in range(_repeats):
+                _fold_id = np.arange(len(X_cal)) % cfg.cv_folds
+                np.random.default_rng(cfg.seed + 17 + 101 * _r).shuffle(_fold_id)
+                _folds += [(np.where(_fold_id != f)[0], np.where(_fold_id == f)[0]) for f in range(cfg.cv_folds)]
+            _X_cv, _y_cv, _sw_cv = X_cal, y_cal, sw_cal
         _cv_cache = {}
-
+        _fold_log = {}
+        # (_aug_folds / _aug_idx were set above when group_cv is on and corner rows are supplied;
+        #  resetting them here was an early bug that silently dropped the corners from the folds)
+        if not cfg.group_cv:
+            _aug_folds = False
+            _aug_idx = np.arange(0)
         _ridge_log = {}
 
         # ---- candidate de-duplication: terms that are numerically identical on the calibration
@@ -230,24 +336,50 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         dedupe_info = {"n_named": int(Q), "n_unique": int(_allowed.sum()), "n_duplicates": len(_dups),
                        "duplicates": _dups, "corr_threshold": float(cfg.dedupe_corr)}
 
+        def _objective(ss):
+            ss = np.asarray(ss, float)
+            if cfg.group_cv and _aug_folds:
+                wa = min(float(cfg.aug_fold_weight), 0.35)
+                main, aug = ss[:-2], ss[-2:]
+                mean = (1.0 - wa) * float(np.mean(main)) + wa * float(np.mean(aug))
+                if cfg.cvar_weight > 0 and len(ss) >= 3:
+                    k = max(1, int(np.ceil(cfg.cvar_alpha * len(ss))))
+                    cvv = float(np.sort(ss)[:k].mean())
+                    return (1.0 - cfg.cvar_weight) * mean + cfg.cvar_weight * cvv
+                return mean
+            v = float(np.mean(ss))
+            if cfg.cvar_weight > 0 and len(ss) >= 3:
+                v = (1.0 - cfg.cvar_weight) * v + cfg.cvar_weight * cvar(ss, cfg.cvar_alpha)
+            return v
+
+        def _fit_fold(genes, alpha, tr_i, va_i):
+            if cfg.group_cv and _aug_folds and va_i[0] < _n_cal:
+                # calibration fold: training part = fold's calibration rows + ALL synthetic corners
+                Xf = np.vstack([_X_cv[tr_i], _X_cv[_aug_idx]])
+                yf = np.concatenate([_y_cv[tr_i], _y_cv[_aug_idx]])
+                wf = np.concatenate([_sw_cv[tr_i], _sw_cv[_aug_idx]])
+                return twin.fit_closed_form(genes, Xf, yf, ridge=alpha, weights=wf)
+            return twin.fit_closed_form(genes, _X_cv[tr_i], _y_cv[tr_i], ridge=alpha,
+                                        weights=(_sw_cv[tr_i] if _sw_cv is not None else None))
+
         def cv_score(genes, return_ridge=False):
             key = tuple(np.where(np.asarray(genes) > 0.5)[0].tolist())
             if key in _cv_cache:
                 return (_cv_cache[key], _ridge_log[key]) if return_ridge else _cv_cache[key]
             best_v, best_r = -1e9, cfg.ridge
+            best_ss = None
             for alpha in cfg.ridge_grid:
                 ss = []
                 for tr_i, va_i in _folds:
                     try:
-                        th_f = twin.fit_closed_form(genes, X_cal[tr_i], y_cal[tr_i], ridge=alpha,
-                                                    weights=(sw_cal[tr_i] if sw_cal is not None else None))
+                        th_f = _fit_fold(genes, alpha, tr_i, va_i)
                     except np.linalg.LinAlgError:
                         ss.append(-1.0); continue
-                    ss.append(twin.score(th_f, genes, X_cal[va_i], y_cal[va_i])["score"])
-                v = float(np.mean(ss))
+                    ss.append(twin.score(th_f, genes, _X_cv[va_i], _y_cv[va_i])["score"])
+                v = _objective(ss)
                 if v > best_v:
-                    best_v, best_r = v, alpha
-            _cv_cache[key] = best_v; _ridge_log[key] = best_r
+                    best_v, best_r, best_ss = v, alpha, list(ss)
+            _cv_cache[key] = best_v; _ridge_log[key] = best_r; _fold_log[key] = best_ss
             return (best_v, best_r) if return_ridge else best_v
 
         def ridge_for(genes):
@@ -284,7 +416,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         sgn = np.sign(np.asarray(twin.spec.base_sign, float))
         votes = np.zeros(twin.p)
         eff = np.zeros(twin.p)
-        for tr_i, va_i in _folds:
+        for tr_i, va_i in (_folds[:2 * cfg.cv_folds] if cfg.group_cv else _folds):
             Bf = twin.base(X_cal[tr_i])
             A = np.hstack([np.ones((len(Bf), 1)), Bf])
             reg = np.full(A.shape[1], 1e-2); reg[0] = 1e-6
@@ -294,8 +426,8 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
             _sd_y = max(float(np.std(y_cal[tr_i])), 1e-9)
             for j in range(twin.p):
                 eff[j] += wf[j] * Bf[:, j].std() / _sd_y
-        agree = votes / max(1, len(_folds))
-        eff = eff / max(1, len(_folds))
+        agree = votes / max(1, len(_folds[:2 * cfg.cv_folds]) if cfg.group_cv else len(_folds))
+        eff = eff / max(1, len(_folds[:2 * cfg.cv_folds]) if cfg.group_cv else len(_folds))
         base_sign = np.asarray(twin.spec.base_sign, float).copy()
         released = []
         for j in range(twin.p):
@@ -319,7 +451,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
             if cfg.init_genome is not None:
                 genes_i = cfg.init_genome[1]
                 try:
-                    cfg.init_genome = (twin.fit_closed_form(genes_i, X_tr, y_tr, ridge=cfg.ridge, weights=sw), genes_i)
+                    cfg.init_genome = (twin.fit_closed_form(genes_i, _fit_X, _fit_y, ridge=cfg.ridge, weights=_fit_sw), genes_i)
                 except np.linalg.LinAlgError:
                     pass
         if not released:
@@ -351,14 +483,21 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         g_res = np.where(_allowed, g_res, 0.0)
         cap = twin.spec.max_active_genes
         if g_res.sum() > 0.5 and cap is not None and g_res.sum() > cap:
-            # over the cap after de-duplication: keep the highest-|weight| genes from cfg.init_genome
-            w_prev = (cfg.init_genome[0][1 + twin.p:] if cfg.init_genome is not None else g_res)
+            # over the cap (the kept architecture grew beyond it in the previous pass): trim to the cap
+            # by the magnitude of the REFITTED interaction weights of the resumed architecture itself,
+            # not by the weights of cfg.init_genome (which belong to the linear prior and are zero on
+            # every interaction gene).
+            try:
+                th_tmp = twin.fit_closed_form(g_res, _fit_X, _fit_y, ridge=ridge_for(g_res), weights=_fit_sw)
+                w_prev = np.asarray(th_tmp[1 + twin.p:], float)
+            except np.linalg.LinAlgError:
+                w_prev = g_res
             keep = np.argsort(-np.abs(np.where(g_res > 0.5, w_prev[:Q], 0.0)))[:int(cap)]
             g_new = np.zeros(Q); g_new[keep] = 1.0
             g_res = g_new
         if g_res.sum() > 0.5:
             try:
-                th_res = twin.fit_closed_form(g_res, X_tr, y_tr, ridge=ridge_for(g_res), weights=sw)
+                th_res = twin.fit_closed_form(g_res, _fit_X, _fit_y, ridge=ridge_for(g_res), weights=_fit_sw)
                 f_res = fitness(th_res, g_res, X_dev, y_dev)
                 if f_res > fit0:
                     archive = [{"theta": th_res.copy(), "genes": g_res.copy(), "fitness": f_res,
@@ -377,13 +516,13 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         if not np.all(_allowed | (ge < 0.5)):
             ge = np.where(_allowed, ge, 0.0).astype(float)
             try:
-                th = twin.fit_closed_form(ge, X_tr, y_tr, ridge=ridge_for(ge), weights=sw)
+                th = twin.fit_closed_form(ge, _fit_X, _fit_y, ridge=ridge_for(ge), weights=_fit_sw)
             except np.linalg.LinAlgError:
                 return False
         f = fitness(th, ge, X_dev, y_dev)
         if f > best["fitness"] + cfg.acceptance_tol:
             try:
-                th = twin.fit_closed_form(ge, X_tr, y_tr, ridge=ridge_for(ge), weights=sw)
+                th = twin.fit_closed_form(ge, _fit_X, _fit_y, ridge=ridge_for(ge), weights=_fit_sw)
             except Exception:
                 pass
             cand = {"theta": th, "genes": ge, "fitness": f, "origin": f"gen{gen}:{move}",
@@ -400,14 +539,14 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         every inactive candidate term by its correlation with that structure's training residual,
         switch on the strongest terms one at a time and refit; any structure that improves the
         verifier is registered."""
-        U = twin.inter(X_tr)                                     # normalised candidate terms (n, q)
+        U = twin.inter(_fit_X)                                   # normalised candidate terms (n, q)
         elites = sorted(archive, key=lambda a: -a["fitness"])[:max(1, cfg.beam_width)]
         hit = False
         n_try = 0
         for parent in elites:
             t = np.zeros(twin.n_theta); t[:] = parent["theta"]
             g = parent["genes"].copy()
-            r = y_tr - twin.predict(t, g, X_tr)                  # training residual
+            r = _fit_y - twin.predict(t, g, _fit_X)              # training residual
             r = r - r.mean()
             denom = np.linalg.norm(U, axis=0) * (np.linalg.norm(r) + 1e-12)
             corr = np.abs(U.T @ r) / np.maximum(denom, 1e-12)
@@ -420,7 +559,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
                 n_try += 1
                 g2 = g.copy(); g2[j] = 1.0
                 try:
-                    t2 = twin.fit_closed_form(g2, X_tr, y_tr, ridge=ridge_for(g2), weights=sw)
+                    t2 = twin.fit_closed_form(g2, _fit_X, _fit_y, ridge=ridge_for(g2), weights=_fit_sw)
                 except np.linalg.LinAlgError:
                     continue
                 if register(t2, g2, f"residual_scan:{twin.spec.inter_names[j]}", gen, parent_fit=parent["fitness"]):
@@ -451,7 +590,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         if best_j >= 0:
             g2 = g.copy(); g2[best_j] = 1.0
             try:
-                t2 = twin.fit_closed_form(g2, X_tr, y_tr, ridge=ridge_for(g2), weights=sw)
+                t2 = twin.fit_closed_form(g2, _fit_X, _fit_y, ridge=ridge_for(g2), weights=_fit_sw)
             except np.linalg.LinAlgError:
                 t2 = None
             if t2 is not None and register(t2, g2, f"verifier_sweep:{twin.spec.inter_names[best_j]}", gen, parent_fit=base_f):
@@ -463,7 +602,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
             f = fitness(None, g2, X_dev, y_dev)
             if f > best["fitness"] + cfg.acceptance_tol:
                 try:
-                    t2 = twin.fit_closed_form(g2, X_tr, y_tr, ridge=ridge_for(g2), weights=sw)
+                    t2 = twin.fit_closed_form(g2, _fit_X, _fit_y, ridge=ridge_for(g2), weights=_fit_sw)
                 except np.linalg.LinAlgError:
                     continue
                 if register(t2, g2, f"prune:{twin.spec.inter_names[j]}", gen):
@@ -480,7 +619,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         ga, gb = ranked[ia]["genes"], ranked[ib]["genes"]
         g = np.where(np.abs(ga - gb) < 1e-9, ga, (rng.random(twin.q) < 0.5).astype(float))
         try:
-            t = twin.fit_closed_form(g, X_tr, y_tr, ridge=ridge_for(g), weights=sw)
+            t = twin.fit_closed_form(g, _fit_X, _fit_y, ridge=ridge_for(g), weights=_fit_sw)
         except np.linalg.LinAlgError:
             return False
         return register(t, g, "crossover", gen)
@@ -522,7 +661,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
                 continue
             parent = parent_pool[int(rng.integers(0, len(parent_pool)))]
             th, ge, move = _mutate(twin, parent["theta"], parent["genes"], rng, sigma,
-                                   (1.0 if use_cv else cfg.refit_prob), X_tr, y_tr, cfg.ridge, sw, allowed=_allowed)
+                                   (1.0 if use_cv else cfg.refit_prob), _fit_X, _fit_y, cfg.ridge, _fit_sw, allowed=_allowed)
             f = fitness(th, ge, X_dev, y_dev)
             if f > parent["fitness"] + cfg.acceptance_tol and f > best["fitness"] + 1e-9:
                 accepted += 1
@@ -536,7 +675,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         tried_total += tried
         # occasional pure refit of the best structure (exploitation)
         try:
-            th_ref = twin.fit_closed_form(best["genes"], X_tr, y_tr, ridge=cfg.ridge, weights=sw)
+            th_ref = twin.fit_closed_form(best["genes"], _fit_X, _fit_y, ridge=cfg.ridge, weights=_fit_sw)
             f_ref = fitness(th_ref, best["genes"], X_dev, y_dev)
             if f_ref > best["fitness"] + cfg.acceptance_tol:
                 cand = {"theta": th_ref, "genes": best["genes"].copy(), "fitness": f_ref,
@@ -574,14 +713,15 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
 
     # ------------------------------------------------------------------ ensemble
     th_boot = []
-    n_tr = len(X_tr)
+    n_fit = len(_fit_X)
+    _ridge_best = ridge_for(best["genes"]) if use_cv else cfg.ridge
     for b in range(cfg.bootstrap_ensemble):
-        idx = rng.integers(0, n_tr, size=n_tr)
-        Xb = X_tr[idx]
-        yb = y_tr[idx]
-        wb = sw[idx] if sw is not None else None
+        idx = rng.integers(0, n_fit, size=n_fit)
+        Xb = _fit_X[idx]
+        yb = _fit_y[idx]
+        wb = _fit_sw[idx] if _fit_sw is not None else None
         try:
-            th = twin.fit_closed_form(best["genes"], Xb, yb, ridge=cfg.ridge, weights=wb)
+            th = twin.fit_closed_form(best["genes"], Xb, yb, ridge=_ridge_best, weights=wb)
         except np.linalg.LinAlgError:
             continue
         # normalisation stays fixed to calibration set; refit uses same design
@@ -594,6 +734,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
 
     # --------------------------------------------------------- baseline ensemble
     th0_boot = []
+    n_tr = len(X_tr)
     for b in range(cfg.bootstrap_ensemble):
         idx = rng.integers(0, n_tr, size=n_tr)
         Xb, yb = X_tr[idx], y_tr[idx]
@@ -603,10 +744,17 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         except np.linalg.LinAlgError:
             continue
         th0_boot.append(th)
+    if len(th0_boot) < 8:
+        th0_boot = [twin.project(np.asarray(theta0, float), genes0)[0]] * 16
     th0_boot = np.asarray(th0_boot)
 
     # ------------------------------------------------------------ held-out test
     task = twin.spec.task
+    if use_cv:
+        try:
+            best = dict(best); best["theta"] = twin.fit_closed_form(best["genes"], _fit_X, _fit_y, ridge=_ridge_best, weights=_fit_sw)
+        except np.linalg.LinAlgError:
+            pass
     base_metrics = twin.score(theta0, genes0, X_te, y_te)
     evo_metrics = twin.score(best["theta"], best["genes"], X_te, y_te)
     mean_b, sd_b = twin.predict_interval(th_boot, best["genes"], X_te)
@@ -617,50 +765,45 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
     gate = paired_bootstrap_gate(lb, le, n_boot=cfg.bootstrap_gate, alpha=cfg.alpha, seed=cfg.seed + 1)
 
     # ---------------------------------------------------------- falsification probes
-    # 1) label-permutation probe: under shuffled test labels the gate must rarely fire
-    perm_pass = 0
-    y_te_arr = np.asarray(y_te)
-    n_te = len(y_te_arr)
-    for k in range(cfg.permutation_probe):
-        yp = rng.permutation(y_te_arr)
-        if task == "classification":
-            p_e = mean_b
-            p_0 = mean_0
-            lpe = -(yp * np.log(np.clip(p_e, 1e-9, 1)) + (1 - yp) * np.log(np.clip(1 - p_e, 1e-9, 1)))
-            lp0 = -(yp * np.log(np.clip(p_0, 1e-9, 1)) + (1 - yp) * np.log(np.clip(1 - p_0, 1e-9, 1)))
-        else:
-            lpe = (yp - mean_b) ** 2
-            lp0 = (yp - mean_0) ** 2
-        # quick bootstrap with 300 resamples
-        idx = rng.integers(0, n_te, size=(300, n_te))
-        d = (lp0 - lpe)[idx].mean(axis=1)
-        if np.percentile(d, 100 * cfg.alpha / 2) > 0:
-            perm_pass += 1
-    perm_rate = perm_pass / max(1, cfg.permutation_probe)
-
-    # 2) leakage probe: refit the evolved structure on shuffled training labels.
-    #    If the evolved structure still beats the baseline on real test labels, the
-    #    "improvement" was structural leakage, not learning.
-    y_tr_perm = rng.permutation(y_tr)
-    leak_theta = twin.fit_closed_form(best["genes"], X_tr, y_tr_perm, ridge=cfg.ridge, weights=sw)
-    leak_metrics = twin.score(leak_theta, best["genes"], X_te, y_te)
-    leak_delta = (leak_metrics["score"] - base_metrics["score"])
-    # tolerance: leaked structure must not beat baseline by more than a generous margin
-    leak_flag = bool(task == "regression" and leak_delta > 0.05) or bool(task == "classification" and leak_delta > 0.03)
+    # 1) label-permutation probe (permuted-refit form): refit the evolved structure on *permuted
+    #    training labels* and run the same paired-bootstrap gate on the real held-out labels.
+    #    Under the null (the structure carries no information beyond the prior) that gate should
+    #    fire at most ~alpha of the time.  Shuffling the test labels while keeping the fitted
+    #    weights would instead fire whenever the twin is merely closer to the target mean than
+    #    the prior, which is not a test of leakage (it fired on the best organs).
+    # 2) leakage probe: refit the evolved structure on shuffled training labels; if it still beats
+    #    the prior on real test labels the "improvement" was structural leakage, not learning.
+    probes = library_split_probes(twin, theta0, genes0, best["genes"], X_tr, y_tr, X_te, y_te,
+                                  ridge=cfg.ridge, n_perm=cfg.permutation_probe, alpha=cfg.alpha,
+                                  rng=rng, weights=sw)
+    perm_rate = probes["permutation_pass_rate"]; leak_flag = probes["leakage_flag"]
 
     # ------------------------------------------------------------- tier assignment
     improved = bool(gate["significant"] and (evo_metrics["score"] - base_metrics["score"]) > 0.01)
     probes_ok = (perm_rate <= 0.10) and (not leak_flag)
     if improved and probes_ok and task == "regression" and evo_metrics["score"] >= 0.60:
-        tier = "A"
+        library_tier = "A"
     elif improved and probes_ok and task == "classification" and evo_metrics.get("auroc", 0) >= 0.80:
-        tier = "A"
+        library_tier = "A"
     elif improved and probes_ok:
-        tier = "B"
+        library_tier = "B"
     elif gate["delta_mean"] > 0 and probes_ok:
-        tier = "C"
+        library_tier = "C"
     else:
-        tier = "D"
+        library_tier = "D"
+
+    # ---- final tier: the frozen multi-regime benchmark decides when it is available; otherwise
+    # (quick runs) the library-split rule above is used.
+    _bm_path = os.path.join(out_dir, "benchmark_result.json") if out_dir else None
+    tier = library_tier
+    if _bm_path and os.path.exists(_bm_path):
+        try:
+            import json as _json
+            _bmt = _json.load(open(_bm_path)).get("tier")
+            if _bmt:
+                tier = _bmt
+        except Exception:
+            pass
 
     # slice diagnostics (OOD / hard regimes) if groups provided
     slices = {}
@@ -685,24 +828,50 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
     conformal = {}
     if task == "regression":
         try:
-            res_oof = np.empty(len(y_cal))
-            for tr_i, va_i in _folds:
-                th_f = twin.fit_closed_form(best["genes"], X_cal[tr_i], y_cal[tr_i],
-                                            ridge=ridge_for(best["genes"]),
-                                            weights=(sw_cal[tr_i] if sw_cal is not None else None))
-                res_oof[va_i] = np.asarray(twin.predict(th_f, best["genes"], X_cal[va_i])) - y_cal[va_i]
-            # average residuals over repeats (each point appears _repeats times)
             n_cal = len(y_cal)
-            res_avg = res_oof.reshape(_repeats, n_cal).mean(axis=0) if len(res_oof) == _repeats * n_cal else res_oof[:n_cal]
-            a = np.abs(res_avg)
-            n_r = len(a)
-            k_q = int(np.ceil((n_r + 1) * cfg.conformal_level)) / n_r
-            q_hat = float(np.quantile(a, min(1.0, k_q), method="higher"))
-            cov_test = float(np.mean(np.abs(y_te - mean_b) <= q_hat))
-            cov_cal = float(np.mean(a <= q_hat))
-            conformal = {"level": float(cfg.conformal_level), "q_hat": q_hat,
-                         "coverage_calibration_oof": cov_cal, "coverage_test": cov_test,
-                         "mean_width": float(2.0 * q_hat), "method": "cross-conformal (repeated out-of-fold residuals)"}
+            if cfg.group_cv:
+                # block-grouped out-of-fold residuals: each calibration scenario is held out once per
+                # orientation (twice in total).  The folds are fitted with the SAME recipe as the
+                # verifier's calibration folds (block complement + all synthetic corners when corner
+                # rows are present), so the residuals describe the model that is actually shipped.
+                # The conformal quantile is taken over the pooled |residual| of every held-out
+                # evaluation (2 * n_cal values), NOT over residuals averaged between the two
+                # orientations (averaging before the absolute value cancels noise between the two
+                # fits and narrows the interval: it under-covered).
+                abs_pool = []
+                for tr_i, va_i in _folds[:2 * cfg.cv_folds]:
+                    idx_c = va_i[va_i < n_cal]
+                    if len(idx_c) == 0:
+                        continue
+                    th_f = _fit_fold(best["genes"], ridge_for(best["genes"]), tr_i, va_i)
+                    abs_pool.append(np.abs(np.asarray(twin.predict(th_f, best["genes"], X_cal[idx_c])) - y_cal[idx_c]))
+                a = np.concatenate(abs_pool) if abs_pool else np.abs(y_cal - mean_b[:n_cal])
+                n_r = len(a)
+                k_q = int(np.ceil((n_r + 1) * cfg.conformal_level)) / n_r
+                q_hat = float(np.quantile(a, min(1.0, k_q), method="higher"))
+                cov_test = float(np.mean(np.abs(y_te - mean_b) <= q_hat))
+                cov_cal = float(np.mean(a <= q_hat))
+                conformal = {"level": float(cfg.conformal_level), "q_hat": q_hat,
+                             "coverage_calibration_oof": cov_cal, "coverage_test": cov_test,
+                             "mean_width": float(2.0 * q_hat), "method": "cross-conformal (block-grouped out-of-fold residuals, pooled)"}
+            else:
+                res_oof = np.empty(len(y_cal))
+                for tr_i, va_i in _folds:
+                    th_f = twin.fit_closed_form(best["genes"], X_cal[tr_i], y_cal[tr_i],
+                                                ridge=ridge_for(best["genes"]),
+                                                weights=(sw_cal[tr_i] if sw_cal is not None else None))
+                    res_oof[va_i] = np.asarray(twin.predict(th_f, best["genes"], X_cal[va_i])) - y_cal[va_i]
+                # average residuals over repeats (each point appears _repeats times)
+                res_avg = res_oof.reshape(_repeats, n_cal).mean(axis=0) if len(res_oof) == _repeats * n_cal else res_oof[:n_cal]
+                a = np.abs(res_avg)
+                n_r = len(a)
+                k_q = int(np.ceil((n_r + 1) * cfg.conformal_level)) / n_r
+                q_hat = float(np.quantile(a, min(1.0, k_q), method="higher"))
+                cov_test = float(np.mean(np.abs(y_te - mean_b) <= q_hat))
+                cov_cal = float(np.mean(a <= q_hat))
+                conformal = {"level": float(cfg.conformal_level), "q_hat": q_hat,
+                             "coverage_calibration_oof": cov_cal, "coverage_test": cov_test,
+                             "mean_width": float(2.0 * q_hat), "method": "cross-conformal (repeated out-of-fold residuals)"}
         except Exception as e:  # noqa
             conformal = {"error": str(e)}
 
@@ -722,13 +891,17 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         "baseline": {**base_metrics, "n_calibration": int(len(X_tr)), "n_dev": int(len(X_dev)), "n_test": int(len(X_te))},
         "baseline_dev": ({"score": float(verify_score(theta0, genes0)), "r2": float(verify_score(theta0, genes0))}
                          if use_cv else twin.score(theta0, genes0, X_dev, y_dev)),
-        "verifier": {"type": "kfold_cv" if use_cv else "dev_split", "folds": int(cfg.cv_folds) if use_cv else 1,
-                     "repeats": int(max(1, cfg.cv_repeats)) if use_cv else 1,
+        "verifier": {"type": ("regime_group_cv" if cfg.group_cv else "kfold_cv") if use_cv else "dev_split",
+                     "folds": (len(_folds) if cfg.group_cv else int(cfg.cv_folds)) if use_cv else 1,
+                     "repeats": (2 if cfg.group_cv else int(max(1, cfg.cv_repeats))) if use_cv else 1,
+                     "cvar_weight": float(cfg.cvar_weight) if cfg.group_cv else 0.0,
+                     "cvar_alpha": float(cfg.cvar_alpha),
+                     "n_aug_corners": int(len(_fit_X) - len(X_tr)),
                      "n_calibration": int(len(X_tr) + (len(X_dev) if use_cv else 0))},
         "evolved": {**evo_metrics, "n_genes": twin.complexity(best["genes"]), "origin": best["origin"]},
-        "gate": gate, "tier": tier, "improved": improved,
-        "probes": {"permutation_pass_rate": float(perm_rate), "permutation_n": cfg.permutation_probe,
-                   "leakage_delta": float(leak_delta), "leakage_flag": leak_flag},
+        "gate": gate, "tier": tier, "library_tier": library_tier, "improved": improved,
+        "tier_rule": "benchmark gate (B>=0.60, worst regime R2>=0, extrap R2>=0.60, aux rho>=0.60, probes clear; B<0 -> D) when benchmark_result.json exists, else library-split rule",
+        "probes": probes,
         "calibration": cal, "conformal": conformal, "slices": slices, "sign_audit": sign_audit,
         "dedupe": dedupe_info, "resumed": bool(resumed), "resume_block": resume_block,
         "history": gen_log,
@@ -739,6 +912,10 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
             "theta_boot": th_boot.tolist()[:12],
         },
         "architecture_base": {"genes": genes0.tolist(), "theta": theta0.tolist()},
+        "verifier_folds_final": (list(map(float, _fold_log.get(tuple(np.where(best["genes"] > 0.5)[0].tolist()), []) or []))
+                                 if (use_cv and cfg.group_cv) else []),
+        "verifier_prior_folds": (list(map(float, _fold_log.get(tuple(np.where(np.asarray(genes0) > 0.5)[0].tolist()), []) or []))
+                                 if (use_cv and cfg.group_cv) else []),
         "runtime_sec": float(time.time() - t0),
         "seed": cfg.seed,
     }
@@ -746,6 +923,7 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         ensure_dir(out_dir)
         save_json(result, f"{out_dir}/rsi_result.json")
     # attach predictions for plotting / web
+    y_te_arr = np.asarray(y_te)
     pred = {"y_test": y_te_arr.tolist(), "pred_baseline": np.asarray(mean_0).tolist(),
             "pred_evolved": np.asarray(mean_b).tolist(), "unc_evolved": np.asarray(sd_b).tolist(),
             "pred_baseline_point": np.asarray(twin.predict(theta0, genes0, X_te)).tolist(),

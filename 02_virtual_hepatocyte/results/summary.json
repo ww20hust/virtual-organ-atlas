@@ -1,47 +1,47 @@
 {
  "baseline": {
-  "score": 0.8205153562531875,
-  "r2": 0.8205153562531875,
-  "rmse": 0.6333680865267628,
-  "mae": 0.4854366482690602,
+  "score": 0.8241846686910672,
+  "r2": 0.8241846686910672,
+  "rmse": 0.6268604929024223,
+  "mae": 0.48534655183177045,
   "n_calibration": 660,
   "n_dev": 180,
   "n_test": 360
  },
  "evolved": {
-  "score": 0.8752193330557468,
-  "r2": 0.8752193330557468,
-  "rmse": 0.5281000145176113,
-  "mae": 0.371444919116964,
+  "score": 0.8827773944783365,
+  "r2": 0.8827773944783365,
+  "rmse": 0.5118564888830708,
+  "mae": 0.3648821848621564,
   "n_genes": 8,
-  "origin": "gen2:verifier_sweep:lipogenic drive x FFA (dnl x ffa_base)"
+  "origin": "gen1:prune:unrestrained lipolysis in insulin resistance"
  },
  "gate": {
-  "delta_mean": 0.12226550769707165,
-  "delta_median": 0.07250304606514356,
-  "ci_low": 0.07653882055724286,
-  "ci_high": 0.1704190021071391,
+  "delta_mean": 0.13095701235016258,
+  "delta_median": 0.06819222949560338,
+  "ci_low": 0.08899644780061046,
+  "ci_high": 0.1717375673103005,
   "p_one_sided": 0.0,
   "frac_improved": 0.6305555555555555,
   "significant": true,
   "n": 360
  },
- "tier": "A",
+ "tier": "B",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.40760402555972564,
+  "leakage_delta": -0.9042895014344048,
   "leakage_flag": false
  },
  "active_interactions": [
   "n_meals x meal_size",
   "n_meals x cpt1_max",
+  "ffa_base x vldl_max",
   "HFHS triple load (meals x load x FFA)",
   "square[ffa_base]",
   "square[meal_size]",
   "square[n_meals] (meal-frequency curvature)",
-  "meal frequency x lipolysis (n_meals x ATGL)",
-  "lipogenic drive x FFA (dnl x ffa_base)"
+  "meal frequency x lipolysis (n_meals x ATGL)"
  ],
  "training": {
   "train": 660,

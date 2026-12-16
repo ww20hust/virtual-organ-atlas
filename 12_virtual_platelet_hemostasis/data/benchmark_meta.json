@@ -1,0 +1,84 @@
+{
+ "target_label": "log time to occlusive plug",
+ "raw_label": "occlusion time (s)",
+ "decision_threshold_raw_p90": 7499.767323491119,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "index": 12,
+ "slug": "platelet_hemostasis",
+ "regimes": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)"
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_haemophilia_like": {
+   "kind": "regime_switch",
+   "description": "coagulation factor deficiency: low thrombin, low fibrinogen, normal platelets",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_thrombocytopenia": {
+   "kind": "regime_switch",
+   "description": "severe thrombocytopenia at high shear: low vWF/collagen contact, low ADP",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_dic_like": {
+   "kind": "regime_switch",
+   "description": "disseminated intravascular coagulation: high thrombin and tPA, low fibrinogen, low PGI2",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_dual_antiplatelet": {
+   "kind": "intervention",
+   "description": "dual antiplatelet therapy: full P2Y12 and COX-1 blockade with preserved thrombin",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_thrombolysis": {
+   "kind": "intervention",
+   "description": "fibrinolysis: high tPA, modest PGI2, low thrombin",
+   "n": 180,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "ampl",
+  "thrombin"
+ ],
+ "decision_names": [
+  "extreme_top_decile"
+ ],
+ "feature_dim": 12,
+ "n_total": 2740,
+ "protocol_regime": false
+}

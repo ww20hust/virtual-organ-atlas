@@ -1,48 +1,50 @@
 {
  "baseline": {
-  "score": 0.6623671356687232,
-  "r2": 0.6623671356687232,
-  "rmse": 0.6586557218984762,
-  "mae": 0.5435832832585136,
+  "score": 0.5354354134815542,
+  "r2": 0.5354354134815542,
+  "rmse": 0.7726079324555001,
+  "mae": 0.6677936187647145,
   "n_calibration": 1320,
   "n_dev": 360,
   "n_test": 720
  },
  "evolved": {
-  "score": 0.7738064724525097,
-  "r2": 0.7738064724525097,
-  "rmse": 0.5391085247138501,
-  "mae": 0.4188443227482605,
-  "n_genes": 7,
-  "origin": "gen1:verifier_sweep:K_ATP x KDr (residual repolarisation with K_ATP gain)"
+  "score": 0.7475180089873623,
+  "r2": 0.7475180089873623,
+  "rmse": 0.5695755203195723,
+  "mae": 0.4669496757167053,
+  "n_genes": 9,
+  "origin": "gen12:refit+add_gene"
  },
  "gate": {
-  "delta_mean": 0.1431893585704589,
-  "delta_median": 0.09307568285293269,
-  "ci_low": 0.09820565324744952,
-  "ci_high": 0.1822217641746369,
+  "delta_mean": 0.2725067439458511,
+  "delta_median": 0.208097056856209,
+  "ci_low": 0.23828453808358338,
+  "ci_high": 0.30759870068780687,
   "p_one_sided": 0.0,
-  "frac_improved": 0.6902777777777778,
+  "frac_improved": 0.7333333333333333,
   "significant": true,
   "n": 720
  },
- "tier": "A",
+ "tier": "D",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.4525283863527092,
+  "leakage_delta": -0.40446975035719046,
   "leakage_flag": false
  },
  "active_interactions": [
-  "gk_atp_max x atp_max",
   "gk_atp_max x atp_katp_ki",
-  "gk_atp_max x g_step",
-  "g_kca_max x ca_pump",
+  "gk_atp_max x gck_km",
+  "g_kdr_max x g_kca_max",
   "K_ATP open fraction at stim glucose",
+  "electrical excitability g_CaV / (g_Kdr + g_KCa)",
+  "hinge[ATP_inf(G_step) > IC50]",
   "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)",
-  "K_ATP x KDr (residual repolarisation with K_ATP gain)"
+  "ratio_power[gck_km/atp_katp_ki]",
+  "ratio_power[atp_katp_ki/g_cal_max]"
  ],
- "responder_auroc": 0.9035978720756596,
+ "responder_auroc": 0.8731178446988551,
  "decline": [
   {
    "name": "Healthy β-cell",

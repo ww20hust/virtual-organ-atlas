@@ -1,0 +1,519 @@
+{
+ "headline": {
+  "B": 0.9897178884065481,
+  "r2_iid": 0.9924662280786051,
+  "r2_mean_non_iid": 0.986969548734491,
+  "r2_extrap": 0.9830475934850309,
+  "r2_worst": 0.9814624150868348,
+  "worst_regime": "intervention_stabiliser",
+  "aux_best_spearman": 0.9277866103025411,
+  "prior_B": 0.46038725940232866,
+  "prior_r2_iid": 0.719488215463411,
+  "prior_r2_extrap": -1.019621053255515,
+  "baselines_B": {
+   "ridge_linear": 0.459543752184924,
+   "hist_gb": 0.8409936724431465,
+   "mlp": 0.9063906868500862
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": -1.0307706254730826,
+   "hist_gb": 0.6500844262208799,
+   "mlp": 0.6330720956477267
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.7191224110743712,
+   "hist_gb": 0.9141471515096039,
+   "mlp": 0.9586597968298749
+  }
+ },
+ "tier": "A",
+ "gate": {
+  "delta_mean": 1.7362322182821213,
+  "ci_low": 1.6147120366544427,
+  "ci_high": 1.872784841016451,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.9418181818181818,
+  "significant": true,
+  "n": 2200,
+  "n_saturated_excluded": 540
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.3433035573411106,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.9897178884065481,
+  "worst_ok": true,
+  "worst_r2": 0.9814624150868348,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.9924662280786051,
+   "rmse": 0.15649799091050148,
+   "mae": 0.12435429177198129,
+   "spearman": 0.9741124114822752,
+   "raw_spearman": 0.9741124114822752,
+   "coverage90": 0.8736111111111111,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.9924662280786051,
+   "y_sd": 1.8030282546163912
+  },
+  "extrap": {
+   "r2": 0.9830475934850309,
+   "rmse": 0.19563377472762933,
+   "mae": 0.1521838973935783,
+   "spearman": 0.8210013646236857,
+   "raw_spearman": 0.8200002467426218,
+   "coverage90": 0.845,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.9882271230602243,
+   "y_sd": 1.502547311001214
+  },
+  "tail_high": {
+   "r2": 0.9886756497857856,
+   "rmse": 0.16326246075709308,
+   "mae": 0.1381100803035116,
+   "spearman": 0.8668883140332297,
+   "raw_spearman": 0.8668883140332297,
+   "coverage90": 0.875,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.991800873041614,
+   "y_sd": 1.5341919236168706
+  },
+  "tail_low": {
+   "r2": 0.9900070782019214,
+   "rmse": 0.1370641736352002,
+   "mae": 0.1019002208962861,
+   "spearman": 0.6946224532158825,
+   "raw_spearman": 0.6946422680949322,
+   "coverage90": 0.9291666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.9942211311390469,
+   "y_sd": 1.3711270779667366
+  },
+  "virtual_patient": {
+   "r2": 0.9909244556586996,
+   "rmse": 0.1709149630879644,
+   "mae": 0.13549114392333245,
+   "spearman": 0.9661936331780366,
+   "raw_spearman": 0.9661747599784718,
+   "coverage90": 0.8458333333333333,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.9910142339721864,
+   "y_sd": 1.7940880110785524
+  },
+  "regime_switch_anaphylaxis": {
+   "r2": NaN,
+   "rmse": 0.3075012262750972,
+   "mae": 0.2988340738908866,
+   "spearman": 0.2571252199141949,
+   "raw_spearman": 0.2571252199141949,
+   "coverage90": 0.26666666666666666,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": true,
+   "r2_bulk": 0.97091368928616,
+   "y_sd": 0.0555387049094076
+  },
+  "regime_switch_cytokine_priming": {
+   "r2": 0.9877001001886743,
+   "rmse": 0.1708950341595164,
+   "mae": 0.13998779044491927,
+   "spearman": 0.8649320452277334,
+   "raw_spearman": 0.8649320452277334,
+   "coverage90": 0.8333333333333334,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9910163293562848,
+   "y_sd": 1.5409149058837421
+  },
+  "regime_switch_non_ige_pseudoallergy": {
+   "r2": NaN,
+   "rmse": 0.08618298465276056,
+   "mae": 0.07010844948439261,
+   "spearman": -0.037136948671255283,
+   "raw_spearman": -0.037136948671255283,
+   "coverage90": 1.0,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": true,
+   "r2_bulk": 0.997715253631379,
+   "y_sd": 7.591671560490851e-07
+  },
+  "intervention_stabiliser": {
+   "r2": 0.9814624150868348,
+   "rmse": 0.17109611660180696,
+   "mae": 0.14315964158974184,
+   "spearman": 0.9815467555582992,
+   "raw_spearman": 0.9815467555582992,
+   "coverage90": 0.85,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.990995175772496,
+   "y_sd": 1.2566478013072506
+  },
+  "intervention_anti_ige": {
+   "r2": NaN,
+   "rmse": 0.07913537404406057,
+   "mae": 0.06537134952290777,
+   "spearman": 0.1849501527824933,
+   "raw_spearman": 0.1849501527824933,
+   "coverage90": 1.0,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": true,
+   "r2_bulk": 0.99807364531269,
+   "y_sd": 4.046151849417109e-05
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_anaphylaxis": {
+   "kind": "regime_switch",
+   "description": "anaphylaxis: high allergen, IgE, FcεRI, Syk, Ca influx; no stabiliser",
+   "n": 180
+  },
+  "regime_switch_cytokine_priming": {
+   "kind": "regime_switch",
+   "description": "IL-33-primed mast cell: IL-33 high with moderate allergen, PI3K up, SHIP-1 down",
+   "n": 180
+  },
+  "regime_switch_non_ige_pseudoallergy": {
+   "kind": "regime_switch",
+   "description": "non-IgE pseudoallergy (MRGPRX2-like): low IgE and FcεRI but strong Ca influx and PI3K",
+   "n": 180
+  },
+  "intervention_stabiliser": {
+   "kind": "intervention",
+   "description": "mast-cell stabiliser + steroid: cromolyn and glucocorticoid high, SHIP-1 restored",
+   "n": 180
+  },
+  "intervention_anti_ige": {
+   "kind": "intervention",
+   "description": "anti-IgE (omalizumab-like): free IgE low, FcεRI down-regulated",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.719488215463411,
+   "spearman": 0.9117361015999902,
+   "r2_bulk": 0.719488215463411
+  },
+  "extrap": {
+   "r2": -1.019621053255515,
+   "spearman": 0.7309248132021939,
+   "r2_bulk": -0.40255898795031
+  },
+  "tail_high": {
+   "r2": 0.2989259631798806,
+   "spearman": 0.7774761714613101,
+   "r2_bulk": 0.4924039855371918
+  },
+  "tail_low": {
+   "r2": 0.3095344276632952,
+   "spearman": 0.821988841383733,
+   "r2_bulk": 0.6007063723540823
+  },
+  "virtual_patient": {
+   "r2": 0.5590397483862879,
+   "spearman": 0.8725999740881069,
+   "r2_bulk": 0.5634018743608605
+  },
+  "regime_switch_anaphylaxis": {
+   "r2": NaN,
+   "spearman": 0.29137936356060373,
+   "r2_bulk": -1.8456595481617177
+  },
+  "regime_switch_cytokine_priming": {
+   "r2": 0.40464179961031777,
+   "spearman": 0.9326069734662592,
+   "r2_bulk": 0.5651588980902884
+  },
+  "regime_switch_non_ige_pseudoallergy": {
+   "r2": NaN,
+   "spearman": 0.6193545068263424,
+   "r2_bulk": 0.6886954042922917
+  },
+  "intervention_stabiliser": {
+   "r2": 0.6551969344632117,
+   "spearman": 0.9468872496064693,
+   "r2_bulk": 0.8325083330537699
+  },
+  "intervention_anti_ige": {
+   "r2": NaN,
+   "spearman": 0.493183946006564,
+   "r2_bulk": 0.8586647213279173
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.7191224110743712,
+    "r2_mean_non_iid": 0.19996509329547676,
+    "r2_worst": -1.0307706254730826,
+    "worst_regime": "extrap",
+    "r2_extrap": -1.0307706254730826,
+    "r2_tail_high": 0.30056165703762316,
+    "r2_tail_low": 0.31698942702879884,
+    "r2_virtual_patient": 0.5612192792955788,
+    "drop_delta_r2": 1.7498930365474539,
+    "headline_B": 0.459543752184924,
+    "spearman_mean_non_iid": 0.8454622024189615,
+    "raw_spearman_mean": 0.7380880634232769,
+    "raw_spearman_iid": 0.9115279607663852,
+    "n_regimes_scored": 6,
+    "n_saturated": 3,
+    "saturated_regimes": [
+     "regime_switch_anaphylaxis",
+     "regime_switch_non_ige_pseudoallergy",
+     "intervention_anti_ige"
+    ],
+    "r2_bulk_mean_saturated": -0.07001233174863686
+   },
+   "regimes_r2": {
+    "iid_test": 0.7191224110743712,
+    "extrap": -1.0307706254730826,
+    "tail_high": 0.30056165703762316,
+    "tail_low": 0.31698942702879884,
+    "virtual_patient": 0.5612192792955788,
+    "regime_switch_anaphylaxis": NaN,
+    "regime_switch_cytokine_priming": 0.3993292424152475,
+    "regime_switch_non_ige_pseudoallergy": NaN,
+    "intervention_stabiliser": 0.652461579468695,
+    "intervention_anti_ige": NaN
+   },
+   "regimes_bulk": {
+    "iid_test": 0.7191224110743712,
+    "extrap": -0.4103019913718393,
+    "tail_high": 0.4935882708472531,
+    "tail_low": 0.6050175702761974,
+    "virtual_patient": 0.5655598446230022,
+    "regime_switch_anaphylaxis": -1.7615814767513482,
+    "regime_switch_cytokine_priming": 0.5612786824097944,
+    "regime_switch_non_ige_pseudoallergy": 0.6975822283258071,
+    "intervention_stabiliser": 0.8311796059816714,
+    "intervention_anti_ige": 0.8539622531796306
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.9141471515096039,
+    "r2_mean_non_iid": 0.7678401933766891,
+    "r2_worst": 0.6500844262208799,
+    "worst_regime": "extrap",
+    "r2_extrap": 0.6500844262208799,
+    "r2_tail_high": 0.8538744787224162,
+    "r2_tail_low": 0.7337383563333337,
+    "r2_virtual_patient": 0.8860767370695285,
+    "drop_delta_r2": 0.264062725288724,
+    "headline_B": 0.8409936724431465,
+    "spearman_mean_non_iid": 0.8970232715882206,
+    "raw_spearman_mean": 0.7463205852407001,
+    "raw_spearman_iid": 0.9672546307638197,
+    "n_regimes_scored": 6,
+    "n_saturated": 3,
+    "saturated_regimes": [
+     "regime_switch_anaphylaxis",
+     "regime_switch_non_ige_pseudoallergy",
+     "intervention_anti_ige"
+    ],
+    "r2_bulk_mean_saturated": 0.974977908695068
+   },
+   "regimes_r2": {
+    "iid_test": 0.9141471515096039,
+    "extrap": 0.6500844262208799,
+    "tail_high": 0.8538744787224162,
+    "tail_low": 0.7337383563333337,
+    "virtual_patient": 0.8860767370695285,
+    "regime_switch_anaphylaxis": NaN,
+    "regime_switch_cytokine_priming": 0.8040849520291633,
+    "regime_switch_non_ige_pseudoallergy": NaN,
+    "intervention_stabiliser": 0.679182209884813,
+    "intervention_anti_ige": NaN
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9141471515096039,
+    "extrap": 0.7569953867154487,
+    "tail_high": 0.894201285005177,
+    "tail_low": 0.8460218990458475,
+    "virtual_patient": 0.8872037040070664,
+    "regime_switch_anaphylaxis": 0.9589471886297178,
+    "regime_switch_cytokine_priming": 0.8569064551650223,
+    "regime_switch_non_ige_pseudoallergy": 0.9860279886706419,
+    "intervention_stabiliser": 0.8441594294739085,
+    "intervention_anti_ige": 0.9799585487848443
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.9586597968298749,
+    "r2_mean_non_iid": 0.8541215768702975,
+    "r2_worst": 0.6330720956477267,
+    "worst_regime": "extrap",
+    "r2_extrap": 0.6330720956477267,
+    "r2_tail_high": 0.9093818091926664,
+    "r2_tail_low": 0.8535674232292761,
+    "r2_virtual_patient": 0.925835542786753,
+    "drop_delta_r2": 0.3255877011821482,
+    "headline_B": 0.9063906868500862,
+    "spearman_mean_non_iid": 0.8604470280060048,
+    "raw_spearman_mean": 0.6477541572527583,
+    "raw_spearman_iid": 0.9611873608295284,
+    "n_regimes_scored": 6,
+    "n_saturated": 3,
+    "saturated_regimes": [
+     "regime_switch_anaphylaxis",
+     "regime_switch_non_ige_pseudoallergy",
+     "intervention_anti_ige"
+    ],
+    "r2_bulk_mean_saturated": 0.9890076335590331
+   },
+   "regimes_r2": {
+    "iid_test": 0.9586597968298749,
+    "extrap": 0.6330720956477267,
+    "tail_high": 0.9093818091926664,
+    "tail_low": 0.8535674232292761,
+    "virtual_patient": 0.925835542786753,
+    "regime_switch_anaphylaxis": NaN,
+    "regime_switch_cytokine_priming": 0.8809368510005045,
+    "regime_switch_non_ige_pseudoallergy": NaN,
+    "intervention_stabiliser": 0.921935739364859,
+    "intervention_anti_ige": NaN
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9586597968298749,
+    "extrap": 0.745180894529949,
+    "tail_high": 0.934390050014882,
+    "tail_low": 0.9153185949786805,
+    "virtual_patient": 0.9265692023490743,
+    "regime_switch_anaphylaxis": 0.9959426877196322,
+    "regime_switch_cytokine_priming": 0.9130379813801284,
+    "regime_switch_non_ige_pseudoallergy": 0.9905261833784258,
+    "intervention_stabiliser": 0.9620794753597987,
+    "intervention_anti_ige": 0.9805540295790409
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.719488215463411,
+  "r2_mean_non_iid": 0.20128630334124634,
+  "r2_worst": -1.019621053255515,
+  "worst_regime": "extrap",
+  "r2_extrap": -1.019621053255515,
+  "r2_tail_high": 0.2989259631798806,
+  "r2_tail_low": 0.3095344276632952,
+  "r2_virtual_patient": 0.5590397483862879,
+  "drop_delta_r2": 1.739109268718926,
+  "headline_B": 0.46038725940232866,
+  "spearman_mean_non_iid": 0.8470806705346786,
+  "raw_spearman_mean": 0.7395630147787775,
+  "raw_spearman_iid": 0.9117361015999902,
+  "n_regimes_scored": 6,
+  "n_saturated": 3,
+  "saturated_regimes": [
+   "regime_switch_anaphylaxis",
+   "regime_switch_non_ige_pseudoallergy",
+   "intervention_anti_ige"
+  ],
+  "r2_bulk_mean_saturated": -0.09943314084716959
+ },
+ "auxiliary": {
+  "degran": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9776591423516965,
+   "spearman_all": 0.9277866103025411,
+   "spearman_iid": 0.9769675481627087,
+   "spearman_noniid": 0.8977949353173255,
+   "r2_iso_all": 0.9815916039256383
+  },
+  "ca": {
+   "orientation": 1.0,
+   "spearman_cal": 0.968317935000888,
+   "spearman_all": 0.9184961418024001,
+   "spearman_iid": 0.9695073357265993,
+   "spearman_noniid": 0.8875537849773919,
+   "r2_iso_all": 0.9611740624160398
+  },
+  "output": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9747303421157473,
+   "spearman_all": 0.9216982291177569,
+   "spearman_iid": 0.9741124114822752,
+   "spearman_noniid": 0.8909228232974405,
+   "r2_iso_all": 0.9408962650743199
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.8839028303171305,
+   "auroc_iid": 0.8730935251798562,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2740,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.719488215463411,
+  "evolved_r2": 0.9924662280786051,
+  "gate_delta": 0.8874271931073521
+ }
+}

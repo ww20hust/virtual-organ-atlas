@@ -1,0 +1,495 @@
+{
+ "headline": {
+  "B": 0.954471728609404,
+  "r2_iid": 0.990079444162532,
+  "r2_mean_non_iid": 0.9188640130562761,
+  "r2_extrap": 0.963967646597095,
+  "r2_worst": 0.472834426759971,
+  "worst_regime": "regime_switch_glucocorticoid",
+  "aux_best_spearman": 0.6793902830388237,
+  "prior_B": 0.5007290972268047,
+  "prior_r2_iid": 0.7904133606094423,
+  "prior_r2_extrap": 0.45347083245136477,
+  "baselines_B": {
+   "ridge_linear": 0.5039933579093376,
+   "hist_gb": 0.8919446108827256,
+   "mlp": 0.889348437651795
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": 0.45822831508630657,
+   "hist_gb": 0.7234768574670716,
+   "mlp": 0.6847575488966834
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.7908425322917427,
+   "hist_gb": 0.9445163806247238,
+   "mlp": 0.9615868115038326
+  }
+ },
+ "tier": "A",
+ "gate": {
+  "delta_mean": 0.515919729389513,
+  "ci_low": 0.48081242219275067,
+  "ci_high": 0.5518367209624064,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.8937180423666911,
+  "significant": true,
+  "n": 2738,
+  "n_saturated_excluded": 0
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.6960271152027722,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.954471728609404,
+  "worst_ok": true,
+  "worst_r2": 0.472834426759971,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.990079444162532,
+   "rmse": 0.0923033997849577,
+   "mae": 0.06728680546863097,
+   "spearman": 0.9973478601103268,
+   "raw_spearman": 0.9951349893293261,
+   "coverage90": 0.8972222222222223,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.990079444162532,
+   "y_sd": 0.9267224726892396
+  },
+  "extrap": {
+   "r2": 0.963967646597095,
+   "rmse": 0.29671514536622423,
+   "mae": 0.19343395112194078,
+   "spearman": 0.9844855991478005,
+   "raw_spearman": 0.9821354297462309,
+   "coverage90": 0.5150753768844221,
+   "width90": null,
+   "n": 398,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.8974867410285261,
+   "y_sd": 1.5631238896576598
+  },
+  "tail_high": {
+   "r2": 0.9837288129297502,
+   "rmse": 0.12122614590611037,
+   "mae": 0.08600888241887901,
+   "spearman": 0.9963593117936075,
+   "raw_spearman": 0.992384416396118,
+   "coverage90": 0.8375,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.982888298063152,
+   "y_sd": 0.9503567833732525
+  },
+  "tail_low": {
+   "r2": 0.9855367567970262,
+   "rmse": 0.1505163683647307,
+   "mae": 0.11133110330973608,
+   "spearman": 0.9965971631451935,
+   "raw_spearman": 0.9940250698796854,
+   "coverage90": 0.725,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.9736204080695793,
+   "y_sd": 1.251557729339443
+  },
+  "virtual_patient": {
+   "r2": 0.9855760661493673,
+   "rmse": 0.14348507418300105,
+   "mae": 0.09924812504753143,
+   "spearman": 0.996710012326603,
+   "raw_spearman": 0.9947169221687876,
+   "coverage90": 0.8041666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.9760274593394225,
+   "y_sd": 1.1947165107270246
+  },
+  "regime_switch_postmenopause": {
+   "r2": 0.984545214683776,
+   "rmse": 0.09771959705376324,
+   "mae": 0.06680061882648097,
+   "spearman": 0.9976912867681101,
+   "raw_spearman": 0.9941006409662849,
+   "coverage90": 0.8833333333333333,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9888810456877861,
+   "y_sd": 0.7860500129387153
+  },
+  "regime_switch_glucocorticoid": {
+   "r2": 0.472834426759971,
+   "rmse": 0.20854369259773747,
+   "mae": 0.17996919065895817,
+   "spearman": 0.9785034517526261,
+   "raw_spearman": 0.9649289587127174,
+   "coverage90": 0.4111111111111111,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9493598796638344,
+   "y_sd": 0.2872258602117815
+  },
+  "regime_switch_mechanical_unloading": {
+   "r2": 0.9470051318668304,
+   "rmse": 0.08951542685572765,
+   "mae": 0.07736227236304681,
+   "spearman": 0.9984773192588249,
+   "raw_spearman": 0.998462915522084,
+   "coverage90": 0.9222222222222223,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9906696833146076,
+   "y_sd": 0.38884899338007367
+  },
+  "intervention_antiresorptive": {
+   "r2": 0.9646627198333407,
+   "rmse": 0.21796102448740035,
+   "mae": 0.1873395953707589,
+   "spearman": 0.9987118944000329,
+   "raw_spearman": 0.9960801259298127,
+   "coverage90": 0.39444444444444443,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9446830416740986,
+   "y_sd": 1.1594773804945608
+  },
+  "intervention_anabolic_pth": {
+   "r2": 0.9819193418893276,
+   "rmse": 0.10545512464016993,
+   "mae": 0.068329870085734,
+   "spearman": 0.9971315987118944,
+   "raw_spearman": 0.9961912404703849,
+   "coverage90": 0.8888888888888888,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9870510072000991,
+   "y_sd": 0.7842609159502689
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 398
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_postmenopause": {
+   "kind": "regime_switch",
+   "description": "postmenopausal high-turnover bone loss: low oestrogen, high RANKL, high sclerostin, advanced age",
+   "n": 180
+  },
+  "regime_switch_glucocorticoid": {
+   "kind": "regime_switch",
+   "description": "glucocorticoid-induced osteoporosis: high exposure, low Wnt, low calcium, high sclerostin",
+   "n": 180
+  },
+  "regime_switch_mechanical_unloading": {
+   "kind": "regime_switch",
+   "description": "disuse / microgravity unloading: minimal strain, high sclerostin, modest PTH",
+   "n": 180
+  },
+  "intervention_antiresorptive": {
+   "kind": "intervention",
+   "description": "bisphosphonate / denosumab-like: low RANKL, high OPG, modest oestrogen",
+   "n": 180
+  },
+  "intervention_anabolic_pth": {
+   "kind": "intervention",
+   "description": "intermittent PTH / romosozumab-like: low sclerostin, high Wnt, high strain",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.7904133606094423,
+   "spearman": 0.9003761259827533,
+   "r2_bulk": 0.7904133606094423
+  },
+  "extrap": {
+   "r2": 0.45347083245136477,
+   "spearman": 0.7141905432543296,
+   "r2_bulk": -0.5548938883314865
+  },
+  "tail_high": {
+   "r2": 0.6033738894455305,
+   "spearman": 0.8678996163127832,
+   "r2_bulk": 0.5828855169031499
+  },
+  "tail_low": {
+   "r2": 0.6926700289463128,
+   "spearman": 0.8727191444295908,
+   "r2_bulk": 0.43945910950889666
+  },
+  "virtual_patient": {
+   "r2": 0.6940699090161231,
+   "spearman": 0.8805951492213406,
+   "r2_bulk": 0.4915449820172657
+  },
+  "regime_switch_postmenopause": {
+   "r2": 0.5016994674579272,
+   "spearman": 0.9481136249061185,
+   "r2_bulk": 0.6414973911497304
+  },
+  "regime_switch_glucocorticoid": {
+   "r2": -1.4448649713874344,
+   "spearman": 0.8485796886735187,
+   "r2_bulk": 0.7651435096647268
+  },
+  "regime_switch_mechanical_unloading": {
+   "r2": 0.31709307855914914,
+   "spearman": 0.9344424210623785,
+   "r2_bulk": 0.8797668893584543
+  },
+  "intervention_antiresorptive": {
+   "r2": -0.5170721477448441,
+   "spearman": 0.9342716338981656,
+   "r2_bulk": -1.3748238794383965
+  },
+  "intervention_anabolic_pth": {
+   "r2": 0.5989634178533753,
+   "spearman": 0.878006522835067,
+   "r2_bulk": 0.7127859072979084
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.7908425322917427,
+    "r2_mean_non_iid": 0.21714418352693243,
+    "r2_worst": -1.3722507820833778,
+    "worst_regime": "regime_switch_glucocorticoid",
+    "r2_extrap": 0.45822831508630657,
+    "r2_tail_high": 0.604766742671589,
+    "r2_tail_low": 0.6954631521326531,
+    "r2_virtual_patient": 0.6943016663132885,
+    "drop_delta_r2": 0.33261421720543616,
+    "headline_B": 0.5039933579093376,
+    "spearman_mean_non_iid": 0.8757876923550258,
+    "raw_spearman_mean": 0.8631429260998988,
+    "raw_spearman_iid": 0.8999890046084194,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.7908425322917427,
+    "extrap": 0.45822831508630657,
+    "tail_high": 0.604766742671589,
+    "tail_low": 0.6954631521326531,
+    "virtual_patient": 0.6943016663132885,
+    "regime_switch_postmenopause": 0.4916444052724519,
+    "regime_switch_glucocorticoid": -1.3722507820833778,
+    "regime_switch_mechanical_unloading": 0.3224770285101297,
+    "intervention_antiresorptive": -0.527671739536393,
+    "intervention_anabolic_pth": 0.5873388633757435
+   },
+   "regimes_bulk": {
+    "iid_test": 0.7908425322917427,
+    "extrap": -0.5413586900069509,
+    "tail_high": 0.5843503202480558,
+    "tail_low": 0.4445535028502118,
+    "virtual_patient": 0.49193016204424145,
+    "regime_switch_postmenopause": 0.6342632707941793,
+    "regime_switch_glucocorticoid": 0.7721189106983527,
+    "regime_switch_mechanical_unloading": 0.8807147916710842,
+    "intervention_antiresorptive": -1.3914164744156938,
+    "intervention_anabolic_pth": 0.7044606421824722
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.9445163806247238,
+    "r2_mean_non_iid": 0.8393728411407274,
+    "r2_worst": 0.6245661099128801,
+    "worst_regime": "intervention_antiresorptive",
+    "r2_extrap": 0.7234768574670716,
+    "r2_tail_high": 0.8867704216060425,
+    "r2_tail_low": 0.8678102556687999,
+    "r2_virtual_patient": 0.8736387371241865,
+    "drop_delta_r2": 0.22103952315765218,
+    "headline_B": 0.8919446108827256,
+    "spearman_mean_non_iid": 0.9544750315053852,
+    "raw_spearman_mean": 0.945563254226468,
+    "raw_spearman_iid": 0.9718317036362596,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9445163806247238,
+    "extrap": 0.7234768574670716,
+    "tail_high": 0.8867704216060425,
+    "tail_low": 0.8678102556687999,
+    "virtual_patient": 0.8736387371241865,
+    "regime_switch_postmenopause": 0.9809800856691356,
+    "regime_switch_glucocorticoid": 0.8237842920684557,
+    "regime_switch_mechanical_unloading": 0.9309363551353741,
+    "intervention_antiresorptive": 0.6245661099128801,
+    "intervention_anabolic_pth": 0.8423924556146009
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9445163806247238,
+    "extrap": 0.21328234642041377,
+    "tail_high": 0.8809213619419952,
+    "tail_low": 0.7588983698948836,
+    "virtual_patient": 0.7899879087368726,
+    "regime_switch_postmenopause": 0.9863161115382758,
+    "regime_switch_glucocorticoid": 0.9830725200814414,
+    "regime_switch_mechanical_unloading": 0.9878406022935057,
+    "intervention_antiresorptive": 0.4122960014428405,
+    "intervention_anabolic_pth": 0.8871247415351581
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.9615868115038326,
+    "r2_mean_non_iid": 0.8171100637997575,
+    "r2_worst": 0.5081854259178997,
+    "worst_regime": "regime_switch_glucocorticoid",
+    "r2_extrap": 0.6847575488966834,
+    "r2_tail_high": 0.936237620940715,
+    "r2_tail_low": 0.8844068888639792,
+    "r2_virtual_patient": 0.9128837010237238,
+    "drop_delta_r2": 0.27682926260714924,
+    "headline_B": 0.889348437651795,
+    "spearman_mean_non_iid": 0.9428815375635333,
+    "raw_spearman_mean": 0.939035954736587,
+    "raw_spearman_iid": 0.9797159459541138,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9615868115038326,
+    "extrap": 0.6847575488966834,
+    "tail_high": 0.936237620940715,
+    "tail_low": 0.8844068888639792,
+    "virtual_patient": 0.9128837010237238,
+    "regime_switch_postmenopause": 0.9680144489765506,
+    "regime_switch_glucocorticoid": 0.5081854259178997,
+    "regime_switch_mechanical_unloading": 0.6966616991818285,
+    "intervention_antiresorptive": 0.8203904558436282,
+    "intervention_anabolic_pth": 0.9424527845528086
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9615868115038326,
+    "extrap": 0.10312460950299662,
+    "tail_high": 0.9329438706262719,
+    "tail_low": 0.7891690640236866,
+    "virtual_patient": 0.8552129369813897,
+    "regime_switch_postmenopause": 0.9769879766555299,
+    "regime_switch_glucocorticoid": 0.9527557365676882,
+    "regime_switch_mechanical_unloading": 0.9465940286457492,
+    "intervention_antiresorptive": 0.7188393214708622,
+    "intervention_anabolic_pth": 0.9587858763813375
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.7904133606094423,
+  "r2_mean_non_iid": 0.21104483384416714,
+  "r2_worst": -1.4448649713874344,
+  "worst_regime": "regime_switch_glucocorticoid",
+  "r2_extrap": 0.45347083245136477,
+  "r2_tail_high": 0.6033738894455305,
+  "r2_tail_low": 0.6926700289463128,
+  "r2_virtual_patient": 0.6940699090161231,
+  "drop_delta_r2": 0.33694252815807757,
+  "headline_B": 0.5007290972268047,
+  "spearman_mean_non_iid": 0.8754242605103658,
+  "raw_spearman_mean": 0.8629457985241826,
+  "raw_spearman_iid": 0.8995302524374725,
+  "n_regimes_scored": 9,
+  "n_saturated": 0,
+  "saturated_regimes": [],
+  "r2_bulk_mean_saturated": null
+ },
+ "auxiliary": {
+  "oc": {
+   "orientation": -1.0,
+   "spearman_cal": 0.3791351005196036,
+   "spearman_all": 0.5360574710564926,
+   "spearman_iid": 0.3515081369112723,
+   "spearman_noniid": 0.5914142051933801,
+   "r2_iso_all": 0.4265206998994444
+  },
+  "ob": {
+   "orientation": 1.0,
+   "spearman_cal": 0.7911289524570106,
+   "spearman_all": 0.6793902830388237,
+   "spearman_iid": 0.7973532613553138,
+   "spearman_noniid": 0.6517802522381564,
+   "r2_iso_all": 0.3284754791096942
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.998358849180017,
+   "auroc_iid": 0.9996092732482418,
+   "prevalence": 0.10007304601899196
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2738,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.7904133606094423,
+  "evolved_r2": 0.990079444162532,
+  "gate_delta": 0.17147613597723674
+ }
+}

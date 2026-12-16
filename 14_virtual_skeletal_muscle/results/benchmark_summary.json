@@ -1,0 +1,511 @@
+{
+ "headline": {
+  "B": 0.8763602794406791,
+  "r2_iid": 0.9136555204756911,
+  "r2_mean_non_iid": 0.8390650384056672,
+  "r2_extrap": 0.7102666054100556,
+  "r2_worst": 0.7102666054100556,
+  "worst_regime": "extrap",
+  "aux_best_spearman": 0.9334516561139199,
+  "prior_B": 0.5828314726966906,
+  "prior_r2_iid": 0.7004275855618098,
+  "prior_r2_extrap": 0.3074225806887161,
+  "baselines_B": {
+   "ridge_linear": 0.5879888721148264,
+   "hist_gb": 0.8558741578946205,
+   "mlp": 0.8691166976405866
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": 0.2930825509610886,
+   "hist_gb": 0.7177300352497298,
+   "mlp": 0.4157060513464913
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.7029068579358717,
+   "hist_gb": 0.9245366267020394,
+   "mlp": 0.9477110503869234
+  }
+ },
+ "tier": "A",
+ "gate": {
+  "delta_mean": 0.06988940065680978,
+  "ci_low": 0.06261144938591202,
+  "ci_high": 0.0777583998602049,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.76,
+  "significant": true,
+  "n": 2200,
+  "n_saturated_excluded": 540
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.5642337181661281,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.8763602794406791,
+  "worst_ok": true,
+  "worst_r2": 0.7102666054100556,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.9136555204756911,
+   "rmse": 0.1012064094721231,
+   "mae": 0.07026505309586169,
+   "spearman": 0.9524496896534651,
+   "raw_spearman": 0.9524496896534651,
+   "coverage90": 0.9013888888888889,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.9136555204756911,
+   "y_sd": 0.34442187729675744
+  },
+  "extrap": {
+   "r2": 0.7102666054100556,
+   "rmse": 0.28054724732524605,
+   "mae": 0.20053800178371092,
+   "spearman": 0.8209187417098841,
+   "raw_spearman": 0.8209187417098841,
+   "coverage90": 0.51,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.3365158314779203,
+   "y_sd": 0.5212027931765724
+  },
+  "tail_high": {
+   "r2": 0.9042969779487535,
+   "rmse": 0.1465941378756055,
+   "mae": 0.10905526973965125,
+   "spearman": 0.9657311758884702,
+   "raw_spearman": 0.9657311758884702,
+   "coverage90": 0.7375,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.8188444064354992,
+   "y_sd": 0.4738640673228278
+  },
+  "tail_low": {
+   "r2": 0.8253713298268505,
+   "rmse": 0.13326531202476863,
+   "mae": 0.0922392468213228,
+   "spearman": 0.8463193805448012,
+   "raw_spearman": 0.8463193805448012,
+   "coverage90": 0.8416666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.8502893203914302,
+   "y_sd": 0.31890354507763524
+  },
+  "virtual_patient": {
+   "r2": 0.8745647354060485,
+   "rmse": 0.14422640803474898,
+   "mae": 0.09686490950583272,
+   "spearman": 0.9451457490581434,
+   "raw_spearman": 0.9451457490581434,
+   "coverage90": 0.825,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.8246490528995002,
+   "y_sd": 0.4072254973630297
+  },
+  "regime_switch_hyperkalaemic_fatigue": {
+   "r2": NaN,
+   "rmse": 0.21083254107123994,
+   "mae": 0.195101170834417,
+   "spearman": 0.8336574174100023,
+   "raw_spearman": 0.8336574174100023,
+   "coverage90": 0.2722222222222222,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": true,
+   "r2_bulk": 0.6252912564325284,
+   "y_sd": 0.0051182595890714
+  },
+  "regime_switch_cachexia": {
+   "r2": NaN,
+   "rmse": 0.10838794091210911,
+   "mae": 0.08735994444983161,
+   "spearman": 0.8404415774149407,
+   "raw_spearman": 0.8404415774149407,
+   "coverage90": 0.8055555555555556,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": true,
+   "r2_bulk": 0.9009668774599406,
+   "y_sd": 0.023286489929169502
+  },
+  "regime_switch_hypothermia": {
+   "r2": NaN,
+   "rmse": 0.09519527311233555,
+   "mae": 0.07996140870398512,
+   "spearman": 0.8036606068088521,
+   "raw_spearman": 0.8036606068088521,
+   "coverage90": 0.8833333333333333,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": true,
+   "r2_bulk": 0.9236077486568788,
+   "y_sd": 0.02790614998750202
+  },
+  "intervention_warmup": {
+   "r2": 0.8329770023305384,
+   "rmse": 0.2511624199900558,
+   "mae": 0.20135548010769924,
+   "spearman": 0.9528792040906612,
+   "raw_spearman": 0.9528792040906612,
+   "coverage90": 0.42777777777777776,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.4682250705099106,
+   "y_sd": 0.6145631585884413
+  },
+  "intervention_potassium_clearance": {
+   "r2": 0.8869135795117571,
+   "rmse": 0.1904509543090645,
+   "mae": 0.14735821313739011,
+   "spearman": 0.97076247209276,
+   "raw_spearman": 0.97076247209276,
+   "coverage90": 0.5944444444444444,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.6942370588782054,
+   "y_sd": 0.5663408970274899
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_hyperkalaemic_fatigue": {
+   "kind": "regime_switch",
+   "description": "extreme exercise fatigue: high extracellular K+, acidosis, high Pi and lactate, ATP depletion",
+   "n": 180
+  },
+  "regime_switch_cachexia": {
+   "kind": "regime_switch",
+   "description": "cachexia / disuse atrophy: small fibres, type-2 shift, low Ca release, high ROS",
+   "n": 180
+  },
+  "regime_switch_hypothermia": {
+   "kind": "regime_switch",
+   "description": "hypothermia: low temperature, low perfusion, slowed Ca handling",
+   "n": 180
+  },
+  "intervention_warmup": {
+   "kind": "intervention",
+   "description": "warmed-up muscle: high temperature and perfusion, alkaline pH, repleted ATP",
+   "n": 180
+  },
+  "intervention_potassium_clearance": {
+   "kind": "intervention",
+   "description": "K+ clearance / dialysis-like: low extracellular K+, normal pH and Pi",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.7004275855618098,
+   "spearman": 0.9665996012080784,
+   "r2_bulk": 0.7004275855618098
+  },
+  "extrap": {
+   "r2": 0.3074225806887161,
+   "spearman": 0.8286922783280696,
+   "r2_bulk": -0.5859896089619177
+  },
+  "tail_high": {
+   "r2": 0.6820578524500183,
+   "spearman": 0.9201131964096599,
+   "r2_bulk": 0.3981694911604009
+  },
+  "tail_low": {
+   "r2": 0.4093282347395978,
+   "spearman": 0.9404156322158371,
+   "r2_bulk": 0.4936119520634983
+  },
+  "virtual_patient": {
+   "r2": 0.5971267757620289,
+   "spearman": 0.9381508359520131,
+   "r2_bulk": 0.4368074906188163
+  },
+  "regime_switch_hyperkalaemic_fatigue": {
+   "r2": NaN,
+   "spearman": 0.9190180766896098,
+   "r2_bulk": -0.4554137470992605
+  },
+  "regime_switch_cachexia": {
+   "r2": NaN,
+   "spearman": 0.9682912024033664,
+   "r2_bulk": 0.2842095822741749
+  },
+  "regime_switch_hypothermia": {
+   "r2": NaN,
+   "spearman": 0.9488502731565789,
+   "r2_bulk": 0.33227020542102925
+  },
+  "intervention_warmup": {
+   "r2": 0.32293318622150247,
+   "spearman": 0.9116515941850057,
+   "r2_bulk": -1.155674141771022
+  },
+  "intervention_potassium_clearance": {
+   "r2": 0.47254352912756425,
+   "spearman": 0.9729353786639505,
+   "r2_bulk": -0.4261362341417936
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.7029068579358717,
+    "r2_mean_non_iid": 0.47307088629378113,
+    "r2_worst": 0.2930825509610886,
+    "worst_regime": "extrap",
+    "r2_extrap": 0.2930825509610886,
+    "r2_tail_high": 0.6838836464370444,
+    "r2_tail_low": 0.3928921215722434,
+    "r2_virtual_patient": 0.5968726810075293,
+    "drop_delta_r2": 0.4098243069747831,
+    "headline_B": 0.5879888721148264,
+    "spearman_mean_non_iid": 0.9183057256947246,
+    "raw_spearman_mean": 0.9309526578970191,
+    "raw_spearman_iid": 0.9663825547502986,
+    "n_regimes_scored": 6,
+    "n_saturated": 3,
+    "saturated_regimes": [
+     "regime_switch_hyperkalaemic_fatigue",
+     "regime_switch_cachexia",
+     "regime_switch_hypothermia"
+    ],
+    "r2_bulk_mean_saturated": -0.03798066050707538
+   },
+   "regimes_r2": {
+    "iid_test": 0.7029068579358717,
+    "extrap": 0.2930825509610886,
+    "tail_high": 0.6838836464370444,
+    "tail_low": 0.3928921215722434,
+    "virtual_patient": 0.5968726810075293,
+    "regime_switch_hyperkalaemic_fatigue": NaN,
+    "regime_switch_cachexia": NaN,
+    "regime_switch_hypothermia": NaN,
+    "intervention_warmup": 0.36777545962170644,
+    "intervention_potassium_clearance": 0.5039188581630749
+   },
+   "regimes_bulk": {
+    "iid_test": 0.7029068579358717,
+    "extrap": -0.6188280144687541,
+    "tail_high": 0.40162552406675056,
+    "tail_low": 0.47952112911920086,
+    "virtual_patient": 0.43645228145176895,
+    "regime_switch_hyperkalaemic_fatigue": -0.5882907118615723,
+    "regime_switch_cachexia": 0.2116450958908772,
+    "regime_switch_hypothermia": 0.262703634449469,
+    "intervention_warmup": -1.0129034029607893,
+    "intervention_potassium_clearance": -0.34130365350883296
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.9245366267020394,
+    "r2_mean_non_iid": 0.7872116890872016,
+    "r2_worst": 0.6934391395845783,
+    "worst_regime": "intervention_warmup",
+    "r2_extrap": 0.7177300352497298,
+    "r2_tail_high": 0.8580061996174321,
+    "r2_tail_low": 0.7920829285475514,
+    "r2_virtual_patient": 0.8752521672526443,
+    "drop_delta_r2": 0.20680659145230962,
+    "headline_B": 0.8558741578946205,
+    "spearman_mean_non_iid": 0.9182975074540737,
+    "raw_spearman_mean": 0.8837319871640542,
+    "raw_spearman_iid": 0.9724189282772536,
+    "n_regimes_scored": 6,
+    "n_saturated": 3,
+    "saturated_regimes": [
+     "regime_switch_hyperkalaemic_fatigue",
+     "regime_switch_cachexia",
+     "regime_switch_hypothermia"
+    ],
+    "r2_bulk_mean_saturated": 0.9591655684894996
+   },
+   "regimes_r2": {
+    "iid_test": 0.9245366267020394,
+    "extrap": 0.7177300352497298,
+    "tail_high": 0.8580061996174321,
+    "tail_low": 0.7920829285475514,
+    "virtual_patient": 0.8752521672526443,
+    "regime_switch_hyperkalaemic_fatigue": NaN,
+    "regime_switch_cachexia": NaN,
+    "regime_switch_hypothermia": NaN,
+    "intervention_warmup": 0.6934391395845783,
+    "intervention_potassium_clearance": 0.7867596642712739
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9245366267020394,
+    "extrap": 0.3536069491535593,
+    "tail_high": 0.7312209098579002,
+    "tail_low": 0.82175088409878,
+    "virtual_patient": 0.8256100412288812,
+    "regime_switch_hyperkalaemic_fatigue": 0.9679721269621129,
+    "regime_switch_cachexia": 0.9667771738047949,
+    "regime_switch_hypothermia": 0.9427474047015911,
+    "intervention_warmup": 0.02395848352302221,
+    "intervention_potassium_clearance": 0.4234410114254802
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.9477110503869234,
+    "r2_mean_non_iid": 0.7905223448942499,
+    "r2_worst": 0.4157060513464913,
+    "worst_regime": "extrap",
+    "r2_extrap": 0.4157060513464913,
+    "r2_tail_high": 0.8389204427636218,
+    "r2_tail_low": 0.7634488021425813,
+    "r2_virtual_patient": 0.9069727418331472,
+    "drop_delta_r2": 0.5320049990404321,
+    "headline_B": 0.8691166976405866,
+    "spearman_mean_non_iid": 0.8693213446395637,
+    "raw_spearman_mean": 0.6530499771196739,
+    "raw_spearman_iid": 0.9163639397452541,
+    "n_regimes_scored": 6,
+    "n_saturated": 3,
+    "saturated_regimes": [
+     "regime_switch_hyperkalaemic_fatigue",
+     "regime_switch_cachexia",
+     "regime_switch_hypothermia"
+    ],
+    "r2_bulk_mean_saturated": 0.824406815236551
+   },
+   "regimes_r2": {
+    "iid_test": 0.9477110503869234,
+    "extrap": 0.4157060513464913,
+    "tail_high": 0.8389204427636218,
+    "tail_low": 0.7634488021425813,
+    "virtual_patient": 0.9069727418331472,
+    "regime_switch_hyperkalaemic_fatigue": NaN,
+    "regime_switch_cachexia": NaN,
+    "regime_switch_hypothermia": NaN,
+    "intervention_warmup": 0.8974989336406647,
+    "intervention_potassium_clearance": 0.9205870976389932
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9477110503869234,
+    "extrap": -0.3380224438522854,
+    "tail_high": 0.6950936117081267,
+    "tail_low": 0.7972025981853889,
+    "virtual_patient": 0.8699534945094944,
+    "regime_switch_hyperkalaemic_fatigue": 0.7576876153453385,
+    "regime_switch_cachexia": 0.8921981382548559,
+    "regime_switch_hypothermia": 0.8233346921094586,
+    "intervention_warmup": 0.6736527418591491,
+    "intervention_potassium_clearance": 0.785283480685961
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.7004275855618098,
+  "r2_mean_non_iid": 0.46523535983157127,
+  "r2_worst": 0.3074225806887161,
+  "worst_regime": "extrap",
+  "r2_extrap": 0.3074225806887161,
+  "r2_tail_high": 0.6820578524500183,
+  "r2_tail_low": 0.4093282347395978,
+  "r2_virtual_patient": 0.5971267757620289,
+  "drop_delta_r2": 0.39300500487309376,
+  "headline_B": 0.5828314726966906,
+  "spearman_mean_non_iid": 0.9186598192924227,
+  "raw_spearman_mean": 0.9314718069212169,
+  "raw_spearman_iid": 0.9665996012080784,
+  "n_regimes_scored": 6,
+  "n_saturated": 3,
+  "saturated_regimes": [
+   "regime_switch_hyperkalaemic_fatigue",
+   "regime_switch_cachexia",
+   "regime_switch_hypothermia"
+  ],
+  "r2_bulk_mean_saturated": 0.053688680198647885
+ },
+ "auxiliary": {
+  "ca_act": {
+   "orientation": 1.0,
+   "spearman_cal": 0.7774903649595357,
+   "spearman_all": 0.7384600212110378,
+   "spearman_iid": 0.7468647701866709,
+   "spearman_noniid": 0.7100991234022089,
+   "r2_iso_all": 0.7118907327214924
+  },
+  "force": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9636350089814678,
+   "spearman_all": 0.9334516561139199,
+   "spearman_iid": 0.9524496896534651,
+   "spearman_noniid": 0.9188224855896292,
+   "r2_iso_all": 0.8184945840550858
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.9946409860230522,
+   "auroc_iid": 0.9969002191224413,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2740,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.7004275855618098,
+  "evolved_r2": 0.9136555204756911,
+  "gate_delta": 0.025294468601418565
+ }
+}

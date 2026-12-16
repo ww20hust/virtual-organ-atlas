@@ -1,47 +1,49 @@
 {
  "baseline": {
-  "score": 0.898387956477305,
-  "r2": 0.898387956477305,
-  "rmse": 0.2993969156091977,
-  "mae": 0.23220799970015887,
+  "score": 0.8799738856501491,
+  "r2": 0.8799738856501491,
+  "rmse": 0.3253962941124274,
+  "mae": 0.26102290809882844,
   "n_calibration": 1320,
   "n_dev": 360,
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9543545501773024,
-  "r2": 0.9543545501773024,
-  "rmse": 0.20066585264575168,
-  "mae": 0.15900564803111056,
-  "n_genes": 5,
+  "score": 0.9619989980234672,
+  "r2": 0.9619989980234672,
+  "rmse": 0.18309321600928904,
+  "mae": 0.14920632205994988,
+  "n_genes": 7,
   "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
-  "delta_mean": 0.04937172865825452,
-  "delta_median": 0.014628587839944038,
-  "ci_low": 0.03953146383069435,
-  "ci_high": 0.059794588733615366,
+  "delta_mean": 0.07235962247347714,
+  "delta_median": 0.02768475188478358,
+  "ci_low": 0.061254507988992554,
+  "ci_high": 0.08396714137607156,
   "p_one_sided": 0.0,
-  "frac_improved": 0.6541666666666667,
+  "frac_improved": 0.6958333333333333,
   "significant": true,
   "n": 720
  },
- "tier": "A",
+ "tier": "B",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.6766843860687134,
+  "leakage_delta": -0.8057493139442745,
   "leakage_flag": false
  },
  "active_interactions": [
   "log esterification (log ester)",
   "PKA activity (cAMP Hill)",
+  "log PKA activity",
   "log lipolysis x log esterification",
-  "cAMP square (PKA switch curvature)",
-  "PKA x lipase drive"
+  "PKA x lipase drive",
+  "ratio_power[catecholamine/perilipin]",
+  "ratio_power[atgl/perilipin]"
  ],
- "spearman_all": 0.9911565279785639,
- "spearman_test": 0.9904537495892803,
+ "spearman_all": 0.9942865589039165,
+ "spearman_test": 0.994201216951936,
  "training": {
   "train": 1320,
   "dev": 360,

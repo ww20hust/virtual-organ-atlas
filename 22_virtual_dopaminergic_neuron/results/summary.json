@@ -9,37 +9,38 @@
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9708788487593993,
-  "r2": 0.9708788487593993,
-  "rmse": 0.14294335373373887,
-  "mae": 0.10840309626201425,
-  "n_genes": 3,
+  "score": 0.9643170564779697,
+  "r2": 0.9643170564779697,
+  "rmse": 0.15823043923464503,
+  "mae": 0.12922433885696008,
+  "n_genes": 4,
   "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
-  "delta_mean": 0.08972421871596177,
-  "delta_median": 0.03549829211984808,
-  "ci_low": 0.07764024237984068,
-  "ci_high": 0.10202545754567863,
+  "delta_mean": 0.08512014919222187,
+  "delta_median": 0.032120628019760025,
+  "ci_low": 0.07284922377903019,
+  "ci_high": 0.09740718681278462,
   "p_one_sided": 0.0,
-  "frac_improved": 0.7486111111111111,
+  "frac_improved": 0.7125,
   "significant": true,
   "n": 720
  },
- "tier": "A",
+ "tier": "B",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.7222240991090336,
+  "leakage_delta": -0.8120668807815186,
   "leakage_flag": false
  },
  "active_interactions": [
   "vesicular DA load (VMAT2 capacity x Hill DA)",
-  "log catabolic clearance",
+  "log VMAT2 capacity (x (1 - asyn) x mito)",
+  "catabolic clearance (MAO-B + COMT)",
   "cytosolic free DA (auto-oxidation load)"
  ],
- "spearman_all": 0.9923518927694258,
- "spearman_test": 0.9910722564408239,
+ "spearman_all": 0.9956498516753215,
+ "spearman_test": 0.9952397992022876,
  "training": {
   "train": 1320,
   "dev": 360,

@@ -1,28 +1,28 @@
 {
  "baseline": {
-  "score": 0.49692076745897384,
-  "r2": 0.49692076745897384,
-  "rmse": 1.1204804368492023,
-  "mae": 0.9342842655573624,
+  "score": 0.3959234333290057,
+  "r2": 0.3959234333290057,
+  "rmse": 1.2278125775471656,
+  "mae": 1.077047343365897,
   "n_calibration": 1320,
   "n_dev": 360,
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9856353461759328,
-  "r2": 0.9856353461759328,
-  "rmse": 0.18933620396815928,
-  "mae": 0.12283080776699642,
-  "n_genes": 3,
-  "origin": "resume: architecture from the previous pass, refitted"
+  "score": 0.9857374815861318,
+  "r2": 0.9857374815861318,
+  "rmse": 0.188661895073145,
+  "mae": 0.14536534147746832,
+  "n_genes": 5,
+  "origin": "gen3:prune:hinge_tail_lo[growth_sig]"
  },
  "gate": {
-  "delta_mean": 1.219628211228707,
-  "delta_median": 0.692370176943217,
-  "ci_low": 1.1164342468579034,
-  "ci_high": 1.3285318402920114,
+  "delta_mean": 1.471930414930424,
+  "delta_median": 1.13685923597285,
+  "ci_low": 1.3730974220705712,
+  "ci_high": 1.579382992012439,
   "p_one_sided": 0.0,
-  "frac_improved": 0.9097222222222222,
+  "frac_improved": 0.9375,
   "significant": true,
   "n": 720
  },
@@ -30,16 +30,18 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.4989902842162145,
+  "leakage_delta": -0.33029793543895714,
   "leakage_flag": false
  },
  "active_interactions": [
   "medusa tissue remaining M",
   "cyst intermediate C",
-  "log(1 + cysts formed)"
+  "log(1 + cysts formed)",
+  "growth drive Hill(prolif x growth_sig) x wash x (1 - arrest)",
+  "log growth drive"
  ],
- "spearman_all": 0.9941949824491685,
- "spearman_test": 0.9940322283896827,
+ "spearman_all": 0.9870433007116328,
+ "spearman_test": 0.9861165348878088,
  "training": {
   "train": 1320,
   "dev": 360,

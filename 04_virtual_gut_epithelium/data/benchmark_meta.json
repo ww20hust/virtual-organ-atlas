@@ -1,0 +1,91 @@
+{
+ "target_label": "barrier risk -log(TEER nadir %)",
+ "raw_label": "",
+ "decision_threshold_raw_p90": 95.90381656534339,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "n_lib": 2400,
+ "n_bench": 1920,
+ "index": 4,
+ "slug": "gut_epithelium",
+ "regimes": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_high_exposure_oxidative": {
+   "kind": "regime_switch",
+   "description": "high exposure with oxidative and MLCK insult and weak antioxidant clearance",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_pore_forming": {
+   "kind": "regime_switch",
+   "description": "pore-forming insult: claudin-2 induction and high pore weight with weak cytotoxicity",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_cytotoxic": {
+   "kind": "regime_switch",
+   "description": "cytotoxic insult: high cytotoxicity with tight-junction internalisation, low ROS",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_antioxidant": {
+   "kind": "intervention",
+   "description": "antioxidant co-treatment: high clearance with lower ROS potency",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_barrier_protectant": {
+   "kind": "intervention",
+   "description": "barrier protectant: slow internalisation and turnover, low pore induction",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 720,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "auc_pct",
+  "base_teer",
+  "recovery_pct",
+  "ros_24h"
+ ],
+ "decision_names": [
+  "extreme_top_decile",
+  "severe_disruption_nadir_lt_50"
+ ],
+ "feature_dim": 12,
+ "n_total": 2640,
+ "protocol_regime": false
+}

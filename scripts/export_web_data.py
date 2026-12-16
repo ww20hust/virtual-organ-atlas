@@ -209,6 +209,28 @@ for d in ORGANS:
         entry["model_params"] = dict(getattr(Mmod, "P0", {}))
         entry["model_axes"] = list(getattr(Mmod, "DIM", []))
         entry["model_ctrl"] = dict(getattr(Mmod, "CTRL", {}))
+    # ---- held-out multi-regime benchmark (frozen suite; results/benchmark_result.json) ----
+    bm_path = os.path.join(d, "results", "benchmark_summary.json")
+    bm_full = os.path.join(d, "results", "benchmark_result.json")
+    if os.path.exists(bm_path):
+        try:
+            bm = json.load(open(bm_path))
+            if os.path.exists(bm_full):
+                full = json.load(open(bm_full))
+                bm["regime_full"] = full.get("regime_desc", {})
+                bm["library_iid"] = full.get("library_iid")
+                tw = full.get("twin", {})
+                bm["auxiliary_detail"] = tw.get("auxiliary", {})
+                bm["decisions"] = tw.get("decisions", {})
+            entry["benchmark"] = bm
+            entry["tier"] = bm.get("tier") or entry["tier"]
+            entry["library_tier"] = res.get("library_tier", res.get("tier"))
+            # keep the headline metrics in sync with the benchmark-decided tier
+            if "headline_metrics" in entry and isinstance(entry["headline_metrics"], dict):
+                entry["headline_metrics"]["tier"] = entry["tier"]
+                entry["headline_metrics"]["benchmark_B"] = (bm.get("headline") or {}).get("B")
+        except Exception as exc:
+            print("benchmark export failed for", slug_dir, exc)
     # compute baseline dev score for history plot
     try:
         base_dev = None

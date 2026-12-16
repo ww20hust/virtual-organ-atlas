@@ -1,0 +1,84 @@
+{
+ "target_label": "log(formation / resorption ratio)",
+ "raw_label": "bone balance (formation / resorption)",
+ "decision_threshold_raw_p90": 2.24710245833824,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "index": 10,
+ "slug": "bone_remodeling",
+ "regimes": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)"
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 398,
+   "n_dropped": 2
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_postmenopause": {
+   "kind": "regime_switch",
+   "description": "postmenopausal high-turnover bone loss: low oestrogen, high RANKL, high sclerostin, advanced age",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_glucocorticoid": {
+   "kind": "regime_switch",
+   "description": "glucocorticoid-induced osteoporosis: high exposure, low Wnt, low calcium, high sclerostin",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_mechanical_unloading": {
+   "kind": "regime_switch",
+   "description": "disuse / microgravity unloading: minimal strain, high sclerostin, modest PTH",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_antiresorptive": {
+   "kind": "intervention",
+   "description": "bisphosphonate / denosumab-like: low RANKL, high OPG, modest oestrogen",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_anabolic_pth": {
+   "kind": "intervention",
+   "description": "intermittent PTH / romosozumab-like: low sclerostin, high Wnt, high strain",
+   "n": 180,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "ob",
+  "oc"
+ ],
+ "decision_names": [
+  "extreme_top_decile"
+ ],
+ "feature_dim": 12,
+ "n_total": 2738,
+ "protocol_regime": false
+}

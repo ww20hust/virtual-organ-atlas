@@ -1866,14 +1866,14 @@
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 1,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -1882,19 +1882,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -1903,19 +1903,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -1924,19 +1924,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -1945,19 +1945,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -1966,19 +1966,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -1987,19 +1987,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2008,19 +2008,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2029,19 +2029,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2050,19 +2050,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2071,19 +2071,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2092,19 +2092,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2113,19 +2113,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2134,19 +2134,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2155,19 +2155,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2176,19 +2176,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2197,19 +2197,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2218,19 +2218,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2239,19 +2239,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2260,19 +2260,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2281,19 +2281,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2302,19 +2302,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2323,19 +2323,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2344,19 +2344,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2365,19 +2365,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2386,19 +2386,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2407,19 +2407,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2428,19 +2428,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2449,19 +2449,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2470,19 +2470,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2491,19 +2491,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2512,19 +2512,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2533,19 +2533,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2554,19 +2554,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2575,19 +2575,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.5923235653641965,
-   "best_dev_score": 0.6163235653641965,
-   "best_dev_split_score": 0.5793979123635854,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen1:verifier_sweep:Notch^2 x neurogenic TF (Hes1 repression)",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2596,19 +2596,19 @@
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
     "fate switch: tanh[neurogenic priming - astrocytic priming]",
-    "Notch^2 x neurogenic TF (Hes1 repression)"
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
-   "accepted": 1,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2616,20 +2616,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2637,20 +2637,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2658,20 +2658,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2679,20 +2679,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2700,20 +2700,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2721,20 +2721,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2742,20 +2742,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2763,20 +2763,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2784,20 +2784,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2805,20 +2805,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 46,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2826,20 +2826,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 47,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2847,20 +2847,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 48,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2868,20 +2868,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 49,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2889,20 +2889,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 50,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2910,20 +2910,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 51,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2931,20 +2931,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 52,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2952,20 +2952,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 53,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2973,20 +2973,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 54,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -2994,20 +2994,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 55,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3015,20 +3015,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 56,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3036,20 +3036,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 57,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3057,20 +3057,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 58,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3078,20 +3078,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 59,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3099,20 +3099,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 60,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3120,20 +3120,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 61,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3141,20 +3141,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 62,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3162,20 +3162,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 63,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3183,20 +3183,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 64,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3204,20 +3204,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 65,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3225,20 +3225,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 66,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3246,20 +3246,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 67,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3267,20 +3267,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 68,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3288,20 +3288,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 69,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3309,20 +3309,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 70,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3330,20 +3330,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 71,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3351,20 +3351,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 72,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3372,20 +3372,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 73,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3393,20 +3393,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 74,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3414,20 +3414,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 75,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3435,20 +3435,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 76,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3456,20 +3456,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 77,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3477,20 +3477,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 78,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3498,20 +3498,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 79,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3519,20 +3519,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 80,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3540,20 +3540,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 81,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3561,20 +3561,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 82,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3582,20 +3582,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 83,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3603,20 +3603,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 84,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3624,20 +3624,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 85,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3645,20 +3645,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 86,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3666,20 +3666,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 87,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3687,20 +3687,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 88,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3708,20 +3708,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 89,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3729,20 +3729,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 90,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3750,20 +3750,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 91,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3771,20 +3771,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 92,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3792,20 +3792,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 93,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3813,20 +3813,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 94,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3834,20 +3834,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 95,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3855,20 +3855,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 96,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3876,20 +3876,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 97,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3897,20 +3897,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 98,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3918,20 +3918,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 99,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3939,20 +3939,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 100,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3960,20 +3960,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 101,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -3981,20 +3981,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 102,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4002,20 +4002,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 103,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4023,20 +4023,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 104,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4044,20 +4044,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 105,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4065,20 +4065,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 106,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4086,20 +4086,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 107,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4107,20 +4107,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 108,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4128,20 +4128,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 109,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4149,20 +4149,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 110,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4170,20 +4170,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 111,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4191,20 +4191,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 112,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4212,20 +4212,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 113,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4233,20 +4233,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 114,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4254,20 +4254,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 115,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4275,20 +4275,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 116,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4296,20 +4296,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 117,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4317,20 +4317,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 118,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4338,20 +4338,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 119,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4359,20 +4359,20 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   },
   {
    "gen": 120,
-   "best_dev_fitness": 0.5924844910902609,
-   "best_dev_score": 0.6164844910902609,
-   "best_dev_split_score": 0.5888240229928232,
+   "best_dev_fitness": 0.5414930594828777,
+   "best_dev_score": 0.5654930594828778,
+   "best_dev_split_score": 0.5714919074624019,
    "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen36:refit+swap_gene",
+   "origin": "gen1:verifier_sweep:ratio_power[tf_neuro/tf_astro]",
    "active_interactions": [
     "shh x tf_astro",
     "tf_neuro x tf_astro",
@@ -4380,8 +4380,8 @@
     "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
     "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
     "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
-    "Notch^2 x neurogenic TF (Hes1 repression)",
-    "SHH x oligo TF x (1 - Notch) ventral oligodendrogenesis"
+    "fate switch: tanh[neurogenic priming - astrocytic priming]",
+    "ratio_power[tf_neuro/tf_astro]"
    ]
   }
  ],

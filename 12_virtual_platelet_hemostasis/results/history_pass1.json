@@ -1,42 +1,42 @@
 {
  "note": "Recorded history of the first pass (fresh search, no prior-sign audit, no de-duplication) of this organ. The exporter stitches it before results/rsi_result.json history to form one continuous RSI record; generations are renumbered 1..N.",
  "n_gens": 120,
- "prior_cv": 0.8087150142240942,
+ "prior_cv": 0.7012947810447263,
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.9051253442376196,
-   "best_dev_score": 0.9081253442376196,
-   "best_dev_split_score": 0.9092626153000247,
+   "best_dev_fitness": 0.8852134466893942,
+   "best_dev_score": 0.8882134466893942,
+   "best_dev_split_score": 0.89051867944977,
    "n_genes": 1,
    "accepted": 1,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen1:verifier_sweep:adhesion x fibrin x amplification (plug drive)",
+   "origin": "gen1:verifier_sweep:adhesion x amplification",
    "active_interactions": [
-    "adhesion x fibrin x amplification (plug drive)"
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.9397270738296852,
-   "best_dev_score": 0.9457270738296852,
-   "best_dev_split_score": 0.9470502574140797,
+   "best_dev_fitness": 0.9285701162987221,
+   "best_dev_score": 0.9345701162987221,
+   "best_dev_split_score": 0.9416271856630086,
    "n_genes": 2,
    "accepted": 1,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen2:verifier_sweep:square[plug rate] (saturation)",
+   "origin": "gen2:verifier_sweep:fibrin mesh fraction",
    "active_interactions": [
-    "adhesion x fibrin x amplification (plug drive)",
-    "square[plug rate] (saturation)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.9517877614496119,
-   "best_dev_score": 0.9607877614496119,
-   "best_dev_split_score": 0.9592954743128942,
+   "best_dev_fitness": 0.9374705243273348,
+   "best_dev_score": 0.9464705243273348,
+   "best_dev_split_score": 0.9524869355751093,
    "n_genes": 3,
    "accepted": 1,
    "tried": 28,
@@ -44,15 +44,15 @@
    "origin": "gen3:verifier_sweep:log amplification (log ampl)",
    "active_interactions": [
     "log amplification (log ampl)",
-    "adhesion x fibrin x amplification (plug drive)",
-    "square[plug rate] (saturation)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.9598826378013269,
-   "best_dev_score": 0.9718826378013269,
-   "best_dev_split_score": 0.9721250937886363,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 1,
    "tried": 28,
@@ -61,1980 +61,1980 @@
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "adhesion x fibrin x amplification (plug drive)",
-    "square[plug rate] (saturation)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
-   "accepted": 1,
+   "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 46,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 47,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 48,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 49,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 50,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 51,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 52,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 53,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 54,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 55,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 56,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 57,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 58,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 59,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 60,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 61,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 62,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 63,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 64,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 65,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 66,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 67,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 68,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 69,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 70,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 71,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 72,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 73,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 74,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 75,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 76,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 77,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 78,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 79,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 80,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 81,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 82,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 83,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 84,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 85,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 86,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 87,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 88,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 89,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 90,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 91,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 92,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 93,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 94,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 95,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 96,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 97,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 98,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 99,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 100,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 101,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 102,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 103,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 104,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 105,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 106,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 107,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 108,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 109,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 110,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 111,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 112,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 113,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 114,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 115,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 116,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 117,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 118,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 119,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   },
   {
    "gen": 120,
-   "best_dev_fitness": 0.9711096862990929,
-   "best_dev_score": 0.9831096862990929,
-   "best_dev_split_score": 0.9852236462304645,
+   "best_dev_fitness": 0.9554322761104539,
+   "best_dev_score": 0.9674322761104539,
+   "best_dev_split_score": 0.9759415553937407,
    "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen5:prune:square[plug rate] (saturation)",
+   "origin": "gen4:verifier_sweep:log adhesion (log adh)",
    "active_interactions": [
     "log adhesion (log adh)",
     "log amplification (log ampl)",
-    "log fibrin mesh (log fib_net)",
-    "adhesion x fibrin x amplification (plug drive)"
+    "fibrin mesh fraction",
+    "adhesion x amplification"
    ]
   }
  ]

@@ -1,0 +1,958 @@
+{
+ "slug": "alveolus",
+ "task": "regression",
+ "n_benchmark": 3000,
+ "n_regimes": 10,
+ "twin": {
+  "r2_iid": 0.739618366801487,
+  "r2_mean_non_iid": -9.832806397830332,
+  "r2_worst": -36.668010616473104,
+  "worst_regime": "regime_switch_slow_resolution",
+  "r2_extrap": 0.3365954542821089,
+  "r2_tail_high": 0.6200567988404435,
+  "r2_tail_low": -18.037893727886964,
+  "r2_virtual_patient": 0.6498130481081392,
+  "spearman_mean_non_iid": 0.791664463383412,
+  "n_regimes_scored": 8,
+  "n_saturated": 1,
+  "saturated_regimes": [
+   "regime_switch_autocrine_loop"
+  ],
+  "r2_bulk_mean_saturated": 0.3708197831919543,
+  "drop_delta_r2": 0.40302291251937805,
+  "headline_B": -4.546594015514422,
+  "regimes": {
+   "iid_test": {
+    "r2": 0.739618366801487,
+    "rmse": 0.775873553528976,
+    "mae": 0.6277044478733446,
+    "spearman": 0.9008764249281785,
+    "n": 1080,
+    "kind": "iid_test",
+    "y_sd": 1.5204977274454594,
+    "mse": 0.6019797710656809,
+    "saturated": false,
+    "r2_bulk": 0.739618366801487,
+    "raw_spearman": 0.900876474661845,
+    "coverage90": 0.9055555555555556
+   },
+   "extrap": {
+    "r2": 0.3365954542821089,
+    "rmse": 1.563614383710476,
+    "mae": 1.2532251296166765,
+    "spearman": 0.847824347791498,
+    "n": 400,
+    "kind": "extrap",
+    "y_sd": 1.919731253607062,
+    "mse": 2.4448899409462914,
+    "saturated": false,
+    "r2_bulk": -0.05751798716962653,
+    "raw_spearman": 0.8497521674773966,
+    "coverage90": 0.57
+   },
+   "tail_high": {
+    "r2": 0.6200567988404435,
+    "rmse": 1.1469835182262966,
+    "mae": 0.9245283234962639,
+    "spearman": 0.840173760014021,
+    "n": 240,
+    "kind": "high",
+    "y_sd": 1.8607920354807856,
+    "mse": 1.3155711910827734,
+    "saturated": false,
+    "r2_bulk": 0.43095998937533975,
+    "raw_spearman": 0.8430533686328335,
+    "coverage90": 0.6958333333333333
+   },
+   "tail_low": {
+    "r2": -18.037893727886964,
+    "rmse": 1.6401630073943954,
+    "mae": 1.2430275155205317,
+    "spearman": 0.8490607475824233,
+    "n": 240,
+    "kind": "low",
+    "y_sd": 0.3759045334592021,
+    "mse": 2.6901346908250274,
+    "saturated": false,
+    "r2_bulk": -0.163596682129326,
+    "raw_spearman": 0.8454572237268724,
+    "coverage90": 0.6041666666666666
+   },
+   "virtual_patient": {
+    "r2": 0.6498130481081392,
+    "rmse": 1.0948660613126402,
+    "mae": 0.8786069560471573,
+    "spearman": 0.8861616007796035,
+    "n": 240,
+    "kind": "virtual_patient",
+    "y_sd": 1.8501673542809862,
+    "mse": 1.198731692214254,
+    "saturated": false,
+    "r2_bulk": 0.4814979991221183,
+    "raw_spearman": 0.8877854713223059,
+    "coverage90": 0.7666666666666667
+   },
+   "regime_switch_senescent_epithelium": {
+    "r2": 0.6208046724463272,
+    "rmse": 0.9289947724382737,
+    "mae": 0.739184066648082,
+    "spearman": 0.8389141851264172,
+    "n": 160,
+    "kind": "regime_switch",
+    "y_sd": 1.5086266716175571,
+    "mse": 0.8630312872176399,
+    "saturated": false,
+    "r2_bulk": 0.6267025789432623,
+    "raw_spearman": 0.8398628852689558,
+    "coverage90": 0.8125
+   },
+   "regime_switch_autocrine_loop": {
+    "r2": NaN,
+    "rmse": 1.2060721935184413,
+    "mae": 0.9811711027567978,
+    "spearman": 0.1997532281005404,
+    "n": 160,
+    "kind": "regime_switch",
+    "y_sd": 0.10181516295174654,
+    "mse": 1.4546101359783843,
+    "saturated": true,
+    "r2_bulk": 0.3708197831919543,
+    "r2_raw_undefined": -139.3206824252412,
+    "raw_spearman": 0.27719059475289876,
+    "coverage90": 0.66875
+   },
+   "regime_switch_slow_resolution": {
+    "r2": -36.668010616473104,
+    "rmse": 2.159141063178634,
+    "mae": 2.0600357344216276,
+    "spearman": 0.5010093793793337,
+    "n": 160,
+    "kind": "regime_switch",
+    "y_sd": 0.3517990602053078,
+    "mse": 4.661890130704161,
+    "saturated": false,
+    "r2_bulk": -1.0164640480790101,
+    "raw_spearman": 0.46024147043049984,
+    "coverage90": 0.1125
+   },
+   "intervention_antifibrotic": {
+    "r2": -11.447494061910675,
+    "rmse": 1.3694962562447865,
+    "mae": 1.0882266190729781,
+    "spearman": 0.7588069846478378,
+    "n": 160,
+    "kind": "intervention",
+    "y_sd": 0.38816813903830744,
+    "mse": 1.8755199958684858,
+    "saturated": false,
+    "r2_bulk": 0.1887585213101427,
+    "raw_spearman": 0.757722629574283,
+    "coverage90": 0.66875
+   },
+   "intervention_early_depletion": {
+    "r2": -14.736322750048927,
+    "rmse": 1.4696872480976821,
+    "mae": 1.2373443320394184,
+    "spearman": 0.8113647017461619,
+    "n": 160,
+    "kind": "intervention",
+    "y_sd": 0.3704872774031121,
+    "mse": 2.159980607220938,
+    "saturated": false,
+    "r2_bulk": 0.06571731274348891,
+    "raw_spearman": 0.8097705378451006,
+    "coverage90": 0.55
+   }
+  },
+  "raw_spearman_mean": 0.7471712823692991,
+  "raw_spearman_iid": 0.900876474661845,
+  "auxiliary": {
+   "c_peak": {
+    "orientation": 1.0,
+    "spearman_cal": 0.9011269513106485,
+    "spearman_all": 0.8945768426234763,
+    "spearman_iid": 0.8927238735058358,
+    "spearman_noniid": 0.8940933108888914,
+    "r2_iso_all": 0.6184429870438102
+   },
+   "c_14": {
+    "orientation": 1.0,
+    "spearman_cal": 0.912879951847645,
+    "spearman_all": 0.9054464490496055,
+    "spearman_iid": 0.907816155154073,
+    "spearman_noniid": 0.9033975279805577,
+    "r2_iso_all": 0.5906432535551616
+   },
+   "m_end": {
+    "orientation": 1.0,
+    "spearman_cal": 0.8523553784348263,
+    "spearman_all": 0.8576017521779724,
+    "spearman_iid": 0.8468140452414273,
+    "spearman_noniid": 0.8576588528534215,
+    "r2_iso_all": 0.749563389743876
+   },
+   "t_end": {
+    "orientation": 1.0,
+    "spearman_cal": 0.8267997506178446,
+    "spearman_all": 0.8380386836632056,
+    "spearman_iid": 0.8218213874021192,
+    "spearman_noniid": 0.8369239275186555,
+    "r2_iso_all": 0.14817144605510513
+   },
+   "c_off": {
+    "orientation": 1.0,
+    "spearman_cal": 0.8897094122597276,
+    "spearman_all": 0.9036833476024498,
+    "spearman_iid": 0.8792951830567604,
+    "spearman_noniid": 0.906622309915879,
+    "r2_iso_all": 0.6977035428137957
+   }
+  },
+  "aux_best_spearman": 0.9054464490496055,
+  "decisions": {
+   "self_sustaining": {
+    "auroc_all": 0.9652195220002276,
+    "auroc_iid": 0.964488007712391,
+    "prevalence": 0.488
+   },
+   "extreme_top_decile": {
+    "auroc_all": 0.9629141975308642,
+    "auroc_iid": 0.9921150278293135,
+    "prevalence": 0.1
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.6967377372632422,
+  "r2_mean_non_iid": -33.15294455210797,
+  "r2_worst": -186.54664792030422,
+  "worst_regime": "regime_switch_slow_resolution",
+  "r2_extrap": -3.4222778863047347,
+  "r2_tail_high": -2.512151316162703,
+  "r2_tail_low": 0.028178577127213722,
+  "r2_virtual_patient": -0.6897532781999929,
+  "spearman_mean_non_iid": 0.7717223635121746,
+  "n_regimes_scored": 8,
+  "n_saturated": 1,
+  "saturated_regimes": [
+   "regime_switch_autocrine_loop"
+  ],
+  "r2_bulk_mean_saturated": -4.063997826589922,
+  "drop_delta_r2": 4.119015623567977,
+  "headline_B": -16.228103407422363,
+  "regimes": {
+   "iid_test": {
+    "r2": 0.6967377372632422,
+    "rmse": 0.837326740578025,
+    "mae": 0.6858765385031111,
+    "spearman": 0.8822140566447139,
+    "n": 1080,
+    "kind": "iid_test",
+    "y_sd": 1.5204977274454594,
+    "mse": 0.7011160704870193,
+    "saturated": false,
+    "r2_bulk": 0.6967377372632422,
+    "raw_spearman": 0.8822141194108248
+   },
+   "extrap": {
+    "r2": -3.4222778863047347,
+    "rmse": 4.0370436943320245,
+    "mae": 3.2251818642803753,
+    "spearman": 0.8104003430306411,
+    "n": 400,
+    "kind": "extrap",
+    "y_sd": 1.919731253607062,
+    "mse": 16.297721789945957,
+    "saturated": false,
+    "r2_bulk": -6.049451860431548,
+    "raw_spearman": 0.807695261892117
+   },
+   "tail_high": {
+    "r2": -2.512151316162703,
+    "rmse": 3.4872609596784345,
+    "mae": 2.7354633824429695,
+    "spearman": 0.806471036313117,
+    "n": 240,
+    "kind": "high",
+    "y_sd": 1.8607920354807856,
+    "mse": 12.160989000897356,
+    "saturated": false,
+    "r2_bulk": -4.2601405056471835,
+    "raw_spearman": 0.8056598634765851
+   },
+   "tail_low": {
+    "r2": 0.028178577127213722,
+    "rmse": 0.37057046086016165,
+    "mae": 0.2741048335540515,
+    "spearman": 0.8700220489939061,
+    "n": 240,
+    "kind": "low",
+    "y_sd": 0.3759045334592021,
+    "mse": 0.1373224664621126,
+    "saturated": false,
+    "r2_bulk": 0.9406022431136617,
+    "raw_spearman": 0.8700220489939061
+   },
+   "virtual_patient": {
+    "r2": -0.6897532781999929,
+    "rmse": 2.4050419862263026,
+    "mae": 1.851169110440859,
+    "spearman": 0.8559681875029532,
+    "n": 240,
+    "kind": "virtual_patient",
+    "y_sd": 1.8501673542809862,
+    "mse": 5.784226955511359,
+    "saturated": false,
+    "r2_bulk": -1.5019220476473154,
+    "raw_spearman": 0.8536038387673263
+   },
+   "regime_switch_senescent_epithelium": {
+    "r2": -0.36066377359147195,
+    "rmse": 1.7597751984610064,
+    "mae": 1.244582985334185,
+    "spearman": 0.8375715331197642,
+    "n": 160,
+    "kind": "regime_switch",
+    "y_sd": 1.5086266716175571,
+    "mse": 3.096808749118474,
+    "saturated": false,
+    "r2_bulk": -0.3395003595742636,
+    "raw_spearman": 0.838870390622292
+   },
+   "regime_switch_autocrine_loop": {
+    "r2": NaN,
+    "rmse": 3.42162594752918,
+    "mae": 2.933781022042218,
+    "spearman": 0.14355980168312538,
+    "n": 160,
+    "kind": "regime_switch",
+    "y_sd": 0.10181516295174654,
+    "mse": 11.70752412480496,
+    "saturated": true,
+    "r2_bulk": -4.063997826589922,
+    "r2_raw_undefined": -1128.3801232848132,
+    "raw_spearman": 0.4037668691110729
+   },
+   "regime_switch_slow_resolution": {
+    "r2": -186.54664792030422,
+    "rmse": 4.817806221161406,
+    "mae": 4.403865223296192,
+    "spearman": 0.42431669550171613,
+    "n": 160,
+    "kind": "regime_switch",
+    "y_sd": 0.3517990602053078,
+    "mse": 23.211256784661543,
+    "saturated": false,
+    "r2_bulk": -9.039847251812075,
+    "raw_spearman": 0.48757350958221174
+   },
+   "intervention_antifibrotic": {
+    "r2": -32.44172187987043,
+    "rmse": 2.2447304654802864,
+    "mae": 1.770634953699552,
+    "spearman": 0.7844925583030588,
+    "n": 160,
+    "kind": "intervention",
+    "y_sd": 0.38816813903830744,
+    "mse": 5.038814862655344,
+    "saturated": false,
+    "r2_bulk": -1.179499887513642,
+    "raw_spearman": 0.7691561769967371
+   },
+   "intervention_early_depletion": {
+    "r2": -39.27851893955739,
+    "rmse": 2.351310835999548,
+    "mae": 1.9242950500631388,
+    "spearman": 0.7845365053322395,
+    "n": 160,
+    "kind": "intervention",
+    "y_sd": 0.3704872774031121,
+    "mse": 5.528662647488893,
+    "saturated": false,
+    "r2_bulk": -1.3913797086708168,
+    "raw_spearman": 0.7783554508956178
+   }
+  },
+  "raw_spearman_mean": 0.7496917529748691,
+  "raw_spearman_iid": 0.8822141194108248
+ },
+ "baselines": {
+  "ridge_linear": {
+   "r2_iid": 0.698683397369723,
+   "r2_mean_non_iid": -32.72778958391599,
+   "r2_worst": -182.34786559395388,
+   "worst_regime": "regime_switch_slow_resolution",
+   "r2_extrap": -3.45414405744269,
+   "r2_tail_high": -2.4942001297818845,
+   "r2_tail_low": 0.09189337735756253,
+   "r2_virtual_patient": -0.6792956476144709,
+   "spearman_mean_non_iid": 0.7703980245618094,
+   "n_regimes_scored": 8,
+   "n_saturated": 1,
+   "saturated_regimes": [
+    "regime_switch_autocrine_loop"
+   ],
+   "r2_bulk_mean_saturated": -4.047495909302455,
+   "drop_delta_r2": 4.152827454812413,
+   "headline_B": -16.014553093273136,
+   "regimes": {
+    "iid_test": {
+     "r2": 0.698683397369723,
+     "rmse": 0.8346363716813219,
+     "mae": 0.6844430228335671,
+     "spearman": 0.8838270172569611,
+     "n": 1080,
+     "kind": "iid_test",
+     "y_sd": 1.5204977274454594,
+     "mse": 0.6966178729333616,
+     "saturated": false,
+     "r2_bulk": 0.698683397369723,
+     "raw_spearman": 0.8838270989982369
+    },
+    "extrap": {
+     "r2": -3.45414405744269,
+     "rmse": 4.051562705930047,
+     "mae": 3.2280561845455895,
+     "spearman": 0.8101694934958316,
+     "n": 400,
+     "kind": "extrap",
+     "y_sd": 1.919731253607062,
+     "mse": 16.415160360083206,
+     "saturated": false,
+     "r2_bulk": -6.100248993761628,
+     "raw_spearman": 0.8137840897666456
+    },
+    "tail_high": {
+     "r2": -2.4942001297818845,
+     "rmse": 3.4783375590014867,
+     "mae": 2.720087306475323,
+     "spearman": 0.8041855964963954,
+     "n": 240,
+     "kind": "high",
+     "y_sd": 1.8607920354807856,
+     "mse": 12.098832174360421,
+     "saturated": false,
+     "r2_bulk": -4.233255057354673,
+     "raw_spearman": 0.8108148116371978
+    },
+    "tail_low": {
+     "r2": 0.09189337735756253,
+     "rmse": 0.3582168287825181,
+     "mae": 0.26418776289369206,
+     "spearman": 0.8678900675358947,
+     "n": 240,
+     "kind": "low",
+     "y_sd": 0.3759045334592021,
+     "mse": 0.12831929642300388,
+     "saturated": false,
+     "r2_bulk": 0.944496493770286,
+     "raw_spearman": 0.8678900675358947
+    },
+    "virtual_patient": {
+     "r2": -0.6792956476144709,
+     "rmse": 2.3975882129884822,
+     "mae": 1.834966217768393,
+     "spearman": 0.8573769990777913,
+     "n": 240,
+     "kind": "virtual_patient",
+     "y_sd": 1.8501673542809862,
+     "mse": 5.748429239061303,
+     "saturated": false,
+     "r2_bulk": -1.486438025887677,
+     "raw_spearman": 0.8591442559766662
+    },
+    "regime_switch_senescent_epithelium": {
+     "r2": -0.41356086962355576,
+     "rmse": 1.7936555213850645,
+     "mae": 1.2609961654695128,
+     "spearman": 0.83559859687418,
+     "n": 160,
+     "kind": "regime_switch",
+     "y_sd": 1.5086266716175571,
+     "mse": 3.2172001293951276,
+     "saturated": false,
+     "r2_bulk": -0.3915747077935794,
+     "raw_spearman": 0.836417438181179
+    },
+    "regime_switch_autocrine_loop": {
+     "r2": NaN,
+     "rmse": 3.416046416854759,
+     "mae": 2.9238045792286727,
+     "spearman": 0.13843381153499038,
+     "n": 160,
+     "kind": "regime_switch",
+     "y_sd": 0.10181516295174654,
+     "mse": 11.669373122106236,
+     "saturated": true,
+     "r2_bulk": -4.047495909302455,
+     "r2_raw_undefined": -1124.6998418118044,
+     "raw_spearman": 0.46003879255592356
+    },
+    "regime_switch_slow_resolution": {
+     "r2": -182.34786559395388,
+     "rmse": 4.76357057849413,
+     "mae": 4.338680644573562,
+     "spearman": 0.41800270236045056,
+     "n": 160,
+     "kind": "regime_switch",
+     "y_sd": 0.3517990602053078,
+     "mse": 22.691604656294896,
+     "saturated": false,
+     "r2_bulk": -8.815075795389783,
+     "raw_spearman": 0.5442968905787062
+    },
+    "intervention_antifibrotic": {
+     "r2": -32.99203268696988,
+     "rmse": 2.26312453715022,
+     "mae": 1.7797818123240337,
+     "spearman": 0.7879966014297434,
+     "n": 160,
+     "kind": "intervention",
+     "y_sd": 0.38816813903830744,
+     "mse": 5.121732670651399,
+     "saturated": false,
+     "r2_bulk": -1.2153653356648855,
+     "raw_spearman": 0.7879966014297434
+    },
+    "intervention_early_depletion": {
+     "r2": -39.53311106329915,
+     "rmse": 2.358730203276988,
+     "mae": 1.9294840061635816,
+     "spearman": 0.7819641392241884,
+     "n": 160,
+     "kind": "intervention",
+     "y_sd": 0.3704872774031121,
+     "mse": 5.563608171851103,
+     "saturated": false,
+     "r2_bulk": -1.4064951214201558,
+     "raw_spearman": 0.7819641392241884
+    }
+   },
+   "raw_spearman_mean": 0.7646174185884381,
+   "raw_spearman_iid": 0.8838270989982369
+  },
+  "hist_gb": {
+   "r2_iid": 0.7757043541723907,
+   "r2_mean_non_iid": -3.090962004645128,
+   "r2_worst": -10.233289286315228,
+   "worst_regime": "tail_low",
+   "r2_extrap": 0.6090176084541485,
+   "r2_tail_high": 0.5606272192043351,
+   "r2_tail_low": -10.233289286315228,
+   "r2_virtual_patient": 0.6878387322800141,
+   "spearman_mean_non_iid": 0.7197620812005974,
+   "n_regimes_scored": 8,
+   "n_saturated": 1,
+   "saturated_regimes": [
+    "regime_switch_autocrine_loop"
+   ],
+   "r2_bulk_mean_saturated": 0.7311215370412621,
+   "drop_delta_r2": 0.16668674571824216,
+   "headline_B": -1.1576288252363687,
+   "regimes": {
+    "iid_test": {
+     "r2": 0.7757043541723907,
+     "rmse": 0.720105614133013,
+     "mae": 0.5674082423930265,
+     "spearman": 0.9054208868216007,
+     "n": 1080,
+     "kind": "iid_test",
+     "y_sd": 1.5204977274454594,
+     "mse": 0.5185520955058838,
+     "saturated": false,
+     "r2_bulk": 0.7757043541723907,
+     "raw_spearman": 0.9054207293844845
+    },
+    "extrap": {
+     "r2": 0.6090176084541485,
+     "rmse": 1.2003807845932268,
+     "mae": 0.9915752686817544,
+     "spearman": 0.851357312632282,
+     "n": 400,
+     "kind": "extrap",
+     "y_sd": 1.919731253607062,
+     "mse": 1.440914028020651,
+     "saturated": false,
+     "r2_bulk": 0.3767439273740495,
+     "raw_spearman": 0.8541613209352243
+    },
+    "tail_high": {
+     "r2": 0.5606272192043351,
+     "rmse": 1.2334297319758267,
+     "mae": 1.0230925999711002,
+     "spearman": 0.7921838795705437,
+     "n": 240,
+     "kind": "high",
+     "y_sd": 1.8607920354807856,
+     "mse": 1.5213489037219599,
+     "saturated": false,
+     "r2_bulk": 0.3419524521320334,
+     "raw_spearman": 0.7934328110639576
+    },
+    "tail_low": {
+     "r2": -10.233289286315228,
+     "rmse": 1.2598853762393358,
+     "mae": 1.2236923815183656,
+     "spearman": 0.29639966207207674,
+     "n": 240,
+     "kind": "low",
+     "y_sd": 0.3759045334592021,
+     "mse": 1.5873111612617328,
+     "saturated": false,
+     "r2_bulk": 0.31342099447646865,
+     "raw_spearman": 0.29639966207207674
+    },
+    "virtual_patient": {
+     "r2": 0.6878387322800141,
+     "rmse": 1.0337142937752117,
+     "mae": 0.8449658275217435,
+     "spearman": 0.8724398108046922,
+     "n": 240,
+     "kind": "virtual_patient",
+     "y_sd": 1.8501673542809862,
+     "mse": 1.068565241155185,
+     "saturated": false,
+     "r2_bulk": 0.5378004776163944,
+     "raw_spearman": 0.8728797374954427
+    },
+    "regime_switch_senescent_epithelium": {
+     "r2": 0.6926564191768472,
+     "rmse": 0.8363611574152474,
+     "mae": 0.6669013487180071,
+     "spearman": 0.843513794293314,
+     "n": 160,
+     "kind": "regime_switch",
+     "y_sd": 1.5086266716175571,
+     "mse": 0.6994999856329723,
+     "saturated": false,
+     "r2_bulk": 0.6974367621041254,
+     "raw_spearman": 0.8457136997538967
+    },
+    "regime_switch_autocrine_loop": {
+     "r2": NaN,
+     "rmse": 0.7884311670202886,
+     "mae": 0.6478808957138765,
+     "spearman": 0.2919857654780911,
+     "n": 160,
+     "kind": "regime_switch",
+     "y_sd": 0.10181516295174654,
+     "mse": 0.6216237051289741,
+     "saturated": true,
+     "r2_bulk": 0.7311215370412621,
+     "r2_raw_undefined": -58.96566389710676,
+     "raw_spearman": 0.46123420078297855
+    },
+    "regime_switch_slow_resolution": {
+     "r2": -6.823197922174661,
+     "rmse": 0.9839812747246137,
+     "mae": 0.8448711622687899,
+     "spearman": 0.6790069482302292,
+     "n": 160,
+     "kind": "regime_switch",
+     "y_sd": 0.3517990602053078,
+     "mse": 0.9682191490086757,
+     "saturated": false,
+     "r2_bulk": 0.5812043935186544,
+     "raw_spearman": 0.783166382961665
+    },
+    "intervention_antifibrotic": {
+     "r2": -1.138230463421254,
+     "rmse": 0.5676062146112805,
+     "mae": 0.4552078191567027,
+     "spearman": 0.720165826790109,
+     "n": 160,
+     "kind": "intervention",
+     "y_sd": 0.38816813903830744,
+     "mse": 0.32217681486534694,
+     "saturated": false,
+     "r2_bulk": 0.8606449431268662,
+     "raw_spearman": 0.720165826790109
+    },
+    "intervention_early_depletion": {
+     "r2": -9.083118344365227,
+     "rmse": 1.1764425695741372,
+     "mae": 0.9777637286418287,
+     "spearman": 0.7030294152115317,
+     "n": 160,
+     "kind": "intervention",
+     "y_sd": 0.3704872774031121,
+     "mse": 1.3840171195061988,
+     "saturated": false,
+     "r2_bulk": 0.4013542393397036,
+     "raw_spearman": 0.7030294152115317
+    }
+   },
+   "raw_spearman_mean": 0.7235603786451367,
+   "raw_spearman_iid": 0.9054207293844845
+  },
+  "mlp": {
+   "r2_iid": 0.9109423681235157,
+   "r2_mean_non_iid": -10.653796303443864,
+   "r2_worst": -53.83692527238172,
+   "worst_regime": "regime_switch_slow_resolution",
+   "r2_extrap": -0.5567856437197212,
+   "r2_tail_high": -0.1784403521247282,
+   "r2_tail_low": 0.41505816463831524,
+   "r2_virtual_patient": 0.4565282228815234,
+   "spearman_mean_non_iid": 0.7551757858172461,
+   "n_regimes_scored": 8,
+   "n_saturated": 1,
+   "saturated_regimes": [
+    "regime_switch_autocrine_loop"
+   ],
+   "r2_bulk_mean_saturated": -0.9282363816071573,
+   "drop_delta_r2": 1.4677280118432368,
+   "headline_B": -4.871426967660174,
+   "regimes": {
+    "iid_test": {
+     "r2": 0.9109423681235157,
+     "rmse": 0.4537549196315684,
+     "mae": 0.31005823992665277,
+     "spearman": 0.9411463421058396,
+     "n": 1080,
+     "kind": "iid_test",
+     "y_sd": 1.5204977274454594,
+     "mse": 0.20589352708985106,
+     "saturated": false,
+     "r2_bulk": 0.9109423681235157,
+     "raw_spearman": 0.9411463639610269
+    },
+    "extrap": {
+     "r2": -0.5567856437197212,
+     "rmse": 2.3952720363719733,
+     "mae": 1.9053123490832997,
+     "spearman": 0.8476609036922286,
+     "n": 400,
+     "kind": "extrap",
+     "y_sd": 1.919731253607062,
+     "mse": 5.73732812822554,
+     "saturated": false,
+     "r2_bulk": -1.481636327377748,
+     "raw_spearman": 0.8503199329275961
+    },
+    "tail_high": {
+     "r2": -0.1784403521247282,
+     "rmse": 2.020001263641633,
+     "mae": 1.6076409792450692,
+     "spearman": 0.8995455401812928,
+     "n": 240,
+     "kind": "high",
+     "y_sd": 1.8607920354807856,
+     "mse": 4.080405105113795,
+     "saturated": false,
+     "r2_bulk": -0.7649472564505109,
+     "raw_spearman": 0.9065898691832142
+    },
+    "tail_low": {
+     "r2": 0.41505816463831524,
+     "rmse": 0.2874973891746361,
+     "mae": 0.23747085301952095,
+     "spearman": 0.8668987308807444,
+     "n": 240,
+     "kind": "low",
+     "y_sd": 0.3759045334592021,
+     "mse": 0.08265474878223215,
+     "saturated": false,
+     "r2_bulk": 0.9642483360505112,
+     "raw_spearman": 0.8668987308807444
+    },
+    "virtual_patient": {
+     "r2": 0.4565282228815234,
+     "rmse": 1.3639533335215992,
+     "mae": 1.08167771598925,
+     "spearman": 0.9284628847871957,
+     "n": 240,
+     "kind": "virtual_patient",
+     "y_sd": 1.8501673542809862,
+     "mse": 1.8603686960246828,
+     "saturated": false,
+     "r2_bulk": 0.1953120973404897,
+     "raw_spearman": 0.9291055400267366
+    },
+    "regime_switch_senescent_epithelium": {
+     "r2": 0.5815080986571741,
+     "rmse": 0.9759449260006856,
+     "mae": 0.7797984660136736,
+     "spearman": 0.9139825037604042,
+     "n": 160,
+     "kind": "regime_switch",
+     "y_sd": 1.5086266716175571,
+     "mse": 0.9524684985864837,
+     "saturated": false,
+     "r2_bulk": 0.5880172139455084,
+     "raw_spearman": 0.9152466893238017
+    },
+    "regime_switch_autocrine_loop": {
+     "r2": NaN,
+     "rmse": 2.111377609927775,
+     "mae": 1.927309680673206,
+     "spearman": 0.3622997229543861,
+     "n": 160,
+     "kind": "regime_switch",
+     "y_sd": 0.10181516295174654,
+     "mse": 4.457915411704324,
+     "saturated": true,
+     "r2_bulk": -0.9282363816071573,
+     "r2_raw_undefined": -429.038068134049,
+     "raw_spearman": 0.6927244179677581
+    },
+    "regime_switch_slow_resolution": {
+     "r2": -53.83692527238172,
+     "rmse": 2.605140933433878,
+     "mae": 2.334464899611872,
+     "spearman": 0.6551328825001367,
+     "n": 160,
+     "kind": "regime_switch",
+     "y_sd": 0.3517990602053078,
+     "mse": 6.786759283052739,
+     "saturated": false,
+     "r2_bulk": -1.9355595506441547,
+     "raw_spearman": 0.8765312978776539
+    },
+    "intervention_antifibrotic": {
+     "r2": -19.595550768743124,
+     "rmse": 1.7615971162767017,
+     "mae": 1.5075315976436272,
+     "spearman": 0.6024610336341263,
+     "n": 160,
+     "kind": "intervention",
+     "y_sd": 0.38816813903830744,
+     "mse": 3.103224400074391,
+     "saturated": false,
+     "r2_bulk": -0.34227539912580185,
+     "raw_spearman": 0.6024610336341263
+    },
+    "intervention_early_depletion": {
+     "r2": -12.515762876758634,
+     "rmse": 1.3620516627938486,
+     "mae": 1.0537446133402883,
+     "spearman": 0.32726180710183994,
+     "n": 160,
+     "kind": "intervention",
+     "y_sd": 0.3704872774031121,
+     "mse": 1.855184732119488,
+     "saturated": false,
+     "r2_bulk": 0.19755438030904726,
+     "raw_spearman": 0.32726180710183994
+    }
+   },
+   "raw_spearman_mean": 0.7908285682884498,
+   "raw_spearman_iid": 0.9411463639610269
+  }
+ },
+ "gate": {
+  "delta_mean": 4.615973067021373,
+  "ci_low": 4.150914007275404,
+  "ci_high": 5.103568417739378,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.629225352112676,
+  "significant": true,
+  "n": 2840,
+  "n_saturated_excluded": 160
+ },
+ "probes": {
+  "permutation_pass_rate": 1.0,
+  "permutation_n": 100,
+  "leakage_delta": 1.1869721663030546,
+  "leakage_flag": true
+ },
+ "tier": "D",
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": false,
+  "b_ok": false,
+  "headline_B": -4.546594015514422,
+  "worst_ok": false,
+  "worst_r2": -36.668010616473104,
+  "extrap_ok": false,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "headline": {
+  "B": -4.546594015514422,
+  "r2_iid": 0.739618366801487,
+  "r2_mean_non_iid": -9.832806397830332,
+  "r2_extrap": 0.3365954542821089,
+  "r2_worst": -36.668010616473104,
+  "worst_regime": "regime_switch_slow_resolution",
+  "aux_best_spearman": 0.9054464490496055,
+  "prior_B": -16.228103407422363,
+  "prior_r2_iid": 0.6967377372632422,
+  "prior_r2_extrap": -3.4222778863047347,
+  "baselines_B": {
+   "ridge_linear": -16.014553093273136,
+   "hist_gb": -1.1576288252363687,
+   "mlp": -4.871426967660174
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": -3.45414405744269,
+   "hist_gb": 0.6090176084541485,
+   "mlp": -0.5567856437197212
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.698683397369723,
+   "hist_gb": 0.7757043541723907,
+   "mlp": 0.9109423681235157
+  }
+ },
+ "regime_desc": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_senescent_epithelium": {
+   "kind": "regime_switch",
+   "description": "aged senescent epithelium with high SASP TGF-β gain and slow regeneration",
+   "n": 160
+  },
+  "regime_switch_autocrine_loop": {
+   "kind": "regime_switch",
+   "description": "self-sustaining autocrine loop: high latent activation, stiffness mechanotransduction and ECM deposition",
+   "n": 160
+  },
+  "regime_switch_slow_resolution": {
+   "kind": "regime_switch",
+   "description": "slow resolution: low MMP degradation, high cross-link inhibition, weak apoptosis",
+   "n": 160
+  },
+  "intervention_antifibrotic": {
+   "kind": "intervention",
+   "description": "antifibrotic therapy: latent activation and stiffness loop blocked, apoptosis boosted",
+   "n": 160
+  },
+  "intervention_early_depletion": {
+   "kind": "intervention",
+   "description": "early intervention: injury cleared quickly, TGF-β clearance high, regeneration strong",
+   "n": 160
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 1080
+  }
+ },
+ "library_iid": {
+  "baseline_r2": 0.6967377372632422,
+  "evolved_r2": 0.739618366801487,
+  "gate_delta": 0.09913629942133834
+ }
+}

@@ -3036,2042 +3036,2185 @@
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
-   "accepted": 0,
+   "best_dev_fitness": 0.8104611661821354,
+   "best_dev_score": 0.8284611661821354,
+   "best_dev_split_score": 0.8687350244735853,
+   "n_genes": 6,
+   "accepted": 2,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen1:residual_scan:hinge_tail_lo[log2_mult_gkr]",
    "active_interactions": [
     "gkr x M-cell",
     "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[gkr]",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
-   "accepted": 0,
+   "best_dev_fitness": 0.8117454393227633,
+   "best_dev_score": 0.8327454393227633,
+   "best_dev_split_score": 0.8720889815759509,
+   "n_genes": 7,
+   "accepted": 1,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen2:verifier_sweep:M-cell x hERG loss hinge x low total reserve",
    "active_interactions": [
     "gkr x M-cell",
     "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[gkr]",
+    "M-cell x hERG loss hinge x low total reserve",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8117454393227633,
+   "best_dev_score": 0.8327454393227633,
+   "best_dev_split_score": 0.8720889815759509,
+   "n_genes": 7,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen2:verifier_sweep:M-cell x hERG loss hinge x low total reserve",
    "active_interactions": [
     "gkr x M-cell",
     "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[gkr]",
+    "M-cell x hERG loss hinge x low total reserve",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8117454393227633,
+   "best_dev_score": 0.8327454393227633,
+   "best_dev_split_score": 0.8720889815759509,
+   "n_genes": 7,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen2:verifier_sweep:M-cell x hERG loss hinge x low total reserve",
    "active_interactions": [
     "gkr x M-cell",
     "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[gkr]",
+    "M-cell x hERG loss hinge x low total reserve",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8117454393227633,
+   "best_dev_score": 0.8327454393227633,
+   "best_dev_split_score": 0.8720889815759509,
+   "n_genes": 7,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen2:verifier_sweep:M-cell x hERG loss hinge x low total reserve",
    "active_interactions": [
     "gkr x M-cell",
     "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[gkr]",
+    "M-cell x hERG loss hinge x low total reserve",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8117454393227633,
+   "best_dev_score": 0.8327454393227633,
+   "best_dev_split_score": 0.8720889815759509,
+   "n_genes": 7,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen2:verifier_sweep:M-cell x hERG loss hinge x low total reserve",
    "active_interactions": [
     "gkr x M-cell",
     "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[gkr]",
+    "M-cell x hERG loss hinge x low total reserve",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8117454393227633,
+   "best_dev_score": 0.8327454393227633,
+   "best_dev_split_score": 0.8720889815759509,
+   "n_genes": 7,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen2:verifier_sweep:M-cell x hERG loss hinge x low total reserve",
    "active_interactions": [
     "gkr x M-cell",
     "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[gkr]",
+    "M-cell x hERG loss hinge x low total reserve",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8117454393227633,
+   "best_dev_score": 0.8327454393227633,
+   "best_dev_split_score": 0.8720889815759509,
+   "n_genes": 7,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen2:verifier_sweep:M-cell x hERG loss hinge x low total reserve",
    "active_interactions": [
     "gkr x M-cell",
     "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[gkr]",
+    "M-cell x hERG loss hinge x low total reserve",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8117454393227633,
+   "best_dev_score": 0.8327454393227633,
+   "best_dev_split_score": 0.8720889815759509,
+   "n_genes": 7,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen2:verifier_sweep:M-cell x hERG loss hinge x low total reserve",
    "active_interactions": [
     "gkr x M-cell",
     "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[gkr]",
+    "M-cell x hERG loss hinge x low total reserve",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8117454393227633,
+   "best_dev_score": 0.8327454393227633,
+   "best_dev_split_score": 0.8720889815759509,
+   "n_genes": 7,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen2:verifier_sweep:M-cell x hERG loss hinge x low total reserve",
    "active_interactions": [
     "gkr x M-cell",
     "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[gkr]",
+    "M-cell x hERG loss hinge x low total reserve",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8117454393227633,
+   "best_dev_score": 0.8327454393227633,
+   "best_dev_split_score": 0.8720889815759509,
+   "n_genes": 7,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen2:verifier_sweep:M-cell x hERG loss hinge x low total reserve",
    "active_interactions": [
     "gkr x M-cell",
     "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[gkr]",
+    "M-cell x hERG loss hinge x low total reserve",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8117454393227633,
+   "best_dev_score": 0.8327454393227633,
+   "best_dev_split_score": 0.8720889815759509,
+   "n_genes": 7,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen2:verifier_sweep:M-cell x hERG loss hinge x low total reserve",
    "active_interactions": [
     "gkr x M-cell",
     "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[gkr]",
+    "M-cell x hERG loss hinge x low total reserve",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
-   "accepted": 0,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
+   "accepted": 1,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 46,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 47,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 48,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 49,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 50,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 51,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 52,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 53,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 54,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 55,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 56,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 57,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 58,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 59,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 60,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 61,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 62,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 63,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 64,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 65,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 66,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 67,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 68,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 69,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 70,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 71,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 72,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 73,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 74,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 75,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 76,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 77,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 78,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 79,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 80,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 81,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 82,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 83,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 84,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 85,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 86,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 87,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 88,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 89,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 90,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 91,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 92,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 93,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 94,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 95,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 96,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 97,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 98,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 99,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 100,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 101,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 102,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 103,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 104,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 105,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 106,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 107,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 108,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 109,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 110,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 111,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 112,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 113,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 114,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 115,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 116,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 117,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 118,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 119,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   },
   {
    "gen": 120,
-   "best_dev_fitness": 0.8525849465739506,
-   "best_dev_score": 0.8645849465739506,
-   "best_dev_split_score": 0.8737199990307818,
-   "n_genes": 4,
+   "best_dev_fitness": 0.8118397970851366,
+   "best_dev_score": 0.8268397970851367,
+   "best_dev_split_score": 0.8670650202032064,
+   "n_genes": 5,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "resume: architecture from the previous pass, refitted",
+   "origin": "gen13:refit+add_gene",
    "active_interactions": [
     "gkr x M-cell",
-    "M-cell x I_Kr share",
     "M-cell x hERG loss hinge[gkr < -1.5 log2]",
-    "M-cell x square[gkr]"
+    "M-cell x square[hinge[gkr < -1.0]] (steep hERG-loss curvature)",
+    "hinge_tail_hi[log2_mult_gkr]",
+    "hinge_tail_lo[log2_mult_gkr]"
    ]
   }
  ]

@@ -1,13 +1,13 @@
 {
  "note": "Recorded history of the first pass (fresh search, no prior-sign audit, no de-duplication) of this organ. The exporter stitches it before results/rsi_result.json history to form one continuous RSI record; generations are renumbered 1..N.",
  "n_gens": 120,
- "prior_cv": 0.6823909946677582,
+ "prior_cv": 0.6506307661777071,
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.7903555214082222,
-   "best_dev_score": 0.7933555214082222,
-   "best_dev_split_score": 0.8164563668364695,
+   "best_dev_fitness": 0.7326611480029258,
+   "best_dev_score": 0.7356611480029258,
+   "best_dev_split_score": 0.7888911628538656,
    "n_genes": 1,
    "accepted": 1,
    "tried": 28,
@@ -19,9 +19,9 @@
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.8879517869806586,
-   "best_dev_score": 0.8939517869806586,
-   "best_dev_split_score": 0.9103300388856723,
+   "best_dev_fitness": 0.8451332331768302,
+   "best_dev_score": 0.8511332331768302,
+   "best_dev_split_score": 0.8666435564145296,
    "n_genes": 2,
    "accepted": 1,
    "tried": 28,
@@ -34,2240 +34,2238 @@
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.9038005852542322,
-   "best_dev_score": 0.9158005852542322,
-   "best_dev_split_score": 0.9279664141521966,
-   "n_genes": 4,
-   "accepted": 2,
+   "best_dev_fitness": 0.8629035570135374,
+   "best_dev_score": 0.8719035570135374,
+   "best_dev_split_score": 0.8838388907592012,
+   "n_genes": 3,
+   "accepted": 1,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen3:residual_scan:square[K_ext - 8] (depolarisation block)",
+   "origin": "gen3:verifier_sweep:K_ext hinge[K_ext > 8]",
    "active_interactions": [
     "Ca-troponin activation Hill",
-    "square[K_ext - 8] (depolarisation block)",
-    "log area x log ca_act",
+    "K_ext hinge[K_ext > 8]",
     "K_ext x ca_act"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.9044248798820901,
-   "best_dev_score": 0.9194248798820901,
-   "best_dev_split_score": 0.9299478002159739,
-   "n_genes": 5,
+   "best_dev_fitness": 0.8711688064133032,
+   "best_dev_score": 0.8831688064133032,
+   "best_dev_split_score": 0.8936876291894091,
+   "n_genes": 4,
    "accepted": 1,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen4:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+   "origin": "gen4:verifier_sweep:log area x log ca_act",
    "active_interactions": [
     "Ca-troponin activation Hill",
-    "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
-    "square[K_ext - 8] (depolarisation block)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.9077157769166083,
-   "best_dev_score": 0.9227157769166083,
-   "best_dev_split_score": 0.9335784407208925,
+   "best_dev_fitness": 0.8751862678512146,
+   "best_dev_score": 0.8901862678512146,
+   "best_dev_split_score": 0.8993252010827548,
    "n_genes": 5,
    "accepted": 1,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen5:prune:square[K_ext - 8] (depolarisation block)",
+   "origin": "gen5:verifier_sweep:hinge_tail_lo[area]",
    "active_interactions": [
     "Ca-troponin activation Hill",
-    "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 1,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 46,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 47,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 48,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 49,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 50,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 51,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 52,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 53,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 54,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 55,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 56,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 57,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 58,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 59,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 60,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 61,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 62,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 63,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 64,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 65,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 66,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 67,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 68,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 69,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 70,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 71,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 72,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 73,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 74,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 75,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 76,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 77,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 78,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 79,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 80,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 81,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 82,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 83,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 84,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 85,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 86,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 87,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 88,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 89,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 90,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 91,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 92,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 93,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 94,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 95,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 96,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 97,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 98,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 99,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 100,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 101,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 102,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 103,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 104,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 105,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 106,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 107,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 108,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 109,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 110,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 111,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 112,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 113,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 114,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 115,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 116,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 117,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 118,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 119,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   },
   {
    "gen": 120,
-   "best_dev_fitness": 0.9088706577384014,
-   "best_dev_score": 0.9268706577384014,
-   "best_dev_split_score": 0.9358962134100384,
+   "best_dev_fitness": 0.8774431954235301,
+   "best_dev_score": 0.8954431954235301,
+   "best_dev_split_score": 0.903626323067643,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
-   "origin": "gen6:verifier_sweep:area x K_ext",
+   "origin": "gen6:verifier_sweep:Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
    "active_interactions": [
-    "area x K_ext",
     "Ca-troponin activation Hill",
     "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+    "K_ext hinge[K_ext > 8]",
     "log area x log ca_act",
     "K_ext x ca_act",
-    "log(1 + K_ext - 4)"
+    "hinge_tail_lo[area]"
    ]
   }
  ]

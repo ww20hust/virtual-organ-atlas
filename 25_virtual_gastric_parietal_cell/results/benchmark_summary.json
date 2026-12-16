@@ -1,0 +1,503 @@
+{
+ "headline": {
+  "B": 0.8718033451499974,
+  "r2_iid": 0.9688119621924483,
+  "r2_mean_non_iid": 0.7747947281075466,
+  "r2_extrap": 0.3653609042856769,
+  "r2_worst": 0.11702381683405927,
+  "worst_regime": "regime_switch_zung_spectrum",
+  "aux_best_spearman": 0.980478319186243,
+  "prior_B": 0.5540112114289366,
+  "prior_r2_iid": 0.8342370705403361,
+  "prior_r2_extrap": -0.6064824416669576,
+  "baselines_B": {
+   "ridge_linear": 0.561037462136091,
+   "hist_gb": 0.8451851268063597,
+   "mlp": 0.8688812791217988
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": -0.5971924150562391,
+   "hist_gb": -0.07174103774569529,
+   "mlp": 0.055614284918332646
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.8350401120320883,
+   "hist_gb": 0.9491702868879015,
+   "mlp": 0.9651589320674097
+  }
+ },
+ "tier": "B",
+ "gate": {
+  "delta_mean": 0.3165361172319663,
+  "ci_low": 0.2649266914872143,
+  "ci_high": 0.3688087281602367,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.8065693430656934,
+  "significant": true,
+  "n": 2740,
+  "n_saturated_excluded": 0
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.6238957012580477,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.8718033451499974,
+  "worst_ok": true,
+  "worst_r2": 0.11702381683405927,
+  "extrap_ok": false,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.9688119621924483,
+   "rmse": 0.14208768509719866,
+   "mae": 0.11247371879575306,
+   "spearman": 0.9868611179162511,
+   "raw_spearman": 0.9868611179162511,
+   "coverage90": 0.9180555555555555,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.9688119621924483,
+   "y_sd": 0.8045673651520034
+  },
+  "extrap": {
+   "r2": 0.3653609042856769,
+   "rmse": 0.8683475757751825,
+   "mae": 0.5854866555466737,
+   "spearman": 0.7629749650525691,
+   "raw_spearman": 0.7629749650525691,
+   "coverage90": 0.3675,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": -0.1648295160425821,
+   "y_sd": 1.0900092537475163
+  },
+  "tail_high": {
+   "r2": 0.9436012063726321,
+   "rmse": 0.1905811254854111,
+   "mae": 0.14906326663200228,
+   "spearman": 0.9747955693675238,
+   "raw_spearman": 0.9747955693675238,
+   "coverage90": 0.7916666666666666,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.9438906872605786,
+   "y_sd": 0.802499887348734
+  },
+  "tail_low": {
+   "r2": 0.8849096259548117,
+   "rmse": 0.370483407543051,
+   "mae": 0.2614462775961621,
+   "spearman": 0.9640210767548048,
+   "raw_spearman": 0.9640210767548048,
+   "coverage90": 0.6,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.7879624881263074,
+   "y_sd": 1.0920669443392228
+  },
+  "virtual_patient": {
+   "r2": 0.948527553191985,
+   "rmse": 0.2370955071244932,
+   "mae": 0.17038958717191968,
+   "spearman": 0.9838478098578101,
+   "raw_spearman": 0.9838478098578101,
+   "coverage90": 0.7416666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.9131595984096348,
+   "y_sd": 1.045047227927398
+  },
+  "regime_switch_ppi_refractory": {
+   "r2": 0.8860878670177585,
+   "rmse": 0.15801124293422653,
+   "mae": 0.12521142968871476,
+   "spearman": 0.9571735753161106,
+   "raw_spearman": 0.9571735753161106,
+   "coverage90": 0.8666666666666667,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9614298655190666,
+   "y_sd": 0.46816937079427134
+  },
+  "regime_switch_atrophic_gastritis": {
+   "r2": 0.9174579085408675,
+   "rmse": 0.13248343817575917,
+   "mae": 0.10269490867405548,
+   "spearman": 0.979266849799891,
+   "raw_spearman": 0.979266849799891,
+   "coverage90": 0.9111111111111111,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9728857026108643,
+   "y_sd": 0.4611305081337555
+  },
+  "regime_switch_zung_spectrum": {
+   "r2": 0.11702381683405927,
+   "rmse": 0.36738422519107045,
+   "mae": 0.3359013539828138,
+   "spearman": 0.9513915038529995,
+   "raw_spearman": 0.9513915038529995,
+   "coverage90": 0.22777777777777777,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.7914951393736941,
+   "y_sd": 0.3909723186598034
+  },
+  "intervention_ppi_standard": {
+   "r2": 0.9558164898115663,
+   "rmse": 0.1313695406748033,
+   "mae": 0.10996002796696161,
+   "spearman": 0.9830529748860561,
+   "raw_spearman": 0.9830529748860561,
+   "coverage90": 0.9388888888888889,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9733397303694084,
+   "y_sd": 0.6249777750193716
+  },
+  "intervention_hpylori_eradication": {
+   "r2": 0.9543671809585628,
+   "rmse": 0.15606463207730512,
+   "mae": 0.13294267237849924,
+   "spearman": 0.9898577116577673,
+   "raw_spearman": 0.9898577116577673,
+   "coverage90": 0.8722222222222222,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9623743370990794,
+   "y_sd": 0.7305767439330723
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_ppi_refractory": {
+   "kind": "regime_switch",
+   "description": "PPI-refractory ulcer: high PPI, H. pylori inflammation, atrophy, compensatory hypergastrinaemia and histamine",
+   "n": 180
+  },
+  "regime_switch_atrophic_gastritis": {
+   "kind": "regime_switch",
+   "description": "autoimmune atrophic gastritis: severe atrophy, low pump density, high gastrin",
+   "n": 180
+  },
+  "regime_switch_zung_spectrum": {
+   "kind": "regime_switch",
+   "description": "basal hypersecretion: high vagal/histamine drive with somatostatin brake suppressed",
+   "n": 180
+  },
+  "intervention_ppi_standard": {
+   "kind": "intervention",
+   "description": "standard-dose PPI: moderate PPI exposure, intact mucosa",
+   "n": 180
+  },
+  "intervention_hpylori_eradication": {
+   "kind": "intervention",
+   "description": "H. pylori eradication: inflammation cleared, gastrin normalised, pump recovered",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.8342370705403361,
+   "spearman": 0.9163308249694412,
+   "r2_bulk": 0.8342370705403361
+  },
+  "extrap": {
+   "r2": -0.6064824416669576,
+   "spearman": 0.5022248207819262,
+   "r2_bulk": -1.9485705776628772
+  },
+  "tail_high": {
+   "r2": 0.5814996306539543,
+   "spearman": 0.8840170836299241,
+   "r2_bulk": 0.5836476882759778
+  },
+  "tail_low": {
+   "r2": 0.4325212077679028,
+   "spearman": 0.8081034392958211,
+   "r2_bulk": -0.045498306389530896
+  },
+  "virtual_patient": {
+   "r2": 0.7281757106063957,
+   "spearman": 0.8921717390926925,
+   "r2_bulk": 0.5413987110229899
+  },
+  "regime_switch_ppi_refractory": {
+   "r2": 0.4619479866311722,
+   "spearman": 0.7930141876806898,
+   "r2_bulk": 0.8178180149026977
+  },
+  "regime_switch_atrophic_gastritis": {
+   "r2": 0.27617967760842543,
+   "spearman": 0.8495612004485735,
+   "r2_bulk": 0.7622318609731104
+  },
+  "regime_switch_zung_spectrum": {
+   "r2": -0.9758364579900509,
+   "spearman": 0.8278938650369867,
+   "r2_bulk": 0.5334285191969144
+  },
+  "intervention_ppi_standard": {
+   "r2": 0.7657167397384662,
+   "spearman": 0.9181168143049683,
+   "r2_bulk": 0.8586338011201821
+  },
+  "intervention_hpylori_eradication": {
+   "r2": 0.8003461175085262,
+   "spearman": 0.9415146558021338,
+   "r2_bulk": 0.8353792328134981
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.8350401120320883,
+    "r2_mean_non_iid": 0.2870348122400936,
+    "r2_worst": -0.9601554475257943,
+    "worst_regime": "regime_switch_zung_spectrum",
+    "r2_extrap": -0.5971924150562391,
+    "r2_tail_high": 0.5813938116921664,
+    "r2_tail_low": 0.4352806993789541,
+    "r2_virtual_patient": 0.7309154327888471,
+    "drop_delta_r2": 1.4322325270883274,
+    "headline_B": 0.561037462136091,
+    "spearman_mean_non_iid": 0.8261630731574752,
+    "raw_spearman_mean": 0.8352578545333854,
+    "raw_spearman_iid": 0.9171108869165772,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.8350401120320883,
+    "extrap": -0.5971924150562391,
+    "tail_high": 0.5813938116921664,
+    "tail_low": 0.4352806993789541,
+    "virtual_patient": 0.7309154327888471,
+    "regime_switch_ppi_refractory": 0.49713071948554477,
+    "regime_switch_atrophic_gastritis": 0.30901686426453934,
+    "regime_switch_zung_spectrum": -0.9601554475257943,
+    "intervention_ppi_standard": 0.7755826539867,
+    "intervention_hpylori_eradication": 0.8113409911461242
+   },
+   "regimes_bulk": {
+    "iid_test": 0.8350401120320883,
+    "extrap": -1.9315194736983385,
+    "tail_high": 0.5835424124564283,
+    "tail_low": -0.0404143387675826,
+    "virtual_patient": 0.5460209621364351,
+    "regime_switch_ppi_refractory": 0.829730729572095,
+    "regime_switch_atrophic_gastritis": 0.7730185666244599,
+    "regime_switch_zung_spectrum": 0.5371314128464422,
+    "intervention_ppi_standard": 0.8645868802867862,
+    "intervention_hpylori_eradication": 0.8444448443145284
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.9491702868879015,
+    "r2_mean_non_iid": 0.7411999667248179,
+    "r2_worst": -0.07174103774569529,
+    "worst_regime": "extrap",
+    "r2_extrap": -0.07174103774569529,
+    "r2_tail_high": 0.9257130883743923,
+    "r2_tail_low": 0.6253804765551774,
+    "r2_virtual_patient": 0.874418371871569,
+    "drop_delta_r2": 1.0209113246335968,
+    "headline_B": 0.8451851268063597,
+    "spearman_mean_non_iid": 0.9002503312164405,
+    "raw_spearman_mean": 0.9081047082274034,
+    "raw_spearman_iid": 0.9787941013260699,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9491702868879015,
+    "extrap": -0.07174103774569529,
+    "tail_high": 0.9257130883743923,
+    "tail_low": 0.6253804765551774,
+    "virtual_patient": 0.874418371871569,
+    "regime_switch_ppi_refractory": 0.909582632386308,
+    "regime_switch_atrophic_gastritis": 0.7375742485962712,
+    "regime_switch_zung_spectrum": 0.7985516005561155,
+    "intervention_ppi_standard": 0.9305748912748019,
+    "intervention_hpylori_eradication": 0.9407454286544219
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9491702868879015,
+    "extrap": -0.967095318820772,
+    "tail_high": 0.9260943844936366,
+    "tail_low": 0.30981724310531455,
+    "virtual_patient": 0.7881282181956286,
+    "regime_switch_ppi_refractory": 0.9693850871108193,
+    "regime_switch_atrophic_gastritis": 0.9137956194185961,
+    "regime_switch_zung_spectrum": 0.9524302339630085,
+    "intervention_ppi_standard": 0.9581089843280163,
+    "intervention_hpylori_eradication": 0.951142783338396
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.9651589320674097,
+    "r2_mean_non_iid": 0.7726036261761878,
+    "r2_worst": 0.055614284918332646,
+    "worst_regime": "extrap",
+    "r2_extrap": 0.055614284918332646,
+    "r2_tail_high": 0.9095795494023812,
+    "r2_tail_low": 0.7588756192834922,
+    "r2_virtual_patient": 0.9093292458551362,
+    "drop_delta_r2": 0.909544647149077,
+    "headline_B": 0.8688812791217988,
+    "spearman_mean_non_iid": 0.8989869754410288,
+    "raw_spearman_mean": 0.9072454952783893,
+    "raw_spearman_iid": 0.9815721738146357,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9651589320674097,
+    "extrap": 0.055614284918332646,
+    "tail_high": 0.9095795494023812,
+    "tail_low": 0.7588756192834922,
+    "virtual_patient": 0.9093292458551362,
+    "regime_switch_ppi_refractory": 0.7911624593946177,
+    "regime_switch_atrophic_gastritis": 0.8529197894732491,
+    "regime_switch_zung_spectrum": 0.7731375258195851,
+    "intervention_ppi_standard": 0.9372328626917101,
+    "intervention_hpylori_eradication": 0.9655812987471858
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9651589320674097,
+    "extrap": -0.73334476694654,
+    "tail_high": 0.9100436549380501,
+    "tail_low": 0.5557629022985107,
+    "virtual_patient": 0.8470271923965507,
+    "regime_switch_ppi_refractory": 0.9292885506140711,
+    "regime_switch_atrophic_gastritis": 0.9516855400949767,
+    "regime_switch_zung_spectrum": 0.9464289870302914,
+    "intervention_ppi_standard": 0.9621263951767817,
+    "intervention_hpylori_eradication": 0.971620722146271
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.8342370705403361,
+  "r2_mean_non_iid": 0.27378535231753715,
+  "r2_worst": -0.9758364579900509,
+  "worst_regime": "regime_switch_zung_spectrum",
+  "r2_extrap": -0.6064824416669576,
+  "r2_tail_high": 0.5814996306539543,
+  "r2_tail_low": 0.4325212077679028,
+  "r2_virtual_patient": 0.7281757106063957,
+  "drop_delta_r2": 1.4407195122072938,
+  "headline_B": 0.5540112114289366,
+  "spearman_mean_non_iid": 0.8240686451193019,
+  "raw_spearman_mean": 0.8332948631043158,
+  "raw_spearman_iid": 0.9163308249694412,
+  "n_regimes_scored": 9,
+  "n_saturated": 0,
+  "saturated_regimes": [],
+  "r2_bulk_mean_saturated": null
+ },
+ "auxiliary": {
+  "insertion": {
+   "orientation": 1.0,
+   "spearman_cal": 0.7060937521590676,
+   "spearman_all": 0.7016698588583725,
+   "spearman_iid": 0.7164853713066576,
+   "spearman_noniid": 0.7169244764804431,
+   "r2_iso_all": 0.4647676231285559
+  },
+  "pump": {
+   "orientation": 1.0,
+   "spearman_cal": 0.5841380557057008,
+   "spearman_all": 0.6202289897247112,
+   "spearman_iid": 0.5592469635679596,
+   "spearman_noniid": 0.6338358597828367,
+   "r2_iso_all": 0.31727243773157043
+  },
+  "acid": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9884459157921025,
+   "spearman_all": 0.980478319186243,
+   "spearman_iid": 0.9868611179162511,
+   "spearman_noniid": 0.9764853596923578,
+   "r2_iso_all": 0.9451192191057595
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.992792488796538,
+   "auroc_iid": 0.9951853197674418,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2740,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.8342370705403361,
+  "evolved_r2": 0.9688119621924483,
+  "gate_delta": 0.08711418227328581
+ }
+}

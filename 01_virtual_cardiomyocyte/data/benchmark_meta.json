@@ -1,0 +1,94 @@
+{
+ "target_label": "log(1 + arrhythmia hazard)",
+ "raw_label": "",
+ "decision_threshold_raw_p90": 8.103479648526076,
+ "iid_split": {
+  "n_train": 990,
+  "n_dev": 270,
+  "n_test": 540
+ },
+ "aux_links": {},
+ "task": "regression",
+ "n_lib": 1800,
+ "n_bench": 1920,
+ "index": 1,
+ "slug": "cardiomyocyte",
+ "regimes": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_m_cell_only": {
+   "kind": "regime_switch",
+   "description": "M-cell phenotype with 1-2 repolarisation-reserve channels reduced",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_severe_lqt2": {
+   "kind": "regime_switch",
+   "description": "severe LQT2 / hERG loss: very low gkr with late-Na and Ca gain",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_brugada_like": {
+   "kind": "regime_switch",
+   "description": "Brugada-like loss of I_Na/I_to: low gna, high gto, high I_Kr",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_herg_block": {
+   "kind": "intervention",
+   "description": "drug-induced hERG block: moderate-to-severe gkr reduction with normal background",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_gain_of_function": {
+   "kind": "intervention",
+   "description": "gain-of-function therapy: high gkr/gks with reduced late currents",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 540,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "apd50",
+  "apd90",
+  "ca_amp",
+  "ead_amplitude",
+  "n_ead",
+  "triangulation",
+  "vpeak"
+ ],
+ "decision_names": [
+  "arrhythmogenic",
+  "extreme_top_decile"
+ ],
+ "feature_dim": 18,
+ "n_total": 2460,
+ "protocol_regime": false
+}

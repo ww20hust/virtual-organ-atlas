@@ -1,0 +1,91 @@
+{
+ "target_label": "log TG balance point",
+ "raw_label": "",
+ "decision_threshold_raw_p90": 2106.5171521191282,
+ "iid_split": {
+  "n_train": 660,
+  "n_dev": 180,
+  "n_test": 360
+ },
+ "aux_links": {},
+ "task": "regression",
+ "n_lib": 1200,
+ "n_bench": 1920,
+ "index": 2,
+ "slug": "hepatocyte",
+ "regimes": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_hfhs_diet": {
+   "kind": "regime_switch",
+   "description": "high-fat high-sugar diet: frequent large meals, high basal FFA, high SREBP-1c and ChREBP tone",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_fasting_low_insulin": {
+   "kind": "regime_switch",
+   "description": "fasting / low insulin: one small meal in a short window, low insulin, high lipolysis and beta-oxidation",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_impaired_vldl_export": {
+   "kind": "regime_switch",
+   "description": "impaired VLDL export: low VLDL capacity, high FFA and lipogenic tone",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_cpt1_activation": {
+   "kind": "intervention",
+   "description": "CPT1 / beta-oxidation activation: high CPT1, high VLDL export, moderate diet",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_insulin_sensitiser": {
+   "kind": "intervention",
+   "description": "insulin sensitiser: high hepatic insulin sensitivity and secretion gain, lower FFA",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 360,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "delta_tg",
+  "max_tg",
+  "peak_to_trough",
+  "ros_max"
+ ],
+ "decision_names": [
+  "extreme_top_decile",
+  "steatotic_balance_gt_100"
+ ],
+ "feature_dim": 17,
+ "n_total": 2280,
+ "protocol_regime": false
+}

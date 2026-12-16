@@ -9,20 +9,20 @@
   "n_test": 720
  },
  "evolved": {
-  "score": 0.996517453415939,
-  "r2": 0.996517453415939,
-  "rmse": 0.05468877076192228,
-  "mae": 0.04316448562491222,
-  "n_genes": 4,
+  "score": 0.990079444162532,
+  "r2": 0.990079444162532,
+  "rmse": 0.0923033997849577,
+  "mae": 0.06728680546863097,
+  "n_genes": 2,
   "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
-  "delta_mean": 0.17700519194164838,
-  "delta_median": 0.060484816568878164,
-  "ci_low": 0.15146837043504896,
-  "ci_high": 0.20267860945061195,
+  "delta_mean": 0.17147613597723674,
+  "delta_median": 0.0544952842717301,
+  "ci_low": 0.1461740107786266,
+  "ci_high": 0.19661984812041017,
   "p_one_sided": 0.0,
-  "frac_improved": 0.9097222222222222,
+  "frac_improved": 0.875,
   "significant": true,
   "n": 720
  },
@@ -30,17 +30,15 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.7885407600050928,
+  "leakage_delta": -0.7385503270461022,
   "leakage_flag": false
  },
  "active_interactions": [
   "log osteoclast flux (log OC)",
-  "log osteoblast flux (log OB)",
-  "log coupling term",
-  "log osteoclast x log osteoblast (coupling product)"
+  "log osteoblast flux (log OB)"
  ],
- "spearman_all": 0.9987734841620632,
- "spearman_test": 0.9986636098192062,
+ "spearman_all": 0.9974179162183883,
+ "spearman_test": 0.9973478601103268,
  "training": {
   "train": 1320,
   "dev": 360,

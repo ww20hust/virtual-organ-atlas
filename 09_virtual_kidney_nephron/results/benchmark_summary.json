@@ -1,0 +1,495 @@
+{
+ "headline": {
+  "B": 0.9577599986974568,
+  "r2_iid": 0.9760646783210626,
+  "r2_mean_non_iid": 0.9394553190738508,
+  "r2_extrap": 0.932665645422001,
+  "r2_worst": 0.8283258968278697,
+  "worst_regime": "intervention_acei",
+  "aux_best_spearman": 0.8673055713548924,
+  "prior_B": 0.7815517188764166,
+  "prior_r2_iid": 0.9290946771697292,
+  "prior_r2_extrap": 0.2189630346141922,
+  "baselines_B": {
+   "ridge_linear": 0.78252707292552,
+   "hist_gb": 0.7486490634991874,
+   "mlp": 0.8549138087603372
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": 0.22449695902233813,
+   "hist_gb": 0.08241510771891258,
+   "mlp": 0.2455541966361664
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.9293102863326326,
+   "hist_gb": 0.9451050304454393,
+   "mlp": 0.9733803140040144
+  }
+ },
+ "tier": "A",
+ "gate": {
+  "delta_mean": 0.8234817244476533,
+  "ci_low": 0.6881562388792037,
+  "ci_high": 0.9650141267460526,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.7594890510948905,
+  "significant": true,
+  "n": 2740,
+  "n_saturated_excluded": 0
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.4055710939000394,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.9577599986974568,
+  "worst_ok": true,
+  "worst_r2": 0.8283258968278697,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.9760646783210626,
+   "rmse": 0.1341964472651078,
+   "mae": 0.09738938860268635,
+   "spearman": 0.9899513373546889,
+   "raw_spearman": 0.9899513373546889,
+   "coverage90": 0.8902777777777777,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.9760646783210626,
+   "y_sd": 0.8674039272676933
+  },
+  "extrap": {
+   "r2": 0.932665645422001,
+   "rmse": 0.6464204079235996,
+   "mae": 0.43563494040366435,
+   "spearman": 0.9834832640307568,
+   "raw_spearman": 0.9834832640307568,
+   "coverage90": 0.37,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.4446236912985221,
+   "y_sd": 2.4911318142351804
+  },
+  "tail_high": {
+   "r2": 0.9689918445606123,
+   "rmse": 0.1804942772423328,
+   "mae": 0.13743735660028414,
+   "spearman": 0.9838026701852463,
+   "raw_spearman": 0.9838026701852463,
+   "coverage90": 0.7791666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.9567003779895215,
+   "y_sd": 1.025003788276089
+  },
+  "tail_low": {
+   "r2": 0.9359020309423199,
+   "rmse": 0.40065623461541505,
+   "mae": 0.22991723851021342,
+   "spearman": 0.9755442686647111,
+   "raw_spearman": 0.9755442686647111,
+   "coverage90": 0.6625,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.7866458759021205,
+   "y_sd": 1.5825220524473154
+  },
+  "virtual_patient": {
+   "r2": 0.9608396112041787,
+   "rmse": 0.21751277488282586,
+   "mae": 0.1423943201913533,
+   "spearman": 0.9824753901977464,
+   "raw_spearman": 0.9824753901977464,
+   "coverage90": 0.7875,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.9371179387214232,
+   "y_sd": 1.0991609009620065
+  },
+  "regime_switch_heart_failure": {
+   "r2": 0.9472319498401063,
+   "rmse": 0.16852549563607802,
+   "mae": 0.13152180062305477,
+   "spearman": 0.9890860829037933,
+   "raw_spearman": 0.9890860829037933,
+   "coverage90": 0.7888888888888889,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9622524770450297,
+   "y_sd": 0.7336350800007326
+  },
+  "regime_switch_prerenal_dehydration": {
+   "r2": 0.9770618557859826,
+   "rmse": 0.13548408357236652,
+   "mae": 0.10622887684500376,
+   "spearman": 0.9902404395197383,
+   "raw_spearman": 0.9902404395197383,
+   "coverage90": 0.8611111111111112,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.975603148210452,
+   "y_sd": 0.8945593073423345
+  },
+  "intervention_acei": {
+   "r2": 0.8283258968278697,
+   "rmse": 0.3996239569216888,
+   "mae": 0.2730026067714173,
+   "spearman": 0.9547743243104211,
+   "raw_spearman": 0.9547743243104211,
+   "coverage90": 0.5555555555555556,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.7877438594734737,
+   "y_sd": 0.9644930933615269
+  },
+  "intervention_diuretic": {
+   "r2": 0.9557874924229128,
+   "rmse": 0.13578305081355305,
+   "mae": 0.0902095575526009,
+   "spearman": 0.9887506816053994,
+   "raw_spearman": 0.9887506816053994,
+   "coverage90": 0.9333333333333333,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9754953583238055,
+   "y_sd": 0.6457627485095334
+  },
+  "intervention_nsaid_hypertension": {
+   "r2": 0.9482915446586742,
+   "rmse": 0.14258288530183058,
+   "mae": 0.1147202084777491,
+   "spearman": 0.9754971861271439,
+   "raw_spearman": 0.9754971861271439,
+   "coverage90": 0.8277777777777777,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.972979584101799,
+   "y_sd": 0.6270275406495148
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_heart_failure": {
+   "kind": "regime_switch",
+   "description": "decompensated heart failure: hypotension, efferent constriction, RAAS and aldosterone activation, oncotic load",
+   "n": 180
+  },
+  "regime_switch_prerenal_dehydration": {
+   "kind": "regime_switch",
+   "description": "volume depletion: low MAP, high protein, high renin/aldosterone, low ANP",
+   "n": 180
+  },
+  "intervention_acei": {
+   "kind": "intervention",
+   "description": "ACE inhibition: efferent dilatation, suppressed aldosterone, raised renin, ANP on",
+   "n": 180
+  },
+  "intervention_diuretic": {
+   "kind": "intervention",
+   "description": "loop/thiazide diuretic: low transporter activity, low reabsorption volume, modest MAP fall",
+   "n": 180
+  },
+  "intervention_nsaid_hypertension": {
+   "kind": "intervention",
+   "description": "NSAID in hypertensive nephrosclerosis: prostaglandin blockade, high MAP, nephron loss",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.9290946771697292,
+   "spearman": 0.9717230035808968,
+   "r2_bulk": 0.9290946771697292
+  },
+  "extrap": {
+   "r2": 0.2189630346141922,
+   "spearman": 0.8241141036168069,
+   "r2_bulk": -5.442022493776227
+  },
+  "tail_high": {
+   "r2": 0.9030846177376919,
+   "spearman": 0.9581069115783261,
+   "r2_bulk": 0.8646678798046612
+  },
+  "tail_low": {
+   "r2": 0.5283171111005283,
+   "spearman": 0.9196976630036678,
+   "r2_bulk": -0.5700261816804979
+  },
+  "virtual_patient": {
+   "r2": 0.8198546822610727,
+   "spearman": 0.9549427941457317,
+   "r2_bulk": 0.7107304279288291
+  },
+  "regime_switch_heart_failure": {
+   "r2": 0.4086316680896277,
+   "spearman": 0.8784221735238742,
+   "r2_bulk": 0.5769658038152108
+  },
+  "regime_switch_prerenal_dehydration": {
+   "r2": 0.5134820961556463,
+   "spearman": 0.8972519727975143,
+   "r2_bulk": 0.4825429170595731
+  },
+  "intervention_acei": {
+   "r2": 0.7451608135987632,
+   "spearman": 0.9259750815354383,
+   "r2_bulk": 0.6849193841064564
+  },
+  "intervention_diuretic": {
+   "r2": 0.9150868797884552,
+   "spearman": 0.9684105476506476,
+   "r2_bulk": 0.9529371732475568
+  },
+  "intervention_nsaid_hypertension": {
+   "r2": 0.6534979419019591,
+   "spearman": 0.9531981439756371,
+   "r2_bulk": 0.8189342602174197
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.9293102863326326,
+    "r2_mean_non_iid": 0.6357438595184076,
+    "r2_worst": 0.22449695902233813,
+    "worst_regime": "extrap",
+    "r2_extrap": 0.22449695902233813,
+    "r2_tail_high": 0.9043711814863399,
+    "r2_tail_low": 0.5313347934189925,
+    "r2_virtual_patient": 0.8213882639887736,
+    "drop_delta_r2": 0.7048133273102944,
+    "headline_B": 0.78252707292552,
+    "spearman_mean_non_iid": 0.9201771426586407,
+    "raw_spearman_mean": 0.9253507906446329,
+    "raw_spearman_iid": 0.971913622518562,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9293102863326326,
+    "extrap": 0.22449695902233813,
+    "tail_high": 0.9043711814863399,
+    "tail_low": 0.5313347934189925,
+    "virtual_patient": 0.8213882639887736,
+    "regime_switch_heart_failure": 0.40029272940085403,
+    "regime_switch_prerenal_dehydration": 0.5069775352928136,
+    "intervention_acei": 0.751708448825411,
+    "intervention_diuretic": 0.9178467994363824,
+    "intervention_nsaid_hypertension": 0.6632780247937632
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9293102863326326,
+    "extrap": -5.396378475508125,
+    "tail_high": 0.8664644305255751,
+    "tail_low": -0.5599816361617123,
+    "virtual_patient": 0.7131929872430331,
+    "regime_switch_heart_failure": 0.5710005601001074,
+    "regime_switch_prerenal_dehydration": 0.4756247110422944,
+    "intervention_acei": 0.693014814675797,
+    "intervention_diuretic": 0.9544668499325905,
+    "intervention_nsaid_hypertension": 0.8240448732788821
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.9451050304454393,
+    "r2_mean_non_iid": 0.5521930965529356,
+    "r2_worst": 0.013029624184391131,
+    "worst_regime": "regime_switch_heart_failure",
+    "r2_extrap": 0.08241510771891258,
+    "r2_tail_high": 0.9123062262027548,
+    "r2_tail_low": 0.5200286543938405,
+    "r2_virtual_patient": 0.8472540910604054,
+    "drop_delta_r2": 0.8626899227265267,
+    "headline_B": 0.7486490634991874,
+    "spearman_mean_non_iid": 0.9257094148642202,
+    "raw_spearman_mean": 0.9311691794555491,
+    "raw_spearman_iid": 0.9803070607775092,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9451050304454393,
+    "extrap": 0.08241510771891258,
+    "tail_high": 0.9123062262027548,
+    "tail_low": 0.5200286543938405,
+    "virtual_patient": 0.8472540910604054,
+    "regime_switch_heart_failure": 0.013029624184391131,
+    "regime_switch_prerenal_dehydration": 0.1806113196905721,
+    "intervention_acei": 0.7964623020855911,
+    "intervention_diuretic": 0.9180474061333446,
+    "intervention_nsaid_hypertension": 0.6995831375066076
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9451050304454393,
+    "extrap": -6.5682749703198775,
+    "tail_high": 0.8775448844251507,
+    "tail_low": -0.5976148314735554,
+    "virtual_patient": 0.7547272153994444,
+    "regime_switch_heart_failure": 0.29397264435418735,
+    "regime_switch_prerenal_dehydration": 0.12850385780876072,
+    "intervention_acei": 0.7483480302929002,
+    "intervention_diuretic": 0.9545780355562137,
+    "intervention_nsaid_hypertension": 0.8430162240619739
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.9733803140040144,
+    "r2_mean_non_iid": 0.7364473035166601,
+    "r2_worst": 0.2455541966361664,
+    "worst_regime": "extrap",
+    "r2_extrap": 0.2455541966361664,
+    "r2_tail_high": 0.9400627662775479,
+    "r2_tail_low": 0.6064223200402024,
+    "r2_virtual_patient": 0.8955820111285517,
+    "drop_delta_r2": 0.727826117367848,
+    "headline_B": 0.8549138087603372,
+    "spearman_mean_non_iid": 0.9492743673772363,
+    "raw_spearman_mean": 0.9533173761843537,
+    "raw_spearman_iid": 0.9897044554484095,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.9733803140040144,
+    "extrap": 0.2455541966361664,
+    "tail_high": 0.9400627662775479,
+    "tail_low": 0.6064223200402024,
+    "virtual_patient": 0.8955820111285517,
+    "regime_switch_heart_failure": 0.7773368231050024,
+    "regime_switch_prerenal_dehydration": 0.6637983327242382,
+    "intervention_acei": 0.7722657587387434,
+    "intervention_diuretic": 0.8775357086782405,
+    "intervention_nsaid_hypertension": 0.8494678143212475
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9733803140040144,
+    "extrap": -5.222697581546767,
+    "tail_high": 0.9163039681735057,
+    "tail_low": -0.3100480780714665,
+    "virtual_patient": 0.8323301025167351,
+    "regime_switch_heart_failure": 0.8407183256610318,
+    "regime_switch_prerenal_dehydration": 0.6424182282839893,
+    "intervention_acei": 0.7184316666131949,
+    "intervention_diuretic": 0.9321245561171465,
+    "intervention_nsaid_hypertension": 0.9213389331347057
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.9290946771697292,
+  "r2_mean_non_iid": 0.6340087605831041,
+  "r2_worst": 0.2189630346141922,
+  "worst_regime": "extrap",
+  "r2_extrap": 0.2189630346141922,
+  "r2_tail_high": 0.9030846177376919,
+  "r2_tail_low": 0.5283171111005283,
+  "r2_virtual_patient": 0.8198546822610727,
+  "drop_delta_r2": 0.710131642555537,
+  "headline_B": 0.7815517188764166,
+  "spearman_mean_non_iid": 0.9200132657586271,
+  "raw_spearman_mean": 0.9251842395408539,
+  "raw_spearman_iid": 0.9717230035808968,
+  "n_regimes_scored": 9,
+  "n_saturated": 0,
+  "saturated_regimes": [],
+  "r2_bulk_mean_saturated": null
+ },
+ "auxiliary": {
+  "gfr": {
+   "orientation": 1.0,
+   "spearman_cal": 0.8461643825493338,
+   "spearman_all": 0.8673055713548924,
+   "spearman_iid": 0.8504226795704981,
+   "spearman_noniid": 0.8631763010202785,
+   "r2_iso_all": 0.7001353390436078
+  },
+  "reabs": {
+   "orientation": -1.0,
+   "spearman_cal": 0.4596309615711148,
+   "spearman_all": 0.4806247459714063,
+   "spearman_iid": 0.4375091010400988,
+   "spearman_noniid": 0.5074995209532613,
+   "r2_iso_all": 0.14953302651224332
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.9960514086466454,
+   "auroc_iid": 0.9968077601410935,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2740,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.9290946771697292,
+  "evolved_r2": 0.9760646783210626,
+  "gate_delta": 0.03533973911191273
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "target_label": "log transepidermal water loss",
+ "raw_label": "TEWL (g / m\u00b2 / h)",
+ "decision_threshold_raw_p90": 741.4208912454014,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "index": 11,
+ "slug": "epidermal_barrier",
+ "regimes": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)"
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 359,
+   "n_dropped": 41
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 239,
+   "n_dropped": 1
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_atopic_dermatitis": {
+   "kind": "regime_switch",
+   "description": "atopic dermatitis flare: type-2 inflammation, filaggrin loss, alkaline surface, high protease",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_psoriasis_plaque": {
+   "kind": "regime_switch",
+   "description": "hyperproliferative plaque: fast turnover, high IL-4/IL-13 tone, low ceramide, low humidity",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_neonatal_barrier": {
+   "kind": "regime_switch",
+   "description": "immature neonatal skin: weak lipid seal, high pH, low urea/glycerol, low turnover",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_emollient": {
+   "kind": "intervention",
+   "description": "emollient + humidity: restored hydration, ceramide and buffered pH",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_anti_il4": {
+   "kind": "intervention",
+   "description": "anti-IL-4R: inflammation suppressed, filaggrin and ceramide recovering",
+   "n": 180,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "klk",
+  "tewl"
+ ],
+ "decision_names": [
+  "extreme_top_decile"
+ ],
+ "feature_dim": 12,
+ "n_total": 2698,
+ "protocol_regime": false
+}

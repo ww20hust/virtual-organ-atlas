@@ -214,10 +214,10 @@
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
@@ -225,15 +225,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
@@ -241,15 +242,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
@@ -257,15 +259,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
@@ -273,15 +276,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
@@ -289,15 +293,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
@@ -305,15 +310,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
@@ -321,15 +327,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
@@ -337,15 +344,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
@@ -353,15 +361,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
@@ -369,15 +378,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
@@ -385,15 +395,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
@@ -401,15 +412,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
@@ -417,15 +429,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
@@ -433,15 +446,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
@@ -449,15 +463,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
@@ -465,15 +480,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
@@ -481,15 +497,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
@@ -497,15 +514,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
@@ -513,15 +531,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
@@ -529,15 +548,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
@@ -545,15 +565,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
@@ -561,15 +582,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
@@ -577,15 +599,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
@@ -593,15 +616,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
@@ -609,15 +633,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
@@ -625,15 +650,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
@@ -641,15 +667,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
@@ -657,15 +684,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
@@ -673,15 +701,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
@@ -689,15 +718,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
@@ -705,15 +735,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
@@ -721,15 +752,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
@@ -737,15 +769,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
@@ -753,15 +786,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
@@ -769,15 +803,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
@@ -785,15 +820,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
@@ -801,15 +837,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
@@ -817,15 +854,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
@@ -833,15 +871,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
@@ -849,15 +888,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
@@ -865,15 +905,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
@@ -881,15 +922,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
@@ -897,15 +939,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
@@ -913,15 +956,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
@@ -929,15 +973,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 46,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
@@ -945,15 +990,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 47,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
@@ -961,15 +1007,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 48,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
@@ -977,15 +1024,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 49,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
@@ -993,15 +1041,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 50,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
@@ -1009,15 +1058,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 51,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
@@ -1025,15 +1075,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 52,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
@@ -1041,15 +1092,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 53,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
@@ -1057,15 +1109,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 54,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
@@ -1073,15 +1126,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 55,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
@@ -1089,15 +1143,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 56,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
@@ -1105,15 +1160,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 57,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
@@ -1121,15 +1177,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 58,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
@@ -1137,15 +1194,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 59,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
@@ -1153,15 +1211,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 60,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
@@ -1169,15 +1228,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 61,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
@@ -1185,15 +1245,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 62,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
@@ -1201,15 +1262,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 63,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
@@ -1217,15 +1279,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 64,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
@@ -1233,15 +1296,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 65,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
@@ -1249,15 +1313,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 66,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
@@ -1265,15 +1330,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 67,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
@@ -1281,15 +1347,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 68,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
@@ -1297,15 +1364,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 69,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
@@ -1313,15 +1381,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 70,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
@@ -1329,15 +1398,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 71,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
@@ -1345,15 +1415,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 72,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
@@ -1361,15 +1432,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 73,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
@@ -1377,15 +1449,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 74,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
@@ -1393,15 +1466,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 75,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
@@ -1409,15 +1483,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 76,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
@@ -1425,15 +1500,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 77,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
@@ -1441,15 +1517,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 78,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
@@ -1457,15 +1534,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 79,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
@@ -1473,15 +1551,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 80,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
@@ -1489,15 +1568,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 81,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
@@ -1505,15 +1585,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 82,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
@@ -1521,15 +1602,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 83,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
@@ -1537,15 +1619,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 84,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
@@ -1553,15 +1636,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 85,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
@@ -1569,15 +1653,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 86,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
@@ -1585,15 +1670,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 87,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
@@ -1601,15 +1687,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 88,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
@@ -1617,15 +1704,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 89,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
@@ -1633,15 +1721,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 90,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
@@ -1649,15 +1738,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 91,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
@@ -1665,15 +1755,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 92,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
@@ -1681,15 +1772,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 93,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
@@ -1697,15 +1789,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 94,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
@@ -1713,15 +1806,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 95,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
@@ -1729,15 +1823,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 96,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
@@ -1745,15 +1840,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 97,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
@@ -1761,15 +1857,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 98,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
@@ -1777,15 +1874,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 99,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
@@ -1793,15 +1891,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 100,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
@@ -1809,15 +1908,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 101,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
@@ -1825,15 +1925,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 102,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
@@ -1841,15 +1942,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 103,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
@@ -1857,15 +1959,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 104,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
@@ -1873,15 +1976,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 105,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
@@ -1889,15 +1993,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 106,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
@@ -1905,15 +2010,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 107,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
@@ -1921,15 +2027,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 108,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
@@ -1937,15 +2044,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 109,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
@@ -1953,15 +2061,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 110,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
@@ -1969,15 +2078,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 111,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
@@ -1985,15 +2095,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 112,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
@@ -2001,15 +2112,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 113,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
@@ -2017,15 +2129,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 114,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
@@ -2033,15 +2146,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 115,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
@@ -2049,15 +2163,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 116,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
@@ -2065,15 +2180,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 117,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
@@ -2081,15 +2197,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 118,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
@@ -2097,15 +2214,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 119,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
@@ -2113,15 +2231,16 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   },
   {
    "gen": 120,
-   "best_dev_fitness": 0.9360414910918265,
-   "best_dev_score": 0.9450414910918266,
-   "best_dev_split_score": 0.9463319622392695,
-   "n_genes": 3,
+   "best_dev_fitness": 0.9223553035890316,
+   "best_dev_score": 0.9343553035890316,
+   "best_dev_split_score": 0.939084742916901,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
@@ -2129,7 +2248,8 @@
    "active_interactions": [
     "logit anagen gate (n=3)",
     "log anagen gate",
-    "Wnt : (BMP + TGF-β) ratio"
+    "log Wnt / (BMP + TGF-β) ratio",
+    "square[log ratio] (switch curvature)"
    ]
   }
  ]

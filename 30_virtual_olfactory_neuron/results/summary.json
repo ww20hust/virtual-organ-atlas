@@ -9,20 +9,20 @@
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9738576038292501,
-  "r2": 0.9738576038292501,
-  "rmse": 0.12477002397664258,
-  "mae": 0.09606706160766364,
+  "score": 0.9366721784266522,
+  "r2": 0.9366721784266522,
+  "rmse": 0.1941935661210495,
+  "mae": 0.14889554777719868,
   "n_genes": 5,
   "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
-  "delta_mean": 0.1532499446694519,
-  "delta_median": 0.03317944514117131,
-  "ci_low": 0.12118789635898854,
-  "ci_high": 0.18979128020968755,
+  "delta_mean": 0.13110636242977347,
+  "delta_median": 0.021302434880677,
+  "ci_low": 0.10186726488660622,
+  "ci_high": 0.16418832782421225,
   "p_one_sided": 0.0,
-  "frac_improved": 0.7958333333333333,
+  "frac_improved": 0.6972222222222222,
   "significant": true,
   "n": 720
  },
@@ -30,18 +30,18 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.6195035277273152,
+  "leakage_delta": -0.6345204529485263,
   "leakage_flag": false
  },
  "active_interactions": [
-  "CNG open fraction (cAMP Hill n=2.2 x CaM feedback)",
   "logit CNG opening",
-  "CNG Ca²⁺ inward current",
-  "Ca²⁺-gated Cl⁻ opening (ANO2 Hill)",
-  "ANO2 Cl⁻ current"
+  "ANO2 Cl⁻ current",
+  "hinge_tail_hi[cnga2]",
+  "hinge_tail_lo[cnga2]",
+  "hinge_tail_lo[support_cell]"
  ],
- "spearman_all": 0.9900231119831792,
- "spearman_test": 0.9893024163498257,
+ "spearman_all": 0.990877277930083,
+ "spearman_test": 0.9907983361593419,
  "training": {
   "train": 1320,
   "dev": 360,

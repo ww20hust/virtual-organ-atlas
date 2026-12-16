@@ -1,0 +1,516 @@
+{
+ "headline": {
+  "B": 0.12278587429871884,
+  "r2_iid": 0.8827773944783365,
+  "r2_mean_non_iid": -0.6372056458808988,
+  "r2_extrap": 0.662296543112949,
+  "r2_worst": -5.9926849230667765,
+  "worst_regime": "regime_switch_impaired_vldl_export",
+  "aux_best_spearman": 0.8752726229078737,
+  "prior_B": -0.49398196972205,
+  "prior_r2_iid": 0.8241846686910672,
+  "prior_r2_extrap": 0.5766394969522834,
+  "baselines_B": {
+   "ridge_linear": -0.9274010685554518,
+   "hist_gb": 0.5079477617821773,
+   "mlp": -1.866207817757609
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": 0.5550175868362612,
+   "hist_gb": 0.6522745853853684,
+   "mlp": -1.267471953204216
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.8214290313319583,
+   "hist_gb": 0.8672325908854881,
+   "mlp": 0.7703220611319859
+  }
+ },
+ "tier": "B",
+ "gate": {
+  "delta_mean": 0.3137400351390794,
+  "ci_low": 0.23911595604362398,
+  "ci_high": 0.3976386080716225,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.5903508771929824,
+  "significant": true,
+  "n": 2280,
+  "n_saturated_excluded": 0
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.5785807810928573,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": false,
+  "headline_B": 0.12278587429871884,
+  "worst_ok": false,
+  "worst_r2": -5.9926849230667765,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.8827773944783365,
+   "rmse": 0.5118564888830708,
+   "mae": 0.3648821848621564,
+   "spearman": 0.9532249477233621,
+   "raw_spearman": 0.9532249477233621,
+   "coverage90": 0.9083333333333333,
+   "width90": null,
+   "n": 360,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.8827773944783365,
+   "y_sd": 1.4950045972138177
+  },
+  "extrap": {
+   "r2": 0.662296543112949,
+   "rmse": 1.2622277899201995,
+   "mae": 0.8841307921804031,
+   "spearman": 0.7864518152232199,
+   "raw_spearman": 0.7864518152232199,
+   "coverage90": 0.5775,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.28716269607458056,
+   "y_sd": 2.172050830703376
+  },
+  "tail_high": {
+   "r2": 0.4944783883984054,
+   "rmse": 1.1208657897954493,
+   "mae": 0.7609694036679819,
+   "spearman": 0.7604628552579038,
+   "raw_spearman": 0.7604628552579038,
+   "coverage90": 0.6458333333333334,
+   "width90": null,
+   "n": 240,
+   "kind": "high",
+   "saturated": false,
+   "r2_bulk": 0.43788888619661626,
+   "y_sd": 1.576462885737888
+  },
+  "tail_low": {
+   "r2": 0.13785925873402527,
+   "rmse": 1.3636095429004895,
+   "mae": 1.2191232578599134,
+   "spearman": 0.5230368582787895,
+   "raw_spearman": 0.5230368582787895,
+   "coverage90": 0.21666666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "low",
+   "saturated": false,
+   "r2_bulk": 0.1680542500327592,
+   "y_sd": 1.4685912881338283
+  },
+  "virtual_patient": {
+   "r2": 0.7633563231116455,
+   "rmse": 0.7820410953148824,
+   "mae": 0.5593676695329288,
+   "spearman": 0.8757382940676054,
+   "raw_spearman": 0.8757382940676054,
+   "coverage90": 0.7291666666666666,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.7263634574834322,
+   "y_sd": 1.6076152710891056
+  },
+  "regime_switch_hfhs_diet": {
+   "r2": -0.7648280618129357,
+   "rmse": 0.5581886484558375,
+   "mae": 0.44337289953620296,
+   "spearman": 0.7230194538849174,
+   "raw_spearman": 0.7230194538849174,
+   "coverage90": 0.7875,
+   "width90": null,
+   "n": 160,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.8605954514812213,
+   "y_sd": 0.42017460446183985
+  },
+  "regime_switch_fasting_low_insulin": {
+   "r2": -2.189048372190003,
+   "rmse": 0.7160465701796471,
+   "mae": 0.6291325886838178,
+   "spearman": 0.8972196179538263,
+   "raw_spearman": 0.8972196179538263,
+   "coverage90": 0.64375,
+   "width90": null,
+   "n": 160,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.770597851310338,
+   "y_sd": 0.40096892430863024
+  },
+  "regime_switch_impaired_vldl_export": {
+   "r2": -5.9926849230667765,
+   "rmse": 0.5074996136267639,
+   "mae": 0.4133946434928045,
+   "spearman": 0.7290138286651823,
+   "raw_spearman": 0.7290138286651823,
+   "coverage90": 0.84375,
+   "width90": null,
+   "n": 160,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.8847644774266541,
+   "y_sd": 0.19191712798236205
+  },
+  "intervention_cpt1_activation": {
+   "r2": 0.6464814554065752,
+   "rmse": 0.9962774617284911,
+   "mae": 0.7124557744531865,
+   "spearman": 0.9383159498417907,
+   "raw_spearman": 0.9383159498417907,
+   "coverage90": 0.675,
+   "width90": null,
+   "n": 160,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.5559053360206783,
+   "y_sd": 1.6756148681396774
+  },
+  "intervention_insulin_sensitiser": {
+   "r2": 0.5072385753780257,
+   "rmse": 1.173934728170401,
+   "mae": 0.8303884017357055,
+   "spearman": 0.7150562521973515,
+   "raw_spearman": 0.7150562521973515,
+   "coverage90": 0.61875,
+   "width90": null,
+   "n": 160,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.3834009595306668,
+   "y_sd": 1.6723439344692197
+  }
+ },
+ "regime_descriptions": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_hfhs_diet": {
+   "kind": "regime_switch",
+   "description": "high-fat high-sugar diet: frequent large meals, high basal FFA, high SREBP-1c and ChREBP tone",
+   "n": 160
+  },
+  "regime_switch_fasting_low_insulin": {
+   "kind": "regime_switch",
+   "description": "fasting / low insulin: one small meal in a short window, low insulin, high lipolysis and beta-oxidation",
+   "n": 160
+  },
+  "regime_switch_impaired_vldl_export": {
+   "kind": "regime_switch",
+   "description": "impaired VLDL export: low VLDL capacity, high FFA and lipogenic tone",
+   "n": 160
+  },
+  "intervention_cpt1_activation": {
+   "kind": "intervention",
+   "description": "CPT1 / beta-oxidation activation: high CPT1, high VLDL export, moderate diet",
+   "n": 160
+  },
+  "intervention_insulin_sensitiser": {
+   "kind": "intervention",
+   "description": "insulin sensitiser: high hepatic insulin sensitivity and secretion gain, lower FFA",
+   "n": 160
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 360
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.8241846686910672,
+   "spearman": 0.9421448725170205,
+   "r2_bulk": 0.8241846686910672
+  },
+  "extrap": {
+   "r2": 0.5766394969522834,
+   "spearman": 0.8057970701991539,
+   "r2_bulk": 0.10635454441918868
+  },
+  "tail_high": {
+   "r2": 0.2749024824457691,
+   "spearman": 0.773602840327089,
+   "r2_bulk": 0.1937330395882294
+  },
+  "tail_low": {
+   "r2": -0.1923860844224674,
+   "spearman": 0.3886768867515061,
+   "r2_bulk": -0.15062482002496402
+  },
+  "virtual_patient": {
+   "r2": 0.6974981762072592,
+   "spearman": 0.8719248598065938,
+   "r2_bulk": 0.6502101629926328
+  },
+  "regime_switch_hfhs_diet": {
+   "r2": -6.5610289580335515,
+   "spearman": 0.7386382280557834,
+   "r2_bulk": 0.4027509812206267
+  },
+  "regime_switch_fasting_low_insulin": {
+   "r2": 0.0924150647810631,
+   "spearman": 0.9089300363295442,
+   "r2_bulk": 0.934713459954634
+  },
+  "regime_switch_impaired_vldl_export": {
+   "r2": -12.303014360182067,
+   "spearman": 0.7438620649244111,
+   "r2_bulk": 0.7807737902590943
+  },
+  "intervention_cpt1_activation": {
+   "r2": 0.6264673731012185,
+   "spearman": 0.9156656510019923,
+   "r2_bulk": 0.5307633815399764
+  },
+  "intervention_insulin_sensitiser": {
+   "r2": 0.47916933593398436,
+   "spearman": 0.7465809211297316,
+   "r2_bulk": 0.3482775402792969
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.8214290313319583,
+    "r2_mean_non_iid": -2.676231168442862,
+    "r2_worst": -17.827893878027833,
+    "worst_regime": "regime_switch_impaired_vldl_export",
+    "r2_extrap": 0.5550175868362612,
+    "r2_tail_high": 0.243558139881056,
+    "r2_tail_low": -0.31109667089182413,
+    "r2_virtual_patient": 0.6806746770630141,
+    "drop_delta_r2": 0.2664114444956971,
+    "headline_B": -0.9274010685554518,
+    "spearman_mean_non_iid": 0.7662406985209717,
+    "raw_spearman_mean": 0.7836957239293831,
+    "raw_spearman_iid": 0.9407909526050869,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.8214290313319583,
+    "extrap": 0.5550175868362612,
+    "tail_high": 0.243558139881056,
+    "tail_low": -0.31109667089182413,
+    "virtual_patient": 0.6806746770630141,
+    "regime_switch_hfhs_diet": -7.975156081470821,
+    "regime_switch_fasting_low_insulin": -0.5287192262433413,
+    "regime_switch_impaired_vldl_export": -17.827893878027833,
+    "intervention_cpt1_activation": 0.645148578132929,
+    "intervention_insulin_sensitiser": 0.43238635873480413
+   },
+   "regimes_bulk": {
+    "iid_test": 0.8214290313319583,
+    "extrap": 0.06071419399192579,
+    "tail_high": 0.15887992370528004,
+    "tail_low": -0.26517777311273827,
+    "virtual_patient": 0.6307567628452306,
+    "regime_switch_hfhs_diet": 0.2910484548065678,
+    "regime_switch_fasting_low_insulin": 0.8900325632243103,
+    "regime_switch_impaired_vldl_export": 0.6897268768920164,
+    "intervention_cpt1_activation": 0.5542309579886959,
+    "intervention_insulin_sensitiser": 0.2897373676725574
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.8672325908854881,
+    "r2_mean_non_iid": 0.14866293267886632,
+    "r2_worst": -2.141539585178382,
+    "worst_regime": "regime_switch_fasting_low_insulin",
+    "r2_extrap": 0.6522745853853684,
+    "r2_tail_high": 0.6176672191283157,
+    "r2_tail_low": -0.16204394879184414,
+    "r2_virtual_patient": 0.7646539571647246,
+    "drop_delta_r2": 0.21495800550011968,
+    "headline_B": 0.5079477617821773,
+    "spearman_mean_non_iid": 0.7189250139391051,
+    "raw_spearman_mean": 0.7408907470480328,
+    "raw_spearman_iid": 0.9385823450283824,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.8672325908854881,
+    "extrap": 0.6522745853853684,
+    "tail_high": 0.6176672191283157,
+    "tail_low": -0.16204394879184414,
+    "virtual_patient": 0.7646539571647246,
+    "regime_switch_hfhs_diet": 0.339723448592425,
+    "regime_switch_fasting_low_insulin": -2.141539585178382,
+    "regime_switch_impaired_vldl_export": 0.25717111280865135,
+    "intervention_cpt1_activation": 0.5885311092118866,
+    "intervention_insulin_sensitiser": 0.4215284957886516
+   },
+   "regimes_bulk": {
+    "iid_test": 0.8672325908854881,
+    "extrap": 0.2660079664415568,
+    "tail_high": 0.5748678189673471,
+    "tail_low": -0.12134536532043438,
+    "virtual_patient": 0.7278639416730177,
+    "regime_switch_hfhs_diet": 0.9478444634136458,
+    "regime_switch_fasting_low_insulin": 0.774015365424312,
+    "regime_switch_impaired_vldl_export": 0.9877585968851961,
+    "intervention_cpt1_activation": 0.4831073458886088,
+    "intervention_insulin_sensitiser": 0.2761507767999434
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.7703220611319859,
+    "r2_mean_non_iid": -4.502737696647204,
+    "r2_worst": -15.789946413565506,
+    "worst_regime": "regime_switch_impaired_vldl_export",
+    "r2_extrap": -1.267471953204216,
+    "r2_tail_high": -1.1214777482414497,
+    "r2_tail_low": -6.82714185997097,
+    "r2_virtual_patient": 0.39254023406492944,
+    "drop_delta_r2": 2.037794014336202,
+    "headline_B": -1.866207817757609,
+    "spearman_mean_non_iid": 0.6535287007055234,
+    "raw_spearman_mean": 0.6777108579114162,
+    "raw_spearman_iid": 0.8953502727644503,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.7703220611319859,
+    "extrap": -1.267471953204216,
+    "tail_high": -1.1214777482414497,
+    "tail_low": -6.82714185997097,
+    "virtual_patient": 0.39254023406492944,
+    "regime_switch_hfhs_diet": -8.441499792536261,
+    "regime_switch_fasting_low_insulin": -8.597794650867227,
+    "regime_switch_impaired_vldl_export": -15.789946413565506,
+    "intervention_cpt1_activation": 0.5005600083954804,
+    "intervention_insulin_sensitiser": 0.6275929061003898
+   },
+   "regimes_bulk": {
+    "iid_test": 0.7703220611319858,
+    "extrap": -3.786266059423853,
+    "tail_high": -1.3589618971877289,
+    "tail_low": -6.553009726963619,
+    "virtual_patient": 0.2975802596795424,
+    "regime_switch_hfhs_diet": 0.25421175898200865,
+    "regime_switch_fasting_low_insulin": 0.30958879934483885,
+    "regime_switch_impaired_vldl_export": 0.7233111072167178,
+    "intervention_cpt1_activation": 0.3725968873725394,
+    "intervention_insulin_sensitiser": 0.5340019626361137
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.8241846686910672,
+  "r2_mean_non_iid": -1.8121486081351672,
+  "r2_worst": -12.303014360182067,
+  "worst_regime": "regime_switch_impaired_vldl_export",
+  "r2_extrap": 0.5766394969522834,
+  "r2_tail_high": 0.2749024824457691,
+  "r2_tail_low": -0.1923860844224674,
+  "r2_virtual_patient": 0.6974981762072592,
+  "drop_delta_r2": 0.24754517173878376,
+  "headline_B": -0.49398196972205,
+  "spearman_mean_non_iid": 0.765964284280645,
+  "raw_spearman_mean": 0.7835823431042827,
+  "raw_spearman_iid": 0.9421448725170205,
+  "n_regimes_scored": 9,
+  "n_saturated": 0,
+  "saturated_regimes": [],
+  "r2_bulk_mean_saturated": null
+ },
+ "auxiliary": {
+  "max_tg": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9553089543170311,
+   "spearman_all": 0.8752726229078737,
+   "spearman_iid": 0.9491781057981414,
+   "spearman_noniid": 0.8627482132266392,
+   "r2_iso_all": 0.24293364685437246
+  },
+  "peak_to_trough": {
+   "orientation": 1.0,
+   "spearman_cal": 0.6961871301647861,
+   "spearman_all": 0.7653318777502253,
+   "spearman_iid": 0.7113205606010334,
+   "spearman_noniid": 0.7626705007493021,
+   "r2_iso_all": 0.10515017252438941
+  },
+  "ros_max": {
+   "orientation": 1.0,
+   "spearman_cal": 0.2610043988967429,
+   "spearman_all": 0.21083686585650294,
+   "spearman_iid": 0.2561689004801992,
+   "spearman_noniid": 0.20610454301067246,
+   "r2_iso_all": 0.03595474731990145
+  },
+  "delta_tg": {
+   "orientation": 1.0,
+   "spearman_cal": 0.8757981798193689,
+   "spearman_all": 0.6933366849738917,
+   "spearman_iid": 0.8962512164978045,
+   "spearman_noniid": 0.6657467133929834,
+   "r2_iso_all": 0.035511586332838574
+  }
+ },
+ "decisions": {
+  "steatotic_balance_gt_100": {
+   "auroc_all": 0.9633896548725795,
+   "auroc_iid": 0.991858076563959,
+   "prevalence": 0.6881578947368421
+  },
+  "extreme_top_decile": {
+   "auroc_all": 0.7610824698197736,
+   "auroc_iid": 0.6694915254237288,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2280,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.8241846686910672,
+  "evolved_r2": 0.8827773944783365,
+  "gate_delta": 0.13095701235016258
+ }
+}

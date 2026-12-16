@@ -214,9 +214,9 @@
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -228,14 +228,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -247,14 +247,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -266,14 +266,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -285,14 +285,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -304,14 +304,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -323,14 +323,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -342,14 +342,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -361,14 +361,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -380,14 +380,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -399,14 +399,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -418,14 +418,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -437,14 +437,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -456,14 +456,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -475,14 +475,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -494,14 +494,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -513,14 +513,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -532,14 +532,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -551,14 +551,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -570,14 +570,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -589,14 +589,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -608,14 +608,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -627,14 +627,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -646,14 +646,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -665,14 +665,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -684,14 +684,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -703,14 +703,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -722,14 +722,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -741,14 +741,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -760,14 +760,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -779,14 +779,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -798,14 +798,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -817,14 +817,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -836,14 +836,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -855,14 +855,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -874,14 +874,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -893,14 +893,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -912,14 +912,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -931,14 +931,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -950,14 +950,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -969,14 +969,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -988,14 +988,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1007,14 +1007,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1026,14 +1026,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1045,14 +1045,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1064,14 +1064,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 46,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1083,14 +1083,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 47,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1102,14 +1102,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 48,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1121,14 +1121,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 49,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1140,14 +1140,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 50,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1159,14 +1159,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 51,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1178,14 +1178,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 52,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1197,14 +1197,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 53,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1216,14 +1216,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 54,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1235,14 +1235,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 55,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1254,14 +1254,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 56,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1273,14 +1273,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 57,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1292,14 +1292,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 58,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1311,14 +1311,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 59,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1330,14 +1330,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 60,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1349,14 +1349,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 61,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1368,14 +1368,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 62,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1387,14 +1387,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 63,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1406,14 +1406,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 64,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1425,14 +1425,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 65,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1444,14 +1444,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 66,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1463,14 +1463,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 67,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1482,14 +1482,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 68,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1501,14 +1501,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 69,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1520,14 +1520,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 70,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1539,14 +1539,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 71,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1558,14 +1558,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 72,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1577,14 +1577,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 73,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1596,14 +1596,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 74,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1615,14 +1615,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 75,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1634,14 +1634,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 76,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1653,14 +1653,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 77,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1672,14 +1672,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 78,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1691,14 +1691,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 79,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1710,14 +1710,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 80,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1729,14 +1729,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 81,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1748,14 +1748,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 82,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1767,14 +1767,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 83,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1786,14 +1786,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 84,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1805,14 +1805,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 85,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1824,14 +1824,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 86,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1843,14 +1843,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 87,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1862,14 +1862,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 88,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1881,14 +1881,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 89,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1900,14 +1900,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 90,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1919,14 +1919,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 91,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1938,14 +1938,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 92,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1957,14 +1957,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 93,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1976,14 +1976,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 94,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -1995,14 +1995,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 95,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2014,14 +2014,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 96,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2033,14 +2033,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 97,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2052,14 +2052,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 98,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2071,14 +2071,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 99,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2090,14 +2090,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 100,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2109,14 +2109,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 101,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2128,14 +2128,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 102,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2147,14 +2147,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 103,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2166,14 +2166,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 104,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2185,14 +2185,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 105,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2204,14 +2204,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 106,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2223,14 +2223,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 107,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2242,14 +2242,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 108,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2261,14 +2261,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 109,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2280,14 +2280,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 110,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2299,14 +2299,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 111,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2318,14 +2318,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 112,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2337,14 +2337,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 113,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2356,14 +2356,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 114,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2375,14 +2375,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 115,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2394,14 +2394,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 116,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2413,14 +2413,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 117,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2432,14 +2432,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 118,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2451,14 +2451,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 119,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2470,14 +2470,14 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   },
   {
    "gen": 120,
-   "best_dev_fitness": 0.9573865527218973,
-   "best_dev_score": 0.9753865527218973,
-   "best_dev_split_score": 0.9773963914380401,
+   "best_dev_fitness": 0.9325889858630221,
+   "best_dev_score": 0.9505889858630221,
+   "best_dev_split_score": 0.9604426239667848,
    "n_genes": 6,
    "accepted": 0,
    "tried": 28,
@@ -2489,7 +2489,7 @@
     "log Ca²⁺ signal",
     "log ductal flush",
     "premature trypsin activation load",
-    "zymogen x Ca²⁺ signal"
+    "hinge_tail_lo[zymogen]"
    ]
   }
  ]

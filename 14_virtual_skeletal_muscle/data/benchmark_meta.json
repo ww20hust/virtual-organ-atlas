@@ -1,0 +1,84 @@
+{
+ "target_label": "log peak tetanic force",
+ "raw_label": "peak tetanic force (relative units)",
+ "decision_threshold_raw_p90": 0.10137164887056416,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "index": 14,
+ "slug": "skeletal_muscle",
+ "regimes": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)"
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_hyperkalaemic_fatigue": {
+   "kind": "regime_switch",
+   "description": "extreme exercise fatigue: high extracellular K+, acidosis, high Pi and lactate, ATP depletion",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_cachexia": {
+   "kind": "regime_switch",
+   "description": "cachexia / disuse atrophy: small fibres, type-2 shift, low Ca release, high ROS",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_hypothermia": {
+   "kind": "regime_switch",
+   "description": "hypothermia: low temperature, low perfusion, slowed Ca handling",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_warmup": {
+   "kind": "intervention",
+   "description": "warmed-up muscle: high temperature and perfusion, alkaline pH, repleted ATP",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_potassium_clearance": {
+   "kind": "intervention",
+   "description": "K+ clearance / dialysis-like: low extracellular K+, normal pH and Pi",
+   "n": 180,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "ca_act",
+  "force"
+ ],
+ "decision_names": [
+  "extreme_top_decile"
+ ],
+ "feature_dim": 12,
+ "n_total": 2740,
+ "protocol_regime": false
+}

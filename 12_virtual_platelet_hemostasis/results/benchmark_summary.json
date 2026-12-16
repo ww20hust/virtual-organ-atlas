@@ -1,0 +1,503 @@
+{
+ "headline": {
+  "B": 0.774560985847449,
+  "r2_iid": 0.9711623769087688,
+  "r2_mean_non_iid": 0.5779595947861292,
+  "r2_extrap": 0.6376914923426185,
+  "r2_worst": -1.4815759930741619,
+  "worst_regime": "regime_switch_thrombocytopenia",
+  "aux_best_spearman": 0.7658077297936499,
+  "prior_B": -0.238574639308329,
+  "prior_r2_iid": 0.7875546444973911,
+  "prior_r2_extrap": -1.187221885532162,
+  "baselines_B": {
+   "ridge_linear": -0.17668942431444473,
+   "hist_gb": 0.7942643769552847,
+   "mlp": 0.051958192515818125
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": -1.1662581356049624,
+   "hist_gb": 0.521388189810247,
+   "mlp": -3.3374697062080356
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.7887087485322491,
+   "hist_gb": 0.9557455927021907,
+   "mlp": 0.9316557830263676
+  }
+ },
+ "tier": "B",
+ "gate": {
+  "delta_mean": 0.3167171709013739,
+  "ci_low": 0.2788950707707619,
+  "ci_high": 0.35990861440873834,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.786328125,
+  "significant": true,
+  "n": 2560,
+  "n_saturated_excluded": 180
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.7584230621212363,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.774560985847449,
+  "worst_ok": false,
+  "worst_r2": -1.4815759930741619,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.9711623769087688,
+   "rmse": 0.11421330435916785,
+   "mae": 0.08335662279584898,
+   "spearman": 0.9880202636707761,
+   "raw_spearman": 0.9880202636707761,
+   "coverage90": 0.9055555555555556,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.9711623769087688,
+   "y_sd": 0.6725691856527518
+  },
+  "extrap": {
+   "r2": 0.6376914923426185,
+   "rmse": 0.49672189570541536,
+   "mae": 0.37402259551690986,
+   "spearman": 0.7571834909799684,
+   "raw_spearman": 0.7571834909799684,
+   "coverage90": 0.385,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.4545528499831809,
+   "y_sd": 0.8252281577894716
+  },
+  "tail_high": {
+   "r2": 0.9352050252663532,
+   "rmse": 0.20968098435164925,
+   "mae": 0.13680561470709898,
+   "spearman": 0.9788080042205834,
+   "raw_spearman": 0.9788080042205834,
+   "coverage90": 0.7833333333333333,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.9028049468047505,
+   "y_sd": 0.8237366407356954
+  },
+  "tail_low": {
+   "r2": 0.8483006265342017,
+   "rmse": 0.27381820247220395,
+   "mae": 0.1959005306852296,
+   "spearman": 0.9436570079341655,
+   "raw_spearman": 0.9436570079341655,
+   "coverage90": 0.6083333333333333,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.8342510833282664,
+   "y_sd": 0.7030244374794712
+  },
+  "virtual_patient": {
+   "r2": 0.9452122917439082,
+   "rmse": 0.1780975603790267,
+   "mae": 0.12545140150943407,
+   "spearman": 0.9817314536710707,
+   "raw_spearman": 0.9817314536710707,
+   "coverage90": 0.8041666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.9298799835712143,
+   "y_sd": 0.7608804108975725
+  },
+  "regime_switch_haemophilia_like": {
+   "r2": NaN,
+   "rmse": 0.2944623073770384,
+   "mae": 0.2401593914966941,
+   "spearman": 0.8484932662530736,
+   "raw_spearman": 0.8484932662530736,
+   "coverage90": 0.45,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": true,
+   "r2_bulk": 0.8083161648601966,
+   "y_sd": 0.026548725334917707
+  },
+  "regime_switch_thrombocytopenia": {
+   "r2": -1.4815759930741619,
+   "rmse": 0.2561400762933086,
+   "mae": 0.20371937252834577,
+   "spearman": 0.8981285430620287,
+   "raw_spearman": 0.8981285430620287,
+   "coverage90": 0.5611111111111111,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.8549622220987396,
+   "y_sd": 0.16259745549750532
+  },
+  "regime_switch_dic_like": {
+   "r2": 0.9632920988058609,
+   "rmse": 0.08347639065309007,
+   "mae": 0.06572674543777454,
+   "spearman": 0.99005113326543,
+   "raw_spearman": 0.99005113326543,
+   "coverage90": 0.9666666666666667,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9845952947196277,
+   "y_sd": 0.43569631396460834
+  },
+  "intervention_dual_antiplatelet": {
+   "r2": 0.8225734834154385,
+   "rmse": 0.1613328751289923,
+   "mae": 0.11971987321433425,
+   "spearman": 0.9433871415784438,
+   "raw_spearman": 0.9433871415784438,
+   "coverage90": 0.7666666666666667,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9424597406222301,
+   "y_sd": 0.3830130843396025
+  },
+  "intervention_thrombolysis": {
+   "r2": 0.9529777332548147,
+   "rmse": 0.1262640043571531,
+   "mae": 0.08640093209324803,
+   "spearman": 0.9922405012500386,
+   "raw_spearman": 0.9922405012500386,
+   "coverage90": 0.9055555555555556,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9647560005910222,
+   "y_sd": 0.5822745093415644
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_haemophilia_like": {
+   "kind": "regime_switch",
+   "description": "coagulation factor deficiency: low thrombin, low fibrinogen, normal platelets",
+   "n": 180
+  },
+  "regime_switch_thrombocytopenia": {
+   "kind": "regime_switch",
+   "description": "severe thrombocytopenia at high shear: low vWF/collagen contact, low ADP",
+   "n": 180
+  },
+  "regime_switch_dic_like": {
+   "kind": "regime_switch",
+   "description": "disseminated intravascular coagulation: high thrombin and tPA, low fibrinogen, low PGI2",
+   "n": 180
+  },
+  "intervention_dual_antiplatelet": {
+   "kind": "intervention",
+   "description": "dual antiplatelet therapy: full P2Y12 and COX-1 blockade with preserved thrombin",
+   "n": 180
+  },
+  "intervention_thrombolysis": {
+   "kind": "intervention",
+   "description": "fibrinolysis: high tPA, modest PGI2, low thrombin",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.7875546444973911,
+   "spearman": 0.8849161553166577,
+   "r2_bulk": 0.7875546444973911
+  },
+  "extrap": {
+   "r2": -1.187221885532162,
+   "spearman": 0.5615713515082577,
+   "r2_bulk": -2.2928123924876447
+  },
+  "tail_high": {
+   "r2": 0.44389728131371786,
+   "spearman": 0.8358449877265836,
+   "r2_bulk": 0.16582368390571067
+  },
+  "tail_low": {
+   "r2": 0.39635567758257395,
+   "spearman": 0.8219040261115644,
+   "r2_bulk": 0.3404495337728686
+  },
+  "virtual_patient": {
+   "r2": 0.6820964138550543,
+   "spearman": 0.8732165488984184,
+   "r2_bulk": 0.5931312808512126
+  },
+  "regime_switch_haemophilia_like": {
+   "r2": NaN,
+   "spearman": 0.7389713674290359,
+   "r2_bulk": 0.514349987026141
+  },
+  "regime_switch_thrombocytopenia": {
+   "r2": -12.430462677351835,
+   "spearman": 0.7494819798964989,
+   "r2_bulk": 0.2150454113251451
+  },
+  "regime_switch_dic_like": {
+   "r2": 0.7006723725292965,
+   "spearman": 0.8492504912703067,
+   "r2_bulk": 0.8743852485852427
+  },
+  "intervention_dual_antiplatelet": {
+   "r2": 0.5975913668876263,
+   "spearman": 0.893902075166929,
+   "r2_bulk": 0.8694969750245629
+  },
+  "intervention_thrombolysis": {
+   "r2": 0.6794400658033353,
+   "spearman": 0.8816444952004692,
+   "r2_bulk": 0.7597348040962739
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.7887087485322491,
+    "r2_mean_non_iid": -1.1420875971611386,
+    "r2_worst": -11.482893218164051,
+    "worst_regime": "regime_switch_thrombocytopenia",
+    "r2_extrap": -1.1662581356049624,
+    "r2_tail_high": 0.4481387071443931,
+    "r2_tail_low": 0.4041508269939478,
+    "r2_virtual_patient": 0.6828299888919042,
+    "drop_delta_r2": 1.9549668841372116,
+    "headline_B": -0.17668942431444473,
+    "spearman_mean_non_iid": 0.8104208393203474,
+    "raw_spearman_mean": 0.810961360167919,
+    "raw_spearman_iid": 0.8855779364286325,
+    "n_regimes_scored": 8,
+    "n_saturated": 1,
+    "saturated_regimes": [
+     "regime_switch_haemophilia_like"
+    ],
+    "r2_bulk_mean_saturated": 0.5246062464988994
+   },
+   "regimes_r2": {
+    "iid_test": 0.7887087485322491,
+    "extrap": -1.1662581356049624,
+    "tail_high": 0.4481387071443931,
+    "tail_low": 0.4041508269939478,
+    "virtual_patient": 0.6828299888919042,
+    "regime_switch_haemophilia_like": NaN,
+    "regime_switch_thrombocytopenia": -11.482893218164051,
+    "regime_switch_dic_like": 0.693807638091076,
+    "intervention_dual_antiplatelet": 0.6035847038347046,
+    "intervention_thrombolysis": 0.6799387115238796
+   },
+   "regimes_bulk": {
+    "iid_test": 0.7887087485322493,
+    "extrap": -2.2612519477015423,
+    "tail_high": 0.17218599226265985,
+    "tail_low": 0.348966626102988,
+    "virtual_patient": 0.5940701464338944,
+    "regime_switch_haemophilia_like": 0.5246062464988994,
+    "regime_switch_thrombocytopenia": 0.2704268983927419,
+    "regime_switch_dic_like": 0.8715044189161878,
+    "intervention_dual_antiplatelet": 0.8714406425727499,
+    "intervention_thrombolysis": 0.760108547658561
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.9557455927021907,
+    "r2_mean_non_iid": 0.6327831612083787,
+    "r2_worst": -0.7010080049427219,
+    "worst_regime": "regime_switch_thrombocytopenia",
+    "r2_extrap": 0.521388189810247,
+    "r2_tail_high": 0.881135611708389,
+    "r2_tail_low": 0.7739001508396205,
+    "r2_virtual_patient": 0.9232225275148664,
+    "drop_delta_r2": 0.4343574028919437,
+    "headline_B": 0.7942643769552847,
+    "spearman_mean_non_iid": 0.9177133294874505,
+    "raw_spearman_mean": 0.9137836174484837,
+    "raw_spearman_iid": 0.9823513355542738,
+    "n_regimes_scored": 8,
+    "n_saturated": 1,
+    "saturated_regimes": [
+     "regime_switch_haemophilia_like"
+    ],
+    "r2_bulk_mean_saturated": 0.9101837387354933
+   },
+   "regimes_r2": {
+    "iid_test": 0.9557455927021907,
+    "extrap": 0.521388189810247,
+    "tail_high": 0.881135611708389,
+    "tail_low": 0.7739001508396205,
+    "virtual_patient": 0.9232225275148664,
+    "regime_switch_haemophilia_like": NaN,
+    "regime_switch_thrombocytopenia": -0.7010080049427219,
+    "regime_switch_dic_like": 0.9311210321999294,
+    "intervention_dual_antiplatelet": 0.7894757074883834,
+    "intervention_thrombolysis": 0.9430300750483152
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9557455927021907,
+    "extrap": 0.27946089502468574,
+    "tail_high": 0.8216986642789036,
+    "tail_low": 0.7529600538104763,
+    "virtual_patient": 0.90173639665938,
+    "regime_switch_haemophilia_like": 0.9101837387354933,
+    "regime_switch_thrombocytopenia": 0.9005831689548522,
+    "regime_switch_dic_like": 0.9710945010621922,
+    "intervention_dual_antiplatelet": 0.9317259751832722,
+    "intervention_thrombolysis": 0.957300059305791
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.9316557830263676,
+    "r2_mean_non_iid": -0.8277393979947314,
+    "r2_worst": -7.6521062763878,
+    "worst_regime": "regime_switch_thrombocytopenia",
+    "r2_extrap": -3.3374697062080356,
+    "r2_tail_high": 0.3161280125601299,
+    "r2_tail_low": 0.7419045940486692,
+    "r2_virtual_patient": 0.8539985966469361,
+    "drop_delta_r2": 4.269125489234403,
+    "headline_B": 0.051958192515818125,
+    "spearman_mean_non_iid": 0.8619890241850636,
+    "raw_spearman_mean": 0.8723377001373429,
+    "raw_spearman_iid": 0.9688683491544801,
+    "n_regimes_scored": 8,
+    "n_saturated": 1,
+    "saturated_regimes": [
+     "regime_switch_haemophilia_like"
+    ],
+    "r2_bulk_mean_saturated": 0.4683681014473352
+   },
+   "regimes_r2": {
+    "iid_test": 0.9316557830263676,
+    "extrap": -3.3374697062080356,
+    "tail_high": 0.3161280125601299,
+    "tail_low": 0.7419045940486692,
+    "virtual_patient": 0.8539985966469361,
+    "regime_switch_haemophilia_like": NaN,
+    "regime_switch_thrombocytopenia": -7.6521062763878,
+    "regime_switch_dic_like": 0.7983268556439446,
+    "intervention_dual_antiplatelet": 0.761912131011214,
+    "intervention_thrombolysis": 0.8953906087270904
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9316557830263678,
+    "extrap": -5.5299611782032665,
+    "tail_high": -0.025835328606788943,
+    "tail_low": 0.7180012484097094,
+    "virtual_patient": 0.8131401891480957,
+    "regime_switch_haemophilia_like": 0.4683681014473352,
+    "regime_switch_thrombocytopenia": 0.4943204350803321,
+    "regime_switch_dic_like": 0.9153665763852759,
+    "intervention_dual_antiplatelet": 0.9227869768283142,
+    "intervention_thrombolysis": 0.921593458176419
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.7875546444973911,
+  "r2_mean_non_iid": -1.2647039231140491,
+  "r2_worst": -12.430462677351835,
+  "worst_regime": "regime_switch_thrombocytopenia",
+  "r2_extrap": -1.187221885532162,
+  "r2_tail_high": 0.44389728131371786,
+  "r2_tail_low": 0.39635567758257395,
+  "r2_virtual_patient": 0.6820964138550543,
+  "drop_delta_r2": 1.974776530029553,
+  "headline_B": -0.238574639308329,
+  "spearman_mean_non_iid": 0.8083519944723785,
+  "raw_spearman_mean": 0.8090703478524721,
+  "raw_spearman_iid": 0.8849161553166577,
+  "n_regimes_scored": 8,
+  "n_saturated": 1,
+  "saturated_regimes": [
+   "regime_switch_haemophilia_like"
+  ],
+  "r2_bulk_mean_saturated": 0.514349987026141
+ },
+ "auxiliary": {
+  "ampl": {
+   "orientation": -1.0,
+   "spearman_cal": 0.7051775938534154,
+   "spearman_all": 0.7658077297936499,
+   "spearman_iid": 0.6866300860919871,
+   "spearman_noniid": 0.7491903872599743,
+   "r2_iso_all": 0.5621288954288408
+  },
+  "thrombin": {
+   "orientation": -1.0,
+   "spearman_cal": 0.581314801445761,
+   "spearman_all": 0.634272153499295,
+   "spearman_iid": 0.5467375837273348,
+   "spearman_noniid": 0.632356454524039,
+   "r2_iso_all": 0.38696616131194095
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.9161175934312489,
+   "auroc_iid": 1.0,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2740,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.7875546444973911,
+  "evolved_r2": 0.9711623769087688,
+  "gate_delta": 0.08305483097323904
+ }
+}

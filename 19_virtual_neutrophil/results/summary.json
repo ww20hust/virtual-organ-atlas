@@ -1,28 +1,28 @@
 {
  "baseline": {
-  "score": 0.8251137870634551,
-  "r2": 0.8251137870634551,
-  "rmse": 0.3082958385049657,
-  "mae": 0.23530023509866607,
+  "score": 0.7975688610634005,
+  "r2": 0.7975688610634005,
+  "rmse": 0.33168706473570087,
+  "mae": 0.2680764755197372,
   "n_calibration": 1320,
   "n_dev": 360,
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9675419650565843,
-  "r2": 0.9675419650565843,
-  "rmse": 0.13281618073548687,
-  "mae": 0.09255104346708762,
-  "n_genes": 5,
+  "score": 0.97463763490252,
+  "r2": 0.97463763490252,
+  "rmse": 0.11740450201961854,
+  "mae": 0.08003915267827628,
+  "n_genes": 4,
   "origin": "resume: architecture from the previous pass, refitted"
  },
  "gate": {
-  "delta_mean": 0.07740618617431838,
-  "delta_median": 0.028492657563052966,
-  "ci_low": 0.06521133154435138,
-  "ci_high": 0.09118257338908058,
+  "delta_mean": 0.0962324918185104,
+  "delta_median": 0.05204285771201855,
+  "ci_low": 0.08528557823359266,
+  "ci_high": 0.10766548455247456,
   "p_one_sided": 0.0,
-  "frac_improved": 0.7944444444444444,
+  "frac_improved": 0.8763888888888889,
   "significant": true,
   "n": 720
  },
@@ -30,18 +30,17 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.7395978076536265,
+  "leakage_delta": -0.6780118704428773,
   "leakage_flag": false
  },
  "active_interactions": [
-  "bacteria x NOX2",
+  "log killing (phagocytosis + HOCl + NETs)",
   "log recruitment (chemotaxis x actin)",
-  "phagocytosis Hill (opsonised bacteria x integrin)",
-  "HOCl production (MPO Hill)",
-  "logit NETosis"
+  "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+  "log(1 + bacteria)"
  ],
- "spearman_all": 0.9888994772394926,
- "spearman_test": 0.9888133786266305,
+ "spearman_all": 0.9944206075383,
+ "spearman_test": 0.9939753613207845,
  "training": {
   "train": 1320,
   "dev": 360,

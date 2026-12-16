@@ -1,0 +1,532 @@
+{
+ "headline": {
+  "B": 0.2267601638920243,
+  "r2_iid": 0.6175077654293138,
+  "r2_mean_non_iid": -0.16398743764526524,
+  "r2_extrap": -0.026091835628277105,
+  "r2_worst": -2.3164078680314515,
+  "worst_regime": "regime_switch_neurogenic_tf_expression",
+  "aux_best_spearman": 0.7817059678886259,
+  "prior_B": -0.021241875889231376,
+  "prior_r2_iid": 0.5935623099764094,
+  "prior_r2_extrap": -2.408406328823755,
+  "baselines_B": {
+   "ridge_linear": -0.00960836943145793,
+   "hist_gb": 0.4961510320276633,
+   "mlp": 0.4331377109550726
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": -2.335158760867829,
+   "hist_gb": 0.5847945723627165,
+   "mlp": -0.06442241488312006
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.5951498518252569,
+   "hist_gb": 0.6877091059681918,
+   "mlp": 0.8878112140360277
+  }
+ },
+ "tier": "D",
+ "gate": {
+  "delta_mean": 7.370831508069494,
+  "ci_low": 6.2855872328324285,
+  "ci_high": 8.494072013545379,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.5645833333333333,
+  "significant": true,
+  "n": 2880,
+  "n_saturated_excluded": 0
+ },
+ "probes": {
+  "permutation_pass_rate": 0.51,
+  "permutation_n": 100,
+  "leakage_delta": 0.04960421606462173,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": false,
+  "b_ok": false,
+  "headline_B": 0.2267601638920243,
+  "worst_ok": false,
+  "worst_r2": -2.3164078680314515,
+  "extrap_ok": false,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.6175077654293138,
+   "rmse": 2.443234390296272,
+   "mae": 2.0240978297261782,
+   "spearman": 0.8158301517318942,
+   "raw_spearman": 0.8172381421067715,
+   "coverage90": 0.8958333333333334,
+   "width90": null,
+   "n": 960,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.6175077654293138,
+   "y_sd": 3.950515967853769
+  },
+  "extrap": {
+   "r2": -0.026091835628277105,
+   "rmse": 3.946229327647862,
+   "mae": 3.175374717583038,
+   "spearman": 0.6567459985639335,
+   "raw_spearman": 0.658979618046549,
+   "coverage90": 0.68,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.0021689898530786733,
+   "y_sd": 3.8957331761478673
+  },
+  "tail_high": {
+   "r2": 0.22635994797865577,
+   "rmse": 3.246015717458808,
+   "mae": 2.5725225763707424,
+   "spearman": 0.6424968390371057,
+   "raw_spearman": 0.6441165246603408,
+   "coverage90": 0.7958333333333333,
+   "width90": null,
+   "n": 240,
+   "kind": "high",
+   "saturated": false,
+   "r2_bulk": 0.32486038195364386,
+   "y_sd": 3.6904654654517643
+  },
+  "tail_low": {
+   "r2": -0.18723766781468543,
+   "rmse": 4.750377730067263,
+   "mae": 3.9966276726425023,
+   "spearman": 0.24411484068134953,
+   "raw_spearman": 0.24411484068134953,
+   "coverage90": 0.5458333333333333,
+   "width90": null,
+   "n": 240,
+   "kind": "low",
+   "saturated": false,
+   "r2_bulk": -0.44593458438334066,
+   "y_sd": 4.359727155548473
+  },
+  "virtual_patient": {
+   "r2": 0.3229222759170457,
+   "rmse": 3.103550100420029,
+   "mae": 2.468317706912144,
+   "spearman": 0.6574980822695519,
+   "raw_spearman": 0.6608157422150666,
+   "coverage90": 0.8083333333333333,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.3828227939699901,
+   "y_sd": 3.771720460606128
+  },
+  "regime_switch_notch_high": {
+   "r2": 0.4829725820158106,
+   "rmse": 2.9029072988707383,
+   "mae": 2.4840646646197997,
+   "spearman": 0.7765831695923721,
+   "raw_spearman": 0.7765831695923721,
+   "coverage90": 0.7875,
+   "width90": null,
+   "n": 160,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.4600436019258499,
+   "y_sd": 4.037163890603573
+  },
+  "regime_switch_neurogenic_tf_expression": {
+   "r2": -2.3164078680314515,
+   "rmse": 5.021840044153383,
+   "mae": 4.4144391394977855,
+   "spearman": 0.49515954812229335,
+   "raw_spearman": 0.5100348840786822,
+   "coverage90": 0.53125,
+   "width90": null,
+   "n": 160,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": -0.6159134945982818,
+   "y_sd": 2.7575849935221393
+  },
+  "regime_switch_oligodendroglial_bias": {
+   "r2": 0.240017163339167,
+   "rmse": 3.043879900326867,
+   "mae": 2.3769051096133036,
+   "spearman": 0.5887154946718895,
+   "raw_spearman": 0.5892112169966109,
+   "coverage90": 0.825,
+   "width90": null,
+   "n": 160,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.4063268840736298,
+   "y_sd": 3.491609132059149
+  },
+  "intervention_notch_inhibition": {
+   "r2": 0.11005663530862597,
+   "rmse": 3.4639730804741173,
+   "mae": 2.944232396946248,
+   "spearman": 0.4919511809977949,
+   "raw_spearman": 0.4771889402118601,
+   "coverage90": 0.7375,
+   "width90": null,
+   "n": 160,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.23115043394030943,
+   "y_sd": 3.6719209552325935
+  },
+  "intervention_pro_neurogenic_cocktail": {
+   "r2": -0.32847817189227846,
+   "rmse": 3.4379768127797212,
+   "mae": 2.9957262354023584,
+   "spearman": 0.45033893119438245,
+   "raw_spearman": 0.4512513059431685,
+   "coverage90": 0.775,
+   "width90": null,
+   "n": 160,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.2426471858414695,
+   "y_sd": 2.982810971169614
+  }
+ },
+ "regime_descriptions": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_notch_high": {
+   "kind": "regime_switch",
+   "description": "persistent Notch signalling: high Notch and BMP4, astrocytic TF bias, lateral inhibition",
+   "n": 160
+  },
+  "regime_switch_neurogenic_tf_expression": {
+   "kind": "regime_switch",
+   "description": "forced neurogenic TF expression: high Neurog2/NeuroD1 dosage with low Notch/BMP",
+   "n": 160
+  },
+  "regime_switch_oligodendroglial_bias": {
+   "kind": "regime_switch",
+   "description": "ventral/oligodendroglial bias: high Shh and oligo TF, low Notch and Wnt",
+   "n": 160
+  },
+  "intervention_notch_inhibition": {
+   "kind": "intervention",
+   "description": "gamma-secretase inhibition: Notch blocked, neurogenic drive high",
+   "n": 160
+  },
+  "intervention_pro_neurogenic_cocktail": {
+   "kind": "intervention",
+   "description": "pro-neurogenic cocktail: Wnt/FGF high, BMP/Notch low, neurogenic TF elevated",
+   "n": 160
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 960
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.5935623099764094,
+   "spearman": 0.8162449019186957,
+   "r2_bulk": 0.5935623099764094
+  },
+  "extrap": {
+   "r2": -2.408406328823755,
+   "spearman": 0.6879135647141302,
+   "r2_bulk": -2.3145313236011895
+  },
+  "tail_high": {
+   "r2": -0.4720309324233325,
+   "spearman": 0.6476442518600839,
+   "r2_bulk": -0.28461084566662453
+  },
+  "tail_low": {
+   "r2": -0.634759214062572,
+   "spearman": 0.20397151132486094,
+   "r2_bulk": -0.9909702571207144
+  },
+  "virtual_patient": {
+   "r2": -0.20022584949997202,
+   "spearman": 0.6520669038458385,
+   "r2_bulk": -0.09404284035880095
+  },
+  "regime_switch_notch_high": {
+   "r2": 0.4777515159676813,
+   "spearman": 0.7921806560275034,
+   "r2_bulk": 0.4545909935739628
+  },
+  "regime_switch_neurogenic_tf_expression": {
+   "r2": -2.5628978278468604,
+   "spearman": 0.43196710369292224,
+   "r2_bulk": -0.736015263801095
+  },
+  "regime_switch_oligodendroglial_bias": {
+   "r2": -0.0242487601690089,
+   "spearman": 0.6047113296227599,
+   "r2_bulk": 0.19989120332644106
+  },
+  "intervention_notch_inhibition": {
+   "r2": 0.21722996582260778,
+   "spearman": 0.548013793348238,
+   "r2_bulk": 0.3237407851110522
+  },
+  "intervention_pro_neurogenic_cocktail": {
+   "r2": -0.11682712475863588,
+   "spearman": 0.5111586472987278,
+   "r2_bulk": 0.3633074417325701
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.5951498518252569,
+    "r2_mean_non_iid": -0.6143665906881728,
+    "r2_worst": -2.5262991838478674,
+    "worst_regime": "regime_switch_neurogenic_tf_expression",
+    "r2_extrap": -2.335158760867829,
+    "r2_tail_high": -0.4597922905986038,
+    "r2_tail_low": -0.5775757666895567,
+    "r2_virtual_patient": -0.18926952651963602,
+    "drop_delta_r2": 2.9303086126930857,
+    "headline_B": -0.00960836943145793,
+    "spearman_mean_non_iid": 0.5621614467760043,
+    "raw_spearman_mean": 0.5877725290547188,
+    "raw_spearman_iid": 0.8183033345336148,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.5951498518252569,
+    "extrap": -2.335158760867829,
+    "tail_high": -0.4597922905986038,
+    "tail_low": -0.5775757666895567,
+    "virtual_patient": -0.18926952651963602,
+    "regime_switch_notch_high": 0.4722951941022855,
+    "regime_switch_neurogenic_tf_expression": -2.5262991838478674,
+    "regime_switch_oligodendroglial_bias": -0.013674316578634382,
+    "intervention_notch_inhibition": 0.2063406506971872,
+    "intervention_pro_neurogenic_cocktail": -0.10616531589089973
+   },
+   "regimes_bulk": {
+    "iid_test": 0.5951498518252569,
+    "extrap": -2.2433011547347603,
+    "tail_high": -0.27393043693472796,
+    "tail_low": -0.9213266411435523,
+    "virtual_patient": -0.08405581440173715,
+    "regime_switch_notch_high": 0.4488926963489164,
+    "regime_switch_neurogenic_tf_expression": -0.7181826433649736,
+    "regime_switch_oligodendroglial_bias": 0.20815160418373957,
+    "intervention_notch_inhibition": 0.3143331693671332,
+    "intervention_pro_neurogenic_cocktail": 0.3693856379128647
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.6877091059681918,
+    "r2_mean_non_iid": 0.30459295808713477,
+    "r2_worst": -0.12464829540088407,
+    "worst_regime": "intervention_pro_neurogenic_cocktail",
+    "r2_extrap": 0.5847945723627165,
+    "r2_tail_high": 0.5018849398176048,
+    "r2_tail_low": -0.014622920312628018,
+    "r2_virtual_patient": 0.5048293589827018,
+    "drop_delta_r2": 0.10291453360547531,
+    "headline_B": 0.4961510320276633,
+    "spearman_mean_non_iid": 0.5998876815636502,
+    "raw_spearman_mean": 0.6203055082025055,
+    "raw_spearman_iid": 0.8029299831018123,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.6877091059681918,
+    "extrap": 0.5847945723627165,
+    "tail_high": 0.5018849398176048,
+    "tail_low": -0.014622920312628018,
+    "virtual_patient": 0.5048293589827018,
+    "regime_switch_notch_high": 0.4404241985455415,
+    "regime_switch_neurogenic_tf_expression": 0.07847725733970445,
+    "regime_switch_oligodendroglial_bias": 0.41580503646411515,
+    "intervention_notch_inhibition": 0.35439247498534054,
+    "intervention_pro_neurogenic_cocktail": -0.12464829540088407
+   },
+   "regimes_bulk": {
+    "iid_test": 0.6877091059681918,
+    "extrap": 0.596230242857243,
+    "tail_high": 0.5653053243610999,
+    "tail_low": -0.23570739908249427,
+    "virtual_patient": 0.5486367046780841,
+    "regime_switch_notch_high": 0.4156082952412309,
+    "regime_switch_neurogenic_tf_expression": 0.5509897772833685,
+    "regime_switch_oligodendroglial_bias": 0.5436464778143127,
+    "intervention_notch_inhibition": 0.44223971418166474,
+    "intervention_pro_neurogenic_cocktail": 0.3588486664803705
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.8878112140360277,
+    "r2_mean_non_iid": -0.021535792125882487,
+    "r2_worst": -2.3986499933324485,
+    "worst_regime": "tail_low",
+    "r2_extrap": -0.06442241488312006,
+    "r2_tail_high": 0.38179880895544116,
+    "r2_tail_low": -2.3986499933324485,
+    "r2_virtual_patient": 0.5752973482015511,
+    "drop_delta_r2": 0.9522336289191478,
+    "headline_B": 0.4331377109550726,
+    "spearman_mean_non_iid": 0.6169590006537258,
+    "raw_spearman_mean": 0.6413259203568635,
+    "raw_spearman_iid": 0.8555893016232144,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.8878112140360277,
+    "extrap": -0.06442241488312006,
+    "tail_high": 0.38179880895544116,
+    "tail_low": -2.3986499933324485,
+    "virtual_patient": 0.5752973482015511,
+    "regime_switch_notch_high": 0.7725800585485623,
+    "regime_switch_neurogenic_tf_expression": -0.25945561117419813,
+    "regime_switch_oligodendroglial_bias": 0.4993924262828985,
+    "intervention_notch_inhibition": 0.2692498620377558,
+    "intervention_pro_neurogenic_cocktail": 0.030387386230615543
+   },
+   "regimes_bulk": {
+    "iid_test": 0.8878112140360277,
+    "extrap": -0.03510588096192757,
+    "tail_high": 0.46050865010526776,
+    "tail_low": -3.139209611348562,
+    "virtual_patient": 0.6128704479452218,
+    "regime_switch_notch_high": 0.7624945057747256,
+    "regime_switch_neurogenic_tf_expression": 0.38633262284715686,
+    "regime_switch_oligodendroglial_bias": 0.6089421447321373,
+    "intervention_notch_inhibition": 0.36868238051848223,
+    "intervention_pro_neurogenic_cocktail": 0.44723303911281986
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.5935623099764094,
+  "r2_mean_non_iid": -0.6360460617548721,
+  "r2_worst": -2.5628978278468604,
+  "worst_regime": "regime_switch_neurogenic_tf_expression",
+  "r2_extrap": -2.408406328823755,
+  "r2_tail_high": -0.4720309324233325,
+  "r2_tail_low": -0.634759214062572,
+  "r2_virtual_patient": -0.20022584949997202,
+  "drop_delta_r2": 3.0019686388001645,
+  "headline_B": -0.021241875889231376,
+  "spearman_mean_non_iid": 0.5644030846372294,
+  "raw_spearman_mean": 0.5898803213258228,
+  "raw_spearman_iid": 0.8179785267571327,
+  "n_regimes_scored": 9,
+  "n_saturated": 0,
+  "saturated_regimes": [],
+  "r2_bulk_mean_saturated": null
+ },
+ "auxiliary": {
+  "a_prob": {
+   "orientation": -1.0,
+   "spearman_cal": 0.6812611893942497,
+   "spearman_all": 0.6148329930587098,
+   "spearman_iid": 0.7130440446337089,
+   "spearman_noniid": 0.5645140418497268,
+   "r2_iso_all": 0.3540053385022328
+  },
+  "o_prob": {
+   "orientation": -1.0,
+   "spearman_cal": 0.05230585008852516,
+   "spearman_all": 0.10367548917938696,
+   "spearman_iid": 0.05561755163644745,
+   "spearman_noniid": 0.14263355145978215,
+   "r2_iso_all": -0.04119673609223695
+  },
+  "p_prob": {
+   "orientation": 1.0,
+   "spearman_cal": 0.004003609304373103,
+   "spearman_all": -0.01972235124868037,
+   "spearman_iid": 0.0,
+   "spearman_noniid": -0.034527080009544894,
+   "r2_iso_all": -0.006949689577224083
+  },
+  "act_n": {
+   "orientation": 1.0,
+   "spearman_cal": 0.8378492771660822,
+   "spearman_all": 0.7817059678886259,
+   "spearman_iid": 0.8380410149839563,
+   "spearman_noniid": 0.7605035203533572,
+   "r2_iso_all": 0.5580528565557291
+  },
+  "act_a": {
+   "orientation": -1.0,
+   "spearman_cal": 0.7489585678188645,
+   "spearman_all": 0.7045977719271851,
+   "spearman_iid": 0.7365934163664303,
+   "spearman_noniid": 0.6954661961888284,
+   "r2_iso_all": 0.3763374024411039
+  },
+  "act_o": {
+   "orientation": -1.0,
+   "spearman_cal": 0.28299653746400594,
+   "spearman_all": 0.2582817513615179,
+   "spearman_iid": 0.28102505593896393,
+   "spearman_noniid": 0.2993430157276685,
+   "r2_iso_all": -0.006697996667746509
+  }
+ },
+ "decisions": {
+  "neuron_committed": {
+   "auroc_all": 0.9075194902843414,
+   "auroc_iid": 0.9723553581664651,
+   "prevalence": 0.41215277777777776
+  },
+  "extreme_top_decile": {
+   "auroc_all": 0.9035,
+   "auroc_iid": 0.9725600530856006,
+   "prevalence": 0.375
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2880,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.5935623099764094,
+  "evolved_r2": 0.6175077654293138,
+  "gate_delta": 0.3737065802523039
+ }
+}

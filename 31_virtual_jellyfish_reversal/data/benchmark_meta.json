@@ -1,0 +1,78 @@
+{
+ "target_label": "log rejuvenated polyp tissue",
+ "raw_label": "rejuvenated polyp/stolon tissue (relative to medusa)",
+ "decision_threshold_raw_p90": 0.6908370547469076,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "index": 31,
+ "slug": "jellyfish_reversal",
+ "regimes": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)"
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "protocol": {
+   "kind": "protocol",
+   "description": "13 named closed-loop protocols (ADT-007, BAY-293, LY294002, ipatasertib, SAHA, heat shock, co-treatments, control) replayed to 144 h; scored separately as a protocol-replay read-out on polyp tissue order and the cyst-arrest flag",
+   "n": 13,
+   "protocol_names": [
+    "control (DMSO / untreated)",
+    "ADT-007 (pan-RAS) 18 h, washout",
+    "ADT-007 (pan-RAS) 24 h, washout",
+    "ADT-007, no washout (persistent)",
+    "BAY-293 (SOS1) 24 h, washout",
+    "LY294002 (PI3K) 24 h, washout",
+    "ipatasertib (AKT) 24 h, washout",
+    "SAHA (HDACi) 24 h, washout",
+    "SAHA, no washout (persistent)",
+    "heat shock (35 C, 4 min)",
+    "heat shock (35 C, 24 h)",
+    "ADT-007 + zileuton (5-LOX block)",
+    "ADT-007 + CAIP (NFI block)"
+   ]
+  }
+ },
+ "aux_names": [
+  "C",
+  "G",
+  "M",
+  "P",
+  "R",
+  "u"
+ ],
+ "decision_names": [
+  "extreme_top_decile"
+ ],
+ "feature_dim": 12,
+ "n_total": 1840,
+ "protocol_regime": false
+}

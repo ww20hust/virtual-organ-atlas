@@ -1,0 +1,85 @@
+{
+ "target_label": "log progressive motility",
+ "raw_label": "progressive motility (%)",
+ "decision_threshold_raw_p90": 56.8182184244913,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "index": 23,
+ "slug": "sperm_motility",
+ "regimes": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)"
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_oxidative_stress": {
+   "kind": "regime_switch",
+   "description": "oxidative seminal stress: high ROS and lipid peroxidation, DNA fragmentation, viscous mucus, low ATP",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_asthenozoospermia": {
+   "kind": "regime_switch",
+   "description": "asthenozoospermia: CatSper/Slo3 low, ATP low, pH acidic",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_capacitation": {
+   "kind": "regime_switch",
+   "description": "capacitation in the oviduct: progesterone and CatSper high, alkaline pH, zinc released",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_antioxidant": {
+   "kind": "intervention",
+   "description": "antioxidant wash: ROS and lipid peroxidation low, viscosity normal, ATP repleted",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_icosapent": {
+   "kind": "intervention",
+   "description": "membrane-lipid replacement: low DNA fragmentation and lipid peroxidation, moderate motility",
+   "n": 180,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "atp_avail",
+  "beat",
+  "motil_pct"
+ ],
+ "decision_names": [
+  "extreme_top_decile"
+ ],
+ "feature_dim": 12,
+ "n_total": 2740,
+ "protocol_regime": false
+}

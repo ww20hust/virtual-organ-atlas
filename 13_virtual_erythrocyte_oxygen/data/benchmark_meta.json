@@ -1,0 +1,86 @@
+{
+ "target_label": "log tissue oxygen consumption (VO\u2082)",
+ "raw_label": "tissue O\u2082 consumption (mL O\u2082 / min)",
+ "decision_threshold_raw_p90": 12.269092509093054,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "index": 13,
+ "slug": "erythrocyte_oxygen",
+ "regimes": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)"
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 323,
+   "n_dropped": 77
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_high_altitude_acidosis": {
+   "kind": "regime_switch",
+   "description": "altitude exposure with respiratory acidosis: low pO2, low pH, high CO2, high 2,3-BPG mutase",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_carbon_monoxide": {
+   "kind": "regime_switch",
+   "description": "CO poisoning: very high carboxyhaemoglobin, low pO2, anaemia",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_severe_anaemia": {
+   "kind": "regime_switch",
+   "description": "severe anaemia with high output: low Hb, high cardiac output, low MCHC",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_hyperbaric_oxygen": {
+   "kind": "intervention",
+   "description": "hyperbaric oxygen: supra-physiologic pO2, no CO, high Hb saturation",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_transfusion": {
+   "kind": "intervention",
+   "description": "red-cell transfusion: normalised Hb and MCHC, high 2,3-BPG mutase",
+   "n": 180,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "do2",
+  "o2er",
+  "p50",
+  "sat"
+ ],
+ "decision_names": [
+  "extreme_top_decile"
+ ],
+ "feature_dim": 12,
+ "n_total": 2663,
+ "protocol_regime": false
+}

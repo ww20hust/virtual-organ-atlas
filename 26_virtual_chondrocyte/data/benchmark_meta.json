@@ -1,0 +1,85 @@
+{
+ "target_label": "log cartilage matrix balance (anabolic / catabolic)",
+ "raw_label": "matrix balance (synthesis / degradation)",
+ "decision_threshold_raw_p90": 1.3486830114561603,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "index": 26,
+ "slug": "chondrocyte_cartilage",
+ "regimes": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)"
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_oa_flare": {
+   "kind": "regime_switch",
+   "description": "osteoarthritis flare: IL-1\u03b2/TNF-\u03b1 high, MMP-13 and ADAMTS up, TIMP-3 down, overloaded joint",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_posttraumatic": {
+   "kind": "regime_switch",
+   "description": "post-traumatic overload: high mechanical load beyond the window, high RUNX2, senescence start",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_immobilisation": {
+   "kind": "regime_switch",
+   "description": "immobilisation: minimal load, low TGF-\u03b2/IGF-1, catabolic drift",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_anabolic": {
+   "kind": "intervention",
+   "description": "chondro-anabolic therapy: high TGF-\u03b2, IGF-1, SOX9, TIMP-3; inflammation suppressed",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_mmp_inhibition": {
+   "kind": "intervention",
+   "description": "MMP-13 selective inhibition: high TIMP-3 equivalent, modest inflammation",
+   "n": 180,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "catab",
+  "inflam",
+  "synth"
+ ],
+ "decision_names": [
+  "extreme_top_decile"
+ ],
+ "feature_dim": 12,
+ "n_total": 2740,
+ "protocol_regime": false
+}

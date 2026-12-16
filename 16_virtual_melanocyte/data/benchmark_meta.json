@@ -1,0 +1,84 @@
+{
+ "target_label": "log melanin output",
+ "raw_label": "melanin output (relative units)",
+ "decision_threshold_raw_p90": 0.37000678804790826,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "index": 16,
+ "slug": "melanocyte",
+ "regimes": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)"
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_summer_sun": {
+   "kind": "regime_switch",
+   "description": "intense UV exposure with \u03b1-MSH: high UV, MC1R and MITF activation, melanosomal pH near optimum",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_vitiligo_like": {
+   "kind": "regime_switch",
+   "description": "autoimmune pigment loss: little UV/MSH signal, low MC1R, oxidative stress, high GSH",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "regime_switch_alkaptonuria_like": {
+   "kind": "regime_switch",
+   "description": "alkaline melanosomal pH (alkaptonuria-like): pH far above the tyrosinase optimum",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_depigmenting": {
+   "kind": "intervention",
+   "description": "depigmenting therapy (hydroquinone-like): tyrosinase, MITF and copper suppressed",
+   "n": 180,
+   "n_dropped": 0
+  },
+  "intervention_photoprotection": {
+   "kind": "intervention",
+   "description": "photoprotection: UV blocked, base pigmentation preserved",
+   "n": 180,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "mitf",
+  "tyr_act"
+ ],
+ "decision_names": [
+  "extreme_top_decile"
+ ],
+ "feature_dim": 12,
+ "n_total": 2740,
+ "protocol_regime": false
+}

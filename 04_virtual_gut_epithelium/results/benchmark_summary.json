@@ -1,0 +1,524 @@
+{
+ "headline": {
+  "B": -2.5319009061436883,
+  "r2_iid": 0.8734183862470464,
+  "r2_mean_non_iid": -5.9372201985344235,
+  "r2_extrap": 0.6845862108212442,
+  "r2_worst": -52.45330197678398,
+  "worst_regime": "regime_switch_high_exposure_oxidative",
+  "aux_best_spearman": 0.9622926890967993,
+  "prior_B": -9.759758347583647,
+  "prior_r2_iid": 0.676653094385525,
+  "prior_r2_extrap": 0.5604121418579497,
+  "baselines_B": {
+   "ridge_linear": -9.433863445541796,
+   "hist_gb": -0.651364065256532,
+   "mlp": -0.5564482482386806
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": 0.5384445063160617,
+   "hist_gb": 0.7339493490952054,
+   "mlp": 0.33679468359836884
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.6726798906492656,
+   "hist_gb": 0.9626367601376634,
+   "mlp": 0.9598197430110963
+  }
+ },
+ "tier": "D",
+ "gate": {
+  "delta_mean": 0.9251895198320824,
+  "ci_low": 0.8175971009813462,
+  "ci_high": 1.0344800037748658,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.7829166666666667,
+  "significant": true,
+  "n": 2400,
+  "n_saturated_excluded": 240
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -2.1765053182587106,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": false,
+  "headline_B": -2.5319009061436883,
+  "worst_ok": false,
+  "worst_r2": -52.45330197678398,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.8734183862470464,
+   "rmse": 0.20545764179135845,
+   "mae": 0.1221956983469347,
+   "spearman": 0.9512635055237375,
+   "raw_spearman": 0.8426212397831149,
+   "coverage90": 0.9125,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.8734183862470464,
+   "y_sd": 0.5774800494772788
+  },
+  "extrap": {
+   "r2": 0.6845862108212442,
+   "rmse": 1.2546152088952056,
+   "mae": 0.8064255937086648,
+   "spearman": 0.938909781241848,
+   "raw_spearman": 0.9463432982909844,
+   "coverage90": 0.285,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": -3.7200557232920177,
+   "y_sd": 2.2339333414347364
+  },
+  "tail_high": {
+   "r2": 0.6919590265049952,
+   "rmse": 1.1720830213765412,
+   "mae": 0.9038476514893335,
+   "spearman": 0.9183208016932114,
+   "raw_spearman": 0.9364734186719634,
+   "coverage90": 0.18333333333333332,
+   "width90": null,
+   "n": 240,
+   "kind": "high",
+   "saturated": false,
+   "r2_bulk": -3.1194836139290434,
+   "y_sd": 2.111806543679899
+  },
+  "tail_low": {
+   "r2": NaN,
+   "rmse": 0.20493768135012727,
+   "mae": 0.17192333888958078,
+   "spearman": -0.09204413271063734,
+   "raw_spearman": null,
+   "coverage90": 0.6875,
+   "width90": null,
+   "n": 240,
+   "kind": "low",
+   "saturated": true,
+   "r2_bulk": 0.8740582665422829,
+   "y_sd": 0.00883997978756963
+  },
+  "virtual_patient": {
+   "r2": 0.8387909375854142,
+   "rmse": 0.7542026557006807,
+   "mae": 0.604186785833914,
+   "spearman": 0.9608729322484114,
+   "raw_spearman": 0.9609754237885915,
+   "coverage90": 0.2125,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": -0.7056980171645686,
+   "y_sd": 1.8784227145357497
+  },
+  "regime_switch_high_exposure_oxidative": {
+   "r2": -52.45330197678398,
+   "rmse": 1.5785306410506614,
+   "mae": 1.4934190676852068,
+   "spearman": 0.48808514159317384,
+   "raw_spearman": 0.9322629790226181,
+   "coverage90": 0.00625,
+   "width90": null,
+   "n": 160,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": -6.471917411028718,
+   "y_sd": 0.21590651499786948
+  },
+  "regime_switch_pore_forming": {
+   "r2": 0.9094537730770383,
+   "rmse": 0.146952083674876,
+   "mae": 0.1114858825764014,
+   "spearman": 0.9674235321692254,
+   "raw_spearman": 0.9570534293949908,
+   "coverage90": 0.86875,
+   "width90": null,
+   "n": 160,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9352443709072806,
+   "y_sd": 0.4883605447292697
+  },
+  "regime_switch_cytotoxic": {
+   "r2": 0.22073534465681588,
+   "rmse": 1.0366811301732113,
+   "mae": 0.900183011083256,
+   "spearman": 0.9404773538693769,
+   "raw_spearman": 0.9412604007969061,
+   "coverage90": 0.1375,
+   "width90": null,
+   "n": 160,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": -2.222674309663719,
+   "y_sd": 1.174363931496005
+  },
+  "intervention_antioxidant": {
+   "r2": 0.8702607703071714,
+   "rmse": 0.08568875575316408,
+   "mae": 0.07051541074484224,
+   "spearman": 0.9815393179421071,
+   "raw_spearman": 0.8008190907493553,
+   "coverage90": 1.0,
+   "width90": null,
+   "n": 160,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9779822111086345,
+   "y_sd": 0.2378965693174033
+  },
+  "intervention_barrier_protectant": {
+   "r2": 0.7397543255559149,
+   "rmse": 0.7175100068555325,
+   "mae": 0.6012945268062537,
+   "spearman": 0.9177327149425408,
+   "raw_spearman": 0.9177572886400829,
+   "coverage90": 0.19375,
+   "width90": null,
+   "n": 160,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": -0.543767716908107,
+   "y_sd": 1.4064885548527983
+  }
+ },
+ "regime_descriptions": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_high_exposure_oxidative": {
+   "kind": "regime_switch",
+   "description": "high exposure with oxidative and MLCK insult and weak antioxidant clearance",
+   "n": 160
+  },
+  "regime_switch_pore_forming": {
+   "kind": "regime_switch",
+   "description": "pore-forming insult: claudin-2 induction and high pore weight with weak cytotoxicity",
+   "n": 160
+  },
+  "regime_switch_cytotoxic": {
+   "kind": "regime_switch",
+   "description": "cytotoxic insult: high cytotoxicity with tight-junction internalisation, low ROS",
+   "n": 160
+  },
+  "intervention_antioxidant": {
+   "kind": "intervention",
+   "description": "antioxidant co-treatment: high clearance with lower ROS potency",
+   "n": 160
+  },
+  "intervention_barrier_protectant": {
+   "kind": "intervention",
+   "description": "barrier protectant: slow internalisation and turnover, low pore induction",
+   "n": 160
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 720
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.676653094385525,
+   "spearman": 0.974215999645061,
+   "r2_bulk": 0.6766530943855251
+  },
+  "extrap": {
+   "r2": 0.5604121418579497,
+   "spearman": 0.8166234811471433,
+   "r2_bulk": -5.5782767174365935
+  },
+  "tail_high": {
+   "r2": 0.4646595643532716,
+   "spearman": 0.6957798817015305,
+   "r2_bulk": -6.159197451880845
+  },
+  "tail_low": {
+   "r2": NaN,
+   "spearman": 0.6117068004652858,
+   "r2_bulk": -0.6953816160915833
+  },
+  "virtual_patient": {
+   "r2": 0.4504553962594666,
+   "spearman": 0.7902211318035364,
+   "r2_bulk": -4.8145437167365275
+  },
+  "regime_switch_high_exposure_oxidative": {
+   "r2": -163.27078280600597,
+   "spearman": 0.4723840063805449,
+   "r2_bulk": -21.96243032291268
+  },
+  "regime_switch_pore_forming": {
+   "r2": 0.8096016810032846,
+   "spearman": 0.9580364467362006,
+   "r2_bulk": 0.8638334987131093
+  },
+  "regime_switch_cytotoxic": {
+   "r2": -1.6554199989937115,
+   "spearman": 0.7870687104986439,
+   "r2_bulk": -9.981575711727345
+  },
+  "intervention_antioxidant": {
+   "r2": 0.6701628149292084,
+   "spearman": 0.9623256767842494,
+   "r2_bulk": 0.9440239815928829
+  },
+  "intervention_barrier_protectant": {
+   "r2": 0.40155289017395746,
+   "spearman": 0.7336514693913133,
+   "r2_bulk": -2.5499661248928893
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.6726798906492656,
+    "r2_mean_non_iid": -19.54040678173286,
+    "r2_worst": -158.24021453702576,
+    "worst_regime": "regime_switch_high_exposure_oxidative",
+    "r2_extrap": 0.5384445063160617,
+    "r2_tail_high": 0.46409821885201297,
+    "r2_tail_low": NaN,
+    "r2_virtual_patient": 0.43506468594527936,
+    "drop_delta_r2": 0.13423538433320392,
+    "headline_B": -9.433863445541796,
+    "spearman_mean_non_iid": 0.7686602902238608,
+    "raw_spearman_mean": -0.8168397868901229,
+    "raw_spearman_iid": -0.9723475225325152,
+    "n_regimes_scored": 8,
+    "n_saturated": 1,
+    "saturated_regimes": [
+     "tail_low"
+    ],
+    "r2_bulk_mean_saturated": -0.9691809515773482
+   },
+   "regimes_r2": {
+    "iid_test": 0.6726798906492656,
+    "extrap": 0.5384445063160617,
+    "tail_high": 0.46409821885201297,
+    "tail_low": NaN,
+    "virtual_patient": 0.43506468594527936,
+    "regime_switch_high_exposure_oxidative": -158.24021453702576,
+    "regime_switch_pore_forming": 0.8252594976002482,
+    "regime_switch_cytotoxic": -1.4329754582473697,
+    "intervention_antioxidant": 0.6560075488301469,
+    "intervention_barrier_protectant": 0.43106128386649756
+   },
+   "regimes_bulk": {
+    "iid_test": 0.6726798906492657,
+    "extrap": -5.907014608499175,
+    "tail_high": -6.166704419437631,
+    "tail_low": -0.9691809515773482,
+    "virtual_patient": -4.977387564796079,
+    "regime_switch_high_exposure_oxidative": -21.25923726941924,
+    "regime_switch_pore_forming": 0.875031444761347,
+    "regime_switch_cytotoxic": -9.061649083626298,
+    "intervention_antioxidant": 0.9416217192901998,
+    "intervention_barrier_protectant": -2.37492342473018
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.9626367601376634,
+    "r2_mean_non_iid": -2.2653648906507273,
+    "r2_worst": -23.091808436063065,
+    "worst_regime": "regime_switch_high_exposure_oxidative",
+    "r2_extrap": 0.7339493490952054,
+    "r2_tail_high": 0.5916399872337776,
+    "r2_tail_low": NaN,
+    "r2_virtual_patient": 0.7341258768101446,
+    "drop_delta_r2": 0.22868741104245804,
+    "headline_B": -0.651364065256532,
+    "spearman_mean_non_iid": 0.882753520506138,
+    "raw_spearman_mean": -0.874160326682462,
+    "raw_spearman_iid": -0.988132146602649,
+    "n_regimes_scored": 8,
+    "n_saturated": 1,
+    "saturated_regimes": [
+     "tail_low"
+    ],
+    "r2_bulk_mean_saturated": 0.9788529356928463
+   },
+   "regimes_r2": {
+    "iid_test": 0.9626367601376634,
+    "extrap": 0.7339493490952054,
+    "tail_high": 0.5916399872337776,
+    "tail_low": NaN,
+    "virtual_patient": 0.7341258768101446,
+    "regime_switch_high_exposure_oxidative": -23.091808436063065,
+    "regime_switch_pore_forming": 0.8538380610509843,
+    "regime_switch_cytotoxic": 0.44987058616362974,
+    "intervention_antioxidant": 0.9235802194347508,
+    "intervention_barrier_protectant": 0.6818852310687564
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9626367601376634,
+    "extrap": -2.981353829705436,
+    "tail_high": -4.46106695511267,
+    "tail_low": 0.9788529356928463,
+    "virtual_patient": -1.813123269546867,
+    "regime_switch_high_exposure_oxidative": -2.367649822545511,
+    "regime_switch_pore_forming": 0.8954698762422428,
+    "regime_switch_cytotoxic": -1.2750780711080245,
+    "intervention_antioxidant": 0.9870309497012287,
+    "intervention_barrier_protectant": -0.88704504540478
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.9598197430110963,
+    "r2_mean_non_iid": -2.0727162394884573,
+    "r2_worst": -21.123719611344228,
+    "worst_regime": "regime_switch_high_exposure_oxidative",
+    "r2_extrap": 0.33679468359836884,
+    "r2_tail_high": 0.22094212466801988,
+    "r2_tail_low": NaN,
+    "r2_virtual_patient": 0.8282684019054514,
+    "drop_delta_r2": 0.6230250594127275,
+    "headline_B": -0.5564482482386806,
+    "spearman_mean_non_iid": 0.8702821167655282,
+    "raw_spearman_mean": -0.864552791256178,
+    "raw_spearman_iid": -0.962835608607784,
+    "n_regimes_scored": 8,
+    "n_saturated": 1,
+    "saturated_regimes": [
+     "tail_low"
+    ],
+    "r2_bulk_mean_saturated": -0.42483994301032335
+   },
+   "regimes_r2": {
+    "iid_test": 0.9598197430110963,
+    "extrap": 0.33679468359836884,
+    "tail_high": 0.22094212466801988,
+    "tail_low": NaN,
+    "virtual_patient": 0.8282684019054514,
+    "regime_switch_high_exposure_oxidative": -21.123719611344228,
+    "regime_switch_pore_forming": 0.6999250938232267,
+    "regime_switch_cytotoxic": 0.8279666195333615,
+    "intervention_antioxidant": 0.8428818772457807,
+    "intervention_barrier_protectant": 0.7852108946623644
+   },
+   "regimes_bulk": {
+    "iid_test": 0.9598197430110963,
+    "extrap": -8.924632837231876,
+    "tail_high": -9.418471657584574,
+    "tail_low": -0.42483994301032335,
+    "virtual_patient": -0.8170333724853385,
+    "regime_switch_high_exposure_oxidative": -2.0925424557030534,
+    "regime_switch_pore_forming": 0.785396476642275,
+    "regime_switch_cytotoxic": 0.2885503636883391,
+    "intervention_antioxidant": 0.9733357931444441,
+    "intervention_barrier_protectant": -0.2741210299541761
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.676653094385525,
+  "r2_mean_non_iid": -20.19616978955282,
+  "r2_worst": -163.27078280600597,
+  "worst_regime": "regime_switch_high_exposure_oxidative",
+  "r2_extrap": 0.5604121418579497,
+  "r2_tail_high": 0.4646595643532716,
+  "r2_tail_low": NaN,
+  "r2_virtual_patient": 0.4504553962594666,
+  "drop_delta_r2": 0.11624095252757527,
+  "headline_B": -9.759758347583647,
+  "spearman_mean_non_iid": 0.7770113505553953,
+  "raw_spearman_mean": 0.8278516669254751,
+  "raw_spearman_iid": 0.902371107090634,
+  "n_regimes_scored": 8,
+  "n_saturated": 1,
+  "saturated_regimes": [
+   "tail_low"
+  ],
+  "r2_bulk_mean_saturated": -0.6953816160915833
+ },
+ "auxiliary": {
+  "auc_pct": {
+   "orientation": -1.0,
+   "spearman_cal": 0.948529348867501,
+   "spearman_all": 0.9622926890967993,
+   "spearman_iid": 0.9439667128987518,
+   "spearman_noniid": 0.9632726561205122,
+   "r2_iso_all": -0.00037893141341416303
+  },
+  "recovery_pct": {
+   "orientation": -1.0,
+   "spearman_cal": 0.8929163199715663,
+   "spearman_all": 0.9246148079551049,
+   "spearman_iid": 0.8885225473042965,
+   "spearman_noniid": 0.9318120525613207,
+   "r2_iso_all": 0.8582716075450915
+  },
+  "base_teer": {
+   "orientation": -1.0,
+   "spearman_cal": 0.03309074757224009,
+   "spearman_all": 0.006608057886309332,
+   "spearman_iid": 0.05246827250824172,
+   "spearman_noniid": -0.022858469064254847,
+   "r2_iso_all": -0.22305962792653222
+  },
+  "ros_24h": {
+   "orientation": 1.0,
+   "spearman_cal": 0.8614070816047928,
+   "spearman_all": 0.8617214823719674,
+   "spearman_iid": 0.8521559005064954,
+   "spearman_noniid": 0.8545399046603473,
+   "r2_iso_all": 0.1038386821968158
+  }
+ },
+ "decisions": {
+  "severe_disruption_nadir_lt_50": {
+   "auroc_all": 0.011803430467105929,
+   "auroc_iid": 0.0058998778998779,
+   "prevalence": 0.5136363636363637
+  },
+  "extreme_top_decile": {
+   "auroc_all": 0.8375675951433528,
+   "auroc_iid": 0.6799719887955182,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2640,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.676653094385525,
+  "evolved_r2": 0.8734183862470464,
+  "gate_delta": 0.06561792066336662
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "target_label": "logit neuron-lineage probability",
+ "raw_label": "",
+ "decision_threshold_raw_p90": 1.0,
+ "iid_split": {
+  "n_train": 1760,
+  "n_dev": 480,
+  "n_test": 960
+ },
+ "aux_links": {},
+ "task": "regression",
+ "n_lib": 3200,
+ "n_bench": 1920,
+ "index": 8,
+ "slug": "neural_stem_cell",
+ "regimes": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_notch_high": {
+   "kind": "regime_switch",
+   "description": "persistent Notch signalling: high Notch and BMP4, astrocytic TF bias, lateral inhibition",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_neurogenic_tf_expression": {
+   "kind": "regime_switch",
+   "description": "forced neurogenic TF expression: high Neurog2/NeuroD1 dosage with low Notch/BMP",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_oligodendroglial_bias": {
+   "kind": "regime_switch",
+   "description": "ventral/oligodendroglial bias: high Shh and oligo TF, low Notch and Wnt",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_notch_inhibition": {
+   "kind": "intervention",
+   "description": "gamma-secretase inhibition: Notch blocked, neurogenic drive high",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_pro_neurogenic_cocktail": {
+   "kind": "intervention",
+   "description": "pro-neurogenic cocktail: Wnt/FGF high, BMP/Notch low, neurogenic TF elevated",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 960,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "a_prob",
+  "act_a",
+  "act_n",
+  "act_o",
+  "o_prob",
+  "p_prob"
+ ],
+ "decision_names": [
+  "extreme_top_decile",
+  "neuron_committed"
+ ],
+ "feature_dim": 15,
+ "n_total": 2880,
+ "protocol_regime": false
+}

@@ -1,0 +1,93 @@
+{
+ "target_label": "beta-cell secretion fitness",
+ "raw_label": "",
+ "decision_threshold_raw_p90": 45.36657132804807,
+ "iid_split": {
+  "n_train": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "aux_links": {},
+ "task": "regression",
+ "n_lib": 2400,
+ "n_bench": 1920,
+ "index": 6,
+ "slug": "beta_cell",
+ "regimes": {
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-40 % of the span beyond min/max), rest uniform",
+   "n": 400,
+   "n_dropped": 0
+  },
+  "tail_high": {
+   "kind": "high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (top of the library range up to 1.25x max, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "tail_low": {
+   "kind": "low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (1.25x below min up to the bottom of the library range, capped by the generative support), rest uniform",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its library range expanded by 10 % on both sides",
+   "n": 240,
+   "n_dropped": 0
+  },
+  "regime_switch_low_atp_metabolism": {
+   "kind": "regime_switch",
+   "description": "metabolic failure: low max ATP/ADP, high K_ATP ATP sensitivity, low glucokinase",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_katp_gain_of_function": {
+   "kind": "regime_switch",
+   "description": "K_ATP gain-of-function (neonatal diabetes-like): high K_ATP conductance and low ATP sensitivity",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "regime_switch_gck_loss": {
+   "kind": "regime_switch",
+   "description": "glucokinase loss: high Km, weak ATP response at stimulatory glucose",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_sulfonylurea": {
+   "kind": "intervention",
+   "description": "sulfonylurea: K_ATP closed pharmacologically, exocytosis pool repleted",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "intervention_incretin": {
+   "kind": "intervention",
+   "description": "incretin / GLP-1 potentiation: high amplification of exocytosis, high RRP and reserve recruitment",
+   "n": 160,
+   "n_dropped": 0
+  },
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": 720,
+   "n_dropped": 0
+  }
+ },
+ "aux_names": [
+  "atp_stim",
+  "basal_rate",
+  "cv",
+  "period",
+  "responder",
+  "vstd"
+ ],
+ "decision_names": [
+  "extreme_top_decile",
+  "responder"
+ ],
+ "feature_dim": 14,
+ "n_total": 2640,
+ "protocol_regime": false
+}

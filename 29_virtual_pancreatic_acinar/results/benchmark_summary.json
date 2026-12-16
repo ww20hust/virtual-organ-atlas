@@ -1,0 +1,503 @@
+{
+ "headline": {
+  "B": 0.8932504740597125,
+  "r2_iid": 0.9553391906016163,
+  "r2_mean_non_iid": 0.8311617575178087,
+  "r2_extrap": 0.9392434949370976,
+  "r2_worst": 0.23903929981084493,
+  "worst_regime": "regime_switch_hyperstimulation",
+  "aux_best_spearman": 0.9856697024461755,
+  "prior_B": 0.31158213024285164,
+  "prior_r2_iid": 0.44346439687066364,
+  "prior_r2_extrap": 0.177530875962988,
+  "baselines_B": {
+   "ridge_linear": 0.17956837813284915,
+   "hist_gb": 0.820815496535618,
+   "mlp": 0.669692222318663
+  },
+  "baselines_r2_extrap": {
+   "ridge_linear": -0.014832736408595837,
+   "hist_gb": 0.40290251445558367,
+   "mlp": 0.4852415105073187
+  },
+  "baselines_r2_iid": {
+   "ridge_linear": 0.5052297027804166,
+   "hist_gb": 0.942072238759643,
+   "mlp": 0.869530567496216
+  }
+ },
+ "tier": "A",
+ "gate": {
+  "delta_mean": 0.3953771424016229,
+  "ci_low": 0.3517765664143818,
+  "ci_high": 0.4432428121190521,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.7894160583941606,
+  "significant": true,
+  "n": 2740,
+  "n_saturated_excluded": 0
+ },
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 100,
+  "leakage_delta": -0.4169077704900662,
+  "leakage_flag": false
+ },
+ "tier_criteria": {
+  "improved": true,
+  "probes_ok": true,
+  "b_ok": true,
+  "headline_B": 0.8932504740597125,
+  "worst_ok": true,
+  "worst_r2": 0.23903929981084493,
+  "extrap_ok": true,
+  "aux_ok": true,
+  "headline_gate": 0.6,
+  "worst_gate": 0.0,
+  "extrap_gate": 0.6,
+  "aux_gate": 0.6
+ },
+ "regimes": {
+  "iid_test": {
+   "r2": 0.9553391906016163,
+   "rmse": 0.1190341226595381,
+   "mae": 0.08483284734185645,
+   "spearman": 0.9853382883326035,
+   "raw_spearman": 0.9853382883326035,
+   "coverage90": 0.9013888888888889,
+   "width90": null,
+   "n": 720,
+   "kind": "iid_test",
+   "saturated": false,
+   "r2_bulk": 0.9553391906016163,
+   "y_sd": 0.5632590528063216
+  },
+  "extrap": {
+   "r2": 0.9392434949370976,
+   "rmse": 0.3443213462236924,
+   "mae": 0.21418516278473157,
+   "spearman": 0.9817059365912081,
+   "raw_spearman": 0.9817059365912081,
+   "coverage90": 0.5925,
+   "width90": null,
+   "n": 400,
+   "kind": "extrap",
+   "saturated": false,
+   "r2_bulk": 0.6263099500457059,
+   "y_sd": 1.3969071999635814
+  },
+  "tail_high": {
+   "r2": 0.945209890114715,
+   "rmse": 0.11238732598432016,
+   "mae": 0.0886968977996007,
+   "spearman": 0.9783694161356968,
+   "raw_spearman": 0.9783694161356968,
+   "coverage90": 0.9,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_high",
+   "saturated": false,
+   "r2_bulk": 0.9601876039782498,
+   "y_sd": 0.480138191721312
+  },
+  "tail_low": {
+   "r2": 0.9520302823682891,
+   "rmse": 0.22945074914502925,
+   "mae": 0.1613580753476051,
+   "spearman": 0.987632597788156,
+   "raw_spearman": 0.987632597788156,
+   "coverage90": 0.6875,
+   "width90": null,
+   "n": 240,
+   "kind": "tail_low",
+   "saturated": false,
+   "r2_bulk": 0.8340556008599578,
+   "y_sd": 1.0476251092618774
+  },
+  "virtual_patient": {
+   "r2": 0.9642733856077262,
+   "rmse": 0.1362478971098734,
+   "mae": 0.10369282097346903,
+   "spearman": 0.9852931474504766,
+   "raw_spearman": 0.9852931474504766,
+   "coverage90": 0.8291666666666667,
+   "width90": null,
+   "n": 240,
+   "kind": "virtual_patient",
+   "saturated": false,
+   "r2_bulk": 0.9414882274328161,
+   "y_sd": 0.7208316989252821
+  },
+  "regime_switch_pancreatitis": {
+   "r2": 0.7947089207565986,
+   "rmse": 0.15113526683011352,
+   "mae": 0.10173222441602729,
+   "spearman": 0.954305174028005,
+   "raw_spearman": 0.954305174028005,
+   "coverage90": 0.8277777777777777,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9280028553203508,
+   "y_sd": 0.33356523277082756
+  },
+  "regime_switch_cftr_loss": {
+   "r2": 0.9166384312222374,
+   "rmse": 0.10546545317747648,
+   "mae": 0.08565694627795517,
+   "spearman": 0.9823780569359136,
+   "raw_spearman": 0.9823780569359136,
+   "coverage90": 0.9,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.9649406318196831,
+   "y_sd": 0.365281168677512
+  },
+  "regime_switch_hyperstimulation": {
+   "r2": 0.23903929981084493,
+   "rmse": 0.3139632076842479,
+   "mae": 0.24568399076699804,
+   "spearman": 0.9754169367367306,
+   "raw_spearman": 0.9754169367367306,
+   "coverage90": 0.48333333333333334,
+   "width90": null,
+   "n": 180,
+   "kind": "regime_switch",
+   "saturated": false,
+   "r2_bulk": 0.6893000710115574,
+   "y_sd": 0.359913091013352
+  },
+  "intervention_secretagogue": {
+   "r2": 0.7829918344378111,
+   "rmse": 0.05290522774692828,
+   "mae": 0.045428292714120765,
+   "spearman": 0.9564410424190047,
+   "raw_spearman": 0.9564410424190047,
+   "coverage90": 1.0,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.9911777204406216,
+   "y_sd": 0.1135691957781028
+  },
+  "intervention_antioxidant_cck_antagonist": {
+   "r2": 0.9463202784049589,
+   "rmse": 0.09666201629269815,
+   "mae": 0.07606723390399148,
+   "spearman": 0.9795384631212898,
+   "raw_spearman": 0.9795384631212898,
+   "coverage90": 0.9444444444444444,
+   "width90": null,
+   "n": 180,
+   "kind": "intervention",
+   "saturated": false,
+   "r2_bulk": 0.970549319187681,
+   "y_sd": 0.4172061700450079
+  }
+ },
+ "regime_descriptions": {
+  "iid_test": {
+   "kind": "iid_test",
+   "description": "random 30 % tail of the organ's original perturbation library (the old held-out split)",
+   "n": null
+  },
+  "extrap": {
+   "kind": "extrap",
+   "description": "held-out corner: 4-6 axes pushed jointly outside the library range (5-45 % of the span beyond min/max), rest uniform",
+   "n": 400
+  },
+  "tail_high": {
+   "kind": "tail_high",
+   "description": "rare high state: 2-4 axes pushed to the upper extreme (from the 93rd percentile up to 1.25x max), rest uniform",
+   "n": 240
+  },
+  "tail_low": {
+   "kind": "tail_low",
+   "description": "rare low state: 2-4 axes pushed to the lower extreme (from 1.25x below min up to the 7th percentile), rest uniform",
+   "n": 240
+  },
+  "virtual_patient": {
+   "kind": "virtual_patient",
+   "description": "wide-shift stress test: every axis uniform over its range expanded by 10 % on both sides",
+   "n": 240
+  },
+  "regime_switch_pancreatitis": {
+   "kind": "regime_switch",
+   "description": "acute pancreatitis: supramaximal CCK, premature trypsin, cathepsin B, NF-κB, autophagy failure",
+   "n": 180
+  },
+  "regime_switch_cftr_loss": {
+   "kind": "regime_switch",
+   "description": "CFTR-related ductal obstruction: low CFTR and HCO3-, low secretin response, viscous flush",
+   "n": 180
+  },
+  "regime_switch_hyperstimulation": {
+   "kind": "regime_switch",
+   "description": "secretin-CCK hyperstimulation: high ACh and secretin, high IP3R, zymogen depleted",
+   "n": 180
+  },
+  "intervention_secretagogue": {
+   "kind": "intervention",
+   "description": "physiological secretagogue: moderate ACh/secretin, replete zymogen, robust flush",
+   "n": 180
+  },
+  "intervention_antioxidant_cck_antagonist": {
+   "kind": "intervention",
+   "description": "CCK-receptor blockade: CCK suppressed, trypsin low, autophagy repleted",
+   "n": 180
+  }
+ },
+ "prior_regimes": {
+  "iid_test": {
+   "r2": 0.44346439687066364,
+   "spearman": 0.7457179701349732,
+   "r2_bulk": 0.4434643968706635
+  },
+  "extrap": {
+   "r2": 0.177530875962988,
+   "spearman": 0.7355093691590455,
+   "r2_bulk": -4.058693348622532
+  },
+  "tail_high": {
+   "r2": 0.3819684773434203,
+   "spearman": 0.7315300612857862,
+   "r2_bulk": 0.5509168390892873
+  },
+  "tail_low": {
+   "r2": 0.032881732053370194,
+   "spearman": 0.6376751332488412,
+   "r2_bulk": -2.3456077666312907
+  },
+  "virtual_patient": {
+   "r2": 0.5099144977342926,
+   "spearman": 0.7463150401916699,
+   "r2_bulk": 0.19735547476766901
+  },
+  "regime_switch_pancreatitis": {
+   "r2": -0.5305023429911089,
+   "spearman": 0.7547866703704846,
+   "r2_bulk": 0.4632411743024396
+  },
+  "regime_switch_cftr_loss": {
+   "r2": 0.6229257699249148,
+   "spearman": 0.8418757780589936,
+   "r2_bulk": 0.84141392181863
+  },
+  "regime_switch_hyperstimulation": {
+   "r2": 0.42574455123404564,
+   "spearman": 0.6870767616284453,
+   "r2_bulk": 0.7655317454522192
+  },
+  "intervention_secretagogue": {
+   "r2": -0.6507947405678558,
+   "spearman": 0.7189069621490375,
+   "r2_bulk": 0.9328883654736593
+  },
+  "intervention_antioxidant_cck_antagonist": {
+   "r2": 0.6476299518412899,
+   "spearman": 0.8201137895202527,
+   "r2_bulk": 0.8066767578559435
+  }
+ },
+ "baselines": {
+  "ridge_linear": {
+   "summary": {
+    "r2_iid": 0.5052297027804166,
+    "r2_mean_non_iid": -0.14609294651471824,
+    "r2_worst": -1.506691866239822,
+    "worst_regime": "intervention_secretagogue",
+    "r2_extrap": -0.014832736408595837,
+    "r2_tail_high": 0.3844733031429579,
+    "r2_tail_low": -0.15847388475557445,
+    "r2_virtual_patient": 0.45319547197147936,
+    "drop_delta_r2": 0.5200624391890124,
+    "headline_B": 0.17956837813284915,
+    "spearman_mean_non_iid": 0.7404828543185243,
+    "raw_spearman_mean": 0.7442542341766641,
+    "raw_spearman_iid": 0.778196652899922,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.5052297027804166,
+    "extrap": -0.014832736408595837,
+    "tail_high": 0.3844733031429579,
+    "tail_low": -0.15847388475557445,
+    "virtual_patient": 0.45319547197147936,
+    "regime_switch_pancreatitis": -0.2585593065098042,
+    "regime_switch_cftr_loss": 0.7142030815061629,
+    "regime_switch_hyperstimulation": -1.2797143909442994,
+    "intervention_secretagogue": -1.506691866239822,
+    "intervention_antioxidant_cck_antagonist": 0.35156380960503164
+   },
+   "regimes_bulk": {
+    "iid_test": 0.5052297027804165,
+    "extrap": -5.241848433696999,
+    "tail_high": 0.5527369324766793,
+    "tail_low": -3.0075752415542807,
+    "virtual_patient": 0.10446308090054446,
+    "regime_switch_pancreatitis": 0.558613667906771,
+    "regime_switch_cftr_loss": 0.879802413304051,
+    "regime_switch_hyperstimulation": 0.06919358752132976,
+    "intervention_secretagogue": 0.8980926069952408,
+    "intervention_antioxidant_cck_antagonist": 0.6442439211114961
+   }
+  },
+  "hist_gb": {
+   "summary": {
+    "r2_iid": 0.942072238759643,
+    "r2_mean_non_iid": 0.699558754311593,
+    "r2_worst": 0.34859983923404336,
+    "worst_regime": "intervention_secretagogue",
+    "r2_extrap": 0.40290251445558367,
+    "r2_tail_high": 0.9149106221709761,
+    "r2_tail_low": 0.5727506951527677,
+    "r2_virtual_patient": 0.8486800092135536,
+    "drop_delta_r2": 0.5391697243040593,
+    "headline_B": 0.820815496535618,
+    "spearman_mean_non_iid": 0.9265569549638459,
+    "raw_spearman_mean": 0.9323338696126713,
+    "raw_spearman_iid": 0.984326101452099,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.942072238759643,
+    "extrap": 0.40290251445558367,
+    "tail_high": 0.9149106221709761,
+    "tail_low": 0.5727506951527677,
+    "virtual_patient": 0.8486800092135536,
+    "regime_switch_pancreatitis": 0.6128915424461288,
+    "regime_switch_cftr_loss": 0.8093057073538649,
+    "regime_switch_hyperstimulation": 0.895970915622269,
+    "intervention_secretagogue": 0.34859983923404336,
+    "intervention_antioxidant_cck_antagonist": 0.8900169431551501
+   },
+   "regimes_bulk": {
+    "iid_test": 0.942072238759643,
+    "extrap": -2.6725185059553067,
+    "tail_high": 0.9381711039735795,
+    "tail_low": -0.47800805750429864,
+    "virtual_patient": 0.7521735256369637,
+    "regime_switch_pancreatitis": 0.8642381162983839,
+    "regime_switch_cftr_loss": 0.9197997168984494,
+    "regime_switch_hyperstimulation": 0.9575249692646949,
+    "intervention_secretagogue": 0.9735178890231463,
+    "intervention_antioxidant_cck_antagonist": 0.9396592268801923
+   }
+  },
+  "mlp": {
+   "summary": {
+    "r2_iid": 0.869530567496216,
+    "r2_mean_non_iid": 0.4698538771411098,
+    "r2_worst": -1.1857722762230685,
+    "worst_regime": "intervention_secretagogue",
+    "r2_extrap": 0.4852415105073187,
+    "r2_tail_high": 0.7597542404640955,
+    "r2_tail_low": 0.5510370354208953,
+    "r2_virtual_patient": 0.8567083185064972,
+    "drop_delta_r2": 0.38428905698889737,
+    "headline_B": 0.669692222318663,
+    "spearman_mean_non_iid": 0.8603808448935264,
+    "raw_spearman_mean": 0.8697767118585553,
+    "raw_spearman_iid": 0.9543395145438166,
+    "n_regimes_scored": 9,
+    "n_saturated": 0,
+    "saturated_regimes": [],
+    "r2_bulk_mean_saturated": null
+   },
+   "regimes_r2": {
+    "iid_test": 0.869530567496216,
+    "extrap": 0.4852415105073187,
+    "tail_high": 0.7597542404640955,
+    "tail_low": 0.5510370354208953,
+    "virtual_patient": 0.8567083185064972,
+    "regime_switch_pancreatitis": 0.5464385367202862,
+    "regime_switch_cftr_loss": 0.8419406007549549,
+    "regime_switch_hyperstimulation": 0.6455788482537044,
+    "intervention_secretagogue": -1.1857722762230685,
+    "intervention_antioxidant_cck_antagonist": 0.727758079865304
+   },
+   "regimes_bulk": {
+    "iid_test": 0.8695305674962159,
+    "extrap": -2.166082799755563,
+    "tail_high": 0.8254290903738737,
+    "tail_low": -0.5531233676464395,
+    "virtual_patient": 0.7653220037516244,
+    "regime_switch_pancreatitis": 0.8409325411838977,
+    "regime_switch_cftr_loss": 0.9335249713538265,
+    "regime_switch_hyperstimulation": 0.8552899950651809,
+    "intervention_secretagogue": 0.9111393157763331,
+    "intervention_antioxidant_cck_antagonist": 0.850638012728433
+   }
+  }
+ },
+ "prior": {
+  "r2_iid": 0.44346439687066364,
+  "r2_mean_non_iid": 0.17969986361503965,
+  "r2_worst": -0.6507947405678558,
+  "worst_regime": "intervention_secretagogue",
+  "r2_extrap": 0.177530875962988,
+  "r2_tail_high": 0.3819684773434203,
+  "r2_tail_low": 0.032881732053370194,
+  "r2_virtual_patient": 0.5099144977342926,
+  "drop_delta_r2": 0.26593352090767564,
+  "headline_B": 0.31158213024285164,
+  "spearman_mean_non_iid": 0.7415321739569508,
+  "raw_spearman_mean": 0.741950753574753,
+  "raw_spearman_iid": 0.7457179701349732,
+  "n_regimes_scored": 9,
+  "n_saturated": 0,
+  "saturated_regimes": [],
+  "r2_bulk_mean_saturated": null
+ },
+ "auxiliary": {
+  "ca_amp": {
+   "orientation": 1.0,
+   "spearman_cal": 0.6948385980457455,
+   "spearman_all": 0.441373571512911,
+   "spearman_iid": 0.7164615158079651,
+   "spearman_noniid": 0.3790890355596241,
+   "r2_iso_all": -0.086724585920116
+  },
+  "try_load": {
+   "orientation": -1.0,
+   "spearman_cal": 0.2513930803445681,
+   "spearman_all": 0.26335035090190295,
+   "spearman_iid": 0.20307266539223004,
+   "spearman_noniid": 0.2746769754234052,
+   "r2_iso_all": 0.047852507179534265
+  },
+  "enzyme": {
+   "orientation": 1.0,
+   "spearman_cal": 0.9839365857606546,
+   "spearman_all": 0.9856697024461755,
+   "spearman_iid": 0.9853382883326035,
+   "spearman_noniid": 0.9859811947416112,
+   "r2_iso_all": 0.9719525244743499
+  }
+ },
+ "decisions": {
+  "extreme_top_decile": {
+   "auroc_all": 0.9962837657840056,
+   "auroc_iid": 0.9934485485146278,
+   "prevalence": 0.1
+  }
+ },
+ "protocols": null,
+ "n_benchmark": 2740,
+ "n_regimes": 10,
+ "library_iid": {
+  "baseline_r2": 0.44346439687066364,
+  "evolved_r2": 0.9553391906016163,
+  "gate_delta": 0.16239778637481075
+ }
+}

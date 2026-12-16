@@ -1,48 +1,49 @@
 {
  "baseline": {
-  "score": 0.6372907672683052,
-  "r2": 0.6372907672683052,
-  "rmse": 0.7082009409658093,
-  "mae": 0.530234575101505,
+  "score": 0.6178088512402058,
+  "r2": 0.6178088512402058,
+  "rmse": 0.7269717031602594,
+  "mae": 0.5333110587591514,
   "n_calibration": 1650,
   "n_dev": 450,
   "n_test": 900
  },
  "evolved": {
-  "score": 0.7560426863453816,
-  "r2": 0.7560426863453816,
-  "rmse": 0.580810040406201,
-  "mae": 0.4427630589306988,
-  "n_genes": 7,
-  "origin": "gen37:prune:t_cell_n x frac_agdown"
+  "score": 0.752374996076993,
+  "r2": 0.752374996076993,
+  "rmse": 0.5851597448161872,
+  "mae": 0.449443620679513,
+  "n_genes": 8,
+  "origin": "gen9:verifier_sweep:suppressive stroma x exclusion (tgfb x (1 - T/(T+40)))"
  },
  "gate": {
-  "delta_mean": 0.16420826974820496,
-  "delta_median": 0.02271175166353276,
-  "ci_low": 0.12508374598323718,
-  "ci_high": 0.20631476625788264,
+  "delta_mean": 0.18607593024238298,
+  "delta_median": 0.01855545201063528,
+  "ci_low": 0.1405348055063829,
+  "ci_high": 0.23337739664956644,
   "p_one_sided": 0.0,
-  "frac_improved": 0.5722222222222222,
+  "frac_improved": 0.5522222222222222,
   "significant": true,
   "n": 900
  },
- "tier": "A",
+ "tier": "D",
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.6245600335000279,
+  "leakage_delta": -0.6193996761900837,
   "leakage_flag": false
  },
  "active_interactions": [
   "t_cell_n x pdl1_base",
+  "pd1_block x exhaustion_rate",
   "pd1_block x frac_agdown",
-  "checkpoint brake (pdl1_base x (1 - pd1_block))",
-  "brake : recognition ratio",
   "peak killing hinge: T x avidity x ag x mhc",
   "PD-1 blockade diminishing returns (block x T / (T + 20))",
-  "T-cell pressure x antigen heterogeneity (T x ag x frac_agdown)"
+  "suppressive stroma x exclusion (tgfb x (1 - T/(T+40)))",
+  "T-cell pressure x antigen heterogeneity (T x ag x frac_agdown)",
+  "ratio_power[frac_agdown/pd1_block]"
  ],
- "niche_spearman": 0.9529914529914529,
+ "niche_spearman": 0.9432234432234432,
  "training": {
   "train": 1650,
   "dev": 450,

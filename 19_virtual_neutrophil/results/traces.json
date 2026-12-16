@@ -214,2162 +214,2042 @@
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 46,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 47,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 48,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 49,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 50,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 51,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 52,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 53,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 54,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 55,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 56,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 57,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 58,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 59,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 60,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 61,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 62,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 63,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 64,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 65,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 66,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 67,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 68,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 69,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 70,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 71,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 72,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 73,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 74,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 75,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 76,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 77,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 78,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 79,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 80,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 81,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 82,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 83,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 84,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 85,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 86,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 87,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 88,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 89,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 90,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 91,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 92,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 93,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 94,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 95,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 96,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 97,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 98,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 99,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 100,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 101,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 102,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 103,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 104,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 105,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 106,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 107,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 108,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 109,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 110,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 111,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 112,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 113,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 114,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 115,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 116,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 117,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 118,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 119,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   },
   {
    "gen": 120,
-   "best_dev_fitness": 0.9554183977683997,
-   "best_dev_score": 0.9704183977683997,
-   "best_dev_split_score": 0.9740600293819677,
-   "n_genes": 5,
+   "best_dev_fitness": 0.9659987766323084,
+   "best_dev_score": 0.9779987766323084,
+   "best_dev_split_score": 0.9821680859006181,
+   "n_genes": 4,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
    "origin": "resume: architecture from the previous pass, refitted",
    "active_interactions": [
-    "bacteria x NOX2",
+    "log killing (phagocytosis + HOCl + NETs)",
     "log recruitment (chemotaxis x actin)",
-    "phagocytosis Hill (opsonised bacteria x integrin)",
-    "HOCl production (MPO Hill)",
-    "logit NETosis"
+    "chemotaxis Hill (CXCL8 + C5a on CXCR2)",
+    "log(1 + bacteria)"
    ]
   }
  ]

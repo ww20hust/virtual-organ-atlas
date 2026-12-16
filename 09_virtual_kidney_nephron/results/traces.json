@@ -214,10 +214,10 @@
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
@@ -227,16 +227,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
@@ -246,16 +248,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
@@ -265,16 +269,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
@@ -284,16 +290,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
@@ -303,16 +311,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
@@ -322,16 +332,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
@@ -341,16 +353,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
@@ -360,16 +374,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
@@ -379,16 +395,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
@@ -398,16 +416,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
@@ -417,16 +437,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
@@ -436,16 +458,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
@@ -455,16 +479,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
@@ -474,16 +500,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
@@ -493,16 +521,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
@@ -512,16 +542,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
@@ -531,16 +563,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
@@ -550,16 +584,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
@@ -569,16 +605,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
@@ -588,16 +626,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
@@ -607,16 +647,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
@@ -626,16 +668,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
@@ -645,16 +689,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
@@ -664,16 +710,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
@@ -683,16 +731,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
@@ -702,16 +752,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
@@ -721,16 +773,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
@@ -740,16 +794,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
@@ -759,16 +815,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
@@ -778,16 +836,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
@@ -797,16 +857,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
@@ -816,16 +878,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
@@ -835,16 +899,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
@@ -854,16 +920,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
@@ -873,16 +941,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
@@ -892,16 +962,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
@@ -911,16 +983,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
@@ -930,16 +1004,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
@@ -949,16 +1025,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
@@ -968,16 +1046,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
@@ -987,16 +1067,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
@@ -1006,16 +1088,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
@@ -1025,16 +1109,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
@@ -1044,16 +1130,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
@@ -1063,16 +1151,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 46,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
@@ -1082,16 +1172,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 47,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
@@ -1101,16 +1193,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 48,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
@@ -1120,16 +1214,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 49,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
@@ -1139,16 +1235,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 50,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
@@ -1158,16 +1256,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 51,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
@@ -1177,16 +1277,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 52,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
@@ -1196,16 +1298,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 53,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
@@ -1215,16 +1319,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 54,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
@@ -1234,16 +1340,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 55,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
@@ -1253,16 +1361,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 56,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
@@ -1272,16 +1382,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 57,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
@@ -1291,16 +1403,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 58,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
@@ -1310,16 +1424,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 59,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
@@ -1329,16 +1445,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 60,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
@@ -1348,16 +1466,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 61,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
@@ -1367,16 +1487,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 62,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
@@ -1386,16 +1508,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 63,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
@@ -1405,16 +1529,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 64,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
@@ -1424,16 +1550,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 65,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
@@ -1443,16 +1571,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 66,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
@@ -1462,16 +1592,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 67,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
@@ -1481,16 +1613,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 68,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
@@ -1500,16 +1634,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 69,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
@@ -1519,16 +1655,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 70,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
@@ -1538,16 +1676,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 71,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
@@ -1557,16 +1697,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 72,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
@@ -1576,16 +1718,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 73,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
@@ -1595,16 +1739,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 74,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
@@ -1614,16 +1760,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 75,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
@@ -1633,16 +1781,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 76,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
@@ -1652,16 +1802,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 77,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
@@ -1671,16 +1823,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 78,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
@@ -1690,16 +1844,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 79,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
@@ -1709,16 +1865,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 80,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
@@ -1728,16 +1886,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 81,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
@@ -1747,16 +1907,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 82,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
@@ -1766,16 +1928,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 83,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
@@ -1785,16 +1949,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 84,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
@@ -1804,16 +1970,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 85,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
@@ -1823,16 +1991,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 86,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
@@ -1842,16 +2012,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 87,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
@@ -1861,16 +2033,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 88,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
@@ -1880,16 +2054,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 89,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
@@ -1899,16 +2075,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 90,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
@@ -1918,16 +2096,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 91,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
@@ -1937,16 +2117,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 92,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
@@ -1956,16 +2138,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 93,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
@@ -1975,16 +2159,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 94,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
@@ -1994,16 +2180,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 95,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
@@ -2013,16 +2201,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 96,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
@@ -2032,16 +2222,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 97,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
@@ -2051,16 +2243,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 98,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
@@ -2070,16 +2264,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 99,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
@@ -2089,16 +2285,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 100,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
@@ -2108,16 +2306,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 101,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
@@ -2127,16 +2327,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 102,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
@@ -2146,16 +2348,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 103,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
@@ -2165,16 +2369,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 104,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
@@ -2184,16 +2390,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 105,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
@@ -2203,16 +2411,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 106,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
@@ -2222,16 +2432,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 107,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
@@ -2241,16 +2453,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 108,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
@@ -2260,16 +2474,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 109,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
@@ -2279,16 +2495,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 110,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
@@ -2298,16 +2516,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 111,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
@@ -2317,16 +2537,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 112,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
@@ -2336,16 +2558,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 113,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
@@ -2355,16 +2579,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 114,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
@@ -2374,16 +2600,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 115,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
@@ -2393,16 +2621,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 116,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
@@ -2412,16 +2642,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 117,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
@@ -2431,16 +2663,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 118,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
@@ -2450,16 +2684,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 119,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
@@ -2469,16 +2705,18 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   },
   {
    "gen": 120,
-   "best_dev_fitness": 0.9627709074529454,
-   "best_dev_score": 0.9807709074529454,
-   "best_dev_split_score": 0.9813170727644552,
-   "n_genes": 6,
+   "best_dev_fitness": 0.9522922200022074,
+   "best_dev_score": 0.9762922200022074,
+   "best_dev_split_score": 0.9762418576959663,
+   "n_genes": 8,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
@@ -2488,8 +2726,10 @@
     "aff_tone x renin",
     "square[MAP - 100]",
     "log reabsorption fraction (log reabs / (1 - reabs))",
-    "log Kf x nephron mass (log Kf_e)",
-    "log sigmoid flow gate"
+    "log sigmoid flow gate",
+    "log(Kf x nephron mass) x log(P_uf)",
+    "log(GFR) x log(1 - reabsorption)",
+    "ratio_power[kf/efferent_tone]"
    ]
   }
  ]

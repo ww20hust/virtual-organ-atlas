@@ -1,0 +1,48 @@
+{
+ "baseline": {
+  "score": 0.6206678711615201,
+  "r2": 0.6206678711615201,
+  "rmse": 0.6863558304827515,
+  "mae": 0.5579675811068863,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9760749262961781,
+  "r2": 0.9760749262961781,
+  "rmse": 0.1723717755967329,
+  "mae": 0.13896732226214514,
+  "n_genes": 3,
+  "origin": "resume: architecture from the previous pass, refitted"
+ },
+ "gate": {
+  "delta_mean": 0.4413722970152972,
+  "delta_median": 0.21925902237751646,
+  "ci_low": 0.39789895181556784,
+  "ci_high": 0.4887346780387954,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.8819444444444444,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.6295723988128445,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "prestin electromotility drive (receptor voltage Hill)",
+  "logit prestin motor",
+  "log MET current"
+ ],
+ "spearman_all": 0.8644148827109172,
+ "spearman_test": 0.8682322239561934,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

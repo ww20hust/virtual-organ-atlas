@@ -1,0 +1,51 @@
+{
+ "baseline": {
+  "score": 0.7784325684862399,
+  "r2": 0.7784325684862399,
+  "rmse": 0.45103910266065017,
+  "mae": 0.35181460657552033,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9373194979104947,
+  "r2": 0.9373194979104947,
+  "rmse": 0.2398984633862291,
+  "mae": 0.18359469798894057,
+  "n_genes": 6,
+  "origin": "gen37:prune:square[log uptake] (Hill curvature)"
+ },
+ "gate": {
+  "delta_mean": 0.1458849993938506,
+  "delta_median": 0.0474552011123709,
+  "ci_low": 0.12261765714710915,
+  "ci_high": 0.16921524052732675,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.7263888888888889,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.6074847758186642,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "log iodide uptake (NIS x iodide Hill)",
+  "intrathyroidal iodide load (iodide / (0.55 + 0.225 NIS))",
+  "log TPO effective activity",
+  "log DUOX H2O2",
+  "TPO x DUOX (organification enzyme pair)",
+  "T4 x deiodinase fraction (T3 yield)"
+ ],
+ "spearman_all": 0.988472939839052,
+ "spearman_test": 0.9872514221670953,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

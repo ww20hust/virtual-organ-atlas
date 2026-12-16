@@ -1,0 +1,2376 @@
+{
+ "curves": {
+  "BPG_sens = 0.4": {
+   "x": [
+    25.0,
+    28.3871,
+    31.7742,
+    35.1613,
+    38.5484,
+    41.9355,
+    45.3226,
+    48.7097,
+    52.0968,
+    55.4839,
+    58.871,
+    62.2581,
+    65.6452,
+    69.0323,
+    72.4194,
+    75.8065,
+    79.1935,
+    82.5806,
+    85.9677,
+    89.3548,
+    92.7419,
+    96.129,
+    99.5161,
+    102.9032,
+    106.2903,
+    109.6774,
+    113.0645,
+    116.4516,
+    119.8387,
+    123.2258,
+    126.6129,
+    130.0
+   ],
+   "y": [
+    -0.8368,
+    -0.5491,
+    -0.3135,
+    -0.1209,
+    0.037,
+    0.1671,
+    0.2753,
+    0.3661,
+    0.4431,
+    0.5092,
+    0.5666,
+    0.6171,
+    0.662,
+    0.7023,
+    0.7389,
+    0.7725,
+    0.8036,
+    0.8326,
+    0.8598,
+    0.8856,
+    0.9101,
+    0.9335,
+    0.956,
+    0.9777,
+    0.9987,
+    1.0191,
+    1.039,
+    1.0584,
+    1.0774,
+    1.096,
+    1.1143,
+    1.1323
+   ]
+  },
+  "BPG_sens = 1.2": {
+   "x": [
+    25.0,
+    28.3871,
+    31.7742,
+    35.1613,
+    38.5484,
+    41.9355,
+    45.3226,
+    48.7097,
+    52.0968,
+    55.4839,
+    58.871,
+    62.2581,
+    65.6452,
+    69.0323,
+    72.4194,
+    75.8065,
+    79.1935,
+    82.5806,
+    85.9677,
+    89.3548,
+    92.7419,
+    96.129,
+    99.5161,
+    102.9032,
+    106.2903,
+    109.6774,
+    113.0645,
+    116.4516,
+    119.8387,
+    123.2258,
+    126.6129,
+    130.0
+   ],
+   "y": [
+    -0.9017,
+    -0.5887,
+    -0.3253,
+    -0.1044,
+    0.0805,
+    0.2356,
+    0.3661,
+    0.4767,
+    0.5711,
+    0.6523,
+    0.7229,
+    0.7848,
+    0.8397,
+    0.8887,
+    0.933,
+    0.9734,
+    1.0105,
+    1.0448,
+    1.0768,
+    1.1069,
+    1.1353,
+    1.1623,
+    1.188,
+    1.2127,
+    1.2365,
+    1.2594,
+    1.2817,
+    1.3034,
+    1.3245,
+    1.3451,
+    1.3653,
+    1.3851
+   ]
+  },
+  "BPG_sens = 2.2": {
+   "x": [
+    25.0,
+    28.3871,
+    31.7742,
+    35.1613,
+    38.5484,
+    41.9355,
+    45.3226,
+    48.7097,
+    52.0968,
+    55.4839,
+    58.871,
+    62.2581,
+    65.6452,
+    69.0323,
+    72.4194,
+    75.8065,
+    79.1935,
+    82.5806,
+    85.9677,
+    89.3548,
+    92.7419,
+    96.129,
+    99.5161,
+    102.9032,
+    106.2903,
+    109.6774,
+    113.0645,
+    116.4516,
+    119.8387,
+    123.2258,
+    126.6129,
+    130.0
+   ],
+   "y": [
+    -1.1097,
+    -0.7844,
+    -0.5034,
+    -0.2617,
+    -0.0546,
+    0.1227,
+    0.2745,
+    0.4048,
+    0.517,
+    0.6143,
+    0.6992,
+    0.7738,
+    0.8398,
+    0.8987,
+    0.9516,
+    0.9996,
+    1.0435,
+    1.0838,
+    1.1211,
+    1.1559,
+    1.1885,
+    1.2192,
+    1.2484,
+    1.2761,
+    1.3027,
+    1.3282,
+    1.3528,
+    1.3765,
+    1.3996,
+    1.422,
+    1.4438,
+    1.4651
+   ]
+  }
+ },
+ "history": [
+  {
+   "gen": 1,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 2,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 3,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 4,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 5,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 6,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 7,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 8,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 9,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 10,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 11,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 12,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 13,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 14,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 15,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 16,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 17,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 18,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 19,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 20,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 21,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 22,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 23,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 24,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 25,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 26,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 27,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 28,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 29,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 30,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 31,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 32,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 33,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 34,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 35,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 36,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 37,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 38,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 39,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 40,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 41,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 42,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 43,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 44,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 45,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 46,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 47,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 48,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 49,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 50,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 51,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 52,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 53,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 54,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 55,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 56,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 57,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 58,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 59,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 60,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 61,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 62,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 63,
+   "best_dev_fitness": 0.9659821427803896,
+   "best_dev_score": 0.9809821427803896,
+   "best_dev_split_score": 0.983592472436887,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "logit saturation (logit sat)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 64,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 65,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 66,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 67,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 68,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 69,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 70,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 71,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 72,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 73,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 74,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 75,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 76,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 77,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 78,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 79,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 80,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 81,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 82,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 83,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 84,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 85,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 86,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 87,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 88,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 89,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 90,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 91,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 92,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 93,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 94,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 95,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 96,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 97,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 98,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 99,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 100,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 101,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 102,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 103,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 104,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 105,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 106,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 107,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 108,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 109,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 110,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 111,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 112,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 113,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 114,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 115,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 116,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 117,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 118,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 119,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  },
+  {
+   "gen": 120,
+   "best_dev_fitness": 0.9662126170055555,
+   "best_dev_score": 0.9812126170055555,
+   "best_dev_split_score": 0.9827886695406205,
+   "n_genes": 5,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen64:refit+swap_gene",
+   "active_interactions": [
+    "pO2 x CO_out",
+    "pH x BPG_sens",
+    "Hb x CO_out",
+    "log(PO2 / P50)",
+    "square[log(PO2 / P50)] (Hill slope)"
+   ]
+  }
+ ]
+}

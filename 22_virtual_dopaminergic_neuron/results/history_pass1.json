@@ -1,0 +1,1925 @@
+{
+ "note": "Recorded history of the first pass (fresh search, no prior-sign audit, no de-duplication) of this organ. The exporter stitches it before results/rsi_result.json history to form one continuous RSI record; generations are renumbered 1..N.",
+ "n_gens": 120,
+ "prior_cv": 0.841263197043839,
+ "history": [
+  {
+   "gen": 1,
+   "best_dev_fitness": 0.9086847766001779,
+   "best_dev_score": 0.9116847766001779,
+   "best_dev_split_score": 0.9214613131834452,
+   "n_genes": 1,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen1:verifier_sweep:cytosolic free DA (auto-oxidation load)",
+   "active_interactions": [
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 2,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 2,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 3,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 4,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 5,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 6,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 7,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 8,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 9,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 10,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 11,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 12,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 13,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 14,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 15,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 16,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 17,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 18,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 19,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 20,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 21,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 22,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 23,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 24,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 25,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 26,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 27,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 28,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 29,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 30,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 31,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 32,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 33,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 34,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 35,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 36,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 37,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 38,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 39,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 40,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 41,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 42,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 43,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 44,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 45,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 46,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 47,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 48,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 49,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 50,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 51,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 52,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 53,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 54,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 55,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 56,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 57,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 58,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 59,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 60,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 61,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 62,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 63,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 64,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 65,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 66,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 67,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 68,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 69,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 70,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 71,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 72,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 73,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 74,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 75,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 76,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 77,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 78,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 79,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 80,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 81,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 82,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 83,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 84,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 85,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 86,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 87,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 88,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 89,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 90,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 91,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 92,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 93,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 94,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 95,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 96,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 97,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 98,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 99,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 100,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 101,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 102,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 103,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 104,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 105,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 106,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 107,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 108,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 109,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 110,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 111,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 112,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 113,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 114,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 115,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 116,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 117,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 118,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 119,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  },
+  {
+   "gen": 120,
+   "best_dev_fitness": 0.9650664869565772,
+   "best_dev_score": 0.9740664869565772,
+   "best_dev_split_score": 0.9741262206107824,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen2:residual_scan:log catabolic clearance",
+   "active_interactions": [
+    "vesicular DA load (VMAT2 capacity x Hill DA)",
+    "log catabolic clearance",
+    "cytosolic free DA (auto-oxidation load)"
+   ]
+  }
+ ]
+}

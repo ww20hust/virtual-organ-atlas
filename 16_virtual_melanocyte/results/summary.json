@@ -1,0 +1,48 @@
+{
+ "baseline": {
+  "score": 0.6196395734796503,
+  "r2": 0.6196395734796503,
+  "rmse": 0.5657478885222372,
+  "mae": 0.44297719673186947,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9555441957942951,
+  "r2": 0.9555441957942951,
+  "rmse": 0.19341471601163532,
+  "mae": 0.16913016279904888,
+  "n_genes": 3,
+  "origin": "resume: architecture from the previous pass, refitted"
+ },
+ "gate": {
+  "delta_mean": 0.28266142099750824,
+  "delta_median": 0.09734442640189887,
+  "ci_low": 0.2521595463161775,
+  "ci_high": 0.31336796843573755,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.7486111111111111,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.5789791466508397,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "log tyrosinase activity (log tyr_act)",
+  "logit tyrosinase activation",
+  "square[tyr_act] (Hill saturation)"
+ ],
+ "spearman_all": 0.9319828310734082,
+ "spearman_test": 0.9336317199685956,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

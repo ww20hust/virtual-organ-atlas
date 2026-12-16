@@ -1,0 +1,48 @@
+{
+ "baseline": {
+  "score": 0.9132693655393178,
+  "r2": 0.9132693655393178,
+  "rmse": 0.322553466969966,
+  "mae": 0.25318693419697424,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9616289749746125,
+  "r2": 0.9616289749746125,
+  "rmse": 0.2145443851218953,
+  "mae": 0.1643420114881561,
+  "n_genes": 3,
+  "origin": "resume: architecture from the previous pass, refitted"
+ },
+ "gate": {
+  "delta_mean": 0.05801144586701286,
+  "delta_median": 0.0182900015686312,
+  "ci_low": 0.048660758760428816,
+  "ci_high": 0.06789929839351903,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.6888888888888889,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.830637760919726,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "alkaline pH hinge[pH > 5.5]",
+  "Kallikrein activity (pH x IL-4 x TSW)",
+  "seal x calcium Hill"
+ ],
+ "spearman_all": 0.9862846851188689,
+ "spearman_test": 0.9867311022333505,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

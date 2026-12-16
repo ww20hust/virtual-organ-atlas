@@ -1,0 +1,48 @@
+{
+ "baseline": {
+  "score": 0.8072117285662402,
+  "r2": 0.8072117285662402,
+  "rmse": 0.5991858148921715,
+  "mae": 0.48382124907219354,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9790630748165035,
+  "r2": 0.9790630748165035,
+  "rmse": 0.19745933460331375,
+  "mae": 0.14920343555743887,
+  "n_genes": 3,
+  "origin": "resume: architecture from the previous pass, refitted"
+ },
+ "gate": {
+  "delta_mean": 0.32003345194601224,
+  "delta_median": 0.14533254650848143,
+  "ci_low": 0.2866735696998574,
+  "ci_high": 0.35276116564157567,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.8263888888888888,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.6974571569371567,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "intracellular Ca²⁺ signal (CatSper open / Zn brake)",
+  "ATP availability (mito + glycolysis, oxidative brake)",
+  "square[Ca²⁺ signal] (CatSper Hill curvature)"
+ ],
+ "spearman_all": 0.9864234386151803,
+ "spearman_test": 0.9863176819399728,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

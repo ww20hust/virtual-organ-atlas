@@ -1,0 +1,2136 @@
+{
+ "curves": {
+  "filaggrin = 0.4": {
+   "x": [
+    4.2,
+    4.2774,
+    4.3548,
+    4.4323,
+    4.5097,
+    4.5871,
+    4.6645,
+    4.7419,
+    4.8194,
+    4.8968,
+    4.9742,
+    5.0516,
+    5.129,
+    5.2065,
+    5.2839,
+    5.3613,
+    5.4387,
+    5.5161,
+    5.5935,
+    5.671,
+    5.7484,
+    5.8258,
+    5.9032,
+    5.9806,
+    6.0581,
+    6.1355,
+    6.2129,
+    6.2903,
+    6.3677,
+    6.4452,
+    6.5226,
+    6.6
+   ],
+   "y": [
+    4.0463,
+    4.1093,
+    4.1753,
+    4.2442,
+    4.3156,
+    4.3892,
+    4.4641,
+    4.5397,
+    4.6151,
+    4.6894,
+    4.7616,
+    4.8308,
+    4.8965,
+    4.958,
+    5.0151,
+    5.0675,
+    5.1153,
+    5.1588,
+    5.1981,
+    5.2335,
+    5.2656,
+    5.2946,
+    5.3209,
+    5.3449,
+    5.3668,
+    5.3871,
+    5.4058,
+    5.4233,
+    5.4397,
+    5.4552,
+    5.47,
+    5.4841
+   ]
+  },
+  "filaggrin = 1": {
+   "x": [
+    4.2,
+    4.2774,
+    4.3548,
+    4.4323,
+    4.5097,
+    4.5871,
+    4.6645,
+    4.7419,
+    4.8194,
+    4.8968,
+    4.9742,
+    5.0516,
+    5.129,
+    5.2065,
+    5.2839,
+    5.3613,
+    5.4387,
+    5.5161,
+    5.5935,
+    5.671,
+    5.7484,
+    5.8258,
+    5.9032,
+    5.9806,
+    6.0581,
+    6.1355,
+    6.2129,
+    6.2903,
+    6.3677,
+    6.4452,
+    6.5226,
+    6.6
+   ],
+   "y": [
+    4.0058,
+    4.0649,
+    4.1275,
+    4.1936,
+    4.263,
+    4.3351,
+    4.4093,
+    4.4847,
+    4.5605,
+    4.6357,
+    4.7094,
+    4.7806,
+    4.8488,
+    4.9132,
+    4.9735,
+    5.0294,
+    5.081,
+    5.1283,
+    5.1714,
+    5.2106,
+    5.2462,
+    5.2785,
+    5.3077,
+    5.3343,
+    5.3585,
+    5.3806,
+    5.4009,
+    5.4196,
+    5.437,
+    5.4532,
+    5.4686,
+    5.4831
+   ]
+  },
+  "filaggrin = 1.8": {
+   "x": [
+    4.2,
+    4.2774,
+    4.3548,
+    4.4323,
+    4.5097,
+    4.5871,
+    4.6645,
+    4.7419,
+    4.8194,
+    4.8968,
+    4.9742,
+    5.0516,
+    5.129,
+    5.2065,
+    5.2839,
+    5.3613,
+    5.4387,
+    5.5161,
+    5.5935,
+    5.671,
+    5.7484,
+    5.8258,
+    5.9032,
+    5.9806,
+    6.0581,
+    6.1355,
+    6.2129,
+    6.2903,
+    6.3677,
+    6.4452,
+    6.5226,
+    6.6
+   ],
+   "y": [
+    3.953,
+    4.0073,
+    4.0657,
+    4.1286,
+    4.1956,
+    4.2664,
+    4.3401,
+    4.4158,
+    4.4926,
+    4.5693,
+    4.645,
+    4.7188,
+    4.7899,
+    4.8577,
+    4.9219,
+    4.982,
+    5.0381,
+    5.0899,
+    5.1377,
+    5.1814,
+    5.2214,
+    5.2577,
+    5.2906,
+    5.3205,
+    5.3475,
+    5.372,
+    5.3943,
+    5.4147,
+    5.4333,
+    5.4506,
+    5.4667,
+    5.4818
+   ]
+  }
+ },
+ "history": [
+  {
+   "gen": 1,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 2,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 3,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 4,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 5,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 6,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 7,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 8,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 9,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 10,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 11,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 12,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 13,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 14,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 15,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 16,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 17,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 18,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 19,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 20,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 21,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 22,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 23,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 24,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 25,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 26,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 27,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 28,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 29,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 30,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 31,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 32,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 33,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 34,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 35,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 36,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 37,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 38,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 39,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 40,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 41,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 42,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 43,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 44,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 45,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 46,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 47,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 48,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 49,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 50,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 51,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 52,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 53,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 54,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 55,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 56,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 57,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 58,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 59,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 60,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 61,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 62,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 63,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 64,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 65,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 66,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 67,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 68,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 69,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 70,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 71,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 72,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 73,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 74,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 75,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 76,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 77,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 78,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 79,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 80,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 81,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 82,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 83,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 84,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 85,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 86,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 87,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 88,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 89,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 90,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 91,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 92,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 93,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 94,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 95,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 96,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 97,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 98,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 99,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 100,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 101,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 102,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 103,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 104,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 105,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 106,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 107,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 108,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 109,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 110,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 111,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 112,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 113,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 114,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 115,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 116,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 117,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 118,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 119,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  },
+  {
+   "gen": 120,
+   "best_dev_fitness": 0.9487690749185951,
+   "best_dev_score": 0.9577690749185951,
+   "best_dev_split_score": 0.958545612879989,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "alkaline pH hinge[pH > 5.5]",
+    "Kallikrein activity (pH x IL-4 x TSW)",
+    "seal x calcium Hill"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "baseline": {
+  "score": 0.8342370705403361,
+  "r2": 0.8342370705403361,
+  "rmse": 0.3275715075057147,
+  "mae": 0.26194311065029685,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9873397377236638,
+  "r2": 0.9873397377236638,
+  "rmse": 0.09052817476090873,
+  "mae": 0.06517923742091906,
+  "n_genes": 4,
+  "origin": "resume: architecture from the previous pass, refitted"
+ },
+ "gate": {
+  "delta_mean": 0.09910774210402487,
+  "delta_median": 0.04625840966490937,
+  "ci_low": 0.08827343808891536,
+  "ci_high": 0.11116280754360956,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.875,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.6980308035997921,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "log secretagogue drive",
+  "log paracrine brake",
+  "log effective pump density",
+  "log ion supply"
+ ],
+ "spearman_all": 0.9978529857383656,
+ "spearman_test": 0.9975897587251005,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

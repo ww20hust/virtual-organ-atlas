@@ -1,0 +1,2136 @@
+{
+ "curves": {
+  "GC = 0.5": {
+   "x": [
+    0.0,
+    0.0806,
+    0.1613,
+    0.2419,
+    0.3226,
+    0.4032,
+    0.4839,
+    0.5645,
+    0.6452,
+    0.7258,
+    0.8065,
+    0.8871,
+    0.9677,
+    1.0484,
+    1.129,
+    1.2097,
+    1.2903,
+    1.371,
+    1.4516,
+    1.5323,
+    1.6129,
+    1.6935,
+    1.7742,
+    1.8548,
+    1.9355,
+    2.0161,
+    2.0968,
+    2.1774,
+    2.2581,
+    2.3387,
+    2.4194,
+    2.5
+   ],
+   "y": [
+    -1.5677,
+    -1.8787,
+    -2.4832,
+    -2.8847,
+    -3.0902,
+    -3.1964,
+    -3.2561,
+    -3.2925,
+    -3.3164,
+    -3.333,
+    -3.345,
+    -3.3541,
+    -3.3611,
+    -3.3667,
+    -3.3713,
+    -3.3751,
+    -3.3782,
+    -3.3809,
+    -3.3832,
+    -3.3852,
+    -3.3869,
+    -3.3885,
+    -3.3898,
+    -3.3911,
+    -3.3921,
+    -3.3931,
+    -3.394,
+    -3.3948,
+    -3.3956,
+    -3.3963,
+    -3.3969,
+    -3.3975
+   ]
+  },
+  "GC = 1": {
+   "x": [
+    0.0,
+    0.0806,
+    0.1613,
+    0.2419,
+    0.3226,
+    0.4032,
+    0.4839,
+    0.5645,
+    0.6452,
+    0.7258,
+    0.8065,
+    0.8871,
+    0.9677,
+    1.0484,
+    1.129,
+    1.2097,
+    1.2903,
+    1.371,
+    1.4516,
+    1.5323,
+    1.6129,
+    1.6935,
+    1.7742,
+    1.8548,
+    1.9355,
+    2.0161,
+    2.0968,
+    2.1774,
+    2.2581,
+    2.3387,
+    2.4194,
+    2.5
+   ],
+   "y": [
+    -0.4713,
+    -0.6819,
+    -1.2373,
+    -1.771,
+    -2.1397,
+    -2.3755,
+    -2.5281,
+    -2.6307,
+    -2.7027,
+    -2.7552,
+    -2.7947,
+    -2.8253,
+    -2.8496,
+    -2.8693,
+    -2.8855,
+    -2.899,
+    -2.9105,
+    -2.9204,
+    -2.9289,
+    -2.9363,
+    -2.9428,
+    -2.9486,
+    -2.9538,
+    -2.9584,
+    -2.9626,
+    -2.9664,
+    -2.9698,
+    -2.973,
+    -2.9758,
+    -2.9785,
+    -2.9809,
+    -2.9832
+   ]
+  },
+  "GC = 1.6": {
+   "x": [
+    0.0,
+    0.0806,
+    0.1613,
+    0.2419,
+    0.3226,
+    0.4032,
+    0.4839,
+    0.5645,
+    0.6452,
+    0.7258,
+    0.8065,
+    0.8871,
+    0.9677,
+    1.0484,
+    1.129,
+    1.2097,
+    1.2903,
+    1.371,
+    1.4516,
+    1.5323,
+    1.6129,
+    1.6935,
+    1.7742,
+    1.8548,
+    1.9355,
+    2.0161,
+    2.0968,
+    2.1774,
+    2.2581,
+    2.3387,
+    2.4194,
+    2.5
+   ],
+   "y": [
+    -0.095,
+    -0.1945,
+    -0.5212,
+    -0.9301,
+    -1.2732,
+    -1.5234,
+    -1.7008,
+    -1.8283,
+    -1.9222,
+    -1.9932,
+    -2.0482,
+    -2.0919,
+    -2.1272,
+    -2.1562,
+    -2.1804,
+    -2.2009,
+    -2.2184,
+    -2.2335,
+    -2.2467,
+    -2.2583,
+    -2.2685,
+    -2.2776,
+    -2.2858,
+    -2.2931,
+    -2.2998,
+    -2.3058,
+    -2.3113,
+    -2.3164,
+    -2.321,
+    -2.3253,
+    -2.3292,
+    -2.3329
+   ]
+  }
+ },
+ "history": [
+  {
+   "gen": 1,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 2,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 3,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 4,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 5,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 6,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 7,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 8,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 9,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 10,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 11,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 12,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 13,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 14,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 15,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 16,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 17,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 18,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 19,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 20,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 21,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 22,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 23,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 24,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 25,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 26,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 27,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 28,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 29,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 30,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 31,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 32,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 33,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 34,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 35,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 36,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 37,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 38,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 39,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 40,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 41,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 42,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 43,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 44,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 45,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 46,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 47,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 48,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 49,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 50,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 51,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 52,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 53,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 54,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 55,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 56,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 57,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 58,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 59,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 60,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 61,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 62,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 63,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 64,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 65,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 66,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 67,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 68,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 69,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 70,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 71,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 72,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 73,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 74,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 75,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 76,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 77,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 78,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 79,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 80,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 81,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 82,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 83,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 84,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 85,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 86,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 87,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 88,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 89,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 90,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 91,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 92,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 93,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 94,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 95,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 96,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 97,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 98,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 99,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 100,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 101,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 102,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 103,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 104,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 105,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 106,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 107,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 108,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 109,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 110,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 111,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 112,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 113,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 114,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 115,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 116,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 117,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 118,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 119,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  },
+  {
+   "gen": 120,
+   "best_dev_fitness": 0.9757715320253927,
+   "best_dev_score": 0.9847715320253927,
+   "best_dev_split_score": 0.9867166462076546,
+   "n_genes": 3,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen1:prune:intracellular Ca²⁺ level",
+   "active_interactions": [
+    "cGMP hinge[cGMP < 0.5] (channel closure)",
+    "Ca x CNG open (Ca influx through open channels)",
+    "CNG density x cGMP"
+   ]
+  }
+ ]
+}

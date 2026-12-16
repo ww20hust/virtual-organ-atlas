@@ -1,0 +1,47 @@
+{
+ "baseline": {
+  "score": 0.719488215463411,
+  "r2": 0.719488215463411,
+  "rmse": 0.9549444037567713,
+  "mae": 0.8004362290777763,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.992482555775176,
+  "r2": 0.992482555775176,
+  "rmse": 0.1563283124468579,
+  "mae": 0.12875359124653032,
+  "n_genes": 2,
+  "origin": "resume: architecture from the previous pass, refitted"
+ },
+ "gate": {
+  "delta_mean": 0.887480272993893,
+  "delta_median": 0.5301812288639038,
+  "ci_low": 0.8140215229740704,
+  "ci_high": 0.9618674065173533,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.9347222222222222,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.7197193228923606,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "Ca²⁺ signal (store-operated influx Hill)",
+  "square[Ca²⁺ signal] (SNARE switch curvature)"
+ ],
+ "spearman_all": 0.9722751193185971,
+ "spearman_test": 0.9719385068258234,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

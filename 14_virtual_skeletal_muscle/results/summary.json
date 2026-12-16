@@ -1,0 +1,52 @@
+{
+ "baseline": {
+  "score": 0.7004275855618098,
+  "r2": 0.7004275855618098,
+  "rmse": 0.1885131452171376,
+  "mae": 0.1334388381391844,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9404233587787302,
+  "r2": 0.9404233587787302,
+  "rmse": 0.08406761703113427,
+  "mae": 0.05857310061205907,
+  "n_genes": 7,
+  "origin": "gen1:verifier_sweep:ATP x ROS gate"
+ },
+ "gate": {
+  "delta_mean": 0.02846984168636416,
+  "delta_median": 0.007417590988867765,
+  "ci_low": 0.02296598999508423,
+  "ci_high": 0.03453838806751824,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.775,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.646186971340008,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "area x K_ext",
+  "Ca-troponin activation Hill",
+  "Pi x square[1 - ca_act] (Pi effect amplified at submaximal Ca)",
+  "log area x log ca_act",
+  "ATP x ROS gate",
+  "K_ext x ca_act",
+  "log(1 + K_ext - 4)"
+ ],
+ "spearman_all": 0.9582651585529789,
+ "spearman_test": 0.9517613524203044,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "baseline": {
+  "score": 0.6905772909695018,
+  "r2": 0.6905772909695018,
+  "rmse": 0.16289456711432404,
+  "mae": 0.11048097574560309,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9493085890250734,
+  "r2": 0.9493085890250734,
+  "rmse": 0.06593221979444447,
+  "mae": 0.040358762706536495,
+  "n_genes": 3,
+  "origin": "resume: architecture from the previous pass, refitted"
+ },
+ "gate": {
+  "delta_mean": 0.022187582388340087,
+  "delta_median": 0.006000443471177643,
+  "ci_low": 0.01611938627249715,
+  "ci_high": 0.029272426820476143,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.7875,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.5444198557617576,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "logit anagen gate (n=3)",
+  "log anagen gate",
+  "Wnt : (BMP + TGF-β) ratio"
+ ],
+ "spearman_all": 0.9807592891943211,
+ "spearman_test": 0.9776845312844611,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, "docs")
 os.makedirs(os.path.join(DOCS, "assets", "figures"), exist_ok=True)
 
-ORGANS = sorted(glob.glob(os.path.join(ROOT, "0[1-8]_*")))
+ORGANS = sorted(d for d in glob.glob(os.path.join(ROOT, "[0-9][0-9]_*")) if os.path.isdir(d))
 
 # ---- first-principles derivations (how each virtual organ is built from physics / chemistry) ----
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

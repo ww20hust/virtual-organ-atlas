@@ -1,0 +1,51 @@
+{
+ "baseline": {
+  "score": 0.500294267087847,
+  "r2": 0.500294267087847,
+  "rmse": 0.39816707659478423,
+  "mae": 0.27022424686357144,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9792618384541913,
+  "r2": 0.9792618384541913,
+  "rmse": 0.0811135309600746,
+  "mae": 0.06210512024636782,
+  "n_genes": 6,
+  "origin": "resume: architecture from the previous pass, refitted"
+ },
+ "gate": {
+  "delta_mean": 0.15195761597922577,
+  "delta_median": 0.038158642612762195,
+  "ci_low": 0.11353494797020182,
+  "ci_high": 0.1941995769219406,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.8555555555555555,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.48234351926727226,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "zymogen exocytosis (Ca x store Hill n=2.3)",
+  "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+  "log Ca²⁺ signal",
+  "log ductal flush",
+  "premature trypsin activation load",
+  "zymogen x Ca²⁺ signal"
+ ],
+ "spearman_all": 0.9916686079285778,
+ "spearman_test": 0.9913411291302645,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

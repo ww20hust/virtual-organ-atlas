@@ -1,0 +1,51 @@
+{
+ "baseline": {
+  "score": 0.9290946771697292,
+  "r2": 0.9290946771697292,
+  "rmse": 0.230972781016486,
+  "mae": 0.16371032524995235,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9790158380126787,
+  "r2": 0.9790158380126787,
+  "rmse": 0.12565136162505636,
+  "mae": 0.08755469077733444,
+  "n_genes": 6,
+  "origin": "resume: architecture from the previous pass, refitted"
+ },
+ "gate": {
+  "delta_mean": 0.03756016089225892,
+  "delta_median": 0.01056891674996089,
+  "ci_low": 0.02646070629198383,
+  "ci_high": 0.0554217567140884,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.7180555555555556,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.6803169103843011,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "aff_tone x eff_tone",
+  "aff_tone x renin",
+  "square[MAP - 100]",
+  "log reabsorption fraction (log reabs / (1 - reabs))",
+  "log Kf x nephron mass (log Kf_e)",
+  "log sigmoid flow gate"
+ ],
+ "spearman_all": 0.9921759465583241,
+ "spearman_test": 0.9910821265730322,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "baseline": {
+  "score": 0.8030771174144544,
+  "r2": 0.8030771174144544,
+  "rmse": 0.44275306215096905,
+  "mae": 0.3450254795850266,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9841536280399028,
+  "r2": 0.9841536280399028,
+  "rmse": 0.12559675078192667,
+  "mae": 0.08431901952062364,
+  "n_genes": 3,
+  "origin": "gen1:prune:intracellular Ca²⁺ level"
+ },
+ "gate": {
+  "delta_mean": 0.18025573023708247,
+  "delta_median": 0.07941822566304982,
+  "ci_low": 0.1540078906762952,
+  "ci_high": 0.21130643976397565,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.8736111111111111,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.7975453906868285,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "cGMP hinge[cGMP < 0.5] (channel closure)",
+  "Ca x CNG open (Ca influx through open channels)",
+  "CNG density x cGMP"
+ ],
+ "spearman_all": 0.9957112952623777,
+ "spearman_test": 0.9963275070618063,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "baseline": {
+  "score": 0.7875546444973911,
+  "r2": 0.7875546444973911,
+  "rmse": 0.30999920946008713,
+  "mae": 0.24358144246120236,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.978776524590572,
+  "r2": 0.978776524590572,
+  "rmse": 0.09798175568147575,
+  "mae": 0.06132390947422691,
+  "n_genes": 4,
+  "origin": "resume: architecture from the previous pass, refitted"
+ },
+ "gate": {
+  "delta_mean": 0.08649908541945456,
+  "delta_median": 0.03856546857502155,
+  "ci_low": 0.07489393536133651,
+  "ci_high": 0.0986376538903517,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.8666666666666667,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.6842971186464556,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "log adhesion (log adh)",
+  "log amplification (log ampl)",
+  "log fibrin mesh (log fib_net)",
+  "adhesion x fibrin x amplification (plug drive)"
+ ],
+ "spearman_all": 0.9982127566341591,
+ "spearman_test": 0.998198202542829,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

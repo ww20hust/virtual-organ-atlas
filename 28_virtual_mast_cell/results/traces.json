@@ -1,0 +1,2016 @@
+{
+ "curves": {
+  "cromolyn = 0": {
+   "x": [
+    0.1,
+    0.1774,
+    0.2548,
+    0.3323,
+    0.4097,
+    0.4871,
+    0.5645,
+    0.6419,
+    0.7194,
+    0.7968,
+    0.8742,
+    0.9516,
+    1.029,
+    1.1065,
+    1.1839,
+    1.2613,
+    1.3387,
+    1.4161,
+    1.4935,
+    1.571,
+    1.6484,
+    1.7258,
+    1.8032,
+    1.8806,
+    1.9581,
+    2.0355,
+    2.1129,
+    2.1903,
+    2.2677,
+    2.3452,
+    2.4226,
+    2.5
+   ],
+   "y": [
+    -3.5065,
+    -3.5056,
+    -3.4991,
+    -3.4545,
+    -3.0316,
+    -1.7438,
+    -0.5761,
+    0.0464,
+    0.3388,
+    0.488,
+    0.5748,
+    0.6308,
+    0.6695,
+    0.6975,
+    0.7186,
+    0.7348,
+    0.7475,
+    0.7577,
+    0.7659,
+    0.7727,
+    0.7783,
+    0.7831,
+    0.7871,
+    0.7905,
+    0.7934,
+    0.7959,
+    0.7981,
+    0.8,
+    0.8017,
+    0.8032,
+    0.8045,
+    0.8057
+   ]
+  },
+  "cromolyn = 0.5": {
+   "x": [
+    0.1,
+    0.1774,
+    0.2548,
+    0.3323,
+    0.4097,
+    0.4871,
+    0.5645,
+    0.6419,
+    0.7194,
+    0.7968,
+    0.8742,
+    0.9516,
+    1.029,
+    1.1065,
+    1.1839,
+    1.2613,
+    1.3387,
+    1.4161,
+    1.4935,
+    1.571,
+    1.6484,
+    1.7258,
+    1.8032,
+    1.8806,
+    1.9581,
+    2.0355,
+    2.1129,
+    2.1903,
+    2.2677,
+    2.3452,
+    2.4226,
+    2.5
+   ],
+   "y": [
+    -3.5065,
+    -3.5062,
+    -3.5041,
+    -3.4952,
+    -3.4528,
+    -3.2051,
+    -2.4471,
+    -1.4753,
+    -0.7188,
+    -0.237,
+    0.0515,
+    0.2266,
+    0.338,
+    0.4128,
+    0.4655,
+    0.5042,
+    0.5334,
+    0.5561,
+    0.5742,
+    0.5887,
+    0.6007,
+    0.6106,
+    0.6188,
+    0.6259,
+    0.6318,
+    0.637,
+    0.6414,
+    0.6453,
+    0.6487,
+    0.6517,
+    0.6543,
+    0.6567
+   ]
+  },
+  "cromolyn = 1": {
+   "x": [
+    0.1,
+    0.1774,
+    0.2548,
+    0.3323,
+    0.4097,
+    0.4871,
+    0.5645,
+    0.6419,
+    0.7194,
+    0.7968,
+    0.8742,
+    0.9516,
+    1.029,
+    1.1065,
+    1.1839,
+    1.2613,
+    1.3387,
+    1.4161,
+    1.4935,
+    1.571,
+    1.6484,
+    1.7258,
+    1.8032,
+    1.8806,
+    1.9581,
+    2.0355,
+    2.1129,
+    2.1903,
+    2.2677,
+    2.3452,
+    2.4226,
+    2.5
+   ],
+   "y": [
+    -3.5066,
+    -3.5064,
+    -3.5054,
+    -3.5014,
+    -3.4886,
+    -3.438,
+    -3.2316,
+    -2.712,
+    -1.9994,
+    -1.3434,
+    -0.8414,
+    -0.4855,
+    -0.239,
+    -0.0677,
+    0.0537,
+    0.1418,
+    0.2074,
+    0.2573,
+    0.2962,
+    0.327,
+    0.3519,
+    0.3722,
+    0.389,
+    0.4031,
+    0.415,
+    0.4252,
+    0.4339,
+    0.4414,
+    0.448,
+    0.4537,
+    0.4588,
+    0.4633
+   ]
+  }
+ },
+ "history": [
+  {
+   "gen": 1,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 2,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 3,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 4,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 5,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 6,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 7,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 8,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 9,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 10,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 11,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 12,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 13,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 14,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 15,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 16,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 17,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 18,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 19,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 20,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 21,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 22,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 23,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 24,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 25,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 26,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 27,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 28,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 29,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 30,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 31,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 32,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 33,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 34,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 35,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 36,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 37,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 38,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 39,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 40,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 41,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 42,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 43,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 44,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 45,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 46,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 47,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 48,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 49,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 50,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 51,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 52,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 53,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 54,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 55,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 56,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 57,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 58,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 59,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 60,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 61,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 62,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 63,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 64,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 65,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 66,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 67,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 68,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 69,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 70,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 71,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 72,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 73,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 74,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 75,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 76,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 77,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 78,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 79,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 80,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 81,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 82,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 83,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 84,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 85,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 86,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 87,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 88,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 89,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 90,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 91,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 92,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 93,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 94,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 95,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 96,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 97,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 98,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 99,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 100,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 101,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 102,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 103,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 104,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 105,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 106,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 107,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 108,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 109,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 110,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 111,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 112,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 113,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 114,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 115,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 116,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 117,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 118,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 119,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  },
+  {
+   "gen": 120,
+   "best_dev_fitness": 0.9872614078672046,
+   "best_dev_score": 0.9932614078672046,
+   "best_dev_split_score": 0.9934608589194578,
+   "n_genes": 2,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "Ca²⁺ signal (store-operated influx Hill)",
+    "square[Ca²⁺ signal] (SNARE switch curvature)"
+   ]
+  }
+ ]
+}

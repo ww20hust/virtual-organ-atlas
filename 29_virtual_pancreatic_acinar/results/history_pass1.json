@@ -1,0 +1,2278 @@
+{
+ "note": "Recorded history of the first pass (fresh search, no prior-sign audit, no de-duplication) of this organ. The exporter stitches it before results/rsi_result.json history to form one continuous RSI record; generations are renumbered 1..N.",
+ "n_gens": 120,
+ "prior_cv": 0.47506402586319096,
+ "history": [
+  {
+   "gen": 1,
+   "best_dev_fitness": 0.8802301128737509,
+   "best_dev_score": 0.8862301128737509,
+   "best_dev_split_score": 0.8978409424462739,
+   "n_genes": 2,
+   "accepted": 2,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen1:residual_scan:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "supramaximal CCK excess hinge[CCK > 1.45]"
+   ]
+  },
+  {
+   "gen": 2,
+   "best_dev_fitness": 0.9103608203909704,
+   "best_dev_score": 0.9193608203909704,
+   "best_dev_split_score": 0.9330530416298806,
+   "n_genes": 3,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen2:verifier_sweep:zymogen x Ca²⁺ signal",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "supramaximal CCK excess hinge[CCK > 1.45]",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 3,
+   "best_dev_fitness": 0.9306582923110318,
+   "best_dev_score": 0.9426582923110318,
+   "best_dev_split_score": 0.9499761683843884,
+   "n_genes": 4,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen3:verifier_sweep:log Ca²⁺ signal",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "log Ca²⁺ signal",
+    "supramaximal CCK excess hinge[CCK > 1.45]",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 4,
+   "best_dev_fitness": 0.9527252634775821,
+   "best_dev_score": 0.9707252634775821,
+   "best_dev_split_score": 0.9728172175232801,
+   "n_genes": 6,
+   "accepted": 2,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen4:residual_scan:premature trypsin activation load",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "supramaximal CCK excess hinge[CCK > 1.45]",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 5,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 1,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 6,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 7,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 8,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 9,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 10,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 11,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 12,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 13,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 14,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 15,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 16,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 17,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 18,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 19,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 20,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 21,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 22,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 23,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 24,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 25,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 26,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 27,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 28,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 29,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 30,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 31,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 32,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 33,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 34,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 35,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 36,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 37,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 38,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 39,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 40,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 41,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 42,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 43,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 44,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 45,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 46,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 47,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 48,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 49,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 50,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 51,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 52,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 53,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 54,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 55,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 56,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 57,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 58,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 59,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 60,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 61,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 62,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 63,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 64,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 65,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 66,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 67,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 68,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 69,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 70,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 71,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 72,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 73,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 74,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 75,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 76,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 77,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 78,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 79,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 80,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 81,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 82,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 83,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 84,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 85,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 86,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 87,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 88,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 89,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 90,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 91,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 92,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 93,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 94,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 95,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 96,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 97,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 98,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 99,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 100,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 101,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 102,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 103,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 104,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 105,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 106,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 107,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 108,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 109,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 110,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 111,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 112,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 113,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 114,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 115,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 116,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 117,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 118,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 119,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  },
+  {
+   "gen": 120,
+   "best_dev_fitness": 0.957700848395922,
+   "best_dev_score": 0.975700848395922,
+   "best_dev_split_score": 0.9773980084794837,
+   "n_genes": 6,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "gen5:prune:supramaximal CCK excess hinge[CCK > 1.45]",
+   "active_interactions": [
+    "zymogen exocytosis (Ca x store Hill n=2.3)",
+    "Ca²⁺ secretory signal (oscillation amplitude + plateau)",
+    "log Ca²⁺ signal",
+    "log ductal flush",
+    "premature trypsin activation load",
+    "zymogen x Ca²⁺ signal"
+   ]
+  }
+ ]
+}

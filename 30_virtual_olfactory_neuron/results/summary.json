@@ -1,0 +1,50 @@
+{
+ "baseline": {
+  "score": 0.7165069943489604,
+  "r2": 0.7165069943489604,
+  "rmse": 0.41087407262150755,
+  "mae": 0.28505289179841026,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9738576038292501,
+  "r2": 0.9738576038292501,
+  "rmse": 0.12477002397664258,
+  "mae": 0.09606706160766364,
+  "n_genes": 5,
+  "origin": "resume: architecture from the previous pass, refitted"
+ },
+ "gate": {
+  "delta_mean": 0.1532499446694519,
+  "delta_median": 0.03317944514117131,
+  "ci_low": 0.12118789635898854,
+  "ci_high": 0.18979128020968755,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.7958333333333333,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -0.6195035277273152,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "CNG open fraction (cAMP Hill n=2.2 x CaM feedback)",
+  "logit CNG opening",
+  "CNG Ca²⁺ inward current",
+  "Ca²⁺-gated Cl⁻ opening (ANO2 Hill)",
+  "ANO2 Cl⁻ current"
+ ],
+ "spearman_all": 0.9900231119831792,
+ "spearman_test": 0.9893024163498257,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

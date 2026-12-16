@@ -1,0 +1,50 @@
+{
+ "baseline": {
+  "score": 0.9292444385698675,
+  "r2": 0.9292444385698675,
+  "rmse": 0.32191157954008853,
+  "mae": 0.24631916274281832,
+  "n_calibration": 1320,
+  "n_dev": 360,
+  "n_test": 720
+ },
+ "evolved": {
+  "score": 0.9801750709898788,
+  "r2": 0.9801750709898788,
+  "rmse": 0.1703970723781079,
+  "mae": 0.1352837788456582,
+  "n_genes": 5,
+  "origin": "gen64:refit+swap_gene"
+ },
+ "gate": {
+  "delta_mean": 0.0745919027669646,
+  "delta_median": 0.023047535023412714,
+  "ci_low": 0.06060773428884878,
+  "ci_high": 0.09034537375638661,
+  "p_one_sided": 0.0,
+  "frac_improved": 0.7055555555555556,
+  "significant": true,
+  "n": 720
+ },
+ "tier": "A",
+ "probes": {
+  "permutation_pass_rate": 0.0,
+  "permutation_n": 120,
+  "leakage_delta": -3.4193280148931597,
+  "leakage_flag": false
+ },
+ "active_interactions": [
+  "pO2 x CO_out",
+  "pH x BPG_sens",
+  "Hb x CO_out",
+  "log(PO2 / P50)",
+  "square[log(PO2 / P50)] (Hill slope)"
+ ],
+ "spearman_all": 0.9918203866007615,
+ "spearman_test": 0.9914872199470549,
+ "training": {
+  "train": 1320,
+  "dev": 360,
+  "test": 720
+ }
+}

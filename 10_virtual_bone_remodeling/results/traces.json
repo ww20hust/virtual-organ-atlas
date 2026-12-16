@@ -1,0 +1,2256 @@
+{
+ "curves": {
+  "E2 = 0.3": {
+   "x": [
+    0.0,
+    0.0806,
+    0.1613,
+    0.2419,
+    0.3226,
+    0.4032,
+    0.4839,
+    0.5645,
+    0.6452,
+    0.7258,
+    0.8065,
+    0.8871,
+    0.9677,
+    1.0484,
+    1.129,
+    1.2097,
+    1.2903,
+    1.371,
+    1.4516,
+    1.5323,
+    1.6129,
+    1.6935,
+    1.7742,
+    1.8548,
+    1.9355,
+    2.0161,
+    2.0968,
+    2.1774,
+    2.2581,
+    2.3387,
+    2.4194,
+    2.5
+   ],
+   "y": [
+    -1.8425,
+    -1.8409,
+    -1.8302,
+    -1.802,
+    -1.7498,
+    -1.6712,
+    -1.5681,
+    -1.4464,
+    -1.3143,
+    -1.1803,
+    -1.0518,
+    -0.9339,
+    -0.8297,
+    -0.74,
+    -0.6642,
+    -0.601,
+    -0.5485,
+    -0.5051,
+    -0.4691,
+    -0.4392,
+    -0.4143,
+    -0.3934,
+    -0.3758,
+    -0.3609,
+    -0.3482,
+    -0.3373,
+    -0.328,
+    -0.3199,
+    -0.3129,
+    -0.3068,
+    -0.3015,
+    -0.2968
+   ]
+  },
+  "E2 = 0.8": {
+   "x": [
+    0.0,
+    0.0806,
+    0.1613,
+    0.2419,
+    0.3226,
+    0.4032,
+    0.4839,
+    0.5645,
+    0.6452,
+    0.7258,
+    0.8065,
+    0.8871,
+    0.9677,
+    1.0484,
+    1.129,
+    1.2097,
+    1.2903,
+    1.371,
+    1.4516,
+    1.5323,
+    1.6129,
+    1.6935,
+    1.7742,
+    1.8548,
+    1.9355,
+    2.0161,
+    2.0968,
+    2.1774,
+    2.2581,
+    2.3387,
+    2.4194,
+    2.5
+   ],
+   "y": [
+    -1.8175,
+    -1.816,
+    -1.8052,
+    -1.7767,
+    -1.7241,
+    -1.6449,
+    -1.5412,
+    -1.4189,
+    -1.2863,
+    -1.1518,
+    -1.0229,
+    -0.9048,
+    -0.8003,
+    -0.7104,
+    -0.6344,
+    -0.571,
+    -0.5184,
+    -0.4748,
+    -0.4387,
+    -0.4087,
+    -0.3836,
+    -0.3626,
+    -0.3449,
+    -0.3299,
+    -0.3172,
+    -0.3062,
+    -0.2968,
+    -0.2887,
+    -0.2817,
+    -0.2755,
+    -0.2701,
+    -0.2654
+   ]
+  },
+  "E2 = 1.3": {
+   "x": [
+    0.0,
+    0.0806,
+    0.1613,
+    0.2419,
+    0.3226,
+    0.4032,
+    0.4839,
+    0.5645,
+    0.6452,
+    0.7258,
+    0.8065,
+    0.8871,
+    0.9677,
+    1.0484,
+    1.129,
+    1.2097,
+    1.2903,
+    1.371,
+    1.4516,
+    1.5323,
+    1.6129,
+    1.6935,
+    1.7742,
+    1.8548,
+    1.9355,
+    2.0161,
+    2.0968,
+    2.1774,
+    2.2581,
+    2.3387,
+    2.4194,
+    2.5
+   ],
+   "y": [
+    -1.784,
+    -1.7824,
+    -1.7715,
+    -1.7427,
+    -1.6896,
+    -1.6097,
+    -1.5051,
+    -1.382,
+    -1.2487,
+    -1.1137,
+    -0.9844,
+    -0.8659,
+    -0.7611,
+    -0.6709,
+    -0.5946,
+    -0.531,
+    -0.4781,
+    -0.4343,
+    -0.398,
+    -0.3678,
+    -0.3426,
+    -0.3215,
+    -0.3037,
+    -0.2886,
+    -0.2757,
+    -0.2647,
+    -0.2553,
+    -0.2471,
+    -0.24,
+    -0.2338,
+    -0.2283,
+    -0.2236
+   ]
+  }
+ },
+ "history": [
+  {
+   "gen": 1,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 2,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 3,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 4,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 5,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 6,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 7,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 8,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 9,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 10,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 11,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 12,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 13,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 14,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 15,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 16,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 17,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 18,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 19,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 20,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 21,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 22,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 23,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 24,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 25,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 26,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 27,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 28,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 29,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 30,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 31,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 32,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 33,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 34,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 35,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 36,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 37,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 38,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 39,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 40,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 41,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 42,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 43,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 44,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 45,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 46,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 47,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 48,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 49,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 50,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 51,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 52,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 53,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 54,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 55,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 56,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 57,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 58,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 59,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 60,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 61,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 62,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 63,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 64,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 65,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 66,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 67,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 68,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 69,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 70,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 71,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 72,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 73,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 74,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 75,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 76,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 77,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 78,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 79,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 80,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 81,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2167,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 82,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.21344950000000001,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 83,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2102477575,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 84,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2070940411375,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 85,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.20398763052043747,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 86,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.2009278160626309,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 87,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19791389882169144,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 88,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19494519033936608,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 89,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.19202101248427558,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 90,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18914069729701147,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 91,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18630358683755627,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 92,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18350903303499294,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 93,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.18075639753946804,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 94,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.178045051576376,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 95,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17537437580273038,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 96,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1727437601656894,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 97,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.17015260376320407,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 98,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16760031470675602,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 99,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16508630998615467,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 100,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.16261001533636235,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 101,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1601708651063169,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 102,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15776830212972215,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 103,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15540177759777632,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 104,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.15307075093380967,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 105,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1507746896698025,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 106,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1485130693247555,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 107,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14628537328488414,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 108,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.14409109268561088,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 109,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1419297262953267,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 110,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1398007804008968,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 111,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.13770376869488335,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 112,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1356382121644601,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 113,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1336036389819932,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 114,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1315995843972633,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 115,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12962559063130435,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 116,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12768120677183478,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 117,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12576598867025726,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 118,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.1238794988402034,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 119,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.12202130635760035,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  },
+  {
+   "gen": 120,
+   "best_dev_fitness": 0.9846349618735617,
+   "best_dev_score": 0.9966349618735617,
+   "best_dev_split_score": 0.9966451577205203,
+   "n_genes": 4,
+   "accepted": 0,
+   "tried": 28,
+   "sigma": 0.22,
+   "origin": "resume: architecture from the previous pass, refitted",
+   "active_interactions": [
+    "log osteoclast flux (log OC)",
+    "log osteoblast flux (log OB)",
+    "log coupling term",
+    "log osteoclast x log osteoblast (coupling product)"
+   ]
+  }
+ ]
+}

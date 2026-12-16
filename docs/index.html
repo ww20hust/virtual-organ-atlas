@@ -705,7 +705,7 @@ function renderHome(app){
       el('div',null,
         el('div',{class:'eyebrow', style:'margin-bottom:8px'}, 'Rung 01 · built — this site'),
         el('h2',null,'The eight organs, evolving live'),
-        el('div',{class:'sub wide', style:'max-width:720px;margin-top:6px'}, 'All eight RSI loops replay their recorded 120-generation history in lockstep: propose a mutation, score it by 5-fold cross-validation on the calibration pool (train + dev), keep it only if it improves. ★ marks every major improvement (≥ +0.01 CV R²); at the end each organ faces the held-out test split it never saw.')
+        el('div',{class:'sub wide', style:'max-width:720px;margin-top:6px'}, 'All eight RSI loops replay their recorded 120-generation history in lockstep: propose a mutation, score it by 5-fold cross-validation on the calibration pool (train + dev), keep it only if it improves. ★ marks every major improvement (≥ +0.01 CV R²); the replay dwells on every improvement and fast-forwards the quiet generations, loops automatically, and at the end each organ faces the held-out test split it never saw.')
       ),
       el('div',{class:'live-facts'},
         el('span',{class:'chip'}, el('b',null, organs.length+' organs · '+tierA+' Tier A')),
@@ -792,9 +792,6 @@ function renderHome(app){
     liveStatus.textContent = 'Live RSI console';
   }
 
-  // replay pacing: keep the 8 x 120-generation replay to roughly 35 s at 1×
-  // (a single global cursor advances one generation per TICK_MS)
-  const TICK_MS = Math.max(90, Math.min(130, 36000 / (120 * 4)));
 
   // draw one organ's integer state at generation g (0..N)
   function paint(c, g){
@@ -894,10 +891,38 @@ function renderHome(app){
   }
 
   // main clock: a single global generation cursor g (0..MAXN). Every organ advances
-  // one generation per tick in lockstep and finishes when g reaches its own length.
+  // one generation at a time in lockstep and finishes when g reaches its own length.
+  // Pacing is content-aware: a generation where any organ makes an accepted move (and
+  // especially a ★ milestone) dwells for ~0.7–1.5 s, while long quiet stretches fly by.
   const TOTAL = totalGensAll;
   const MAXN = Math.max(...cells.map(c=>c.N));
-  let pos = reduceMotion ? MAXN : 0;
+  const QUIET_MS = 55, ACTIVE_MS = 640, HOLD_MS = 3400;
+  const cum = new Float64Array(MAXN+1);
+  for(let g=0; g<MAXN; g++){
+    let w = 0;
+    cells.forEach(c=>{
+      if(g >= c.hist.length) return;
+      const rec = c.hist[g];
+      if(rec.accepted > 0){
+        const prev = g===0 ? c.baseDev : c.hist[g-1].best_dev_score;
+        const dv = rec.best_dev_score - prev;
+        const wi = dv >= 0.03 ? 2.4 : c.msByGen.has(g+1) ? 1.9 : 1.0;
+        if(wi > w) w = wi;
+      }
+    });
+    cum[g+1] = cum[g] + (w > 0 ? ACTIVE_MS*w : QUIET_MS);
+  }
+  const TOTAL_MS = cum[MAXN];
+  function posAtMs(ms){
+    if(ms <= 0) return 0;
+    if(ms >= TOTAL_MS) return MAXN;
+    let lo = 0, hi = MAXN-1;
+    while(lo < hi){ const mid = (lo+hi)>>1; if(cum[mid+1] <= ms) lo = mid+1; else hi = mid; }
+    return lo + (ms - cum[lo]) / (cum[lo+1] - cum[lo]);
+  }
+  let posMs = reduceMotion ? TOTAL_MS : 0;
+  let pos = posAtMs(posMs);
+  let hold = 0;
   let playing = !reduceMotion;
   let speed = 1;
   const SPEEDS = [1, 2, 4];
@@ -914,7 +939,7 @@ function renderHome(app){
 
   function setPlaying(p){
     playing = p; btnPlay.textContent = p ? '❚❚ pause' : '▶ play'; btnPlay.setAttribute('aria-pressed', String(p));
-    liveDot.style.opacity = p ? 1 : .35;
+    liveDot.style.opacity = p ? 1 : .35; lastTs = null;
   }
 
   function applyGenFor(c, target){
@@ -934,9 +959,15 @@ function renderHome(app){
     if(!document.body.contains(grid)) return;            // view changed
     if(playing){
       if(lastTs==null) lastTs = ts;
-      const dt = Math.min(120, ts-lastTs); lastTs = ts;
-      pos = Math.min(MAXN, pos + (dt / TICK_MS) * speed);
-      if(pos >= MAXN){ pos = MAXN; setPlaying(false); }
+      const dt = Math.min(500, ts-lastTs); lastTs = ts;
+      if(posMs >= TOTAL_MS){
+        // completed: hold the final gated state, then loop from generation 0
+        hold += dt;
+        if(hold >= HOLD_MS){ fullReset(); hold = 0; }
+      } else {
+        posMs = Math.min(TOTAL_MS, posMs + dt * speed);
+        pos = posAtMs(posMs);
+      }
     } else { lastTs = null; }
     const gNow = Math.min(MAXN, Math.floor(pos));
     cells.forEach(c=>{
@@ -966,10 +997,10 @@ function renderHome(app){
   function fullReset(){
     resetAll();
     cells.forEach(c=>{ c.lastAppliedGen=0; c.done=false; c.intD=''; });
-    pos = 0; lastTs = null;
+    posMs = 0; pos = 0; hold = 0; lastTs = null;
   }
 
-  btnPlay.addEventListener('click', ()=>{ if(pos>=MAXN){ fullReset(); } setPlaying(!playing); lastTs=null; });
+  btnPlay.addEventListener('click', ()=>{ setPlaying(!playing); });
   btnSpeed.addEventListener('click', ()=>{ speed = SPEEDS[(SPEEDS.indexOf(speed)+1)%SPEEDS.length]; btnSpeed.textContent = speed+'×'; });
   btnReplay.addEventListener('click', ()=>{ fullReset(); setPlaying(true); });
 

@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Interaction genes kept by the held-out gate, with standardised weights (sign indicates the direction of the interaction effect on the phenotype). Genes are written as product terms in the dimensionless quantities derived in Section~\ref{sec:fp}; threshold hinges use $\log_2$ multiplier units.}
+\label{tab:kept}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{2.2cm}p{14.1cm}@{}}
+\toprule
+Organ & Genes kept (standardised weight) \\
+\midrule
+\textbf{Cardiomyocyte} & M-cell $\times$ hERG-loss hinge[$g_{Kr}<-1.5$] (-0.74); M-cell $\times$ square[$g_{Kr}$] (+0.47); $g_{Kr}\times$ M-cell (-0.23); M-cell $\times$ $I_{Kr}$ share (+0.15) \\[2pt]
+\textbf{Hepatocyte} & HFHS triple load (meals $\times$ load $\times$ FFA) (-0.56); square[basal FFA] (-0.48); meals $\times$ CPT1 capacity (+0.43); square[meal size] (-0.42); meals $\times$ meal size (+0.38); hyperinsulinaemic SREBP-1c drive (+0.14); eating window $\times$ VLDL export (+0.13) \\[2pt]
+\textbf{Tumour--immune} & peak-killing hinge ($T\times$avidity$\times$ag$\times$MHC) (-0.99); T cells $\times$ antigen-down fraction (+0.32); PD-1 blockade $\times$ PD-L1 (-0.25); brake : recognition ratio (-0.21); PD-1 blockade $\times$ antigen-down (+0.20); T cells $\times$ baseline PD-L1 (+0.14); PD-L1 $\times$ antigen-down fraction (-0.13); avidity $\times$ exhaustion rate (+0.12) \\[2pt]
+\textbf{Gut epithelium} & $\log^2 c$ (+0.34); $\log c\times$ cytotoxicity (+0.18); ROS load $\times$ cytotoxic load (+0.18); ROS load $\times$ square[$E$] (+0.13); $c\times$ ROS $\times$ MLCK (+0.07) \\[2pt]
+\textbf{Alveolar niche} & loop gain / damping ratio (+0.62); ECM turnover ratio (deposit/degradation) (+0.47); $\log$(injury duration) (+0.46) \\[2pt]
+\textbf{$\beta$-cell} & $g_{K,ATP}\times$ K$_{ATP}$ ATP sensitivity (-0.98); $g_{K,ATP}\times$ ATP$_{max}$ (+0.89); K$_{ATP}$ open fraction at stimulatory glucose (-0.62); $g_{K,ATP}\times$ glucose step (+0.52); $g_{K,Ca}\times$ Ca$^{2+}$ pump (+0.30) \\[2pt]
+\textbf{Oocyte spindle} & MT destabilisation by ROS (catastrophe load) (+0.44); syntelic error rate $\times$ ROS (+0.27); ROS $\times$ nucleation (-0.27); biorientation rate $\times$ nucleation (+0.18); ROS $\times$ cohesin (+0.17); error-correction collapse under ROS (+0.16) \\[2pt]
+\textbf{Neural stem cell} & astrocytic TF $\times$ Notch (Hes1) (+0.85); BMP4 $\times$ neurogenic TF (-0.51); Shh $\times$ astrocytic TF (+0.48); neurogenic $\times$ astrocytic TF (-0.39); astrocytic $\times$ oligodendroglial TF (+0.24) \\[2pt]
+\bottomrule
+\end{tabular}
+\end{table*}

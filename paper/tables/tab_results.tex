@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Held-out performance after 120 verifier-gated RSI generations. All values are computed on the untouched test split (30\% of each library). $\Delta R^2$ is the paired difference between evolved twin and prior; the 95\% interval is the paired bootstrap over per-scenario squared-error differences, rescaled to $R^2$ units by dividing by $\mathrm{Var}(y_{\mathrm{test}})$. Columns 2--3 are $R^2$ in the first row and are carried over for every organ; ``★'' counts milestones (a rise of $\ge 0.01$ in cross-validated $R^2$ over the previous milestone). Readout: arrhythmogenic AUROC (cardiomyocyte), niche ranking Spearman $\rho$ (tumour--immune), screening $\rho$ (gut), self-sustaining AUROC (alveolus), responder AUROC ($\beta$-cell), Brier score (oocyte, neural stem cell).}
+\label{tab:results}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrcrccc@{}}
+\toprule
+Organ & Prior & Evolved & $\Delta R^2$ & 95\% CI & RMSE & Genes & ★ & Tier & Readout \\
+\midrule
+Cardiomyocyte & 0.793 & \textbf{0.872} & +0.079 & [0.046, 0.118] & 0.26$\to$0.20 & 4 & 2 & \textbf{A} & AUROC 0.991 \\
+Hepatocyte & 0.812 & \textbf{0.849} & +0.037 & [0.020, 0.055] & 0.65$\to$0.58 & 7 & 3 & \textbf{A} & --- \\
+Tumour--immune & 0.637 & \textbf{0.754} & +0.116 & [0.093, 0.142] & 0.71$\to$0.58 & 8 & 4 & \textbf{A} & niche $\rho$ 0.951 \\
+Gut epithelium & 0.677 & \textbf{0.934} & +0.257 & [0.186, 0.349] & 0.33$\to$0.15 & 5 & 3 & \textbf{A} & screening $\rho$ 0.953 \\
+Alveolar niche & 0.697 & \textbf{0.731} & +0.034 & [0.022, 0.046] & 0.84$\to$0.79 & 3 & 1 & \textbf{A} & AUROC 0.958 \\
+$\beta$-cell & 0.658 & \textbf{0.741} & +0.083 & [0.042, 0.118] & 0.66$\to$0.58 & 5 & 2 & \textbf{A} & AUROC 0.900 \\
+Oocyte spindle & 0.938 & \textbf{0.953} & +0.015 & [0.009, 0.022] & 0.47$\to$0.41 & 6 & 1 & \textbf{A} & Brier 0.0031 \\
+Neural stem cell & 0.594 & \textbf{0.618} & +0.024 & [0.012, 0.037] & 2.52$\to$2.44 & 5 & 2 & \textbf{A} & Brier 0.054 \\
+\midrule
+\multicolumn{2}{@{}l}{Mean} & 0.806 & +0.081 & & & 5.4 & 2.3 & 8A & \\
+\bottomrule
+\end{tabular}
+\end{table}

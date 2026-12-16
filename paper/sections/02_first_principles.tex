@@ -1,0 +1,138 @@
+\section{First-principles modelling: from law to hypothesis library}
+\label{sec:fp}
+
+Each virtual organ starts from a physical statement that the system must obey. The statement is written as an equation; the equation is nondimensionalised; the resulting dimensionless groups and thresholds become candidate interaction genes in the library that the RSI engine searches. Table~\ref{tab:organs} summarises the eight systems and Fig.~\ref{fig:phenotypes} shows one representative phenotype per organ. This section gives the principle, the derivation and the reading for each organ in turn.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_phenotypes.pdf}
+\caption{Representative phenotypes of the eight virtual organs. (\textbf{a})~ORd ventricular action potentials under wild-type and channel-block conditions. (\textbf{b})~Hepatocyte triglyceride over the diurnal cycle for several diet patterns. (\textbf{c})~Tumour--immune escape index as a function of T-cell supply with and without PD-1 blockade. (\textbf{d})~Transepithelial electrical resistance (TEER) during exposure and washout for virtual chemicals. (\textbf{e})~Bistable collagen/ECM trajectories in the alveolar niche. (\textbf{f})~Glucose dose--response of insulin secretion in $\beta$-cells. (\textbf{g})~Aneuploidy probability against oxidative stress across five oocyte backgrounds. (\textbf{h})~Neural stem cell gene-regulatory module trajectories during fate choice.}
+\label{fig:phenotypes}
+\end{figure}
+
+\input{tables/tab_organs}
+
+\subsection{Cardiomyocyte: charge balance and repolarisation reserve}
+
+\textbf{Principle.} The membrane voltage is a capacitor,
+\begin{equation}
+C_m \frac{\dd V}{\dd t} = -\bigl(I_{\mathrm{Na}} + I_{\mathrm{NaL}} + I_{\mathrm{to}} + I_{\mathrm{CaL}} + I_{\mathrm{Kr}} + I_{\mathrm{Ks}} + I_{\mathrm{K1}} + I_{\mathrm{NaCa}} + I_{\mathrm{NaK}} + I_{\mathrm{pCa}} + I_{\mathrm{b}}\bigr).
+\label{eq:cardio}
+\end{equation}
+An action potential ends when the integrated outward K$^+$ charge exceeds the inward charge that triggered it.
+
+\textbf{Derivation.} Net repolarising conductance is $G_{\mathrm{repol}} = g_{\mathrm{Kr}} + g_{\mathrm{Ks}} + g_{\mathrm{K1}}$. Action-potential duration scales inversely with $G_{\mathrm{repol}}$, $\mathrm{APD} \approx Q / G_{\mathrm{repol}}$, so the physical variable is the inverse sum $1/\sum g_K$. Late Na$^+$ and Ca$^{2+}$ current arrive during the plateau; reactivation of $I_{\mathrm{CaL}}$ produces early after-depolarisations when the plateau is long, which is when repolarisation reserve is low. Transmural heterogeneity supplies the third element: M-cells have intrinsically weak $I_{\mathrm{Ks}}$ and endocardial cells stronger $I_{\mathrm{Ks}}$, so the same hERG loss acts on a smaller reserve in an M-cell. Calcium handling adds the balance of RyR2 leak against SERCA2a reuptake, giving the dimensionless ratio $\log_2(\text{RyR2/SERCA2a})$.
+
+\textbf{Hypothesis library.} The 219 candidate genes are 174 original products, hinges and cell-type terms, 18 charge-balance terms (pairwise conductance products and repolarisation-reserve hinges at $g_{\mathrm{Kr}}$, $g_{\mathrm{Ks}}$ or $g_{\mathrm{K1}}$ below $-1.5$ $\log_2$, which is 35\% of nominal), 19 inverse-reserve terms ($1/\sum g_K$ alone and multiplied by M-cell or endocardial identity) and 8 M-cell threshold terms (steep hERG-loss hinges at $g_{\mathrm{Kr}} < -2.5$ and $< -1.5\;\log_2$ with their squares and $I_{\mathrm{CaL}}$ cross-terms).
+
+\textbf{Reading.} The target is $\log(1+\text{hazard})$. The raw hazard index is heavy-tailed (mean 1.32, maximum 20) while the underlying physics is multiplicative, so the round-2 twin predicts on the log scale (mean 0.62, s.d. 0.59). The held-out gate keeps four terms, all transmural-hERG interactions: M-cell $\times$ hERG-loss hinge[$g_{\mathrm{Kr}} < -1.5$], M-cell $\times$ square[$g_{\mathrm{Kr}}$], $g_{\mathrm{Kr}} \times$ M-cell and M-cell $\times$ $I_{\mathrm{Kr}}$ share (Fig.~\ref{fig:firstprinciples}a, Table~\ref{tab:kept}). Against the library: 86\% of high-hazard cases (hazard $>5$) have $I_{\mathrm{Kr}}$ below 35\% of nominal; $\log(1+\text{hazard})$ correlates with log total repolarising conductance at $r=-0.58$; at moderate hERG loss ($g_{\mathrm{Kr}}$ between $-1.5$ and $-1\;\log_2$) M-cells average hazard 4.9 against 0.69 in endocardial and 1.35 in epicardial cells; and at severe hERG loss ($g_{\mathrm{Kr}} < -2.5\;\log_2$) 94\% of M-cells fail to repolarise, against 17\% of endocardial and 34\% of epicardial cells. The repolarisation-failure tail is a threshold event in M-cells, and the hinge and square terms encode exactly that threshold.
+
+\subsection{Hepatocyte: diurnal mass balance of triglyceride}
+
+\textbf{Principle.} Hepatic triglyceride is a mass-balance pool,
+\begin{equation}
+\frac{\dd\,\mathrm{TG}}{\dd t} = \underbrace{J_{\mathrm{DNL}} + J_{\mathrm{FFA}} + J_{\mathrm{lipo}}}_{\text{esterification}} - \underbrace{J_{\beta\text{-ox}}}_{\text{oxidation}} - \underbrace{J_{\mathrm{VLDL}}}_{\text{export}},
+\label{eq:hep}
+\end{equation}
+and the day-3 balance point is where production integrates to clearance over the diurnal nutrient cycle.
+
+\textbf{Derivation.} De-novo lipogenesis is a product of four capacities, $J_{\mathrm{DNL}} \propto \text{SREBP-1c} \times \text{ChREBP} \times \text{ACC} \times \text{FAS}$, so its logarithm is the additive lipogenic drive. The lipogenic--oxidative balance is the ratio $\mathrm{DNL}/\mathrm{CPT1}$. Malonyl-CoA (ACC) inhibits CPT1, the Randle switch, so the malonyl-CoA brake enters fatty-acid oxidation non-additively. VLDL export saturates at a bounded capacity, so the excess of DNL over VLDL is trapped as TG and the bottleneck ratio $\mathrm{DNL}/\mathrm{VLDL}$ is a natural variable. The daily load integral is meals $\times$ meal load; a compressed eating window or late phase concentrates that load into a shorter insulin-free interval, which gives the chrononutrition terms.
+
+\textbf{Hypothesis library.} The 68 candidate genes are 45 pairwise products of meal rhythm, FFA, insulin sensitivity, SREBP/ChREBP and $\beta$-oxidation/export capacities, and 23 first-principles terms: log DNL capacity, $\log(\mathrm{DNL}/\mathrm{CPT1})$, $\log(\mathrm{DNL}/\mathrm{VLDL})$, carbohydrate load / insulin sensitivity, the HFHS triple load, late-eating $\times$ meal load, meals $\times$ compressed window, FFA exposure integral, the malonyl-CoA brake on CPT1, and hinges at FFA $>0.55$ and meal load $>12$.
+
+\textbf{Reading.} The gate keeps seven terms: meals $\times$ meal size, meals $\times$ CPT1 capacity, eating window $\times$ VLDL export, the HFHS triple load (meals $\times$ load $\times$ FFA, $-0.56$), the hyperinsulinaemic SREBP-1c drive (insulin $\times$ sensitivity $\times$ SREBP, $+0.14$) and the quadratic FFA and meal-size loads. The first-principles block supplies the first term accepted (HFHS triple load, generation 1), the composite that enters at generation 39 (hyperinsulinaemic drive) and two of the seven final genes. The dominant control is the diurnal load integrated over meals, its interaction with oxidative and export capacity, and hyperinsulinaemic drive on top. Meal number and meal size enter the load integral multiplicatively, and the product meals $\times$ meal size enters the architecture at generation 3.
+
+\subsection{Tumour--immune co-culture: kill--birth flux and the checkpoint brake}
+
+\textbf{Principle.} Net tumour growth is proliferation minus killing. The killing flux per tumour cell is
+\begin{equation}
+J_{\mathrm{kill}} = \frac{(\mathrm{E}:\mathrm{T}) \times \text{avidity} \times \text{antigen} \times \text{MHC-I} \times (1 - \text{exhaustion})}{(1 + \text{PD-L1 brake})(1 + \text{TGF-}\beta)}.
+\label{eq:ti}
+\end{equation}
+Escape occurs when killing falls below proliferation across the state composition.
+
+\textbf{Derivation.} Killing is proportional to the local effector-to-target ratio and saturates in T-cell excess: $J_{\mathrm{kill}} \propto T \times \text{avidity}/(1+T/50)$. PD-1/PD-L1 engagement divides killing by $(1 + k\,\text{PD-L1})$, and anti-PD-1 blockade multiplies the brake by $(1 - 0.92\,\text{block})$, so the natural brake variable is $\text{PD-L1}\times(1-\text{block})$. Recognition is antigen-presence $\times$ MHC-I; the antigen-down and MHC-low states are both recognition failure. The escape-prone composition is a weighted sum of immunosuppressive, antigen-down, mesenchymal and stem fractions, $0.9 f_{\mathrm{imm}} + 0.8 f_{\mathrm{agdown}} + 0.5 f_{\mathrm{mes}} + 0.3 f_{\mathrm{stem}}$. Killing releases IFN-$\gamma$, which raises PD-L1, closing a negative feedback loop.
+
+\textbf{Hypothesis library.} The 85 candidate genes are 62 pairwise products of T-cell quality, checkpoint tone, tumour burden and composition, and 23 first-principles terms: the effector:target ratio, saturating killing capacity, the checkpoint brake, the brake:recognition ratio, escape-prone composition, the triple checkpoint (imm $\times$ agdown $\times$ mes), antigen-down $\times$ PD-L1 and peak-killing hinges.
+
+\textbf{Reading.} The gate keeps eight terms: the brake:recognition ratio and the peak-killing hinge ($T \times \text{avidity} \times \text{ag} \times \text{MHC}$, $-0.99$) from the first-principles block; T cells $\times$ PD-L1, T cells $\times$ antigen-down fraction, blockade $\times$ PD-L1, blockade $\times$ antigen-down, PD-L1 $\times$ antigen-down and avidity $\times$ exhaustion rate. Escape is governed jointly by T-cell supply and the two recognition--brake axes, checkpoint tone and antigen loss. The evolved twin ranks 27 state-combination niches in the same order as a fresh agent-based re-test ($\rho=0.951$).
+
+\subsection{Gut epithelium: paracellular conductance and insult load}
+
+\textbf{Principle.} TEER is set by the paracellular conductance of the tight junction,
+\begin{equation}
+R_{\mathrm{par}} = R_{\mathrm{base}} \cdot \mathrm{Via} \cdot \frac{\mathrm{Cldn}\cdot \mathrm{Occ}\cdot \sqrt{\mathrm{ZO\text{-}1}}}{1 + \alpha\,\mathrm{Cldn2}},
+\label{eq:gut}
+\end{equation}
+and each chemical perturbs a pool; the barrier fails when the summed insult load exceeds the junctional reserve.
+
+\textbf{Derivation.} The ROS pool obeys $\dd\,\mathrm{ROS}/\dd t = k_{\mathrm{ros}}\cdot\text{potency}\cdot E - \text{clearance}\cdot \mathrm{ROS}$, so its quasi-steady load is $L_{\mathrm{ROS}} = E \cdot \text{ROS-potency}/\text{clearance}$; the MLCK pool behaves identically, $L_{\mathrm{MLCK}} \propto E \cdot \text{MLCK-potency}$. Claudin-2 is induced by stress ($0.5\,\mathrm{MLCK} + 0.5\,\mathrm{ROS}$) and opens a cation pore, giving $L_{\mathrm{pore}} \propto E \cdot \text{pore-induction}$. Cytotoxic death is Hill-like in exposure, $E^2/(1+0.15E^2)$, which gives the mitigated exposure $E/(1+0.15E^2)$. The four loads form the axes of a stress tensor, and barrier loss follows from their sum and cross terms.
+
+\textbf{Hypothesis library.} The 56 candidate genes are 32 pairwise mode-of-action products, squared-exposure and hinge terms, and 24 first-principles terms: $L_{\mathrm{ROS}}$, $L_{\mathrm{MLCK}}$, $L_{\mathrm{pore}}$, $L_{\mathrm{cytotoxic}}$, the mitigated exposure, the ROS:clearance ratio, ROS $\times$ MLCK load, ROS $\times$ cytotoxic load, total insult load, and antioxidant-failure and lethal-regime hinges.
+
+\textbf{Reading.} The gate keeps five terms: two first-principles co-stress terms (ROS load $\times$ cytotoxic load and ROS load $\times$ square[$E$]) and three library terms ($\log c \times$ cytotoxicity, $\log^2 c$, and $c \times$ ROS $\times$ MLCK). Barrier loss is driven by oxidative stress amplified by cytotoxicity and by the steep concentration dependence of the insult. The evolved twin reproduces the virtual-chemical screening rank across all 2{,}400 chemicals (Spearman $\rho=0.953$; test $\rho=0.955$).
+
+\subsection{Alveolar niche: loop gain, damping and bistability}
+
+\textbf{Principle.} The alveolar niche is a feedback circuit: injury $\to$ injured epithelium $E$ $\to$ TGF-$\beta$ $T$ $\to$ myofibroblasts $M$ $\to$ collagen $C$ $\to$ stiffness $s(C)$ $\to$ $M$ (mechanotransduction), plus autocrine $M \to$ latent TGF-$\beta \to T$. Fibrosis self-sustains when the loop gain exceeds damping.
+
+\textbf{Derivation.} A perturbation in $M$ is amplified around the cycle by latent-activation $\times$ (TGF-$\beta \to$ myofibroblast gain) $\times$ ECM deposition; its logarithm is the natural amplification variable. The negative arm is myofibroblast apoptosis $\times$ TGF-$\beta$ clearance, so the dimensionless stability variable is the ratio loop gain / damping. The stiffness switch $s(C) = C^2/(K^2+C^2)$ is a Hill-2 threshold on collagen, and stiffness $\times$ ECM deposition is the slower positive loop that makes the state bistable. Injury decays exponentially with time constant equal to the injury duration, so total exposure is the integral $D = \text{injury}\cdot(1 - e^{-\text{dur}})$; TGF-$\beta$ tone is a production:clearance ratio.
+
+\textbf{Hypothesis library.} The 99 candidate genes are 74 pairwise products of the circuit parameters, injury $\times$ duration and dose terms, and 25 first-principles terms: log loop gain, log stiffness-loop gain, epithelial and senescent TGF drives, the TGF production:clearance ratio, log damping, the ECM turnover ratio, the injury dose integral, the loop-gain/damping ratio, and hinges on sustained injury, senescence, autocrine gain, apoptosis and clearance.
+
+\textbf{Reading.} The gate keeps three terms: the loop-gain/damping ratio ($+0.62$), the ECM turnover ratio deposit/degradation ($+0.47$) and $\log(\text{injury duration})$ ($+0.46$). Fibrosis becomes irreversible when loop gain crosses damping and the ECM turnover ratio exceeds one; the bistable attractor is a property of the circuit's gain structure, and exposure duration sets how far the circuit is pushed.
+
+\subsection{Pancreatic $\beta$-cell: stimulus--secretion coupling}
+
+\textbf{Principle.} Stimulus--secretion coupling proceeds in four physical steps:
+\begin{align}
+\mathrm{ATP}(G) &= 0.55 + \mathrm{ATP}_{\max}\frac{G^3}{G^3+K_m^3},\qquad
+k_{\mathrm{open}} = \frac{1}{1+(\mathrm{ATP}/\mathrm{IC}_{50})^3},\nonumber\\
+J_{\mathrm{Ca}} &\propto \frac{g_{\mathrm{CaV}}}{g_{\mathrm{Kdr}} + g_{\mathrm{KCa}} + g_{\mathrm{KATP}}\,k_{\mathrm{open}}},
+\label{eq:beta}
+\end{align}
+together with exocytosis $= \mathrm{RRP}_{\max} \times \text{potentiation} \times \text{Ca}^{2+}\text{-Hill}$ plus reserve recruitment.
+
+\textbf{Derivation.} The glucokinase threshold is the glucose step measured in $K_m$ units, $G_{\mathrm{step}}/K_m$. A $\beta$-cell responds when the ATP fold $\mathrm{ATP}(G_{\mathrm{step}}) - \mathrm{ATP}(G_{\mathrm{base}})$ pushes ATP above the K$_{\mathrm{ATP}}$ IC$_{50}$, giving the hinge $\mathrm{ATP}_\infty(G_{\mathrm{step}}) > \mathrm{IC}_{50}$. Closure drive is $1 - k_{\mathrm{open}}$, and the effective Ca$^{2+}$ influx capacity is $g_{\mathrm{CaV}}\times(1-k_{\mathrm{open}})$. Excitability is the conductance ratio $g_{\mathrm{CaV}}/(g_{\mathrm{Kdr}} + g_{\mathrm{KCa}})$, with the opposing K$^+$ conductance setting depolarisation. Secretory gain factorises into readily-releasable pool $\times$ potentiation $\times$ reserve recruitment, and the second phase adds metabolic reserve.
+
+\textbf{Hypothesis library.} The 91 candidate genes are 66 pairwise products of 11 channel, metabolic and granule parameters, the original GCK threshold terms ($G_{\mathrm{step}}/K_m$, hinges at $G_{\mathrm{step}} > K_m$ and $K_m > 9$ mM), and 25 first-principles terms: ATP fold, $\mathrm{ATP}_\infty(G_{\mathrm{step}})$, K$_{\mathrm{ATP}}$ open fraction, closure drive, excitability ratio, opposing K$^+$ conductance, $g_{\mathrm{CaV}}\times$ closure drive, hinge[$\mathrm{ATP}_\infty > \mathrm{IC}_{50}$], secretory gain and metabolic reserve.
+
+\textbf{Reading.} The gate keeps five terms: the K$_{\mathrm{ATP}}$ open fraction at stimulatory glucose (first principles, $-0.62$) and four couplings of K$_{\mathrm{ATP}}$ conductance and ATP sensitivity with the metabolic and electrical axes: $g_{\mathrm{KATP}}\times\mathrm{ATP}_{\max}$ ($+0.89$), $g_{\mathrm{KATP}}\times\mathrm{IC}_{50}$ ($-0.98$), $g_{\mathrm{KATP}}\times G_{\mathrm{step}}$ ($+0.52$) and $g_{\mathrm{KCa}}\times\mathrm{Ca\ pump}$ ($+0.30$). Excitability is set by how far the K$_{\mathrm{ATP}}$ pool is open at stimulatory glucose and how strongly it is pulled shut by ATP capacity and ATP sensitivity. The evolved twin predicts the glucose-responder phenotype on held-out $\beta$-cells with AUROC 0.900.
+
+\subsection{Oocyte spindle: mechanochemical error load against correction}
+
+\textbf{Principle.} Spindle mechanics and a stochastic kinetochore attachment state machine act together. Microtubule mass is
+\begin{equation}
+M = \frac{\mathrm{mt}_0\cdot\text{nuc}}{1 + \mathrm{cata}\cdot(0.35 + 0.75\,\mathrm{ROS}) + 0.25\,\mathrm{ROS}^2},
+\label{eq:oocyte}
+\end{equation}
+length $L$ is set by Eg5 against dynein, and tension is $\tau = f(M)f(L)\cdot\text{cohesin}\cdot(1-0.22\,\mathrm{ROS})(1+\text{tension\_gain})$. Aneuploidy arises when the error load exceeds error correction before SAC release.
+
+\textbf{Derivation.} Merotelic errors arise at rate $k_{\mathrm{mero}}(0.5+L)(0.5+0.9\,\mathrm{ROS})$ and syntelic errors at $k_{\mathrm{syn}}(0.6+0.5\,\mathrm{ROS})$; their sum is the error-generation flux. Aurora B correction is $k_{\mathrm{corr}}\cdot\text{Aurora}\cdot(1-0.18\,\mathrm{ROS})$, so the dimensionless risk variable is the error-load/correction ratio. ROS enters quadratically through catastrophe and linearly through every error rate, with hinges at $\mathrm{ROS}>0.8$ and $\mathrm{ROS}>1.2$. Cohesion and the SAC are two independent surveillance layers, so $\mathrm{SAC}\times\text{cohesin}$ is total surveillance.
+
+\textbf{Hypothesis library.} The 99 candidate genes are 74 pairwise products of 12 mechanochemical parameters, ROS$^4$-regularised polynomials and ROS $\times$ cohesin/sac/aurora/cata/nuc terms, and 25 first-principles terms: microtubule destabilisation by ROS (catastrophe load), bipolarity ratio, $\log(\mathrm{eg5}/\mathrm{dynein})$, tension index, error-correction capacity, merotelic error load, $\log(\text{error load}/\text{correction})$, $\mathrm{SAC}\times\text{cohesin}$, and hinges on high ROS, SAC weakness and cohesin loss.
+
+\textbf{Reading.} The prior is strong (held-out $R^2$ 0.938): aneuploidy is close to a smooth function of oxidative stress on the spindle. The gate keeps six terms, all carrying ROS into the error-correction machinery: microtubule destabilisation by ROS ($+0.44$), syntelic error rate $\times$ ROS ($+0.27$), ROS $\times$ nucleation ($-0.27$), biorientation rate $\times$ nucleation ($+0.18$), ROS $\times$ cohesin ($+0.17$) and error-correction collapse under ROS ($+0.16$). The evolved twin predicts per-condition aneuploidy with held-out $R^2$ 0.953 and calibrated probabilities (Brier 0.0031, ECE 0.0237).
+
+\subsection{Neural stem cell: regulatory priming and cross-inhibition}
+
+\textbf{Principle.} A four-module gene-regulatory network (P: progenitor Sox2/Hes1/Pax6; N: neuronal Neurog2/NeuroD1/Tbr1; A: astrocytic Sox9/Nfia/Gfap; O: oligodendroglial Olig2/Sox10) with Hill-2 self-activation, morphogen priming and winner-take-all cross-inhibition decides cell fate.
+
+\textbf{Derivation.} Neurogenic priming is $u_N = 0.8\,\mathrm{Wnt} + 0.5\,\mathrm{FGF} + 0.08 - 0.30\,\mathrm{Notch}/(0.6+\mathrm{Notch})$, where the Notch term is saturating (Hes1). Astrocytic priming is $u_A = 0.8\,\mathrm{Notch} + 0.55\,\mathrm{BMP4} + 0.36\,\mathrm{IL\text{-}6} + 0.2\,\mathrm{TH} + 0.04$ and oligodendroglial priming is $u_O = 0.8\,\mathrm{Shh} + 0.18\,\mathrm{FGF} + 0.04$. The fate decision is a difference of drives ($u_N - u_A$, $u_N - u_O$), and transcription-factor dosage multiplies each module's regulatory output, so TF dominance $\mathrm{tf}_{\mathrm{neuro}}/(\mathrm{tf}_{\mathrm{neuro}}+\mathrm{tf}_{\mathrm{astro}}+\mathrm{tf}_{\mathrm{oligo}})$ is the natural dosage variable. A pro-neural regime is the threshold crossing $0.8\,\mathrm{Wnt}+0.5\,\mathrm{FGF}-0.30\,\mathrm{Notch}/(0.6+\mathrm{Notch})>0.6$; neuronal synergy is $\mathrm{Wnt}\times\mathrm{FGF}\times\mathrm{tf}_{\mathrm{neuro}}$, astrocytic synergy is $\mathrm{Notch}\times\mathrm{BMP}\times\mathrm{IL\text{-}6}$.
+
+\textbf{Hypothesis library.} The 94 candidate genes are 66 pairwise products of the 11 morphogen and TF dimensions and 28 first-principles terms: the four module-priming drives, their differences, Notch inhibition saturation, the pro-neural hinge, TF dominance and neuro:astro ratio, triads, and TF-dosage switches above $0.5\;\log_2$.
+
+\textbf{Reading.} The gate keeps five terms: astrocytic TF dosage $\times$ Notch ($+0.85$, Hes1-dependent astrogliogenesis, first principles) and four morphogen--TF couplings: BMP4 $\times$ neurogenic TF ($-0.51$), Shh $\times$ astrocytic TF ($+0.48$), neurogenic $\times$ astrocytic TF ($-0.39$) and astrocytic $\times$ oligodendroglial TF ($+0.24$). Neuronal fate is governed by the balance of astrocytic Notch/Hes1 signalling against neurogenic TF dosage and by cross-inhibition between the neurogenic and astrocytic modules. The target is the logit of neuron probability, which is nearly bimodal in the simulator; in probability space the twin reaches held-out Brier 0.054 and ECE 0.067.
+
+\subsection{Across the eight organs}
+
+Figure~\ref{fig:firstprinciples} summarises the hypothesis spaces. Panel~b gives the composition of each library: the first-principles block contributes 45, 23, 23, 24, 25, 25, 25 and 28 candidates to the cardiomyocyte, hepatocyte, tumour--immune, gut, alveolar, $\beta$-cell, oocyte and neural stem cell libraries, 27\% of the 811 genes overall. Panel~c shows that the gate keeps 19 first-principles genes among the 43 final genes (44\%), a higher retention rate than the original product/hinge library (8.7\% of first-principles candidates kept, against 4.0\% of original candidates). Panel~a displays the M-cell hERG-loss threshold that the cardiomyocyte hinge terms encode: endocardial and M-cell cells separate sharply across the $-1.5$ and $-2.5\;\log_2$ lines.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_first_principles.pdf}
+\caption{First-principles hypothesis spaces. (\textbf{a})~$\log(1+\text{hazard})$ against the $\log_2$ $I_{\mathrm{Kr}}$ multiplier for endocardial cells (blue) and M-cells (red); dashed vertical lines mark the thresholds $g_{\mathrm{Kr}}=-1.5$ and $-2.5\;\log_2$ used by the M-cell hinge genes. (\textbf{b})~Candidate interaction genes per organ, split into original product/hinge candidates and first-principles candidates; labels give the number of genes kept. (\textbf{c})~Genes kept by the held-out gate, split by origin.}
+\label{fig:firstprinciples}
+\end{figure}
+
+\input{tables/tab_kept}

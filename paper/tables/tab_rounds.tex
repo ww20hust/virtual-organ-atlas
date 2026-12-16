@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\caption{Engine development record. Each column is a complete 120-generation run of all eight organs with the engine version described in Section~\ref{sec:results}; entries give held-out $R^2$ (prior $\to$ evolved) and the tier obtained. R1 used a shrunken sign-constrained prior (projection bug, see text) and is listed for provenance only; R2a--R2d use the corrected prior.}
+\label{tab:rounds}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & R1 & R2a & R2b & R2c & R2d (final) \\
+ & dev split & dev split & CV verifier & + sweep & + target/penalty \\
+\midrule
+Cardiomyocyte & 0.454$\to$0.586 (B) & 0.508$\to$0.581 (C) & 0.508$\to$0.548 (C) & 0.508$\to$0.573 (C) & 0.793$\to$0.872 (A) \\
+Hepatocyte & 0.161$\to$0.627 (A) & 0.812$\to$0.800 (D) & 0.812$\to$0.843 (A) & 0.812$\to$0.849 (A) & 0.812$\to$0.849 (A) \\
+Tumour--immune & 0.310$\to$0.698 (A) & 0.637$\to$0.698 (A) & 0.637$\to$0.723 (A) & 0.637$\to$0.754 (A) & 0.637$\to$0.754 (A) \\
+Gut epithelium & 0.378$\to$0.891 (A) & 0.677$\to$0.937 (A) & 0.677$\to$0.939 (A) & 0.677$\to$0.934 (A) & 0.677$\to$0.934 (A) \\
+Alveolar niche & 0.248$\to$0.697 (A) & 0.697$\to$0.725 (A) & 0.697$\to$0.731 (A) & 0.697$\to$0.731 (A) & 0.697$\to$0.731 (A) \\
+$\beta$-cell & 0.169$\to$0.688 (A) & 0.658$\to$0.725 (A) & 0.658$\to$0.740 (A) & 0.658$\to$0.741 (A) & 0.658$\to$0.741 (A) \\
+Oocyte spindle & 0.392$\to$0.823 (A) & 0.919$\to$0.926 (C) & 0.938$\to$0.947 (C) & 0.938$\to$0.947 (C) & 0.938$\to$0.953 (A) \\
+Neural stem cell & 0.304$\to$0.510 (B) & 0.594$\to$0.614 (A) & 0.594$\to$0.614 (A) & 0.594$\to$0.618 (A) & 0.594$\to$0.618 (A) \\
+\bottomrule
+\end{tabular}
+\end{table*}

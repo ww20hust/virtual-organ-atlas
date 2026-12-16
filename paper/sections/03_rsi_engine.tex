@@ -1,0 +1,72 @@
+\section{The verifier-gated RSI engine}
+\label{sec:engine}
+
+\subsection{Structured virtual-organ twin}
+
+Each organ is represented by a structured twin whose genome has a continuous and a discrete part,
+\begin{equation}
+\hat\eta(x) = b + \sum_{k=1}^{p} w_k\, z_k(x) + \sum_{j=1}^{q} g_j\, v_j\, u_j(x),
+\label{eq:twin}
+\end{equation}
+where $z_k$ are standardised main-effect features (the perturbation axes of the organ), $u_j$ are standardised candidate interaction terms (the hypothesis library of Section~\ref{sec:fp}), $w_k$ and $v_j$ are weights, $g_j \in \{0,1\}$ are binary architecture genes, and $\hat\eta$ is the predicted phenotype (or the logit of a phenotype probability). Main-effect weights carry sign priors on the axes whose direction is fixed by physiology; the sign is enforced by projection after every mutation, so the search stays inside the physically admissible orthant. The prior genome has $g=0$ (a sign-constrained linear model, ridge $\lambda=10^{-2}$), and the RSI engine evolves the gene set $g$ and the weights $(b, w, v)$ together.
+
+The genome is deliberately small and readable: four to eight active interaction genes in the final architectures. Every accepted gene is a named product, ratio, hinge or square of physical quantities, and its weight is directly interpretable as the strength and direction of an interaction effect on the phenotype.
+
+\subsection{The RSI loop}
+
+Algorithm~\ref{alg:rsi} gives the loop. The calibration pool (70\% of each library: a train split and a development split) is divided into five folds by a fixed shuffled fold assignment. Because the verifier is the mean held-out-fold $R^2$ of the closed-form ridge refit, model selection happens at the level of architecture genes and remains immune to the noise of a single small development split. For each candidate gene set the ridge penalty is chosen by an inner sweep over $\lambda \in \{10^{-3}, 10^{-2}, 10^{-1}, 1\}$. The fitness of a proposal is
+\begin{equation}
+\mathcal{F}(g) = \widehat{R}^2_{\mathrm{CV}}(g) - \gamma\,|g|,
+\label{eq:fitness}
+\end{equation}
+where $|g|$ is the number of active genes and $\gamma=0.003$ is the complexity penalty ($\gamma=0.001$ for the oocyte, whose attainable gain is small near the noise ceiling). The held-out test split (30\%) is opened once, after the loop terminates, for the gate.
+
+\begin{algorithm}[p]\small
+\caption{Verifier-gated recursive self-improvement of a virtual-organ twin}
+\label{alg:rsi}
+\begin{algorithmic}[1]
+\Require calibration data $\mathcal{D}_{\mathrm{cal}} = \mathcal{D}_{\mathrm{train}}\cup\mathcal{D}_{\mathrm{dev}}$; untouched test set $\mathcal{D}_{\mathrm{test}}$; prior genome $(g_0,\theta_0)$ with $g_0=0$; library $\{u_j\}_{j=1}^q$; generations $T=120$; candidates per generation $C=28$; archive size $A=8$; $\gamma$; temperatures $\sigma_0=0.22$, decay $0.985$, reheat period 40
+\State partition $\mathcal{D}_{\mathrm{cal}}$ into $K=5$ folds; $\mathcal{A}\gets\{(g_0,\theta_0)\}$; archive of elites
+\State $\mathrm{best}\gets(g_0,\theta_0)$; $\mathrm{fit}(g)\gets \widehat{R}^2_{\mathrm{CV}}(g) - \gamma|g|$ with ridge chosen by inner sweep
+\For{$t = 1,\dots,T$}
+  \State $\sigma\gets \sigma_0\cdot 0.985^{\,t \bmod 40}$
+  \Statex \quad\textbf{Verifier-guided sweep} (every generation)
+  \For{each inactive gene $j$ with $g_j=0$}
+    \State evaluate $\mathrm{fit}(g\cup\{j\})$ by 5-fold CV on $\mathcal{D}_{\mathrm{cal}}$
+  \EndFor
+  \If{the best addition improves $\mathrm{fit}(\mathrm{best})$ by $>10^{-4}$}
+    \State accept it, refit on $\mathcal{D}_{\mathrm{train}}$; log operator \texttt{verifier\_sweep}
+  \EndIf
+  \For{each active gene $j$ with $g_j=1$}
+    \If{$\mathrm{fit}(g\setminus\{j\}) > \mathrm{fit}(\mathrm{best}) + 10^{-4}$}
+      \State drop it; log operator \texttt{prune}
+    \EndIf
+  \EndFor
+  \Statex \quad\textbf{Population step} ($C=28$ candidates)
+  \For{$c=1,\dots,C$}
+    \If{$c=1$ with probability 0.35: \textbf{residual scan} over the top-3 elites}
+      \State for each elite, rank inactive terms by $|\mathrm{corr}(u_j, r_{\mathrm{train}})|$; try the top two; refit; register if $\mathrm{fit} > \mathrm{fit}(\mathrm{best}) + 10^{-4}$
+    \ElsIf{$c=2$ with probability 0.06: \textbf{crossover}}
+      \State recombine the gene sets of two of the top-6 elites; refit; register if improving
+    \Else
+      \State pick a parent from the top-4 elites; \textbf{mutate}: structure move (25\%: swap one active for one inactive; else add or drop a gene) or weight jitter (gene toggle 16\%, bias 12\%, main 24\%, all 22\%, interaction 26\%); refit by ridge; accept if $\mathrm{fit}$ exceeds both parent and best
+    \EndIf
+  \EndFor
+  \State refit $\mathrm{best}$ on $\mathcal{D}_{\mathrm{train}}$; update archive and $\mathrm{best}$
+  \State record generation $t$; if $\widehat{R}^2_{\mathrm{CV}}(\mathrm{best})$ rises by $\ge 0.01$ above the last milestone, log a milestone (★)
+\EndFor
+\Statex \quad\textbf{Held-out gate} (once, after the loop)
+\State build a 40-member bootstrap ensemble of $\mathrm{best}$ on $\mathcal{D}_{\mathrm{train}}$; predict $\mathcal{D}_{\mathrm{test}}$ for evolved and prior
+\State paired bootstrap over per-scenario losses (2{,}000 resamples): accept if the 95\% CI of the loss difference lies above zero
+\State permutation probe (120 label shuffles) and leakage probe (refit on shuffled training labels)
+\State assign tier from gate significance, probes, and held-out $R^2$ (or AUROC)
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Operators}
+
+The engine interleaves four operators. The \emph{verifier-guided sweep} evaluates every inactive candidate gene with the verifier itself, added to the current best structure, and accepts the single best improving addition; it then tries dropping each active gene and simplifies whenever the verifier stays level or improves. Because the verifier is 5-fold CV, this sweep is a best-first forward selection over the whole hypothesis library and is the operator that converts domain hypotheses directly into architecture. The \emph{residual scan} is an orthogonal-matching-pursuit step: for each of the top-3 elites it computes the correlation of every inactive term with the training residual, tries the top two terms, refits and registers any improvement; it is the operator that lets the search escape a locally optimal gene set. \emph{Crossover} recombines the gene sets of two elites and refits. \emph{Mutation} picks a parent from the top-4 elites and either changes structure (swap, add, drop) or jitters the weights, followed by a closed-form ridge refit. A pure refit of the best structure closes each generation. The simulated-annealing temperature $\sigma$ decays with factor 0.985 and is reheated every 40 generations.
+
+\subsection{Held-out gate and probes}
+
+The gate is a paired bootstrap \citep{bootstrap} over per-scenario squared-error differences between the evolved and prior predictions on the test split: $\Delta R^2$ is the mean loss difference divided by $\mathrm{Var}(y_{\mathrm{test}})$, and the improvement is accepted when the 95\% bootstrap interval of the loss difference lies above zero. Two probes test the gate itself. Under the \emph{label-permutation probe} the test labels are shuffled 120 times and the gate is re-run on the point predictions; under the \emph{leakage probe} the evolved structure is refitted on shuffled training labels and scored on the real test labels, flagging any structure that still beats the prior by more than 0.05 $R^2$ (0.03 for classifiers). Tier~A requires a significant gate, a held-out gain above 0.01, both probes passing, and an evolved $R^2 \ge 0.60$ (or AUROC $\ge 0.80$ for classifiers); Tier~B is the same with $R^2 < 0.60$; Tier~C is a positive gate without the gain threshold; Tier~D is everything else. Section~\ref{sec:results} shows that the gate is discriminative: an earlier engine round with an inflated prior placed cardiomyocyte, oocyte and neural stem cell in Tier~C, and the final engine places all eight organs in Tier~A.

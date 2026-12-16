@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{The eight virtual organ systems. Each simulator defines a perturbation library; the phenotype library is the ground truth for the structured twin. ``Axes'' counts the perturbation parameters sampled per scenario.}
+\label{tab:organs}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}clp{2.1cm}p{5.9cm}p{2.4cm}rrr@{}}
+\toprule
+\# & Organ & Model class & Simulator & Target & Scen. & Axes & Genes \\
+\midrule
+1 & \textbf{Cardiomyocyte} & ODE, 41 states & ORd ventricular myocyte; 15 channel/Ca multipliers; 3 cell types; 3 cycle lengths & $\log(1{+}$hazard$)$ & 1,800 & 18 & 219 \\
+2 & \textbf{Hepatocyte} & ODE, 6 pools & Glucose, malonyl-CoA, TG droplet, ROS, fatty-acyl-CoA, VLDL; 17 diet/metabolic axes & $\log$ TG balance point & 1,200 & 17 & 68 \\
+3 & \textbf{Tumour--immune} & Agent-based & 5 tumour states + CD8$^+$ T cells; 72 h co-culture; 16 input axes & immune-escape index & 3,000 & 16 & 85 \\
+4 & \textbf{Gut epithelium} & ODE, 7 pools & Claudins, occludin, ZO-1, claudin-2, MLCK, ROS, viability; 24 h exposure + washout; 12 axes & $-\log$ TEER nadir & 2,400 & 12 & 56 \\
+5 & \textbf{Alveolar niche} & ODE, 4 pools (bistable) & Injured epithelium, TGF-$\beta$, myofibroblasts, collagen; 28 d; 15 axes & $\log$ collagen burden & 3,600 & 15 & 99 \\
+6 & \textbf{$\beta$-cell} & ODE, 9 states & Metabolic--electrical $\beta$-cell (Magnus--Keizer family) + biphasic exocytosis; 14 axes & secretion fitness & 2,400 & 14 & 91 \\
+7 & \textbf{Oocyte spindle} & Hybrid ODE + state machine & Spindle mechanics + kinetochore attachment Markov chain (200 oocytes/condition); 19 axes & logit aneuploidy prob. & 2,400 & 19 & 99 \\
+8 & \textbf{Neural stem cell} & ODE GRN, 4 modules & Progenitor/neuronal/astrocytic/oligodendroglial modules; 80 virtual cells; 15 axes & logit neuronal prob. & 3,200 & 15 & 94 \\
+\midrule
+\multicolumn{5}{@{}l}{Total} & 20{,}000 & 126 & 811 \\
+\bottomrule
+\end{tabular}
+\end{table}

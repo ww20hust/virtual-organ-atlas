@@ -1,0 +1,236 @@
+{
+ "R1": {
+  "label": "Round 1: single dev-split verifier, residual scan, 24-28 candidates/gen, 120 gen",
+  "note": "Shrunken sign-constrained prior (sign-projection bug); superseded.",
+  "organs": {
+   "cardiomyocyte": {
+    "tier": "B",
+    "prior": 0.4538,
+    "evolved": 0.586,
+    "n_genes": 7
+   },
+   "hepatocyte": {
+    "tier": "A",
+    "prior": 0.161,
+    "evolved": 0.6266,
+    "n_genes": 9
+   },
+   "tumor_immune": {
+    "tier": "A",
+    "prior": 0.3101,
+    "evolved": 0.6979,
+    "n_genes": 6
+   },
+   "gut_epithelium": {
+    "tier": "A",
+    "prior": 0.3775,
+    "evolved": 0.891,
+    "n_genes": 4
+   },
+   "alveolus": {
+    "tier": "A",
+    "prior": 0.2479,
+    "evolved": 0.6965,
+    "n_genes": 7
+   },
+   "beta_cell": {
+    "tier": "A",
+    "prior": 0.1692,
+    "evolved": 0.6881,
+    "n_genes": 8
+   },
+   "oocyte": {
+    "tier": "A",
+    "prior": 0.3915,
+    "evolved": 0.8227,
+    "n_genes": 8
+   },
+   "neural_stem_cell": {
+    "tier": "B",
+    "prior": 0.3041,
+    "evolved": 0.5101,
+    "n_genes": 8
+   }
+  }
+ },
+ "R2a": {
+  "label": "Round 2a: corrected sign projection, dev-split verifier, beam residual scan, 120 gen",
+  "organs": {
+   "cardiomyocyte": {
+    "tier": "C",
+    "prior": 0.5082,
+    "evolved": 0.5812
+   },
+   "hepatocyte": {
+    "tier": "D",
+    "prior": 0.8124,
+    "evolved": 0.8002
+   },
+   "tumor_immune": {
+    "tier": "A",
+    "prior": 0.6375,
+    "evolved": 0.6984
+   },
+   "gut_epithelium": {
+    "tier": "A",
+    "prior": 0.6767,
+    "evolved": 0.9368
+   },
+   "alveolus": {
+    "tier": "A",
+    "prior": 0.6967,
+    "evolved": 0.7254
+   },
+   "beta_cell": {
+    "tier": "A",
+    "prior": 0.6584,
+    "evolved": 0.7246
+   },
+   "oocyte": {
+    "tier": "C",
+    "prior": 0.9189,
+    "evolved": 0.9257
+   },
+   "neural_stem_cell": {
+    "tier": "A",
+    "prior": 0.5936,
+    "evolved": 0.6141
+   }
+  }
+ },
+ "R2b": {
+  "label": "Round 2b: 5-fold CV verifier (train+dev), per-structure ridge grid, beam residual scan, 120 gen",
+  "organs": {
+   "cardiomyocyte": {
+    "tier": "C",
+    "prior": 0.5082,
+    "evolved": 0.5484
+   },
+   "hepatocyte": {
+    "tier": "A",
+    "prior": 0.8124,
+    "evolved": 0.8434
+   },
+   "tumor_immune": {
+    "tier": "A",
+    "prior": 0.6375,
+    "evolved": 0.7226
+   },
+   "gut_epithelium": {
+    "tier": "A",
+    "prior": 0.6767,
+    "evolved": 0.9393
+   },
+   "alveolus": {
+    "tier": "A",
+    "prior": 0.6967,
+    "evolved": 0.7305
+   },
+   "beta_cell": {
+    "tier": "A",
+    "prior": 0.6584,
+    "evolved": 0.7399
+   },
+   "oocyte": {
+    "tier": "C",
+    "prior": 0.9377,
+    "evolved": 0.9473
+   },
+   "neural_stem_cell": {
+    "tier": "A",
+    "prior": 0.5936,
+    "evolved": 0.6143
+   }
+  }
+ },
+ "R2c": {
+  "label": "Round 2c: + verifier-guided sweep and pruning pass (verify_scan_every=1), 120 gen",
+  "organs": {
+   "cardiomyocyte": {
+    "tier": "C",
+    "prior": 0.5082,
+    "evolved": 0.5731
+   },
+   "hepatocyte": {
+    "tier": "A",
+    "prior": 0.8124,
+    "evolved": 0.8494
+   },
+   "tumor_immune": {
+    "tier": "A",
+    "prior": 0.6375,
+    "evolved": 0.7536
+   },
+   "gut_epithelium": {
+    "tier": "A",
+    "prior": 0.6767,
+    "evolved": 0.9339
+   },
+   "alveolus": {
+    "tier": "A",
+    "prior": 0.6967,
+    "evolved": 0.7307
+   },
+   "beta_cell": {
+    "tier": "A",
+    "prior": 0.6584,
+    "evolved": 0.7412
+   },
+   "oocyte": {
+    "tier": "C",
+    "prior": 0.9377,
+    "evolved": 0.9473
+   },
+   "neural_stem_cell": {
+    "tier": "A",
+    "prior": 0.5936,
+    "evolved": 0.6177
+   }
+  }
+ },
+ "R2d": {
+  "label": "Round 2d (final): + log(1+hazard) target and 8 M-cell hERG-threshold terms (cardiomyocyte), complexity penalty 0.001 (oocyte)",
+  "organs": {
+   "cardiomyocyte": {
+    "tier": "A",
+    "prior": 0.7935,
+    "evolved": 0.8721
+   },
+   "hepatocyte": {
+    "tier": "A",
+    "prior": 0.8124,
+    "evolved": 0.8494
+   },
+   "tumor_immune": {
+    "tier": "A",
+    "prior": 0.6375,
+    "evolved": 0.7536
+   },
+   "gut_epithelium": {
+    "tier": "A",
+    "prior": 0.6767,
+    "evolved": 0.9339
+   },
+   "alveolus": {
+    "tier": "A",
+    "prior": 0.6967,
+    "evolved": 0.7307
+   },
+   "beta_cell": {
+    "tier": "A",
+    "prior": 0.6584,
+    "evolved": 0.7412
+   },
+   "oocyte": {
+    "tier": "A",
+    "prior": 0.9377,
+    "evolved": 0.9529
+   },
+   "neural_stem_cell": {
+    "tier": "A",
+    "prior": 0.5936,
+    "evolved": 0.6177
+   }
+  }
+ }
+}

@@ -159,6 +159,26 @@ def twin_spec():
         "square[ros] x (1 - cohesin)",
         "k_err x ROS (bioriented detachment under stress)",
         "ROS x eg5 (motor oxidative damage)",
+        # --- round 3 (literature: cohesion protection loss with age, Aurora B / SAC integrity under
+        # oxidative stress, mitochondrial ROS, KIF15/motor acetylation) ---
+        # Residual diagnosis on the calibration pool: tau_sac (SAC slippage time) curvature,
+        # ROS x mt0, ROS x k_bi, ROS x tau_sac, ROS x sac dominate the remaining error.
+        "SAC slippage time curvature square[tau_sac]",
+        "SAC slippage clock: exp(-tau_sac) (fast slippage hazard)",
+        "ROS x MT reserve (ROS x mt0)",
+        "ROS x biorientation rate (ROS x k_bi)",
+        "ROS x SAC slippage (ROS x tau_sac)",
+        "ROS x SAC strength (ROS x sac)",
+        "ROS x error correction rate (ROS x k_corr)",
+        "cohesion fatigue: square[ROS] x loss of cohesin",
+        "mitochondrial ROS load x SAC (ros x sac x tau_sac)",
+        "ROS x Aurora B surveillance (ros x aurora x sac)",
+        "age-like cohesion : SAC ratio ((1 - coh_norm) / sac)",
+        "error load : (correction x SAC) ratio",
+        "ROS detaches bioriented pairs (ros x k_bi x k_err)",
+        "MT turnover under ROS (ros x cata / nuc)",
+        "spindle length x ROS (L x ros)",
+        "sac x tau_sac (checkpoint patience)",
     ]
 
     def base_fn(X):
@@ -215,6 +235,26 @@ def twin_spec():
             kerr * ros,
             ros * eg5,
         ]
+        # ---- round-3 candidates ----
+        tau_s = X[:, idx_map["tau_sac"]]; mt0 = np.exp(X[:, idx_map["mt0"]])
+        cols += [
+            tau_s ** 2,
+            np.exp(-tau_s),
+            ros * mt0,
+            ros * kbi,
+            ros * tau_s,
+            ros * sac,
+            ros * kcorr,
+            ros ** 2 * (1.0 - coh),
+            ros * sac * tau_s,
+            ros * aur * sac,
+            (1.0 - coh) / (sac + 1e-6),
+            np.log(err_load / (corr * sac + 1e-9) + 1e-9),
+            ros * kbi * kerr,
+            ros * cata / nuc,
+            L * ros,
+            sac * tau_s,
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -253,8 +293,8 @@ def main(quick=False):
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261221, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.001,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
-                    milestone_gain=0.01, cv_folds=5, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1)
+                    milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Oocyte RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

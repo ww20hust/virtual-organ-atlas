@@ -1,0 +1,195 @@
+{
+ "query": "self-improving agent verifier scientific discovery",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4416043407",
+   "doi": "https://doi.org/10.1038/s41586-026-10644-y",
+   "title": "Accelerating scientific discovery with Co-Scientist",
+   "year": 2026,
+   "cites": 1431,
+   "journal": "Nature",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 118,
+   "is_retracted": false,
+   "authors": [
+    "Juraj Gottweis",
+    "Wei‐Hung Weng",
+    "Alexander Daryin",
+    "Tao Tu"
+   ],
+   "abstract": "Scientific discovery is driven by scientists generating hypotheses for complex problems that undergo rigorous experimental validation. To augment this process, we introduce Co-Scientist, a multi-agent artificial intelligence (AI) system built on Gemini for structured scientific thinking and hypothesis generation. Co-Scientist aims to help scientists discover new original knowledge. Conditioned on their research objectives and previous scientific evidence, it formulates demonstrably novel research hypotheses for experimental verification. The system's design involves agents continuously generating, critiquing and refining hypotheses accelerated by scaling test-time compute. Key contributions include (1) a multi-agent architecture with an asynchronous task execution framework for flexible compute scaling, and (2) a tournament evolution process for self-improving hypotheses generation. Automated evaluations show continued benefits of test-time compute scaling, improving hypothesis quality over time. Although this is a general-purpose system, we focus the validation in three biomedical applications: drug repurposing; novel-target discovery1; and explaining mechanisms of antimicrobial resistance2. Specifically, Co-Scientist helped to identify new drug-repurposing candidates and synergistic combination therapies for acute myeloid leukaemia that were validated through in vitro experiments. These real-world validations demonstrate the potential of Co-Scientist to accelerate scientific discovery and usher in an era of AI-empowered scientists.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3114059671",
+   "doi": "https://doi.org/10.1093/ije/dyaa203",
+   "title": "Cohort Profile: The St. Jude Lifetime Cohort Study (SJLIFE) for paediatric cancer survivors",
+   "year": 2020,
+   "cites": 172,
+   "journal": "International Journal of Epidemiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 37,
+   "is_retracted": false,
+   "authors": [
+    "Carrie R. Howell",
+    "Kari L. Bjornard",
+    "Kirsten K. Ness",
+    "Nicole M. Alberts"
+   ],
+   "abstract": "Innovations in the understanding of childhood cancer biology, treatment and supportive care have dramatically improved cure rates such that 84% of newly diagnosed children and adolescents in high-income countries are expected to survive beyond 5-years from diagnosis.1 As a result, the number of childhood cancer survivors living in the USA surpassed 420 000 in 20131 and is anticipated to approach 500 000 by 2020.2 The medical success manifest by this growing population has been realized at a cost, however, as many survivors experience adverse health outcomes related to cancer and its treatment.3–6 In addition to chronic morbidity, survivors experience premature mortality compared to age- and sex-matched controls.7–10 Current understanding of late health outcomes in adult survivors of childhood cancer has largely been the result of a number of cohort studies that have been instrumental in identifying, quantifying and characterizing cancer treatment-related health risks.11–17 Health outcomes research findings have had a major influence on changes in paediatric cancer therapy and have informed health-screening strategies of childhood cancer survivors. However, in the early years of these studies, many were limited by dependence upon self-reported outcomes or registry data, smaller population sizes and restriction to single disease subsets and/or limited follow-up duration. To address these limitations, some have evolved to include periodic, prospective physical assessments extending beyond the period of cancer centre follow-up for single disease groups,11 nested subsets within ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7164577541",
+   "doi": "https://doi.org/10.48550/arxiv.2606.12736",
+   "title": "Benchmarking AI Agents for Addressing Scientific Challenges Across Scales",
+   "year": 2026,
+   "cites": 27,
+   "journal": "arXiv",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 126,
+   "is_retracted": false,
+   "authors": [
+    "Tianyu Liu",
+    "A F Wang",
+    "Antonia Panescu",
+    "Lisa Xinyi Chen"
+   ],
+   "abstract": "AI agents are increasingly being developed to accelerate scientific discovery, yet their practical capabilities in real research settings remain poorly understood. Existing benchmarks for AI agents rarely capture the complexity, heterogeneity, and extended reasoning required by scientific work, whereas benchmarks for scientific tasks often reduce research to static, direct problems and provide limited support for interactive evaluation. Here, we introduce SciAgentArena, a systematic benchmark for evaluating AI agents in real-world scientific research scenarios drawn from emerging needs across multiple domains. SciAgentArena comprises approximately 200 tasks with stepwise verification and an interactive, agent-agnostic environment for assessing diverse AI agents. Using this benchmark, we find that current agents can contribute effectively to well-specified data-analysis workflows, particularly when the task structure and evaluation criteria are clear. However, their performance remains uneven across scientific contexts: agents struggle to generate genuinely novel insights, sustain self-directed exploration, and formulate robust solutions for open-ended research questions. We further characterize common failure modes across agents and identify opportunities for improving their reliability, autonomy, and scientific reasoning. Together, SciAgentArena provides a practical framework for measuring progress in AI agents for science and for guiding the design of future agents capable of addressing complex scientific challenges. Full codes, tasks, and datasets can be accessed via thi",
+   "quality": "preprint-established",
+   "quality_reasons": [
+    "preprint",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7141461550",
+   "doi": "https://doi.org/10.48550/arxiv.2603.25111",
+   "title": "SEVerA: Verified Synthesis of Self-Evolving Agents",
+   "year": 2026,
+   "cites": 18,
+   "journal": "arXiv",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 44,
+   "is_retracted": false,
+   "authors": [
+    "Debangshu Banerjee",
+    "Changming Xu",
+    "Eugene Ie",
+    "Ming Zhang"
+   ],
+   "abstract": "Recent advances have shown the effectiveness of self-evolving LLM agents on tasks such as program repair and scientific discovery. In this paradigm, a planner LLM synthesizes an agent program that invokes parametric models, including LLMs, which are then tuned per task to improve performance. However, existing self-evolving agent frameworks provide no formal guarantees of safety or correctness. Because such programs are often executed autonomously on unseen inputs, this lack of guarantees raises reliability and security concerns. We formulate agentic code generation as a constrained learning problem, combining hard formal specifications with soft objectives capturing task utility. We introduce Formally Guarded Generative Models (FGGM), which allow the planner LLM to specify a formal output contract for each generative model call using first-order logic. Each FGGM call wraps the underlying model in a rejection sampler with a verified fallback, ensuring every returned output satisfies the contract for any input and parameter setting. Building on FGGM, we present SEVerA (Self-Evolving Verified Agents), a three-stage framework: Search synthesizes candidate parametric programs containing FGGM calls; Verification proves correctness with respect to hard constraints for all parameter values, reducing the problem to unconstrained learning; and Learning applies scalable gradient-based optimization, including GRPO-style fine-tuning, to improve the soft objective while preserving correctness. We evaluate SEVerA on Dafny program verification, symbolic math synthesis, and policy-complian",
+   "quality": "preprint-established",
+   "quality_reasons": [
+    "preprint",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7140617524",
+   "doi": "https://doi.org/10.48550/arxiv.2603.24402",
+   "title": "AI-Supervisor: Autonomous AI Research Supervision via a Persistent Research World Model",
+   "year": 2026,
+   "cites": 3,
+   "journal": "arXiv",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 19,
+   "is_retracted": false,
+   "authors": [
+    "Yunbo Long"
+   ],
+   "abstract": "Existing automated research systems operate as stateless, linear pipelines -- generating outputs without maintaining any persistent understanding of the research landscape they navigate. They process papers sequentially, propose ideas without structured gap analysis, and lack mechanisms for agents to verify, challenge, or refine each other's findings. We present \\textbf{AI-Supervisor}, a multi-agent orchestration framework where specialized agents provide end-to-end AI research supervision driven by human interests -- from literature review through gap discovery, method development, evaluation, and paper writing -- through autonomous exploration and self-correcting updates of research knowledge. Unlike sequential pipelines, AI-Supervisor maintains a continuously evolving \\emph{Research World Model}, implemented as a Knowledge Graph, that captures methods, benchmarks, known limitations, and unexplored gaps, serving as shared memory across all agents and enabling agents to explore and build upon a structured understanding of the research landscape. The framework introduces three architectural contributions: (1) \\emph{structured gap discovery} that decomposes methods into core modules, validates their performance across benchmarks, and maps the specific gaps each module creates; (2) \\emph{self-correcting discovery loops} that probe why modules succeed on certain problems and fail on others, whether benchmarks carry hidden biases, and whether evaluation protocols remain adequate for emerging challenges; and (3) \\emph{self-improving development loops} governed by cross-domain me",
+   "quality": "preprint",
+   "quality_reasons": [
+    "preprint",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7225202158",
+   "doi": "https://doi.org/10.48550/arxiv.2611.02833",
+   "title": "Reimagining computational quantum research with AI scientists",
+   "year": 2026,
+   "cites": 1,
+   "journal": "arXiv",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 221,
+   "is_retracted": false,
+   "authors": [
+    "Yuxuan Du",
+    "Hanqing Zhao",
+    "Xinbiao Wang",
+    "Yiming Lu"
+   ],
+   "abstract": "AI scientists are expanding automated research across scientific domains, yet their ability to turn the scientific record into a foundation for autonomous discovery remains elusive. Here we uncover a fundamental barrier to this transition and demonstrate a route to overcome it in computational quantum science, where advances shape both what we can learn from complex quantum systems and what quantum computing can ultimately deliver. To identify this barrier, we introduce OmniQ, an expert-audited virtual research environment that converts published studies into executable reproduction tasks. Across 59 papers spanning classical simulation, quantum algorithms and quantum-property characterization, we systematically evaluate five agentic systems powered by large language models and six third-party agent harnesses. Our findings reveal that current AI scientists often fail to reproduce published results, exposing a fundamental mismatch between what scientific papers communicate and what autonomous agents require. By contrast, human expert intervention can turn these failures into successful reproductions, showing that the missing information can be identified and converted into reusable research experience. Guided by this observation, we develop Residual Agents (RA), a quantum-tailored self-improving AI scientist that distils externally verified workflow repairs into such experience. RA substantially improves research performance under fixed base models and limited adaptation budgets. For example, RA raises DeepSeek V4.1 Flash performance from 68% to 85%, matching Claude Code with",
+   "quality": "preprint",
+   "quality_reasons": [
+    "preprint",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4402667953",
+   "doi": "https://doi.org/10.1055/s-0044-1789000",
+   "title": "Homeopathy at a Turning Point",
+   "year": 2024,
+   "cites": 3,
+   "journal": "Homeopathy",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 38,
+   "is_retracted": false,
+   "authors": [
+    "Andrea Dei"
+   ],
+   "abstract": "In the Hippocratic conception, medicine is a synthesis of technique, philosophy and humanism, but in essence it is nothing more than the expression of the living being to counter predestination. Its foundation is the dose–response relationship that a living organism expresses when perturbed by an external agent. In practice, however, this interpretation is defined by the knowledge, thought, economic means, politics and religious sentiment of the community to which the organism belongs. Homeopathy, too, does not escape these considerations. It is a child of the vitalistic philosophy of the time when it was formulated by a giant of human history, Samuel Hahnemann. At that time, knowledge did not allow for the biological definition of disease, but simply the acceptance or rejection of the Hippocratic view of the symptom as an attempt at self-healing. As a therapeutic modality, therefore, homeopathy was formulated by its founder as an intervention aimed at promoting the self-healing of an organism, postulating that this act was defined by the response that the organism engaged to counter an anomaly. Consequently, the therapeutic method had a heuristic nature, independent of any knowledge of the nature of the homeopathic remedy or the biological mechanisms underlying the administration of such a remedy. In fact, the therapy implied a personalized intervention that did not necessarily foresee its definition within a general scheme. These foundations have two unfortunate consequences. The first is that the pursuit of homeopathy involves a self-limiting characteristic, not foreseei",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3210055274",
+   "doi": "https://doi.org/10.1002/prp2.866",
+   "title": "Did our pharmacological strategy for COVID‐19 fail?",
+   "year": 2021,
+   "cites": 2,
+   "journal": "Pharmacology Research & Perspectives",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 22,
+   "is_retracted": false,
+   "authors": [
+    "Jennifer H. Martin",
+    "Michelle Catherine Baddeley",
+    "Richard J. Head"
+   ],
+   "abstract": "We are now 20 months into the pandemic. One could assume that a global community of well-funded medical researchers and discovery scientists armed with descriptive clinical information would have discovered a wealth of treatments by now. Yet for mainstream and global treatment, we really have only one 60-year-old therapeutic family (the steroids) which only marginally improves outcomes for people who require oxygen treatment.1, 2 This is barely better than our response to influenza in 1918 yet over the last 100 years we have made significant strides in understanding viruses and the body's physiological response to the resulting virus-induced inflammation which is a major predictor of morbidity and mortality. And still, despite the presence of a variety of antiviral therapies and anti-inflammatory cytokine antibodies, prohibitively expensive for the majority of the global population, and with at best, a reduction in viral load or only small clinical efficacy for some.3 it would be hard to say we have a robust therapeutic pipeline for the remainder of this and for future pandemics. Thus, despite vaccines, which have vastly improved outcomes for people who live in high-income countries, therapeutic options are still needed. Not everyone can be vaccinated and some vaccines are more effective than others (note that this also applies to antibody therapies). Virus mutations represent an ongoing challenge. A strategy for pandemic pharmacology and therapeutics development is thus vital because months of time and hundreds of thousands of lives have already been lost without treatment",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 5.5 y"
+   ]
+  }
+ ]
+}

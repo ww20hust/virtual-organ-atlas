@@ -1,0 +1,127 @@
+{
+ "query": "circadian clock liver metabolism feeding rhythm steatosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3005723965",
+   "doi": "https://doi.org/10.1053/j.gastro.2020.01.050",
+   "title": "Circadian Rhythms in the Pathogenesis and Treatment of Fatty Liver Disease",
+   "year": 2020,
+   "cites": 191,
+   "journal": "Gastroenterology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 200,
+   "is_retracted": false,
+   "authors": [
+    "Anand Saran",
+    "Shravan Dave",
+    "Amir Zarrinpar"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3044696172",
+   "doi": "https://doi.org/10.1038/s41598-020-69085-w",
+   "title": "MCD diet-induced steatohepatitis generates a diurnal rhythm of associated biomarkers and worsens liver injury in Klf10 deficient mice",
+   "year": 2020,
+   "cites": 24,
+   "journal": "Scientific Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 74,
+   "is_retracted": false,
+   "authors": [
+    "Pierre S. Leclère",
+    "Déborah Rousseau",
+    "Stéphanie Patouraux",
+    "Sophie Guérin"
+   ],
+   "abstract": "A large number of hepatic functions are regulated by the circadian clock and recent evidence suggests that clock disruption could be a risk factor for liver complications. The circadian transcription factor Krüppel like factor 10 (KLF10) has been involved in liver metabolism as well as cellular inflammatory and death pathways. Here, we show that hepatic steatosis and inflammation display diurnal rhythmicity in mice developing steatohepatitis upon feeding with a methionine and choline deficient diet (MCDD). Core clock gene mRNA oscillations remained mostly unaffected but rhythmic Klf10 expression was abolished in this model. We further show that Klf10 deficient mice display enhanced liver injury and fibrosis priming upon MCDD challenge. Silencing Klf10 also sensitized primary hepatocytes to apoptosis along with increased caspase 3 activation in response to TNFα. This data suggests that MCDD induced steatohepatitis barely affects the core clock mechanism but leads to a reprogramming of circadian gene expression in the liver in analogy to what is observed in other experimental disease paradigms. We further identify KLF10 as a component of this transcriptional reprogramming and a novel hepato-protective factor.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4417465389",
+   "doi": "https://doi.org/10.1096/fj.202503341r",
+   "title": "Night‐Restricted Feeding Promotes Hepatic Lipogenesis in Growing Pigs by Synchronizing Insulin‐Melatonin Circadian Rhythms",
+   "year": 2025,
+   "cites": 0,
+   "journal": "The FASEB Journal",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 41,
+   "is_retracted": false,
+   "authors": [
+    "Lei Zhang",
+    "Chunhua Shan",
+    "Qiangjun Wang",
+    "Chun‐Yan Yao"
+   ],
+   "abstract": "Mistimed eating disrupts the circadian rhythm of hepatic metabolism, thereby increasing the risk of fatty liver disease. Responding to nutrient status and light cues respectively, insulin and melatonin coordinately regulate hepatic lipid homeostasis and circadian clock oscillation. However, whether non-active phase eating-induced hepatic lipid accumulation involves altered rhythmic interactions between insulin and melatonin remains unclear. This study employed a porcine model to investigate the effects of eating time on hepatic lipid metabolism through a 3-month comparative trial of daytime-restricted feeding (DRF) versus nighttime-restricted feeding (NRF). Compared to DRF, NRF promoted hepatic lipogenesis and reversed the circadian rhythm of circulating insulin, synchronizing it with melatonin. To determine whether the temporal coordination of insulin and melatonin regulates hepatic lipid metabolism, we administered these hormones to immortalized porcine hepatocytes either synchronously (SYN) or alternately (ALT) at 12-h intervals for 72 h. The results showed that SYN increased intracellular triglyceride (TG) accumulation in hepatocytes, enhanced mitochondrial fission, reduced mitochondrial membrane potential and ATP production during circadian time 0-12 phase, while upregulating the core clock gene BMAL1 levels in this stage. Overall, this study demonstrated that nighttime eating in diurnal animals induces an imbalance in BMAL1-mediated hepatic mitochondrial fission and fusion by synchronizing the circadian rhythms of insulin and melatonin, promoting triglyceride accumula",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3157719273",
+   "doi": "https://doi.org/10.1210/jendso/bvab048.666",
+   "title": "The Role of Inositol Phosphate Multikinase (IPMK) in Time Restricted Feeding in Animal Model",
+   "year": 2021,
+   "cites": 1,
+   "journal": "Journal of the Endocrine Society",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Ik‐Rak Jung",
+    "Becky Tu‐Sekine",
+    "Frederick Anokye‐Danso",
+    "Rexford S. Ahima"
+   ],
+   "abstract": "Obesity is a major public health problem of the U.S. and is associated with diabetes, cardiovascular diseases and other diseases. Most research studies focus on excessive food consumption as the main cause of obesity. However, emerging data indicate that the timing of feeding can have significant effects on body weight and metabolism. Numerous studies in animals and small clinical studies in humans have shown that eating erratically over the 24 hour period or out of phase with the circadian rhythm predisposes toward weight gain, steatosis, dyslipidemia, insulin resistance and diabetes. Furthermore, studies indicate that restricting food intake to the active period synchronizes the circadian rhythm and metabolism, enhances weight loss and improves metabolic outcomes. Time restricted feeding (TRF) increases the amplitudes of clock gene expression and pathways mediating nutrient sensing and hepatic metabolism. However, the mechanisms mediating the effects of TRF are not fully understood. Here we characterized mice (10 week-old) fed a high-fat diet ad libitum (ALF) or from 7 pm to 7 am (TRF) for 2 weeks. The basal glucose production rate was similar between the two groups. Under hyperinsulinemic-euglycemic clamp, the glucose infusion rate (GIR) was significantly greater in TRF group compared to ALF group indicating an increase in insulin sensitivity. Using radioisotopic tracers, we demonstrated that the hepatic glucose production (HGP) was significantly reduced and the glucose disappearance rate was increased in TRF group compared to ALF group. Moreover, a biochemical analyses ",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 5.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4392635958",
+   "doi": null,
+   "title": "The BMAL2 circadian clock gene controls inflammation and metabolic adaptation in adipose tissue during diet-induced obesity",
+   "year": 2023,
+   "cites": 0,
+   "journal": "HAL",
+   "source_type": "repository",
+   "type": "conference-paper",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Philippe, M, A",
+    "Blandine Fruchet",
+    "Étienne Challet",
+    "Agnès Lehuen"
+   ],
+   "abstract": "Background and aims: Recent lifestyle changes including disturbance of sleep, feeding rhythms and increased exposure to screens, disrupt biological rhythms and particularly increase the risk of obesity and diabetes. Obesity is characterized by chronic low-grade inflammation of adipose tissue caused by immune-metabolic dysfunctions in mature adipocytes and progenitors, infiltration of pro-inflammatory immune cells, and activation of tissue-resident immune cells. Adipocytes can produce inflammatory cytokines such as TNFα and IL-6, which have been directly linked to insulin resistance leading to type 2 diabetes (T2D) and fatty liver disease, as well as adipokines (leptin, adiponectin) and chemokines which regulate both metabolism and inflammation. BMAL2 is a transcription factor belonging to the circadian clock, a transcriptional loop driven by light and food that synchronizes metabolic functions with the rhythm of life. The murine Bmal2 gene is involved in type 1 diabetes and inflammatory mechanisms via the transcriptional control of the expression of the cytokine IL-21. In humans, decreased expression in white adipose tissue and certain polymorphisms of BMAL2 are associated with obesity and T2D. A recent study suggests that BMAL2 is regulated during weight loss in humans and inhibits adipogenesis. However, the mechanisms of action of BMAL2 in the control of immune-metabolic dysfunctions in obesity and T2D remain unknown to date. Materials and methods: We used a Bmal2-/-mouse model fed a normal diet or an obesogenic high fat diet and investigated the impact of BMAL2 deletion ",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 3.5 y",
+    "repository record"
+   ]
+  }
+ ]
+}

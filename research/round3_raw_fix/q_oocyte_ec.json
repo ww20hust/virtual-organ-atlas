@@ -1,0 +1,146 @@
+{
+ "query": "Aurora B kinase error correction meiosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3025092054",
+   "doi": "https://doi.org/10.1042/ebc20190072",
+   "title": "Establishing correct kinetochore-microtubule attachments in mitosis and meiosis",
+   "year": 2020,
+   "cites": 39,
+   "journal": "Essays in Biochemistry",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 140,
+   "is_retracted": false,
+   "authors": [
+    "Gisela Cairo",
+    "Soni Lacefield"
+   ],
+   "abstract": "Faithful chromosome segregation in mitosis and meiosis requires that chromosomes properly attach to spindle microtubules. Initial kinetochore-microtubule attachments are often incorrect and rely on error correction mechanisms to release improper attachments, allowing the formation of new attachments. Aurora B kinase and, in mammalian germ cells, Aurora C kinase function as the enzymatic component of the Chromosomal Passenger Complex (CPC), which localizes to the inner centromere/kinetochore and phosphorylates kinetochore proteins for microtubule release during error correction. In this review, we discuss recent findings of the molecular pathways that regulate the chromosomal localization of Aurora B and C kinases in human cell lines, mice, fission yeast, and budding yeast. We also discuss differences in the importance of localization pathways between mitosis and meiosis.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3008840642",
+   "doi": "https://doi.org/10.1083/jcb.201909136",
+   "title": "Differential requirement for Bub1 and Bub3 in regulation of meiotic versus mitotic chromosome segregation",
+   "year": 2020,
+   "cites": 21,
+   "journal": "The Journal of Cell Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 80,
+   "is_retracted": false,
+   "authors": [
+    "Gisela Cairo",
+    "Anne M. MacKenzie",
+    "Soni Lacefield"
+   ],
+   "abstract": "Accurate chromosome segregation depends on the proper attachment of kinetochores to spindle microtubules before anaphase onset. The Ipl1/Aurora B kinase corrects improper attachments by phosphorylating kinetochore components and so releasing aberrant kinetochore-microtubule interactions. The localization of Ipl1 to kinetochores in budding yeast depends upon multiple pathways, including the Bub1-Bub3 pathway. We show here that in meiosis, Bub3 is crucial for correction of attachment errors. Depletion of Bub3 results in reduced levels of kinetochore-localized Ipl1 and concomitant massive chromosome missegregation caused by incorrect chromosome-spindle attachments. Depletion of Bub3 also results in shorter metaphase I and metaphase II due to premature localization of protein phosphatase 1 (PP1) to kinetochores, which antagonizes Ipl1-mediated phosphorylation. We propose a new role for the Bub1-Bub3 pathway in maintaining the balance between kinetochore localization of Ipl1 and PP1, a balance that is essential for accurate meiotic chromosome segregation and timely anaphase onset.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4324307166",
+   "doi": "https://doi.org/10.1091/mbc.e23-01-0014",
+   "title": "Distinct Aurora B pools at the inner centromere and kinetochore have different contributions to meiotic and mitotic chromosome segregation",
+   "year": 2023,
+   "cites": 17,
+   "journal": "Molecular Biology of the Cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 73,
+   "is_retracted": false,
+   "authors": [
+    "Gisela Cairo",
+    "Cora Helton",
+    "Gyu Ik Jung",
+    "Cecilia Soledad Blengini"
+   ],
+   "abstract": "Proper chromosome segregation depends on the establishment of bioriented kinetochore-microtubule attachments, which often requires multiple rounds of release and reattachment. Aurora B and C kinases phosphorylate kinetochore proteins to release tensionless attachments. Multiple pathways recruit Aurora B/C to the centromere and kinetochore. We studied how these pathways contribute to anaphase onset timing and correction of kinetochore-microtubule attachments in budding yeast meiosis and mitosis. We find that the pool localized by the Bub1/Bub3 pathway sets the normal duration of meiosis and mitosis, in differing ways. Our meiosis data suggests a model that disruption of this pathway leads to PP1 kinetochore localization, which dephosphorylates Cdc20 for premature anaphase onset. For error correction, the Bub1/Bub3 and COMA pathways are individually important in meiosis but compensatory in mitosis. Finally, we find that the haspin and Bub1/3 pathways function together to ensure error correction in mouse oogenesis. Our results suggest that each recruitment pathway localizes spatially distinct kinetochore-localized Aurora B/C pools that function differently between meiosis and mitosis.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7135229593",
+   "doi": "https://doi.org/10.1186/s12964-026-02817-z",
+   "title": "Orchestrating homolog segregation in meiosis I: molecular logic and regulatory networks with emphasis on male metaphase I",
+   "year": 2026,
+   "cites": 1,
+   "journal": "Cell Communication and Signaling",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 208,
+   "is_retracted": false,
+   "authors": [
+    "Xinyu Zhang",
+    "Jiahao Liu",
+    "Kai Mao",
+    "Jingsheng Xu"
+   ],
+   "abstract": "Accurate segregation of homologous chromosomes during meiosis I (MI) is essential for haploid gamete production. This review systematically summarizes the dynamic regulatory mechanisms governing chromosome segregation in male mammalian meiosis. During prophase I, crossover-dependent connections are established through DNA double-strand break repair, synaptonemal complex assembly, and sister chromatid cohesion—prerequisites for stable bivalent formation. At metaphase I, the spindle assembly checkpoint monitors kinetochore-microtubule attachments, while Aurora B kinase and the chromosomal passenger complex regulate attachment stability and error correction. Polo-like kinase 1 (PLK1) coordinates spindle assembly, whereas the anaphase-promoting complex/cyclosome drives the metaphase-to-anaphase transition, through targeted degradation of securin and cyclin B1. The Rec8-containing cohesin complex resists separase-mediated cleavage until anaphase I, thereby preserving sister chromatid cohesion until meiosis II. However, current knowledge of the regulatory mechanisms governing homologous chromosome segregation during male meiosis remains fragmented and has not been systematically integrated. Therefore, this review compares the mechanisms of chromosome segregation in male meiosis with those in mitosis and female meiosis in order to highlight both shared features and male-specific molecular mechanisms, and provides a systematic framework for understanding the separation of homologous chromosomes during male meiosis I.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3127268095",
+   "doi": "https://doi.org/10.1098/rsob.200308",
+   "title": "Chiasmata and the kinetochore component Dam1 are crucial for elimination of erroneous chromosome attachments and centromere oscillation at meiosis I",
+   "year": 2021,
+   "cites": 8,
+   "journal": "Open Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 108,
+   "is_retracted": false,
+   "authors": [
+    "Misuzu Wakiya",
+    "Eriko Nishi",
+    "Shinnosuke Kawai",
+    "Kohei Yamada"
+   ],
+   "abstract": "Establishment of proper chromosome attachments to the spindle requires elimination of erroneous attachments, but the mechanism of this process is not fully understood. During meiosis I, sister chromatids attach to the same spindle pole (mono-oriented attachment), whereas homologous chromosomes attach to opposite poles (bi-oriented attachment), resulting in homologous chromosome segregation. Here, we show that chiasmata that link homologous chromosomes and kinetochore component Dam1 are crucial for elimination of erroneous attachments and oscillation of centromeres between the spindle poles at meiosis I in fission yeast. In chiasma-forming cells, Mad2 and Aurora B kinase, which provides time for attachment correction and destabilizes erroneous attachments, respectively, caused elimination of bi-oriented attachments of sister chromatids, whereas in chiasma-lacking cells, they caused elimination of mono-oriented attachments. In chiasma-forming cells, in addition, homologous centromere oscillation was coordinated. Furthermore, Dam1 contributed to attachment elimination in both chiasma-forming and chiasma-lacking cells, and drove centromere oscillation. These results demonstrate that chiasmata alter attachment correction patterns by enabling error correction factors to eliminate bi-oriented attachment of sister chromatids, and suggest that Dam1 induces elimination of erroneous attachments. The coincidental contribution of chiasmata and Dam1 to centromere oscillation also suggests a potential link between centromere oscillation and attachment elimination.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4387978459",
+   "doi": "https://doi.org/10.1016/j.isci.2023.108339",
+   "title": "Aurora B kinase erases monopolar microtubule-kinetochore arrays at the meiosis I-II transition",
+   "year": 2023,
+   "cites": 0,
+   "journal": "iScience",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 68,
+   "is_retracted": false,
+   "authors": [
+    "Sergio Villa Consuegra",
+    "Víctor A. Tallada",
+    "Juan Jiménez"
+   ],
+   "abstract": "During meiosis, faithful chromosome segregation requires monopolar spindle microtubule-kinetochore arrays in MI to segregate homologous chromosomes, but bipolar in MII to segregate sister chromatids. Using fission yeasts, we found that the universal Aurora B kinase localizes to kinetochores in metaphase I and in the mid-spindle during anaphase I, as in mitosis; but in the absence of an intervening S phase, the importin α Imp1 propitiates its release from the spindle midzone to re-localize at kinetochores during meiotic interkinesis. We show that \"error-correction\" activity of kinetochore re-localized Aurora B becomes essential to erase monopolar arrangements from anaphase I, a prerequisite to satisfy the spindle assembly checkpoint (SAC) and to generate proper bipolar arrays at the onset of MII. This microtubule-kinetochore resetting activity of Aurora B at the MI-MII transition is required to prevent chromosome missegregation in meiosis II, a type of error often associated with birth defects and infertility in humans.",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 3.5 y"
+   ]
+  }
+ ]
+}

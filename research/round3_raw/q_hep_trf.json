@@ -1,0 +1,193 @@
+{
+ "query": "time-restricted feeding liver lipid metabolism",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3106855954",
+   "doi": "https://doi.org/10.3389/fnut.2020.596285",
+   "title": "Time-Restricted Feeding Reduces the Detrimental Effects of a High-Fat Diet, Possibly by Modulating the Circadian Rhythm of Hepatic Lipid Metabolism and Gut Microbiota",
+   "year": 2020,
+   "cites": 118,
+   "journal": "Frontiers in Nutrition",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 70,
+   "is_retracted": false,
+   "authors": [
+    "Yuqian Ye",
+    "Haopeng Xu",
+    "Zhibo Xie",
+    "Lun Wang"
+   ],
+   "abstract": "Background: Time-restricted feeding, also known as intermittent fasting, can confer various beneficial effects, especially protecting against obesity, and related metabolic disorders, but little is known about the underlying mechanisms. Therefore, the present study aims to investigate the effects of time-restricted feeding on the circadian rhythm of gut microbiota and hepatic metabolism. Methods: Eight-week-old male Kunming mice received either a normal diet ad libitum, a high-fat diet ad libitum, or a high-fat diet restricted to an 8-h temporal window per day for an experimental period of 8 weeks. Weight gain and calorie intake were measured weekly. Serum metabolites, hepatic sections and lipid metabolites, gut microbiota, and the hepatic expression of Per1, Cry1, Bmal1, SIRT1, SREBP, and PPARα were measured at the end of the experimental period. The composition of gut microbiota and the expression of hepatic genes were compared between four timepoints. Results: Mice that received a time-restricted high-fat diet had less weight gain, milder liver steatosis, and lower hepatic levels of triglycerides than mice that received a high-fat diet ad libitum (p < 0.05). The numbers of Bacteroidetes and Firmicutes differed between mice that received a time-restricted high-fat diet and mice that received a high-fat diet ad libitum (p < 0.05). Mice fed a time-restricted high-fat diet showed distinct circadian rhythms of hepatic expression of SIRT1, SREBP, and PPARα compared with mice fed a normal diet ad libitum, as well as the circadian rhythm of the abundance of Bacteroidetes and Fir",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3209602699",
+   "doi": "https://doi.org/10.3389/fendo.2021.723918",
+   "title": "Circadian Rhythm Disruption Influenced Hepatic Lipid Metabolism, Gut Microbiota and Promoted Cholesterol Gallstone Formation in Mice",
+   "year": 2021,
+   "cites": 62,
+   "journal": "Frontiers in Endocrinology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 44,
+   "is_retracted": false,
+   "authors": [
+    "Chuanqi He",
+    "Weiyi Shen",
+    "Chaobo Chen",
+    "Qihan Wang"
+   ],
+   "abstract": "Background: Hepatic lipid metabolism regulates biliary composition and influences the formation of cholesterol gallstones. The genes Hmgcr and Cyp7a1, which encode key liver enzymes, are regulated by circadian rhythm-related transcription factors. We aimed to investigate the effect of circadian rhythm disruption on hepatic cholesterol and bile acid metabolism and the incidence of cholesterol stone formation. Methods: Adult male C57BL/6J mice were fed either a lithogenic diet (LD) only during the sleep phase (time-restricted lithogenic diet feeding, TRF) or an LD ad libitum (non-time-restricted lithogenic diet feeding, nTRF) for 4 weeks. Food consumption, body mass gain, and the incidence of gallstones were assessed. Circulating metabolic parameters, lipid accumulation in the liver, the circadian expression of hepatic clock and metabolic genes, and the gut microbiota were analyzed. Results: TRF caused a dysregulation of the circadian rhythm in the mice, characterized by significant differences in the circadian expression patterns of clock-related genes. In TRF mice, the circadian rhythms in the expression of genes involved in bile acid and cholesterol metabolism were disrupted, as was the circadian rhythm of the gut microbiota. These changes were associated with high biliary cholesterol content, which promoted gallstone formation in the TRF mice. Conclusion: Disordered circadian rhythm is associated with abnormal hepatic bile acid and cholesterol metabolism in mice, which promotes gallstone formation.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3026576945",
+   "doi": "https://doi.org/10.1111/nbu.12430",
+   "title": "Is a vitamin D fortification strategy needed?",
+   "year": 2020,
+   "cites": 62,
+   "journal": "Nutrition Bulletin",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 18,
+   "is_retracted": false,
+   "authors": [
+    "Judith L. Buttriss",
+    "Susan A. Lanham-New"
+   ],
+   "abstract": "Almost one in five adults aged 19–65 years in the UK has a low serum vitamin D concentration (below 25 nmol/l) according to the National Diet and Nutrition Survey (NDNS) (Roberts et al. 2018), which puts them at increased risk of the manifestations of vitamin D deficiency, described below. In some age groups, prevalence is even higher; for example, 39% among adolescent girls aged 11–18 years. Government recommendations in the UK emphasise the importance of ensuring adequate vitamin D for everyone to protect bone and muscle health. Public Health England (PHE) advises that adults and children over the age of 5 years require an average of 10 µg of vitamin D a day and should consider taking a daily supplement during autumn and winter (a combination of diet and sunshine exposure is sufficient for most people during the spring and summer provided they spend time outside). There is also specific advice for the under-fives (Table 1). People who have a higher risk of vitamin D deficiency are being advised to take a supplement all year round (Table 1). In April 2020, PHE reissued its advice on vitamin D, recommending that whilst the stay at home coronavirus measures are in place, everyone (including children, pregnant and breastfeeding women and older people) should consider taking a daily supplement containing 10 μg of vitamin D, even during the summer months, if they are not going outdoors often (NHS 2020). But is the general advice on vitamin D supplement usage being adopted and, if this approach fails, what might plan B look like? 8.5 to 10 micrograms of vitamin D a day, througho",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3035603470",
+   "doi": "https://doi.org/10.1371/journal.pone.0234439",
+   "title": "Peripheral circadian rhythms in the liver and white adipose tissue of mice are attenuated by constant light and restored by time-restricted feeding",
+   "year": 2020,
+   "cites": 53,
+   "journal": "PLoS ONE",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 46,
+   "is_retracted": false,
+   "authors": [
+    "Daisuke Yamamuro",
+    "Manabu Takahashi",
+    "Shuichi Nagashima",
+    "Tetsuji Wakabayashi"
+   ],
+   "abstract": "Disturbance of circadian rhythms underlies various metabolic diseases. Constant light exposure (LL) is known to disrupt both central and peripheral circadian rhythms. Here, we attempted to determine whether the effects of LL are different between various peripheral tissues and whether time-restricted feeding restores the circadian rhythms especially in white adipose tissue (WAT). Six-week-old mice were subjected to three feeding regimes: ad libitum feeding under light/dark phase (LD), ad libitum feeding under LL cycle, and restricted feeding at night-time under LL cycle with a normal chow. After 3 weeks, we compared body weight, food intake, plasma levels of lipids and glucose, and the expression patterns of the clock genes and the genes involved in lipid metabolism in the liver and WAT. The mice kept under LL with or without time-restricted feeding were 5.2% heavier (p<0.001, n = 16) than the mice kept under LD even though the food intakes of the two groups were the same. Food intake occurred mostly in the dark phase. LL disrupted this pattern, causing disruptions in circadian rhythms of plasma levels of triglycerides (TG) and glucose. Time-restricted feeding partially restored the rhythms. LL eliminated the circadian rhythms of the expression of the clock genes as well as most of the genes involved in lipid metabolism in both liver and WAT. More notably, LL markedly decreased not only the amplitude but also the average levels of the expression of the genes in the liver, but not in the WAT, suggesting that transcription in the liver is sensitive to constant light exposure.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3120574039",
+   "doi": "https://doi.org/10.1113/jp280820",
+   "title": "Time‐restricted feeding combined with aerobic exercise training can prevent weight gain and improve metabolic disorders in mice fed a high‐fat diet",
+   "year": 2021,
+   "cites": 52,
+   "journal": "The Journal of Physiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 74,
+   "is_retracted": false,
+   "authors": [
+    "Renan Fudoli Lins Vieira",
+    "Vítor Rosetto Muñoz",
+    "Rafael Lima Junqueira",
+    "Fellipe de Oliveira"
+   ],
+   "abstract": "KEY POINTS: Time-restricted feeding (TRF, in which energy intake is restricted to 8 h/day during the dark phase) alone or combined with aerobic exercise (AE) training can prevent weight gain and metabolic disorders in Swiss mice fed a high-fat diet. The benefits of TRF combined with AE are associated with improved hepatic metabolism and decreased hepatic lipid accumulation. TRF combined with AE training increased fatty acid oxidation and decreased expression of lipogenic and gluconeogenic genes in the liver of young male Swiss mice. TRF combined with AE training attenuated the detrimental effects of high-fat diet feeding on the insulin signalling pathway in the liver. ABSTRACT: Time-restricted feeding (TRF) or physical exercise have been shown to be efficient in the prevention and treatment of metabolic disorders; however, the additive effects of TRF combined with aerobic exercise (AE) training on liver metabolism have not been widely explored. In this study TRF (8 h in the active phase) and TRF combined with AE (TRF+Exe) were compared in male Swiss mice fed a high-fat diet, with evaluation of the effects on insulin sensitivity and expression of hepatic genes involved in fatty acid oxidation, lipogenesis and gluconeogenesis. As in previous reports, we show that TRF alone (eating only between zeitgeber time 16 and 0) was sufficient to reduce weight and adiposity gain, increase fatty acid oxidation and decrease lipogenesis genes in the liver. In addition, we show that mice of the TRF+Exe group showed additional adaptations such as increased oxygen consumption ( V̇O2 ${\\dot V_",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3107357123",
+   "doi": "https://doi.org/10.3390/ijms21239156",
+   "title": "Two-Week Isocaloric Time-Restricted Feeding Decreases Liver Inflammation without Significant Weight Loss in Obese Mice with Non-Alcoholic Fatty Liver Disease",
+   "year": 2020,
+   "cites": 36,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 32,
+   "is_retracted": false,
+   "authors": [
+    "Rachel B. Wilson",
+    "Richard Zhang",
+    "Yun Jin Chen",
+    "Kia M. Peters"
+   ],
+   "abstract": "Prolonged, isocaloric, time-restricted feeding (TRF) protocols can promote weight loss, improve metabolic dysregulation, and mitigate non-alcoholic fatty liver disease (NAFLD). In addition, 3-day, severe caloric restriction can improve liver metabolism and glucose homeostasis prior to significant weight loss. Thus, we hypothesized that short-term, isocaloric TRF would improve NAFLD and characteristics of metabolic syndrome in diet-induced obese male mice. After 26 weeks of ad libitum access to western diet, mice either continued feeding ad libitum or were provided with access to the same quantity of western diet for 8 h daily, over the course of two weeks. Remarkably, this short-term TRF protocol modestly decreased liver tissue inflammation in the absence of changes in body weight or epidydimal fat mass. There were no changes in hepatic lipid accumulation or other characteristics of NAFLD. We observed no changes in liver lipid metabolism-related gene expression, despite increased plasma free fatty acids and decreased plasma triglycerides in the TRF group. However, liver Grp78 and Txnip expression were decreased with TRF suggesting hepatic endoplasmic reticulum (ER) stress and activation of inflammatory pathways may have been diminished. We conclude that two-week, isocaloric TRF can potentially decrease liver inflammation, without significant weight loss or reductions in hepatic steatosis, in obese mice with NAFLD.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4407532394",
+   "doi": "https://doi.org/10.3390/nu17040663",
+   "title": "The Influence of Physical Exercise, Ketogenic Diet, and Time-Restricted Eating on De Novo Lipogenesis: A Narrative Review",
+   "year": 2025,
+   "cites": 35,
+   "journal": "Nutrients",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 136,
+   "is_retracted": false,
+   "authors": [
+    "Antonio Paoli"
+   ],
+   "abstract": "De novo lipogenesis (DNL) is a metabolic pathway that converts carbohydrates into fatty acids, primarily occurring in the liver and, to a lesser extent, in adipose tissue. While hepatic DNL is highly responsive to dietary carbohydrate intake and regulated by insulin via transcription factors like SREBP-1c, adipose DNL is more modest and less sensitive to dietary overfeeding. Dysregulated DNL contributes to metabolic disorders, including metabolic dysfunction-associated steatotic liver disease (MASLD). Lifestyle interventions, such as physical exercise, ketogenic diets, and time-restricted eating (TRE) offer promising strategies to regulate DNL and improve metabolic health. Physical exercise enhances glucose uptake in muscles, reduces insulin levels, and promotes lipid oxidation, thereby suppressing hepatic DNL. Endurance and resistance training also improve mitochondrial function, further mitigating hepatic triglyceride accumulation. Ketogenic diets shift energy metabolism toward fatty acid oxidation and ketogenesis, lower insulin, and directly downregulate lipogenic enzyme activity in the liver. TRE aligns feeding with circadian rhythms by optimizing AMP-activated protein kinase (AMPK) activation during fasting periods, which suppresses DNL and enhances lipid metabolism. The combined effects of these interventions demonstrate significant potential for improving lipid profiles, reducing hepatic triglycerides, and preventing lipotoxicity. By addressing the distinct roles of the liver and adipose DNL, these strategies target systemic and localized lipid metabolism dysregulati",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4401673311",
+   "doi": "https://doi.org/10.1080/19490976.2024.2390164",
+   "title": "Time-restricted feeding ameliorates non-alcoholic fatty liver disease through modulating hepatic nicotinamide metabolism via gut microbiota remodeling",
+   "year": 2024,
+   "cites": 34,
+   "journal": "Gut Microbes",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 74,
+   "is_retracted": false,
+   "authors": [
+    "Ruijia Feng",
+    "Wenchao Yang",
+    "Weiqi Feng",
+    "Xiuyi Huang"
+   ],
+   "abstract": "Non-alcoholic fatty liver disease (NAFLD) has emerged as a global health concern, lacking specific therapeutic strategies. Time-restricted feeding (TRF) regimen demonstrated beneficial effects in NAFLD; however, the underlying mechanisms remain unclear. In this study, we established a NAFLD mouse model through a high-fat diet (HFD) and implemented the 16:8 TRF regimen for a duration of 6 weeks. We demonstrated that TRF remarkably alleviated hepatic steatosis in HFD mice. Of note, aldehyde oxidase 1 (AOX1), a key enzyme in hepatic nicotinamide (NAM) catabolism, exhibited apparent upregulation in response to HFD, leading to abnormal accumulation of N-Methyl-6-pyridone-3-carboxamide (N-Me-6-PY, also known as 2PY) and N-Methyl-4-pyridone-5-carboxamide (N-Me-4-PY, also known as 4PY), whereas it was almost restored by TRF. Both N-Me-6-PY and N-Me-4-PY promoted de novo lipogenesis and fatty acid uptake capacities in hepatocyte, and aggravated hepatic steatosis in mice either fed chow diet or HFD. In contrast, pharmacological inhibition of AOX1 was sufficient to ameliorate the hepatic steatosis and lipid metabolic dysregulation induced by HFD. Moreover, transplantation of fecal microbiota efficiently mimicked the modulatory effect of TRF on NAM metabolism, thus mitigating hepatic steatosis and lipid metabolic disturbance, suggesting a gut microbiota-dependent manner. In conclusion, our study reveals the intricate relationship between host NAM metabolic modification and gut microbiota remodeling during the amelioration of NAFLD by TRF, providing promising insights into the preventio",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

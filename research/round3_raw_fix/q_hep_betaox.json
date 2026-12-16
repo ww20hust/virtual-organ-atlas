@@ -1,0 +1,196 @@
+{
+ "query": "fatty acid oxidation liver steatosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4318923555",
+   "doi": "https://doi.org/10.1097/hep.0000000000000323",
+   "title": "AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease",
+   "year": 2023,
+   "cites": 3434,
+   "journal": "Hepatology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 494,
+   "is_retracted": false,
+   "authors": [
+    "Mary Eugenia Rinella",
+    "Brent A. Neuschwander‐Tetri",
+    "Mohammad Shadab Siddiqui",
+    "Manal F. Abdelmalek"
+   ],
+   "abstract": "PREAMBLE The study of NAFLD has intensified significantly, with more than 1400 publications since 2018, when the last American Association for the Study of Liver Diseases (AASLD) Guidance document was published.1 This new AASLD Guidance document reflects many advances in the field pertinent to any practitioner caring for patients with NAFLD and emphasizes advances in noninvasive risk stratification and therapeutics. A separate guideline focused on the management of patients with NAFLD in the context of diabetes has been written jointly by the American Association of Clinical Endocrinology and AASLD.2 Given the significant growth in pediatric NAFLD, it will not be covered here to allow for a more robust discussion of the diagnosis and management of pediatric NAFLD in the upcoming AASLD Pediatric NAFLD Guidance. A “Guidance” differs from a “Guideline” in that it is not bound by the Grading of Recommendations, Assessment Development and Evaluation system. Thus, actionable statements rather than formal recommendations are provided herein. The highest available level of evidence was used to develop these statements, and, where high-level evidence was not available, expert opinion was used to develop guidance statements to inform clinical practice. Key points highlight important concepts relevant to understanding the disease and its management. The most profound advances in NAFLD relevant to clinical practice are in biomarkers and therapeutics. Biomarkers and noninvasive tests (NITs) can be used clinically to either exclude advanced diseases or identify those with a high probabil",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W2961821163",
+   "doi": "https://doi.org/10.1002/hep.30866",
+   "title": "Diagnosis and Treatment of Alcohol‐Associated Liver Diseases: 2019 Practice Guidance From the American Association for the Study of Liver Diseases",
+   "year": 2020,
+   "cites": 1055,
+   "journal": "Hepatology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 231,
+   "is_retracted": false,
+   "authors": [
+    "David W. Crabb",
+    "Gene Young Im",
+    "Gyöngyi Szabó",
+    "Jessica Leigh Mellinger"
+   ],
+   "abstract": "Supported by the American Association for the Study of Liver Diseases. Potential conflict of interest: Dr. Lucey received grants from Gilead, AbbVie and Pharmasolutions. Dr. Szabo consults and received grants from Allergan. She consults for Terra Firma, Glympse, Quest, Arrow, GLG, Salix and Tobira. She received grants from Gilead, Genfit, Intercept, Verlyx, Novartis, SignaBlok and Shire. She holds intellectual property rights with Up to Date. Purpose and Scope of the Guidance Alcohol‐associated liver disease (ALD) represents a spectrum of liver injury resulting from alcohol use, ranging from hepatic steatosis to more advanced forms including alcoholic hepatitis (AH), alcohol‐associated cirrhosis (AC), and acute AH presenting as acute‐on‐chronic liver failure. ALD is a major cause of liver disease worldwide, both on its own and as a co‐factor in the progression of chronic viral hepatitis, nonalcoholic fatty liver disease (NAFLD), iron overload, and other liver diseases. ALD develops through several stages, beginning with hepatic steatosis, and, in some individuals, gradually progressing through AH (the histological correlate of which is alcoholic steatohepatitis), culminating in cirrhosis (Fig. 1).1 Progression through these various stages is dependent on continued heavy alcohol use and other risk factors, including female sex, genetic susceptibility, diet, and comorbid liver disease. ALD carries a significant stigma in society. It is increasingly recognized by providers that patients and their families seek to reduce the stigma of ALD, and a change from the term “alcoholic”",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3010649284",
+   "doi": "https://doi.org/10.3390/ijms21062061",
+   "title": "PPARs as Metabolic Regulators in the Liver: Lessons from Liver-Specific PPAR-Null Mice",
+   "year": 2020,
+   "cites": 592,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 101,
+   "is_retracted": false,
+   "authors": [
+    "Yaping Wang",
+    "Takero Nakajima",
+    "Frank J. Gonzalez",
+    "Naoki Tanaka"
+   ],
+   "abstract": "Peroxisome proliferator-activated receptor (PPAR) α, β/δ, and γ modulate lipid homeostasis. PPARα regulates lipid metabolism in the liver, the organ that largely controls whole-body nutrient/energy homeostasis, and its abnormalities may lead to hepatic steatosis, steatohepatitis, steatofibrosis, and liver cancer. PPARβ/δ promotes fatty acid β-oxidation largely in extrahepatic organs, and PPARγ stores triacylglycerol in adipocytes. Investigations using liver-specific PPAR-disrupted mice have revealed major but distinct contributions of the three PPARs in the liver. This review summarizes the findings of liver-specific PPAR-null mice and discusses the role of PPARs in the liver.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3088654978",
+   "doi": "https://doi.org/10.1038/s41419-020-03003-w",
+   "title": "Understanding lipotoxicity in NAFLD pathogenesis: is CD36 a key driver?",
+   "year": 2020,
+   "cites": 582,
+   "journal": "Cell Death and Disease",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 160,
+   "is_retracted": false,
+   "authors": [
+    "Patricia Rada",
+    "Águeda González‐Rodríguez",
+    "Carmelo García‐Monzón",
+    "Ángela M. Valverde"
+   ],
+   "abstract": "Non-alcoholic fatty liver disease (NAFLD) is the most common cause of chronic liver disease worldwide. NAFLD stages range from simple steatosis (NAFL) to non-alcoholic steatohepatitis (NASH) which can progress to cirrhosis and hepatocellular carcinoma. One of the crucial events clearly involved in NAFLD progression is the lipotoxicity resulting from an excessive fatty acid (FFA) influx to hepatocytes. Hepatic lipotoxicity occurs when the capacity of the hepatocyte to manage and export FFAs as triglycerides (TGs) is overwhelmed. This review provides succinct insights into the molecular mechanisms responsible for lipotoxicity in NAFLD, including ER and oxidative stress, autophagy, lipoapotosis and inflammation. In addition, we highlight the role of CD36/FAT fatty acid translocase in NAFLD pathogenesis. Up-to-date, it is well known that CD36 increases FFA uptake and, in the liver, it drives hepatosteatosis onset and might contribute to its progression to NASH. Clinical studies have reinforced the significance of CD36 by showing increased content in the liver of NAFLD patients. Interestingly, circulating levels of a soluble form of CD36 (sCD36) are abnormally elevated in NAFLD patients and positively correlate with the histological grade of hepatic steatosis. In fact, the induction of CD36 translocation to the plasma membrane of the hepatocytes may be a determining factor in the physiopathology of hepatic steatosis in NAFLD patients. Given all these data, targeting the fatty acid translocase CD36 or some of its functional regulators may be a promising therapeutic approach for t",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3126209233",
+   "doi": "https://doi.org/10.1007/s12072-020-10121-2",
+   "title": "How does hepatic lipid accumulation lead to lipotoxicity in non-alcoholic fatty liver disease?",
+   "year": 2021,
+   "cites": 506,
+   "journal": "Hepatology International",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 119,
+   "is_retracted": false,
+   "authors": [
+    "Yana Geng",
+    "Klaas Nico Faber",
+    "Vincent Erwin de Meijer",
+    "Hans Blokzijl"
+   ],
+   "abstract": "BACKGROUND: Non-alcoholic fatty liver disease (NAFLD), characterized as excess lipid accumulation in the liver which is not due to alcohol use, has emerged as one of the major health problems around the world. The dysregulated lipid metabolism creates a lipotoxic environment which promotes the development of NAFLD, especially the progression from simple steatosis (NAFL) to non-alcoholic steatohepatitis (NASH). PURPOSEAND AIM: This review focuses on the mechanisms of lipid accumulation in the liver, with an emphasis on the metabolic fate of free fatty acids (FFAs) in NAFLD and presents an update on the relevant cellular processes/mechanisms that are involved in lipotoxicity. The changes in the levels of various lipid species that result from the imbalance between lipolysis/lipid uptake/lipogenesis and lipid oxidation/secretion can cause organellar dysfunction, e.g. ER stress, mitochondrial dysfunction, lysosomal dysfunction, JNK activation, secretion of extracellular vesicles (EVs) and aggravate (or be exacerbated by) hypoxia which ultimately lead to cell death. The aim of this review is to provide an overview of how abnormal lipid metabolism leads to lipotoxicity and the cellular mechanisms of lipotoxicity in the context of NAFLD.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3133638875",
+   "doi": "https://doi.org/10.1039/d0fo02736g",
+   "title": "Hesperetin ameliorates hepatic oxidative stress and inflammation via the PI3K/AKT-Nrf2-ARE pathway in oleic acid-induced HepG2 cells and a rat model of high-fat diet-induced NAFLD",
+   "year": 2021,
+   "cites": 494,
+   "journal": "Food & Function",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 61,
+   "is_retracted": false,
+   "authors": [
+    "Jingda Li",
+    "Tianqi Wang",
+    "Panpan Liu",
+    "Fuyuan Yang"
+   ],
+   "abstract": "Non-alcoholic fatty liver disease (NAFLD) is considered the most common liver disease. Dietary supplementation has become a promising strategy for managing NAFLD. Hesperetin, a citrus flavonoid, is mainly found in citrus fruits (oranges, grapefruit, and lemons) and possesses multiple pharmacological properties, including anti-cancer, anti-Alzheimer and anti-diabetic effects. However, the anti-NAFLD effect and mechanisms of hesperetin remain unclear. In this study, we investigated the therapeutic effect of hesperetin against NAFLD and the underlying mechanism in vitro and in vivo. In oleic acid (OA)-induced HepG2 cells, hesperetin upregulated antioxidant levels (SOD/GPx/GR/GCLC/HO-1) by triggering the PI3 K/AKT-Nrf2 pathway, alleviating OA-induced reactive oxygen species (ROS) overproduction and hepatotoxicity. Furthermore, hesperetin suppressed NF-κB activation and reduced inflammatory cytokine secretion (TNF-α and IL-6). More importantly, we revealed that this anti-inflammatory effect is attributed to reduced ROS overproduction by the Nrf2 pathway, as pre-treatment with Nrf2 siRNA or an inhibitor of superoxide dismutase (SOD) or/and glutathione peroxidase (GPx) abolished hesperetin-induced NF-κB inactivation and reductions in inflammatory cytokine secretion. In a rat model of high-fat diet (HFD)-induced NAFLD, we confirmed that hesperetin relieved hepatic steatosis, oxidative stress, inflammatory cell infiltration and fibrosis. Moreover, hesperetin activated the PI3 K/AKT-Nrf2 pathway in the liver, increasing antioxidant expression and inhibiting NF-κB activation and infla",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3165210923",
+   "doi": "https://doi.org/10.1080/19490976.2021.1927633",
+   "title": "Gut Akkermansia muciniphila ameliorates metabolic dysfunction-associated fatty liver disease by regulating the metabolism of L-aspartate via gut-liver axis",
+   "year": 2021,
+   "cites": 378,
+   "journal": "Gut Microbes",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 69,
+   "is_retracted": false,
+   "authors": [
+    "Yong Rao",
+    "Zhiqi Kuang",
+    "Chan Li",
+    "Shi‐Yao Guo"
+   ],
+   "abstract": "The gut bacterium Akkermansia muciniphila has been increasingly recognized for its therapeutic potential in treating metabolic disorders, including obesity, diabetes, and metabolicdysfunction-associated fatty liver disease (MAFLD). However, its underlying mechanism involved in its well-known metabolic actions needs further evaluation. The present study explored the therapeutic effect and mechanism of A. muciniphila in intervening MAFLD by using a high-fat and high-cholesterol (HFC) diet induced obese mice model. Mice treated with A. muciniphila efficiently reversed MAFLD in the liver, such as hepatic steatosis, inflammatory, and liver injury. These therapeutic effects persisted after long-term drug withdrawal and were slightly weakened in the antibiotics-treated obese mice. A. muciniphila treatment efficiently increased mitochondrial oxidation and bile acid metabolism in the gut-liver axis, ameliorated oxidative stress-induced cell apoptosis in gut, leading to the reshaping of the gut microbiota composition. These metabolic improvements occurred with increased L-aspartate levels in the liver that transported from the gut. The administration of L-aspartate in vitro or in mice displayed the similar beneficial metabolic effects mentioned above and efficiently ameliorated MAFLD. Together, these data indicate that the anti-MAFLD activity of A. muciniphila correlated with lipid oxidation and improved gut-liver interactions through regulating the metabolism of L-aspartate. A. muciniphila could be a potential agent for clinical intervention in MAFLD.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3005408539",
+   "doi": "https://doi.org/10.1194/jlr.r119000547",
+   "title": "Alcohol effects on hepatic lipid metabolism",
+   "year": 2020,
+   "cites": 363,
+   "journal": "Journal of Lipid Research",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 158,
+   "is_retracted": false,
+   "authors": [
+    "Sookyoung Jeon",
+    "Rotonya M. Carr"
+   ],
+   "abstract": "Alcoholic liver disease (ALD) is the most prevalent type of chronic liver disease with significant morbidity and mortality worldwide. ALD begins with simple hepatic steatosis and progresses to alcoholic steatohepatitis, fibrosis, and cirrhosis. The severity of hepatic steatosis is highly associated with the development of later stages of ALD. This review explores the disturbances of alcohol-induced hepatic lipid metabolism through altered hepatic lipid uptake, de novo lipid synthesis, fatty acid oxidation, hepatic lipid export, and lipid droplet formation and catabolism. In addition, we review emerging data on the contributions of genetics and bioactive lipid metabolism in alcohol-induced hepatic lipid accumulation.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

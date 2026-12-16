@@ -1,0 +1,51 @@
+{
+ "query": "mitochondrial beta oxidation malonyl-CoA CPT1 liver insulin resistance",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7236872005",
+   "doi": null,
+   "title": "ADIPOKINE AND CYTOKINE PROFILES IN METABOLIC SYNDROME: EFFECTS OF LEPTIN, ADIPONECTIN, AND GHRELIN ON ENZYMES OF LIPID AND CARBOHYDRATE METABOLISM",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Arabian journal of science.",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 5,
+   "is_retracted": false,
+   "authors": [
+    "Ma'murjonova Durdona Ma'murjon qizi"
+   ],
+   "abstract": "Metabolic syndrome represents a cluster of interrelated cardiometabolic disturbances driven by visceral adiposity, chronic low-grade inflammation, and systemic insulin resistance. Central to this pathophysiology is a disrupted endocrine crosstalk between adipose-derived adipokines, pro-inflammatory cytokines, and gastrointestinal peptide hormones that directly modulate key rate-limiting enzymes of lipid and carbohydrate metabolism. This structured IMRAD literature review, prepared at the Department of Biological Chemistry of Andijan State Medical Institute, synthesizes contemporary biochemical and molecular evidence regarding the adipokine-cytokine profile in metabolic syndrome, focusing specifically on how leptin, adiponectin, and ghrelin regulate enzymatic pathways. Under physiological conditions, leptin and adiponectin activate AMP-activated protein kinase (AMPK) in skeletal muscle and liver, phosphorylating and inhibiting acetyl-CoA carboxylase (ACC) to relieve malonyl-CoA inhibition of carnitine palmitoyltransferase-1 (CPT-1) and stimulate mitochondrial fatty acid beta-oxidation. Simultaneously, adiponectin suppresses hepatic gluconeogenic enzymes—phosphoenolpyruvate carboxykinase (PEPCK) and glucose-6-phosphatase (G6Pase)—and activates receptor-associated ceramidase. In metabolic syndrome, however, visceral fat expansion elevates tumor necrosis factor-alpha (TNF-α), interleukin-6 (IL-6), and interleukin-1 beta (IL-1β), inducing suppressor of cytokine signaling-3 (SOCS-3) and c-Jun N-terminal kinase (JNK1) pathways that trigger leptin resistance, hypoadiponectinemia, a",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7236054068",
+   "doi": "https://doi.org/10.5281/zenodo.24330943",
+   "title": "ADIPOKINE AND CYTOKINE PROFILES IN METABOLIC SYNDROME: EFFECTS OF LEPTIN, ADIPONECTIN, AND GHRELIN ON ENZYMES OF LIPID AND CARBOHYDRATE METABOLISM",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source_type": "repository",
+   "type": "dataset",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Ma'murjonova Durdona Ma'murjon qizi",
+    "Worldly Knowledge Publishing Centre"
+   ],
+   "abstract": "Metabolic syndrome represents a cluster of interrelated cardiometabolic disturbances driven by visceral adiposity, chronic low-grade inflammation, and systemic insulin resistance. Central to this pathophysiology is a disrupted endocrine crosstalk between adipose-derived adipokines, pro-inflammatory cytokines, and gastrointestinal peptide hormones that directly modulate key rate-limiting enzymes of lipid and carbohydrate metabolism. This structured IMRAD literature review, prepared at the Department of Biological Chemistry of Andijan State Medical Institute, synthesizes contemporary biochemical and molecular evidence regarding the adipokine-cytokine profile in metabolic syndrome, focusing specifically on how leptin, adiponectin, and ghrelin regulate enzymatic pathways. Under physiological conditions, leptin and adiponectin activate AMP-activated protein kinase (AMPK) in skeletal muscle and liver, phosphorylating and inhibiting acetyl-CoA carboxylase (ACC) to relieve malonyl-CoA inhibition of carnitine palmitoyltransferase-1 (CPT-1) and stimulate mitochondrial fatty acid beta-oxidation. Simultaneously, adiponectin suppresses hepatic gluconeogenic enzymes—phosphoenolpyruvate carboxykinase (PEPCK) and glucose-6-phosphatase (G6Pase)—and activates receptor-associated ceramidase. In metabolic syndrome, however, visceral fat expansion elevates tumor necrosis factor-alpha (TNF-α), interleukin-6 (IL-6), and interleukin-1 beta (IL-1β), inducing suppressor of cytokine signaling-3 (SOCS-3) and c-Jun N-terminal kinase (JNK1) pathways that trigger leptin resistance, hypoadiponectinemia, a",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue",
+    "repository record"
+   ]
+  }
+ ]
+}

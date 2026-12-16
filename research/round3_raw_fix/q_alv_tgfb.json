@@ -1,0 +1,195 @@
+{
+ "query": "TGF-beta myofibroblast lung fibrosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4310127907",
+   "doi": "https://doi.org/10.1016/j.cbi.2022.110289",
+   "title": "Transforming growth factor-β signaling: From tissue fibrosis to therapeutic opportunities",
+   "year": 2022,
+   "cites": 175,
+   "journal": "Chemico-Biological Interactions",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 151,
+   "is_retracted": false,
+   "authors": [
+    "Lili Ren",
+    "Xiaojun Li",
+    "Tingting Duan",
+    "Zheng-Hai Li"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4224058025",
+   "doi": "https://doi.org/10.1080/15548627.2022.2046448",
+   "title": "ATF3 -activated accelerating effect of LINC00941/lncIAPF on fibroblast-to-myofibroblast differentiation by blocking autophagy depending on ELAVL1/HuR in pulmonary fibrosis",
+   "year": 2022,
+   "cites": 122,
+   "journal": "Autophagy",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 59,
+   "is_retracted": false,
+   "authors": [
+    "Jinjin Zhang",
+    "Haixia Wang",
+    "Hongbin Chen",
+    "Hongbo Li"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is characterized by lung scarring and has no effective treatment. Fibroblast-to-myofibroblast differentiation and myofibroblast proliferation and migration are major clinical manifestations of this disease; hence, blocking these processes is a practical treatment strategy. Here, highly upregulated LINC00941/lncIAPF was found to accelerate pulmonary fibrosis by promoting fibroblast-to-myofibroblast differentiation and myofibroblast proliferation and migration. Assay for transposase-accessible chromatin using sequencing and chromatin immunoprecipitation experiments elucidated that histone 3 lysine 27 acetylation (H3K27ac) activated the chromosome region opening in the LINC00941 promoter. As a consequence, the transcription factor ATF3 (activating transcription factor 3) bound to this region, and LINC00941 transcription was enhanced. RNA affinity isolation, RNA immunoprecipitation (RIP), RNase-RIP, half-life analysis, and ubiquitination experiments unveiled that LINC00941 formed a RNA-protein complex with ELAVL1/HuR (ELAV like RNA binding protein 1) to exert its pro-fibrotic function. Dual-fluorescence mRFP-GFP-MAP1LC3/LC3 (microtubule associated protein 1 light chain 3) adenovirus monitoring technology, human autophagy RT2 profiler PCR array, and autophagic flux revealed that the LINC00941-ELAVL1 axis inhibited autophagosome fusion with a lysosome. ELAVL1 RIP-seq, RIP-PCR, mRNA stability, and rescue experiments showed that the LINC00941-ELAVL1 complex inhibited autophagy by controlling the stability of the target genes EZH2 (enhancer of zes",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4293802328",
+   "doi": "https://doi.org/10.1007/s10787-022-01027-6",
+   "title": "Pirfenidone and post-Covid-19 pulmonary fibrosis: invoked again for realistic goals",
+   "year": 2022,
+   "cites": 94,
+   "journal": "Inflammopharmacology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 98,
+   "is_retracted": false,
+   "authors": [
+    "Hayder Mutter Al-Kuraishy",
+    "Gaber El‐Saber Batiha",
+    "Hani Saleh Faidah",
+    "Ali Ismail Al-Gareeb"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3199855985",
+   "doi": "https://doi.org/10.3389/fphar.2021.744826",
+   "title": "Anlotinib Inhibits PFKFB3-Driven Glycolysis in Myofibroblasts to Reverse Pulmonary Fibrosis",
+   "year": 2021,
+   "cites": 69,
+   "journal": "Frontiers in Pharmacology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 56,
+   "is_retracted": false,
+   "authors": [
+    "Weimou Chen",
+    "Jinming Zhang",
+    "Wenshan Zhong",
+    "Yuanyuan Liu"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a fatal disease in which the normal alveolar network is gradually replaced by fibrotic scars. Current evidence suggests that metabolic alterations correlate with myofibroblast activation in IPF. Anlotinib has been proposed to have antifibrotic effects, but the efficacy and mechanisms of anlotinib against lung fibrosis have not been systematically evaluated. The antifibrotic effects of anlotinib were evaluated in bleomycin-induced mouse models and transforming growth factor-beta 1 (TGF-β1)-stimulated lung fibroblasts. We measured lactate levels, 2-NBDG glucose uptake and the extracellular acidification rate (ECAR) to assess glycolysis in fibroblasts. RNA-protein coimmunoprecipitation (RIP) and polysome analyses were performed to investigate novel mechanisms of glycolytic reprogramming in pulmonary fibrosis. We found that anlotinib diminished myofibroblast activation and inhibited the augmentation of glycolysis. Moreover, we show that PCBP3 posttranscriptionally increases PFKFB3 expression by promoting its translation during myofibroblast activation, thus promoting glycolysis in myofibroblasts. Regarding mechanism, anlotinib exerts potent antifibrotic effects by downregulating PCBP3, reducing PFKFB3 translation and inhibiting glycolysis in myofibroblasts. Furthermore, we observed that anlotinib had preventative and therapeutic antifibrotic effects on bleomycin-induced pulmonary fibrosis. Therefore, we identify PCBP3 as a protein involved in the regulation of glycolysis reprogramming and lung fibrogenesis and propose it as a therapeutic t",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4413451019",
+   "doi": "https://doi.org/10.1016/j.cytogfr.2025.08.003",
+   "title": "From senescence to scarring: Exploring TGF-β signaling in cellular aging, fibrotic remodeling, and pulmonary fibrosis",
+   "year": 2025,
+   "cites": 61,
+   "journal": "Cytokine & Growth Factor Reviews",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 113,
+   "is_retracted": false,
+   "authors": [
+    "Shivani Bhardwaj",
+    "Rohit Kumar Gautam",
+    "Sapana Kushwaha"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3016790907",
+   "doi": "https://doi.org/10.18632/oncotarget.27526",
+   "title": "Pirfenidone anti-fibrotic effects are partially mediated by the inhibition of MUC1 bioactivation",
+   "year": 2020,
+   "cites": 50,
+   "journal": "Oncotarget",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 58,
+   "is_retracted": false,
+   "authors": [
+    "Beatriz Ballester",
+    "Javier Milara",
+    "Julio Cortijo"
+   ],
+   "abstract": "// Beatriz Ballester 1 , 2 , * , Javier Milara 1 , 2 , 3 , 4 , * and Julio Cortijo 1 , 2 , 5 1 Department of Pharmacology, Faculty of Medicine, University of Valencia, Valencia, Spain 2 CIBERES, Health Institute Carlos III, Valencia, Spain 3 Health Research Institute INCLIVA, Valencia, Spain 4 Pharmacy Unit, Clinic University Hospital, Valencia, Spain 5 Research and Teaching Unit, University General Hospital Consortium, Valencia, Spain * These authors contributed equally to this work Correspondence to: Beatriz Ballester, email: beaballester7@gmail.com Javier Milara, email: xmilara@hotmail.com Keywords: pirfenidone; idiopathic pulmonary fibrosis; MUC1; transforming growth factor beta-1; fibroblasts Received: December 11, 2019 Accepted: March 03, 2020 Published: April 14, 2020 ABSTRACT Pirfenidone is a pleiotropic molecule approved to treat idiopathic pulmonary fibrosis (IPF). Pirfenidone has demonstrated to downregulate transforming growth factor-β1 (TGF-β1) cellular effects. However, its anti-fibrotic mechanism remains unclear. Here, we aim to analyze the effects of pirfenidone on the TGF-β1 canonical and non-canonical pathways, as well as, on the most characteristic IPF cellular processes. Results observed in this work showed that TGF-β1-induced canonical SMAD3 and non-canonical ERK1/2 phosphorylations were not inhibited by pirfenidone in alveolar A549 and lung fibroblasts MRC5 cells. In contrast, pirfenidone inhibited TGF-β1-induced MUC1-CT Thr 41 (1224) and Tyr 46 (1229) phosphorylations, thus reducing the β-catenin activation. Additionally, immunoprecipitation and immun",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4399283564",
+   "doi": "https://doi.org/10.3390/cells13110946",
+   "title": "CTHRC1: An Emerging Hallmark of Pathogenic Fibroblasts in Lung Fibrosis",
+   "year": 2024,
+   "cites": 43,
+   "journal": "Cells",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 165,
+   "is_retracted": false,
+   "authors": [
+    "Zhussipbek Mukhatayev",
+    "Altynay Adilbayeva",
+    "Jeannette Kunz"
+   ],
+   "abstract": "Pulmonary fibrosis is a chronic, progressive, irreversible lung disease characterized by fibrotic scarring in the lung parenchyma. This condition involves the excessive accumulation of extracellular matrix (ECM) due to the aberrant activation of myofibroblasts in the alveolar environment. Transforming growth factor beta (TGF-β) signaling is a crucial driver of fibrogenesis because it promotes excessive ECM deposition, thereby leading to scar formation and lung damage. A primary target of TGF-β signaling in fibrosis is Collagen Triple Helix Repeat Containing 1 (CTHRC1), a secreted glycoprotein that plays a pivotal role in ECM deposition and wound repair. TGF-β transcriptionally regulates CTHRC1 in response to tissue injury and controls the wound healing response through functional activity. CTHRC1 may also play an essential role in re-establishing and maintaining tissue homeostasis after wound closure by modulating both the TGF-β and canonical Wnt signaling pathways. This dual function suggests that CTHRC1 regulates tissue remodeling and homeostasis. However, deregulated CTHRC1 expression in pathogenic fibroblasts has recently emerged as a hallmark of fibrosis in multiple organs and tissues. This review highlights recent studies suggesting that CTHRC1 can serve as a diagnostic and prognostic biomarker for fibrosis in idiopathic pulmonary fibrosis, systemic sclerosis, and post-COVID-19 lung fibrosis. Notably, CTHRC1 expression is responsive to antifibrotic drugs that target the TGF-β pathway, such as pirfenidone and bexotegrast, indicating its potential as a biomarker of trea",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3196956822",
+   "doi": "https://doi.org/10.1002/ctm2.509",
+   "title": "Protective function of interleukin‐22 in pulmonary fibrosis",
+   "year": 2021,
+   "cites": 40,
+   "journal": "Clinical and Translational Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 45,
+   "is_retracted": false,
+   "authors": [
+    "Peiyu Gu",
+    "Dandan Wang",
+    "Ji Zhang",
+    "Xin Wang"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a chronic and progressive scarring disease with unknown etiology. The evidence of a pathogenic role for transforming growth factor-beta (TGF-β) in the development and progression of IPF is overwhelming. In the present study, we investigated the role of interleukin-22 (IL-22) in the pathogenesis of IPF by regulating the TGF-β pathway. We measured parameters and tissue samples from a clinical cohort of IPF. IL-22R knock out (IL-22RA1-/- ) and IL-22 supplementation mouse models were used to determine if IL-22 is protective in vivo. For the mechanistic study, we tested A549, primary mouse type II alveolar epithelial cell, human embryonic lung fibroblast, and primary fibroblast for their responses to IL-22 and/or TGF-β1. In a clinical cohort, the expression level of IL-22 in the peripheral blood and lung tissues of IPF patients was lower than healthy controls, and the lower IL-22 expression was associated with poorer pulmonary function. IL-22R-/- mice demonstrated exacerbated inflammation and fibrosis. Reciprocally, IL-22 augmentation by intranasal instillation of recombinant IL-22 repressed inflammation and fibrotic phenotype. In vitro, IL-22 treatment repressed TGF-β1 induced gene markers representing epithelial-mesenchymal-transition and fibroblast-myofibroblast-transition, likely via the inhibition of TGF-β receptor expression and subsequent Smad2/3 activation. IL-22 appears to be protective against pulmonary fibrosis by inhibiting TGF-β1 signaling, and IL-22 augmentation may be a promising approach to treat IPF.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

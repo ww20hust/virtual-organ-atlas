@@ -1,0 +1,196 @@
+{
+ "query": "MLCK myosin light chain kinase tight junction permeability",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4391340045",
+   "doi": "https://doi.org/10.1016/j.envpol.2024.123473",
+   "title": "Polystyrene microplastic-induced oxidative stress triggers intestinal barrier dysfunction via the NF-κB/NLRP3/IL-1β/MCLK pathway",
+   "year": 2024,
+   "cites": 231,
+   "journal": "Environmental Pollution",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 62,
+   "is_retracted": false,
+   "authors": [
+    "Guodong Zeng",
+    "Jingyi Li",
+    "Yuanli Wang",
+    "Jingran Su"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3003598840",
+   "doi": "https://doi.org/10.3390/ijms21030993",
+   "title": "Contributions of Myosin Light Chain Kinase to Regulation of Epithelial Paracellular Permeability and Mucosal Homeostasis",
+   "year": 2020,
+   "cites": 151,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 131,
+   "is_retracted": false,
+   "authors": [
+    "Wei He",
+    "Jing Wang",
+    "Jian-Ying Sheng",
+    "Juanmin Zha"
+   ],
+   "abstract": "Intestinal barrier function is required for the maintenance of mucosal homeostasis. Barrier dysfunction is thought to promote progression of both intestinal and systemic diseases. In many cases, this barrier loss reflects increased permeability of the paracellular tight junction as a consequence of myosin light chain kinase (MLCK) activation and myosin II regulatory light chain (MLC) phosphorylation. Although some details about MLCK activation remain to be defined, it is clear that this triggers perijunctional actomyosin ring (PAMR) contraction that leads to molecular reorganization of tight junction structure and composition, including occludin endocytosis. In disease states, this process can be triggered by pro-inflammatory cytokines including tumor necrosis factor-α (TNF), interleukin-1β (IL-1β), and several related molecules. Of these, TNF has been studied in the greatest detail and is known to activate long MLCK transcription, expression, enzymatic activity, and recruitment to the PAMR. Unfortunately, toxicities associated with inhibition of MLCK expression or enzymatic activity make these unsuitable as therapeutic targets. Recent work has, however, identified a small molecule that prevents MLCK1 recruitment to the PAMR without inhibiting enzymatic function. This small molecule, termed Divertin, restores barrier function after TNF-induced barrier loss and prevents disease progression in experimental chronic inflammatory bowel disease.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3024933957",
+   "doi": "https://doi.org/10.3390/ijms21103550",
+   "title": "The Regulation of Intestinal Mucosal Barrier by Myosin Light Chain Kinase/Rho Kinases",
+   "year": 2020,
+   "cites": 148,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 159,
+   "is_retracted": false,
+   "authors": [
+    "Younggeon Jin",
+    "Anthony T. Blikslager"
+   ],
+   "abstract": "The intestinal epithelial apical junctional complex, which includes tight and adherens junctions, contributes to the intestinal barrier function via their role in regulating paracellular permeability. Myosin light chain II (MLC-2), has been shown to be a critical regulatory protein in altering paracellular permeability during gastrointestinal disorders. Previous studies have demonstrated that phosphorylation of MLC-2 is a biochemical marker for perijunctional actomyosin ring contraction, which increases paracellular permeability by regulating the apical junctional complex. The phosphorylation of MLC-2 is dominantly regulated by myosin light chain kinase- (MLCK-) and Rho-associated coiled-coil containing protein kinase- (ROCK-) mediated pathways. In this review, we aim to summarize the current state of knowledge regarding the role of MLCK- and ROCK-mediated pathways in the regulation of the intestinal barrier during normal homeostasis and digestive diseases. Additionally, we will also suggest potential therapeutic targeting of MLCK- and ROCK-associated pathways in gastrointestinal disorders that compromise the intestinal barrier.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3144084593",
+   "doi": "https://doi.org/10.1371/journal.pone.0249544",
+   "title": "Matrix Metalloproteinase-9 (MMP-9) induced disruption of intestinal epithelial tight junction barrier is mediated by NF-κB activation",
+   "year": 2021,
+   "cites": 108,
+   "journal": "PLoS ONE",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 91,
+   "is_retracted": false,
+   "authors": [
+    "Rana Al–Sadi",
+    "Jessica Engers",
+    "Mohammad Haque",
+    "Steven King"
+   ],
+   "abstract": "BACKGROUND: Matrix Metalloproteinase-9 (MMP-9) has been shown to play a key role in mediating inflammation and tissue damage in inflammatory bowel disease (IBD). In patients with IBD, the intestinal tight junction (TJ) barrier is compromised as characterized by an increase in intestinal permeability. MMP-9 is elevated in intestinal tissue, serum and stool of patients with IBD. Previous studies from our laboratory showed that MMP-9 causes an increase in intestinal epithelial TJ permeability and that the MMP-9 induced increase in intestinal permeability is an important pathogenic factor contributing to the development of intestinal inflammation in IBD. However, the intracellular mechanisms that mediate the MMP-9 modulation of intestinal barrier function remain unclear. AIMS: The main aim of this study was to further elucidate the molecular mechanisms involved in MMP-9 induced increase in intestinal epithelial TJ permeability using Caco-2 monolayers as an in-vitro model system. RESULTS: MMP-9 induced increase in Caco-2 TJ permeability was associated with activation and cytoplasmic-to-nuclear translocation of NF-κB p65. Knocking-down NF-κB p65 by siRNA transfection prevented the MMP-9 induced expression of the NF-κB target gene IL-8, myosin light chain kinase (MLCK) protein expression, and subsequently prevented the increase in Caco-2 TJ permeability. In addition, the effect of MMP-9 on Caco-2 intestinal epithelial TJ barrier function was not mediated by apoptosis or necrosis. CONCLUSION: Our data show that the MMP-9 induced disruption of Caco-2 intestinal epithelial TJ barrier",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4400696177",
+   "doi": "https://doi.org/10.3389/fimmu.2024.1348010",
+   "title": "Lactobacillus acidophilus inhibits the TNF-α-induced increase in intestinal epithelial tight junction permeability via a TLR-2 and PI3K-dependent inhibition of NF-κB activation",
+   "year": 2024,
+   "cites": 93,
+   "journal": "Frontiers in Immunology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 134,
+   "is_retracted": false,
+   "authors": [
+    "Mohammad Haque",
+    "Lauren W. Kaminsky",
+    "Raz F. Abdulqadir",
+    "Jessica Engers"
+   ],
+   "abstract": "Background: Defective intestinal epithelial tight junction (TJ), characterized by an increase in intestinal TJ permeability, has been shown to play a critical role in the pathogenesis of inflammatory bowel disease (IBD). Tumor necrosis factor-α (TNF-α) is a key pro-inflammatory cytokine involved in the immunopathology of IBD and has been shown to cause an increase in intestinal epithelial TJ permeability. Although TNF-α antibodies and other biologics have been advanced for use in IBD treatment, these therapies are associated with severe side effects and have limited efficacy, and there is an urgent need for therapies with benign profiles and high therapeutic efficacy. Probiotic bacteria have beneficial effects and are generally safe and represent an important class of potential therapeutic agents in IBD. Lactobacillus acidophilus (LA) is one of the most used probiotics for wide-ranging health benefits, including in gastrointestinal, metabolic, and inflammatory disorders. A specific strain of LA, LA1, was recently demonstrated to have protective and therapeutic effects on the intestinal epithelial TJ barrier. However, the mechanisms of actions of LA1 remain largely unknown. Methods: The primary aim of this study was to investigate microbial-epithelial interactions and novel signaling pathways that regulate the effect of LA1 on TNF-α-induced increase in intestinal epithelial TJ permeability, using cell culture and animal model systems. Results and Conclusion: Pre-treatment of filter-grown Caco-2 monolayers with LA1 prevented the TNF-α-induced increase in intestinal epithelial",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3173593921",
+   "doi": "https://doi.org/10.1016/j.ecoenv.2021.112476",
+   "title": "Imidacloprid increases intestinal permeability by disrupting tight junctions",
+   "year": 2021,
+   "cites": 80,
+   "journal": "Ecotoxicology and Environmental Safety",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 58,
+   "is_retracted": false,
+   "authors": [
+    "Guoping Zhao",
+    "Xiaoyu Wang",
+    "Jin‐Wang Li",
+    "Ran Wang"
+   ],
+   "abstract": "The neonicotinoid pesticide, imidacloprid (IMI), is frequently detected in the environment and in foods. It is absorbed and metabolized by the intestine; however, its effects on intestinal barrier integrity are not well studied. We investigated whether IMI disrupts the permeability of the intestinal epithelial barrier via in vivo tests on male Wistar rats, in vitro assays using the human intestinal epithelial cell line, Caco-2, and in silico analyses. A repeated oral dose 90-day toxicity study was performed (0.06 mg/kg body weight/day). IMI exposure significantly increased intestinal permeability, which led to significantly elevated serum levels of endotoxin and inflammatory biomarkers (tumor necrosis factor-alpha and interleukin-1 beta) without any variation in body weight. Decreased transepithelial electrical resistance with increased permeability was also observed in 100 nM and 100 μM IMI-treated Caco-2 cell monolayers. Amounts of tight junction proteins in IMI-treated colon tissues and between IMI-treated Caco-2 cells were significantly lower than those of controls. Increased levels of myosin light chain phosphorylation, myosin light chain kinase (MLCK), and p65 subunit of nuclear factor kappa-light-chain-enhancer of activated B cells (NF-κB p65) phosphorylation were found in IMI-exposed cells compared with control cells. Furthermore, the barrier loss caused by IMI was rescued by the MLCK inhibitor, ML-7, and cycloheximide. Pregnane X receptor (PXR, NR1I2) was inhibited by low-dose IMI treatment. In silico analysis indicated potent binding sites between PXR and IMI. Tog",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3157602767",
+   "doi": "https://doi.org/10.1021/acs.jafc.1c01908",
+   "title": "Potential Mechanisms Mediating the Protective Effects of Tricholoma matsutake-Derived Peptides in Mitigating DSS-Induced Colitis",
+   "year": 2021,
+   "cites": 76,
+   "journal": "Journal of Agricultural and Food Chemistry",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 51,
+   "is_retracted": false,
+   "authors": [
+    "Mengqi Li",
+    "Qi Ge",
+    "Hanting Du",
+    "Pengfei Jiang"
+   ],
+   "abstract": "Intestinal barrier dysfunction and inflammatory cytokine secretion play crucial roles in inflammatory bowel disease (IBD). Herein, we investigated the protective effects of Tricholoma matsutake-derived peptides SDIKHFPF and SDLKHFPF against dextran sulfate sodium-induced colitis. Both peptides alleviated colitis signs, including diarrhea, weight loss, bloody stools, colon shortening, and histopathological changes, while reducing mucus destruction, goblet cell exhaustion, and intestinal permeability. SDIKHFPF and SDLKHFPF protected the barrier function by promoting the expression of tight junction (TJ) zonula occludens-1 and occludin within the colon, as well as attenuating colonic inflammation through myeloperoxidase and pro-inflammatory cytokine suppression. Western blotting indicated that the peptides suppressed myosin light chain kinase (MLCK) and nuclear factor kappa B (NF-κB) levels, inhibiting MLC phosphorylation. SDLKHFPF was more potent than SDIKHFPF. These findings suggest that peptide SDLKHFPF mitigates colitis by regulating TJ protein expression and pro-inflammatory cytokine production via NF-κB/MLCK/p-MLC signaling, improving the barrier function.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4313238205",
+   "doi": "https://doi.org/10.1021/acs.jafc.2c06931",
+   "title": "Aflatoxin B1 Induces Intestinal Barrier Dysfunction by Regulating the FXR-Mediated MLCK Signaling Pathway in Mice and in IPEC-J2 Cells",
+   "year": 2022,
+   "cites": 48,
+   "journal": "Journal of Agricultural and Food Chemistry",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 50,
+   "is_retracted": false,
+   "authors": [
+    "Shuiping Liu",
+    "Jinyan Li",
+    "Weili Kang",
+    "Yun Li"
+   ],
+   "abstract": "Aflatoxin B1 (AFB1) is a widespread mycotoxin in food and feed. Although the liver is the main target organ of AFB1, the intestine is the first exposure organ to AFB1. However, the mechanism by which AFB1 induced intestinal barrier dysfunction via regulating the farnesoid X receptor (FXR)-mediated myosin light chain kinase (MLCK) signaling pathway has rarely been studied. In vivo, AFB1 exposure significantly decreased the small intestine length and increased the intestinal permeability. Meanwhile, AFB1 exposure markedly suppressed the protein expressions of FXR, ZO-1, occludin, and claudin-1 and enhanced the protein expression of MLCK. In vitro, AFB1 exposure induced intestinal barrier dysfunction by the elevation in the FITC-Dextran 4 kDa flux and inhibition in the transepithelial electrical resistance in a dose-dependent manner. In addition, AFB1 exposure downregulated the mRNA and protein expressions of FXR, ZO-1, occludin, and claudin-1, redistributed the ZO-1 protein, and enhanced the protein expressions of MLCK and p-MLC. However, fexaramine (Fex, FXR agonist) pretreatment markedly reversed the AFB1-induced FXR activity reduction, MLCK protein activation, and intestinal barrier impairment in vitro and in vivo. Moreover, pretreatment with the inhibition of MLCK with ML-7 significantly alleviated the AFB1-induced intestinal barrier dysfunction and tight junction disruption in vitro. In conclusion, AFB1 induced intestinal barrier impairment via regulating the FXR-mediated MLCK signaling pathway in vitro and in vivo and provided novel insights to prevent mycotoxin poisoni",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

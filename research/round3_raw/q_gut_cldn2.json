@@ -1,0 +1,193 @@
+{
+ "query": "claudin-2 pore pathway intestinal barrier",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3014446307",
+   "doi": "https://doi.org/10.1016/j.aquaculture.2020.735311",
+   "title": "Dietary silymarin supplementation enhanced growth performance and improved intestinal apical junctional complex on juvenile grass carp (Ctenopharyngodon idella)",
+   "year": 2020,
+   "cites": 50,
+   "journal": "Aquaculture",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 51,
+   "is_retracted": false,
+   "authors": [
+    "Li Wei",
+    "Pei Wu",
+    "Xiao‐Qiu Zhou",
+    "Wei‐Dan Jiang"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3081097941",
+   "doi": "https://doi.org/10.1172/jci140528",
+   "title": "Claudin-2 pore causes leak that breaches the dam in intestinal inflammation",
+   "year": 2020,
+   "cites": 32,
+   "journal": "Journal of Clinical Investigation",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 13,
+   "is_retracted": false,
+   "authors": [
+    "Kim Elaine Barrett"
+   ],
+   "abstract": "The tight junction protein claudin-2 is upregulated in inflammatory bowel disease, and yet its deficit worsens infectious and chemical colitis. In this issue of the JCI, Raju and Shashikanth et al. examined the contribution of claudin-2 to immune-mediated colitis. The authors used transgenic mouse models to show that claudin-2 deficiency attenuated colitis progression as well as a leak barrier defect, albeit at the risk of intestinal obstruction. Further, inhibition of claudin-2 by targeting casein kinase 2 (CK2) also ameliorated colitis. The findings reveal unsuspected links between the pore and leak pathways of intestinal permeability and immune responses leading to colitis. They additionally suggest potential targets for therapeutic intervention in inflammatory bowel disease.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4415379728",
+   "doi": "https://doi.org/10.1186/s12964-025-02454-y",
+   "title": "Indole-3-lactic acid protects the gut vascular barrier following intestinal ischemia injury through AhR/Nrf2/STAT3 mediated claudin 2 downregulation",
+   "year": 2025,
+   "cites": 31,
+   "journal": "Cell Communication and Signaling",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 56,
+   "is_retracted": false,
+   "authors": [
+    "Yifan Jia",
+    "Muchen He",
+    "Fan Wang",
+    "Yaqing Zhan"
+   ],
+   "abstract": "BACKGROUND & AIMS: Dysfunction of the intestinal epithelial barrier (IEB) and gut vascular barrier (GVB) contributes to the development of intestinal ischemia/reperfusion (IR) injury. Tryptophan (TRP), an essential amino acid, plays a crucial role in maintaining intestinal homeostasis, yet its regulatory effects on the GVB following IR remain unexplored. We aimed to better define the role of TRP in intestinal IR in vivo and in vitro. METHODS: Mice underwent intestinal ischemia/reperfusion (IR) and were fed control, TRP-recommended (TRP-r), or TRP-sufficient (TRP-s) diets. Fecal metagenomic sequencing analyzed microbial composition, and targeted metabolomics quantified tryptophan and its metabolites in intestinal and serum samples. ILA's effects on barrier integrity were assessed via tight junction protein expression and FITC-dextran permeability assays. RNA sequencing of intestinal endothelial cells elucidated mechanisms by which ILA modulated GVB function. The STAT3-claudin 2 relationship was validated in vitro by ChIP-qPCR. RESULTS: TRP supplementation significantly reshaped the gut microbiota, mitigated tissue damage and enhanced the integrity of both the IEB and GVB. Indole-3-lactic acid (ILA), a key tryptophan metabolite, was identified as an important factor in preserving GVB function. Mechanistically, our results show that the aryl hydrocarbon receptor (AhR)/Nrf2/signal transducer and activator of transcription 3 (STAT3) pathway is essential for ILA-mediated improvement of GVB integrity and downregulation of the pore-forming protein claudin 2. CONCLUSIONS: Our findin",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4308623382",
+   "doi": "https://doi.org/10.1002/fsn3.3124",
+   "title": "Alleviative mechanism and effect of Bifidobacterium animalis A6 on dextran sodium sulfate‐induced ulcerative colitis in mice",
+   "year": 2022,
+   "cites": 17,
+   "journal": "Food Science & Nutrition",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 53,
+   "is_retracted": false,
+   "authors": [
+    "Fang Wu",
+    "Guna Wuri",
+    "Bing Fang",
+    "Mengxuan Shi"
+   ],
+   "abstract": "Probiotics have been increasingly investigated for their role in alleviating symptoms of ulcerative colitis (UC), but the specific mechanism involved remains unclear. We investigated the alleviating effect of Bifidobacterium animalis A6 (BAA6) in UC through a mouse dextran sulfate sodium (DSS) model. When treated with a high dose of BAA6 (1 × 1010 cfu/ml), it was found that colitis symptoms were significantly alleviated, and mucosal damages experienced obvious relief. Moreover, a high dose of BAA6 effectively upregulated free fatty acid receptors 2 and 3 (FFAR2 and FFAR3) expression and butyric acid metabolism specifically. Furthermore, the supplement of BAA6 significantly suppressed pro-inflammatory cytokines levels (interleukin-13) and the expression of pore-forming protein claudin-2. The upstream regulatory genes of claudin-2, such as STAT6, GATA4, Cdx2, were also significantly inhibited by BAA6. Collectively, this study concludes that BAA6 attenuated DSS-induced colitis by increasing the levels of intestinal butyric acid, activating the butyric acid-FFAR pathway, suppressing excessive proinflammatory response, and protecting the function of the colon epithelial barrier.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4391285983",
+   "doi": "https://doi.org/10.3390/ijms25031530",
+   "title": "Quercetin Improves Barrier Properties in Porcine Small Intestine but Not in Peyer’s Patches",
+   "year": 2024,
+   "cites": 11,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 65,
+   "is_retracted": false,
+   "authors": [
+    "Valeria Cornelius",
+    "Linda Droessler",
+    "Salah Amasheh"
+   ],
+   "abstract": "Peyer's patches (PPs) are part of the gut-associated lymphatic tissue (GALT) and represent the first line of the intestinal immunological defense. They consist of follicles with lymphocytes and an overlying subepithelial dome with dendritic cells and macrophages, and they are covered by the follicle-associated epithelium (FAE). A sealed paracellular pathway in the FAE is crucial for the controlled uptake of luminal antigens. Quercetin is the most abundant plant flavonoid and has a barrier-strengthening effect on tight junctions (TJs), a protein complex that regulates the paracellular pathway. In this study, we aimed to analyze the effect of quercetin on porcine PPs and the surrounding villus epithelium (VE). We incubated both tissue types for 4 h in Ussing chambers, recorded the transepithelial electrical resistance (TEER), and measured the unidirectional tracer flux of [3H]-mannitol. Subsequently, we analyzed the expression, protein amount, and localization of three TJ proteins, claudin 1, claudin 2, and claudin 4. In the PPs, we could not detect an effect of quercetin after 4 h, neither on TEER nor on the [3H]-mannitol flux. In the VE, quercetin led to a higher TEER value, while the [3H]-mannitol flux was unchanged. The pore-forming claudin 2 was decreased while the barrier-forming claudin 4 was increased and the expression was upregulated. Claudin 1 was unchanged and all claudins could be located in the paracellular membrane by immunofluorescence microscopy. Our study shows the barrier-strengthening effect of quercetin in porcine VE by claudin 4 upregulation and a claudi",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4415782528",
+   "doi": "https://doi.org/10.3892/mmr.2025.13738",
+   "title": "Tight junction dysfunction and cytoskeletal remodeling in Hirschsprung‑associated enterocolitis: A decade of mechanistic insights and therapeutic prospects (Review)",
+   "year": 2025,
+   "cites": 9,
+   "journal": "Molecular Medicine Reports",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 87,
+   "is_retracted": false,
+   "authors": [
+    "Shuai Li",
+    "Chen Wang",
+    "Ling Zhang",
+    "Shan Chen"
+   ],
+   "abstract": "Hirschsprung‑associated enterocolitis (HAEC) represents a severe complication of Hirschsprung disease, characterized by intestinal barrier dysfunction and life‑threatening inflammation. The present study systematically reviews the updated molecular mechanisms underlying HAEC pathogenesis, with particular focus on the tight junction (TJ) proteins claudin, occludin and zonula occludens protein 1 (ZO‑1) and their interactions with the actin cytoskeleton. The present review demonstrates that dysregulation of claudin family members, particularly upregulation of pore‑forming claudin‑2 and downregulation of barrier‑forming claudin‑4, disrupts intestinal homeostasis. Occludin undergoes cytokine‑mediated endocytosis through myosin light chain kinase (MLCK)/NF‑κB signaling, while ZO‑1 dysfunction impairs mechanical coupling between TJs and actin filaments. Furthermore, the present review identifies that inflammatory mediators, such as IL‑1β, TNF‑α and IFN‑γ, trigger actin cytoskeleton remodeling via the cofilin phosphorylation cycle and the Rho‑associated protein kinase/MLCK pathway, establishing a cycle of barrier breakdown. Importantly, the present review highlights the lipocalin 10/slingshot homologue 1/cofilin axis and TJ‑cytoskeleton interactions as mechanistic targets for future intervention in HAEC treatment. These findings provide a comprehensive mechanistic framework for understanding HAEC pathogenesis and offer novel targets for clinical intervention.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7117990210",
+   "doi": "https://doi.org/10.1016/j.ccm.2025.11.006",
+   "title": "The Gut Microbiome and Short-Chain Fatty Acid Metabolites in Sepsis",
+   "year": 2026,
+   "cites": 6,
+   "journal": "Clinics in Chest Medicine",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 69,
+   "is_retracted": false,
+   "authors": [
+    "Mark D. Adame",
+    "Kathleen A. Stringer",
+    "Robert P. Dickson"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4388910297",
+   "doi": "https://doi.org/10.1016/j.biopha.2023.115919",
+   "title": "Euphorbia factor L1 inhibited transport channel and energy metabolism in human colon adenocarcinoma cell line Caco-2",
+   "year": 2023,
+   "cites": 12,
+   "journal": "Biomedicine & Pharmacotherapy",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 29,
+   "is_retracted": false,
+   "authors": [
+    "Xiaoying Chen",
+    "Hong Hu",
+    "Xiaohuang Lin",
+    "Mengting Chen"
+   ],
+   "abstract": "Euphorbia factor L1 (EFL1) is a kind of lathyrane-type diterpenoid and is isolated from the medical herb Euphorbia lathyris L. (Euphorbiaceae); it has been reported with the toxicity that causes intestinal irritation, but the underlying mechanisms are still obscure. The objective of this study was to assess the EFL1-induced intestinal cytotoxicity in human colon adenocarcinoma Caco-2 cells. The Caco-2 cells were treated with EFL1, and the intracellular calcium ion concentration, mitochondrial membrane potential (MMP), mitochondrial permeability transition pore (mPTP), adenosine 5'-triphosphate (ATP) content, ATPase activities, TGF-β1 concentration, and transepithelial electrical resistance (TEER) were detected. The interaction between EFL1 and the tight junction proteins Occludin, Claudin-4, Tricellulin, ZO-1, JAM-1, and E-cadherin was simulated by molecular docking. The expression of proteins involved in the energy metabolism, the ion transporters and aquaporins, the tight junction, and the F-actin cytoskeleton were detected by Western blotting and cell immunofluorescence. As a result, EFL1 decreased the intracellular Ca2+, MMP, mPTP, ATP content, and ATPase activities in the Caco-2 cells. The AMPK/SIRT1/PGC-1α signaling pathway, which regulates the energy metabolism, was inhibited. The ion transporters NEH and CFTR, as well as the aquaporins in the Caco-2 cells, were decreased. The tight junction proteins were down-regulated, and the integrity of the intestinal barrier was injured; TGF-β1 was compensatively increased; so, the intestinal permeability was increased and was ",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

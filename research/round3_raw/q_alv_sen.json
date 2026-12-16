@@ -1,0 +1,198 @@
+{
+ "query": "alveolar epithelial type II senescence pulmonary fibrosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3170001459",
+   "doi": "https://doi.org/10.3390/ijms22126211",
+   "title": "Role of JAK/STAT in Interstitial Lung Diseases; Molecular and Cellular Mechanisms",
+   "year": 2021,
+   "cites": 286,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 167,
+   "is_retracted": false,
+   "authors": [
+    "Paula Montero",
+    "Javier Milara",
+    "Inés Roger",
+    "Julio Cortijo"
+   ],
+   "abstract": "Interstitial lung diseases (ILDs) comprise different fibrotic lung disorders characterized by cellular proliferation, interstitial inflammation, and fibrosis. The JAK/STAT molecular pathway is activated under the interaction of a broad number of profibrotic/pro-inflammatory cytokines, such as IL-6, IL-11, and IL-13, among others, which are increased in different ILDs. Similarly, several growth factors over-expressed in ILDs, such as platelet-derived growth factor (PDGF), transforming growth factor β1 (TGF-β1), and fibroblast growth factor (FGF) activate JAK/STAT by canonical or non-canonical pathways, which indicates a predominant role of JAK/STAT in ILDs. Between the different JAK/STAT isoforms, it appears that JAK2/STAT3 are predominant, initiating cellular changes observed in ILDs. This review analyzes the expression and distribution of different JAK/STAT isoforms in ILDs lung tissue and different cell types related to ILDs, such as lung fibroblasts and alveolar epithelial type II cells and analyzes JAK/STAT activation. The effect of JAK/STAT phosphorylation on cellular fibrotic processes, such as proliferation, senescence, autophagy, endoplasmic reticulum stress, or epithelial/fibroblast to mesenchymal transition will be described. The small molecules directed to inhibit JAK/STAT activation were assayed in vitro and in in vivo models of pulmonary fibrosis, and different JAK inhibitors are currently approved for myeloproliferative disorders. Recent evidence indicates that JAK inhibitors or monoclonal antibodies directed to block IL-6 are used as compassionate use to atte",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4397293012",
+   "doi": "https://doi.org/10.1080/15548627.2024.2353548",
+   "title": "ROS-mediated lysosomal membrane permeabilization and autophagy inhibition regulate bleomycin-induced cellular senescence",
+   "year": 2024,
+   "cites": 184,
+   "journal": "Autophagy",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 68,
+   "is_retracted": false,
+   "authors": [
+    "Zhangyang Qi",
+    "Weiqi Yang",
+    "Baibing Xue",
+    "Tingjun Chen"
+   ],
+   "abstract": "Bleomycin exhibits effective chemotherapeutic activity against multiple types of tumors, and also induces various side effects, such as pulmonary fibrosis and neuronal defects, which limit the clinical application of this drug. Macroautophagy/autophagy has been recently reported to be involved in the functions of bleomycin, and yet the mechanisms of their crosstalk remain insufficiently understood. Here, we demonstrated that reactive oxygen species (ROS) produced during bleomycin activation hampered autophagy flux by inducing lysosomal membrane permeabilization (LMP) and obstructing lysosomal degradation. Exhaustion of ROS with N-acetylcysteine relieved LMP and autophagy defects. Notably, we observed that LMP and autophagy blockage preceded the emergence of cellular senescence during bleomycin treatment. In addition, promoting or inhibiting autophagy-lysosome degradation alleviated or exacerbated the phenotypes of senescence, respectively. This suggests the alternation of autophagy activity is more a regulatory mechanism than a consequence of bleomycin-induced cellular senescence. Taken together, we reveal a specific role of bleomycin-induced ROS in mediating defects of autophagic degradation and further regulating cellular senescence in vitro and in vivo. Our findings, conversely, indicate the autophagy-lysosome degradation pathway as a target for modulating the functions of bleomycin. These provide a new perspective for optimizing bleomycin as a clinically applicable chemotherapeutics devoid of severe side-effects. Abbreviations: AT2 cells: type II alveolar epithelial cel",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W2987976092",
+   "doi": "https://doi.org/10.1164/rccm.201902-0451oc",
+   "title": "Grp78 Loss in Epithelial Progenitors Reveals an Age-linked Role for Endoplasmic Reticulum Stress in Pulmonary Fibrosis",
+   "year": 2020,
+   "cites": 179,
+   "journal": "American Journal of Respiratory and Critical Care Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 48,
+   "is_retracted": false,
+   "authors": [
+    "Zea Borok",
+    "Masafumi Horie",
+    "Per Flodby",
+    "Hongjun Wang"
+   ],
+   "abstract": "Rationale: Alveolar epithelial cell (AEC) injury and dysregulated repair are implicated in the pathogenesis of pulmonary fibrosis. Endoplasmic reticulum (ER) stress in AEC has been observed in idiopathic pulmonary fibrosis (IPF), a disease of aging. Objectives: To investigate a causal role for ER stress in the pathogenesis of pulmonary fibrosis (PF) and therapeutic potential of ER stress inhibition in PF.Methods: The role of ER stress in AEC dysfunction and fibrosis was studied in mice with tamoxifen (Tmx)-inducible deletion of ER chaperone Grp78, a key regulator of ER homeostasis, in alveolar type II (AT2) cells, progenitors of distal lung epithelium, and in IPF lung slice cultures. Measurements and Main Results: Grp78 deletion caused weight loss, mortality, lung inflammation, and spatially heterogeneous fibrosis characterized by fibroblastic foci, hyperplastic AT2 cells, and increased susceptibility of old and male mice, all features of IPF. Fibrosis was more persistent in more severely injured Grp78 knockout (KO) mice. Grp78 KO AT2 cells showed evidence of ER stress, apoptosis, senescence, impaired progenitor capacity, and activation of TGF-β (transforming growth factor-β)/SMAD signaling. Glucose-regulated protein 78 is reduced in AT2 cells from old mice and patients with IPF, and ER stress inhibitor tauroursodeoxycholic acid ameliorates ER stress and fibrosis in Grp78 KO mouse and IPF lung slice cultures. Conclusions: These results support a causal role for ER stress and resulting epithelial dysfunction in PF and suggest ER stress as a potential mechanism linking aging ",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3007823736",
+   "doi": "https://doi.org/10.1016/j.cellsig.2020.109588",
+   "title": "Chronic WNT/β-catenin signaling induces cellular senescence in lung epithelial cells",
+   "year": 2020,
+   "cites": 151,
+   "journal": "Cellular Signalling",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 65,
+   "is_retracted": false,
+   "authors": [
+    "Mareike Lehmann",
+    "Qianjiang Hu",
+    "Yan Hu",
+    "Kathrin Hafner"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W2998862756",
+   "doi": "https://doi.org/10.1038/s12276-019-0371-7",
+   "title": "TGF-β1/IL-11/MEK/ERK signaling mediates senescence-associated pulmonary fibrosis in a stress-induced premature senescence model of Bmi-1 deficiency",
+   "year": 2020,
+   "cites": 147,
+   "journal": "Experimental & Molecular Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 48,
+   "is_retracted": false,
+   "authors": [
+    "Haiyun Chen",
+    "Hongjie Chen",
+    "Jialong Liang",
+    "Xin Gu"
+   ],
+   "abstract": "To study whether TGF-β1/IL-11/MEK/ERK (TIME) signaling mediates senescence-associated pulmonary fibrosis (SAPF) in Bmi-1-deficient (Bmi-1-/-) mice and determines the major downstream mediator of Bmi-1 and crosstalk between p16INK4a and reactive oxygen species that regulates SAPF, phenotypes were compared among 7-week-old p16INK4a and Bmi-1 double-knockout, N-acetylcysteine (NAC)-treated Bmi-1-/-, Bmi-1-/-, and wild-type mice. Pulmonary fibroblasts and alveolar type II epithelial (AT2) cells were used for experiments. Human pulmonary tissues were tested for type Ι collagen, α-smooth muscle actin (α-SMA), p16INK4a, p53, p21, and TIME signaling by using enzyme-linked immunosorbent assay (ELISA). Our results demonstrated that Bmi-1 deficiency resulted in a shortened lifespan, ventilatory resistance, poor ventilatory compliance, and SAPF, including cell senescence, DNA damage, a senescence-associated secretory phenotype and collagen overdeposition that was mediated by the upregulation of TIME signaling. The signaling stimulated cell senescence, senescence-related secretion of TGF-β1 and IL-11 and production of collagen 1 by pulmonary fibroblasts and the epithelial-to-mesenchymal transition of AT2 cells. These processes were inhibited by anti-IL-11 or the MEK inhibitor PD98059. NAC treatment prolonged the lifespan and ameliorated pulmonary dysfunction and SAPF by downregulating TIME signaling more than p16INK4a deletion by inhibiting oxidative stress and DNA damage and promoting ubiquitin-proteasome degradation of p16INK4a and p53. Cytoplasmic p16INK4a accumulation upregulated ME",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4386328109",
+   "doi": "https://doi.org/10.1038/s41467-023-40617-y",
+   "title": "Autocrine TGF-β-positive feedback in profibrotic AT2-lineage cells plays a crucial role in non-inflammatory lung fibrogenesis",
+   "year": 2023,
+   "cites": 136,
+   "journal": "Nature Communications",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 67,
+   "is_retracted": false,
+   "authors": [
+    "Yasunori Enomoto",
+    "Hiroaki Katsura",
+    "Takashi Fujimura",
+    "Akira Ogata"
+   ],
+   "abstract": "The molecular etiology of idiopathic pulmonary fibrosis (IPF) has been extensively investigated to identify new therapeutic targets. Although anti-inflammatory treatments are not effective for patients with IPF, damaged alveolar epithelial cells play a critical role in lung fibrogenesis. Here, we establish an organoid-based lung fibrosis model using mouse and human lung tissues to assess the direct communication between damaged alveolar type II (AT2)-lineage cells and lung fibroblasts by excluding immune cells. Using this in vitro model and mouse genetics, we demonstrate that bleomycin causes DNA damage and activates p53 signaling in AT2-lineage cells, leading to AT2-to-AT1 transition-like state with a senescence-associated secretory phenotype (SASP). Among SASP-related factors, TGF-β plays an exclusive role in promoting lung fibroblast-to-myofibroblast differentiation. Moreover, the autocrine TGF-β-positive feedback loop in AT2-lineage cells is a critical cellular system in non-inflammatory lung fibrogenesis. These findings provide insights into the mechanism of IPF and potential therapeutic targets.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4381332832",
+   "doi": "https://doi.org/10.1016/j.freeradbiomed.2023.06.017",
+   "title": "PM2.5 contributed to pulmonary epithelial senescence and ferroptosis by regulating USP3-SIRT3-P53 axis",
+   "year": 2023,
+   "cites": 86,
+   "journal": "Free Radical Biology and Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 52,
+   "is_retracted": false,
+   "authors": [
+    "Ning Li",
+    "Rui Xiong",
+    "Guorui Li",
+    "Bo Wang"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3193447764",
+   "doi": "https://doi.org/10.1073/pnas.2106685118",
+   "title": "LRRK2 plays essential roles in maintaining lung homeostasis and preventing the development of pulmonary fibrosis",
+   "year": 2021,
+   "cites": 74,
+   "journal": "Proceedings of the National Academy of Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 65,
+   "is_retracted": false,
+   "authors": [
+    "Yujie Tian",
+    "Jiaoyan Lv",
+    "Ziyan Su",
+    "Tao Wu"
+   ],
+   "abstract": "Perturbation of lung homeostasis is frequently associated with progressive and fatal respiratory diseases, such as pulmonary fibrosis. Leucine-rich repeat kinase 2 (LRRK2) is highly expressed in healthy lungs, but its functions in lung homeostasis and diseases remain elusive. Herein, we showed that LRRK2 expression was clearly reduced in mammalian fibrotic lungs, and LRRK2-deficient mice exhibited aggravated bleomycin-induced pulmonary fibrosis. Furthermore, we demonstrated that in bleomycin-treated mice, LRRK2 expression was dramatically decreased in alveolar type II epithelial (AT2) cells, and its deficiency resulted in profound dysfunction of AT2 cells, characterized by impaired autophagy and accelerated cellular senescence. Additionally, LRRK2-deficient AT2 cells showed a higher capacity of recruiting profibrotic macrophages via the CCL2/CCR2 signaling, leading to extensive macrophage-associated profibrotic responses and progressive pulmonary fibrosis. Taken together, our study demonstrates that LRRK2 plays a crucial role in preventing AT2 cell dysfunction and orchestrating the innate immune responses to protect against pulmonary fibrosis.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

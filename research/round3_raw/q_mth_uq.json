@@ -1,0 +1,195 @@
+{
+ "query": "conformal prediction uncertainty quantification regression",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4306735081",
+   "doi": "https://doi.org/10.1073/pnas.2204569119",
+   "title": "Conformal prediction under feedback covariate shift for biomolecular design",
+   "year": 2022,
+   "cites": 150,
+   "journal": "Proceedings of the National Academy of Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 67,
+   "is_retracted": false,
+   "authors": [
+    "Clara Fannjiang",
+    "Stephen Bates",
+    "Anastasios N. Angelopoulos",
+    "Jennifer Listgarten"
+   ],
+   "abstract": "Many applications of machine-learning methods involve an iterative protocol in which data are collected, a model is trained, and then outputs of that model are used to choose what data to consider next. For example, a data-driven approach for designing proteins is to train a regression model to predict the fitness of protein sequences and then use it to propose new sequences believed to exhibit greater fitness than observed in the training data. Since validating designed sequences in the wet laboratory is typically costly, it is important to quantify the uncertainty in the model's predictions. This is challenging because of a characteristic type of distribution shift between the training and test data that arises in the design setting-one in which the training and test data are statistically dependent, as the latter is chosen based on the former. Consequently, the model's error on the test data-that is, the designed sequences-has an unknown and possibly complex relationship with its error on the training data. We introduce a method to construct confidence sets for predictions in such settings, which account for the dependence between the training and test data. The confidence sets we construct have finite-sample guarantees that hold for any regression model, even when it is used to choose the test-time input distribution. As a motivating use case, we use real datasets to demonstrate how our method quantifies uncertainty for the predicted fitness of designed proteins and can therefore be used to select design algorithms that achieve acceptable tradeoffs between high predicte",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4400610338",
+   "doi": "https://doi.org/10.1038/s41598-024-65954-w",
+   "title": "Uncertainty quantification for probabilistic machine learning in earth observation using conformal prediction",
+   "year": 2024,
+   "cites": 121,
+   "journal": "Scientific Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 97,
+   "is_retracted": false,
+   "authors": [
+    "Geethen Singh",
+    "Glenn R. Moncrieff",
+    "Zander Samuel Venter",
+    "Kerry A. Cawse-Nicholson"
+   ],
+   "abstract": "Machine learning is increasingly applied to Earth Observation (EO) data to obtain datasets that contribute towards international accords. However, these datasets contain inherent uncertainty that needs to be quantified reliably to avoid negative consequences. In response to the increased need to report uncertainty, we bring attention to the promise of conformal prediction within the domain of EO. Unlike previous uncertainty quantification methods, conformal prediction offers statistically valid prediction regions while concurrently supporting any machine learning model and data distribution. To support the need for conformal prediction, we reviewed EO datasets and found that only 22.5% of the datasets incorporated a degree of uncertainty information, with unreliable methods prevalent. Current open implementations require moving large amounts of EO data to the algorithms. We introduced Google Earth Engine native modules that bring conformal prediction to the data and compute, facilitating the integration of uncertainty quantification into existing traditional and deep learning modelling workflows. To demonstrate the versatility and scalability of these tools we apply them to valued EO applications spanning local to global extents, regression, and classification tasks. Subsequently, we discuss the opportunities arising from the use of conformal prediction in EO. We anticipate that accessible and easy-to-use tools, such as those provided here, will drive wider adoption of rigorous uncertainty quantification in EO, thereby enhancing the reliability of downstream uses such as op",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4213137001",
+   "doi": "https://doi.org/10.1016/j.energy.2022.123497",
+   "title": "Conformalized temporal convolutional quantile regression networks for wind power interval forecasting",
+   "year": 2022,
+   "cites": 105,
+   "journal": "Energy",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 40,
+   "is_retracted": false,
+   "authors": [
+    "Jianming Hu",
+    "Qingxi Luo",
+    "Jingwei Tang",
+    "Jiani Heng"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4405785442",
+   "doi": "https://doi.org/10.1109/tim.2024.3522678",
+   "title": "CRULP: Reliable RUL Estimation Inspired by Conformal Prediction",
+   "year": 2024,
+   "cites": 92,
+   "journal": "IEEE Transactions on Instrumentation and Measurement",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 47,
+   "is_retracted": false,
+   "authors": [
+    "Shiyuan Piao",
+    "Ruyi Huang",
+    "Fugee Tsung"
+   ],
+   "abstract": "Reliable remaining useful life (RUL) estimation is vital for the Prognostics and Health Management (PHM) of industrial equipment. Despite the significant breakthroughs regarding the prediction accuracy offered by data-driven methods, the challenge of quantifying the reliability of these predictions remains. A trustworthy and reliable RUL estimation framework, named conformalized RUL predictor (CRULP), is proposed for industrial equipment by integrating the deep learning (DL)-based RUL prediction model and uncertainty awareness conformalized quantile regression (UACQR). The proposed CRULP method innovatively converts the single-point RUL prediction model into construct uncertainty set (i.e., interval in RUL estimation) based on the epistemic uncertainty through a collaborative process of ensemble conformalized quantile regression (CQR) and cross-conformal prediction. Experiments conducted on the two wildly used aero engine datasets demonstrate that the CRULP framework ensures that the predicted RUL intervals not only have the desired coverage but also are as narrow as possible, reflecting a high level of precision and reliability. This research has the potential to significantly impact the field of PHM by providing a robust and reliable approach to RUL estimation that can be applied across various scenarios.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4415796271",
+   "doi": "https://doi.org/10.52202/079017-3158",
+   "title": "Length Optimization in Conformal Prediction",
+   "year": 2024,
+   "cites": 70,
+   "journal": "neural information processing systems",
+   "source_type": "conference",
+   "type": "conference-paper",
+   "refs": 70,
+   "is_retracted": false,
+   "authors": [
+    "Shayan Kiyani",
+    "George J. Pappas",
+    "Hamed Hassani"
+   ],
+   "abstract": "Conditional validity and length efficiency are two crucial aspects of conformal prediction (CP). Conditional validity ensures accurate uncertainty quantification for data subpopulations, while proper length efficiency ensures that the prediction sets remain informative. Despite significant efforts to address each of these issues individually, a principled framework that reconciles these two objectives has been missing in the CP literature. In this paper, we develop Conformal Prediction with Length-Optimization (CPL) - a novel and practical framework that constructs prediction sets with (near-) optimal length while ensuring conditional validity under various classes of covariate shifts, including the key cases of marginal and group-conditional coverage. In the infinite sample regime, we provide strong duality results which indicate that CPL achieves conditional validity and length optimality. In the finite sample regime, we show that CPL constructs conditionally valid prediction sets. Our extensive empirical evaluations demonstrate the superior prediction set size performance of CPL compared to state-of-the-art methods across diverse real-world and synthetic datasets in classification, regression, and large language model-based multiple choice question answering. An Implementation of our algorithm can be accessed at the following link: https://github.com/shayankiyani98/CP.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4394824450",
+   "doi": "https://doi.org/10.1016/j.seja.2024.100059",
+   "title": "Enhancing the reliability of probabilistic PV power forecasts using conformal prediction",
+   "year": 2024,
+   "cites": 67,
+   "journal": "Solar Energy Advances",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 32,
+   "is_retracted": false,
+   "authors": [
+    "Yvet Renkema",
+    "Lennard Visser",
+    "Tarek A. AlSkaif"
+   ],
+   "abstract": "The increasing integration of renewable energy, particularly solar photovoltaic (PV) power, presents challenges for power system operation. Accurate forecasts of renewable energy are both financially beneficial for electricity suppliers and necessary for grid operators to optimize operation and avoid grid imbalances. This paper proposes a forecasting framework to implement conformal prediction (CP) on top of point prediction models, which predict the PV power on a day-ahead basis, to quantify the uncertainty of those predictions. Simple and multiple linear regression, along with random forest regression, are used to construct the point predictions based on weather forecasts. Several variants of CP, including weighted CP, CP with k-nearest neighbors (KNN), CP with Mondrian binning, and conformal predictive systems, are built to transform the point predictions into rigorous uncertainty intervals or cumulative distribution functions to enhance reliability. The framework’s performance is evaluated using large datasets of weather predictions and PV power output in the Netherlands. Results indicate that CP combined with KNN and/or Mondrian binning after a linear regressor outperforms the corresponding linear quantile regressor. CP with KNN and Mondrian binning after using random forest regression demonstrates the most accurate probabilistic PV power forecasts, improving the weighted interval score by 14% compared to multiple linear quantile regression.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4399914937",
+   "doi": "https://doi.org/10.1016/j.epsr.2024.110750",
+   "title": "Conformal prediction for stochastic decision-making of PV power in electricity markets",
+   "year": 2024,
+   "cites": 66,
+   "journal": "Electric Power Systems Research",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 25,
+   "is_retracted": false,
+   "authors": [
+    "Yvet Renkema",
+    "Nico Brinkel",
+    "Tarek A. AlSkaif"
+   ],
+   "abstract": "This paper studies the use of conformal prediction (CP), an emerging probabilistic forecasting method, for day-ahead photovoltaic power predictions to enhance participation in electricity markets. First, machine learning models are used to construct point predictions. Thereafter, several variants of CP are implemented to quantify the uncertainty of those predictions by creating CP intervals and cumulative distribution functions. Optimal quantity bids for the electricity market are estimated using several bidding strategies under uncertainty, namely: trust-the-forecast, worst-case, Newsvendor and expected utility maximization (EUM). Results show that CP in combination with k-nearest neighbors and/or Mondrian binning outperforms its corresponding linear quantile regressors . Using CP in combination with certain bidding strategies can yield high profit with minimal energy imbalance. In concrete, using conformal predictive systems with k-nearest neighbors and Mondrian binning after random forest regression yields the best profit and imbalance regardless of the decision-making strategy. Combining this uncertainty quantification method with the EUM strategy with conditional value at risk (CVaR) can yield up to 93% of the potential profit with minimal energy imbalance.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4288055226",
+   "doi": "https://doi.org/10.48550/arxiv.2207.12274",
+   "title": "MAPIE: an open-source library for distribution-free uncertainty quantification",
+   "year": 2022,
+   "cites": 116,
+   "journal": "arXiv",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 13,
+   "is_retracted": false,
+   "authors": [
+    "V. Taquet",
+    "Vincent Blot",
+    "Thomas Morzadec",
+    "Louis Lacombe"
+   ],
+   "abstract": "Estimating uncertainties associated with the predictions of Machine Learning (ML) models is of crucial importance to assess their robustness and predictive power. In this submission, we introduce MAPIE (Model Agnostic Prediction Interval Estimator), an open-source Python library that quantifies the uncertainties of ML models for single-output regression and multi-class classification tasks. MAPIE implements conformal prediction methods, allowing the user to easily compute uncertainties with strong theoretical guarantees on the marginal coverages and with mild assumptions on the model or on the underlying data distribution. MAPIE is hosted on scikit-learn-contrib and is fully \"scikit-learn-compatible\". As such, it accepts any type of regressor or classifier coming with a scikit-learn API. The library is available at: https://github.com/scikit-learn-contrib/MAPIE/.",
+   "quality": "preprint-established",
+   "quality_reasons": [
+    "preprint",
+    "repository record"
+   ]
+  }
+ ]
+}

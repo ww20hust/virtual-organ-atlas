@@ -1,0 +1,198 @@
+{
+ "query": "reactive oxygen species epithelial tight junction barrier",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3171670357",
+   "doi": "https://doi.org/10.1186/s12989-021-00414-1",
+   "title": "Underestimated health risks: polystyrene micro- and nanoplastics jointly induce intestinal barrier dysfunction by ROS-mediated epithelial cell apoptosis",
+   "year": 2021,
+   "cites": 559,
+   "journal": "Particle and Fibre Toxicology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 60,
+   "is_retracted": false,
+   "authors": [
+    "Boxuan Liang",
+    "Yizhou Zhong",
+    "Yuji Huang",
+    "Xi Lin"
+   ],
+   "abstract": "BACKGROUND: Micro- and nanoplastic pollution has become a global environmental problem. Nanoplastics in the environment are still hard to detect because of analysis technology limitations. It is believed that when microplastics are found in the environment, more undetected nanoplastics are around. The current \"microplastic exposure\" is in fact the mixture of micro- and nanoplastic exposures. Therefore, the biological interaction between organisms among different sizes of micro- and nanoplastics should not be neglected. RESULTS: We measured the biodistribution of three polystyrene (PS) particles (50 nm PS, PS50; 500 nm PS, PS500; 5000 nm PS, PS5000) under single and co-exposure conditions in mice. We explored the underlying mechanisms by investigating the effects on three major components of the intestinal barrier (the mucus layer, tight junctions and the epithelial cells) in four intestine segments (duodenum, jejunum, ileum and colon) of mice. We found that the amounts of both PS500 and PS5000 increased when they were co-exposed with PS50 for 24 h in the mice. These increased amounts were due primarily to the increased permeability in the mouse intestines. We also confirmed there was a combined toxicity of PS50 and PS500 in the mouse intestines. This manifested as the mixture of PS50 and PS500 causing more severe dysfunction of the intestinal barrier than that caused by PS50 or PS500 alone. We found that the combined toxicity of PS micro- and nanoplastics on intestinal barrier dysfunction was caused primarily by reactive oxygen species (ROS)-mediated epithelial cell apoptos",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3157567894",
+   "doi": "https://doi.org/10.1080/15548627.2021.1909406",
+   "title": "How autophagy controls the intestinal epithelial barrier",
+   "year": 2021,
+   "cites": 450,
+   "journal": "Autophagy",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 172,
+   "is_retracted": false,
+   "authors": [
+    "Elisabeth G. Foerster",
+    "Tapas Mukherjee",
+    "Liliane Cabral-Fernandes",
+    "Juliana Dutra Barbosa da Rocha"
+   ],
+   "abstract": "Macroautophagy/autophagy is a cellular catabolic process that results in lysosome-mediated recycling of organelles and protein aggregates, as well as the destruction of intracellular pathogens. Its role in the maintenance of the intestinal epithelium is of particular interest, as several autophagy-related genes have been associated with intestinal disease. Autophagy and its regulatory mechanisms are involved in both homeostasis and repair of the intestine, supporting intestinal barrier function in response to cellular stress through tight junction regulation and protection from cell death. Furthermore, a clear role has emerged for autophagy not only in secretory cells but also in intestinal stem cells, where it affects their metabolism, as well as their proliferative and regenerative capacity. Here, we review the physiological role of autophagy in the context of intestinal epithelial maintenance and how genetic mutations affecting autophagy contribute to the development of intestinal disease. Abbreviations: AKT1S1: AKT1 substrate 1; AMBRA1: autophagy and beclin 1 regulator 1; AMPK: AMP-activated protein kinase; APC: APC regulator of WNT signaling pathway; ATF6: activating transcription factor 6; ATG: autophagy related; atg16l1[ΔIEC] mice: mice with a specific deletion of Atg16l1 in intestinal epithelial cells; ATP: adenosine triphosphate; BECN1: beclin 1; bsk/Jnk: basket; CADPR: cyclic ADP ribose; CALCOCO2: calcium binding and coiled-coil domain 2; CASP3: caspase 3; CD: Crohn disease; CDH1/E-cadherin: cadherin 1; CF: cystic fibrosis; CFTR: CF transmembrane conductance regul",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4391340045",
+   "doi": "https://doi.org/10.1016/j.envpol.2024.123473",
+   "title": "Polystyrene microplastic-induced oxidative stress triggers intestinal barrier dysfunction via the NF-κB/NLRP3/IL-1β/MCLK pathway",
+   "year": 2024,
+   "cites": 231,
+   "journal": "Environmental Pollution",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 62,
+   "is_retracted": false,
+   "authors": [
+    "Guodong Zeng",
+    "Jingyi Li",
+    "Yuanli Wang",
+    "Jingran Su"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4213176698",
+   "doi": "https://doi.org/10.1155/2022/3745135",
+   "title": "Sodium Butyrate Ameliorates Oxidative Stress‐Induced Intestinal Epithelium Barrier Injury and Mitochondrial Damage through AMPK‐Mitophagy Pathway",
+   "year": 2022,
+   "cites": 182,
+   "journal": "Oxidative Medicine and Cellular Longevity",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 45,
+   "is_retracted": false,
+   "authors": [
+    "Xin Li",
+    "Chunchun Wang",
+    "Jiang Zhu",
+    "Qian Lin"
+   ],
+   "abstract": "Sodium butyrate has gained increasing attention for its vast beneficial effects. However, whether sodium butyrate could alleviate oxidative stress-induced intestinal dysfunction and mitochondrial damage of piglets and its underlying mechanism remains unclear. The present study used a hydrogen peroxide- (H2O2-) induced oxidative stress model to study whether sodium butyrate could alleviate oxidative stress, intestinal epithelium injury, and mitochondrial dysfunction of porcine intestinal epithelial cells (IPEC-J2) in AMPK-mitophagy-dependent pathway. The results indicated that sodium butyrate alleviated the H2O2-induced oxidative stress, decreased the level of reactive oxygen species (ROS), increased mitochondrial membrane potential (MMP), mitochondrial DNA (mtDNA), and mRNA expression of genes related to mitochondrial function, and inhibited the release of mitochondrial cytochrome c (Cyt c). Sodium butyrate reduced the protein expression of recombinant NLR family, pyrin domain-containing protein 3 (NLRP3) and fluorescein isothiocyanate dextran 4 kDa (FD4) permeability and increased transepithelial resistance (TER) and the protein expression of tight junction. Sodium butyrate increased the expression of light-chain-associated protein B (LC3B) and Beclin-1, reduced the expression of P62, and enhanced mitophagy. However, the use of AMPK inhibitor or mitophagy inhibitor weakened the protective effect of sodium butyrate on mitochondrial function and intestinal epithelium barrier function and suppressed the induction effect of sodium butyrate on mitophagy. In addition, we also fo",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3030645143",
+   "doi": "https://doi.org/10.3390/nu12061623",
+   "title": "Proanthocyanidin-Rich Grape Seed Extract Reduces Inflammation and Oxidative Stress and Restores Tight Junction Barrier Function in Caco-2 Colon Cells",
+   "year": 2020,
+   "cites": 141,
+   "journal": "Nutrients",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 44,
+   "is_retracted": false,
+   "authors": [
+    "Rameshprabu Nallathambi",
+    "Alexander Poulev",
+    "Joshua B. Zuk",
+    "Ilya Raskin"
+   ],
+   "abstract": "Grape polyphenols have previously been shown to improve gut health and attenuate the symptoms of metabolic syndrome; however, the mechanism of these beneficial effects is still debated. In this study, we investigated the protective effect of proanthocyanidin-rich grape seed extract (GSE) on bacterial lipopolysaccharide (LPS)-induced oxidative stress, inflammation, and barrier integrity of human Caco-2 colon cells. GSE significantly reduced the LPS-induced intracellular reactive oxygen species (ROS) production and mitochondrial superoxide production, and upregulated the expression of antioxidant enzyme genes. GSE also restored the LPS-damaged mitochondrial function by increasing mitochondrial membrane potential. In addition, GSE increased the expression of tight junction proteins in the LPS-treated Caco-2 cells, increased the expression of anti-inflammatory cytokines, and decreased pro-inflammatory cytokine gene expression. Our findings suggest that GSE exerts its beneficial effects on metabolic syndrome by scavenging intestinal ROS, thus reducing oxidative stress, increasing epithelial barrier integrity, and decreasing intestinal inflammation.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3036305771",
+   "doi": "https://doi.org/10.3390/nu12061862",
+   "title": "Artificial Sweeteners Disrupt Tight Junctions and Barrier Function in the Intestinal Epithelium through Activation of the Sweet Taste Receptor, T1R3",
+   "year": 2020,
+   "cites": 131,
+   "journal": "Nutrients",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 73,
+   "is_retracted": false,
+   "authors": [
+    "Aparna Shil",
+    "Oluwatobi Olusanya",
+    "Zaynub Ghufoor",
+    "Benjamin Forson"
+   ],
+   "abstract": "The breakdown of the intestinal epithelial barrier and subsequent increase in intestinal permeability can lead to systemic inflammatory diseases and multiple-organ failure. Nutrition impacts the intestinal barrier, with dietary components such as gluten increasing permeability. Artificial sweeteners are increasingly consumed by the general public in a range of foods and drinks. The sweet taste receptor (T1R3) is activated by artificial sweeteners and has been identified in the intestine to play a role in incretin release and glucose transport; however, T1R3 has not been previously linked to intestinal permeability. Here, the intestinal epithelial cell line, Caco-2, was used to study the effect of commonly-consumed artificial sweeteners, sucralose, aspartame and saccharin, on permeability. At high concentrations, aspartame and saccharin were found to induce apoptosis and cell death in intestinal epithelial cells, while at low concentrations, sucralose and aspartame increased epithelial barrier permeability and down-regulated claudin 3 at the cell surface. T1R3 knockdown was found to attenuate these effects of artificial sweeteners. Aspartame induced reactive oxygen species (ROS) production to cause permeability and claudin 3 internalization, while sweetener-induced permeability and oxidative stress was rescued by the overexpression of claudin 3. Taken together, our findings demonstrate that the artificial sweeteners sucralose, aspartame, and saccharin exert a range of negative effects on the intestinal epithelium through the sweet taste receptor T1R3.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4213186643",
+   "doi": "https://doi.org/10.1016/j.biomaterials.2022.121410",
+   "title": "Oral nanotherapeutics based on Antheraea pernyi silk fibroin for synergistic treatment of ulcerative colitis",
+   "year": 2022,
+   "cites": 123,
+   "journal": "Biomaterials",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 61,
+   "is_retracted": false,
+   "authors": [
+    "Ya Ma",
+    "Lian Duan",
+    "Jianfeng Sun",
+    "Shuangquan Gou"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3059640899",
+   "doi": "https://doi.org/10.1093/jas/skaa138",
+   "title": "Amino acids and the regulation of oxidative stress and immune function in dairy cattle",
+   "year": 2020,
+   "cites": 119,
+   "journal": "Journal of Animal Science",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 173,
+   "is_retracted": false,
+   "authors": [
+    "D.N. Coleman",
+    "Vincenzo Lopreiato",
+    "Abdulrahman Salem Alharthi",
+    "Juan J. Loor"
+   ],
+   "abstract": "The periparturient period is one of the most challenging periods in dairy cows and encompasses the 3 wk prior to and 3 wk after parturition. The nutrient requirements of dairy cows change greatly during this time, largely due to the exponential growth of the gravid uterus and fetus, followed by the demands of lactation (NRC, 2001). Inflammation, oxidative stress, and adipose tissue mobilization lead to a reduction in dry matter intake (DMI) during the periparturient period. This reduction in DMI leads to a negative nutrient balance (NNB), with a shortfall in the nutrient availability for the cow and fetus (Ingvartsen and Andersen, 2000). Additionally, this reduction in DMI also increases the risk of metabolic (ketosis, fatty liver, milk fever) and immune-related disorders. The risk of these diseases, poor reproduction, and low efficiency is greatly impacted by the degree and length of time during which these systems (metabolism and immune response) remain out of balance (Loor et al., 2013a). Much of the research over the last decade have examined these biological interactions to identify the mechanisms behind the metabolic, physiologic, and immune adaptations that occur during the periparturient period (Loor et al., 2013a, 2013b; Roche et al., 2013; Bradford et al., 2015). It is now known that nutrients, such as amino acids (AA), serve functional roles outside of their use as building blocks for proteins and have immunomodulatory properties and interact through common biochemical pathways (e.g., 1-carbon metabolism; Figure 1). This concept has been well explored in nonrumin",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

@@ -145,6 +145,24 @@ def twin_spec():
         "ROS load x square[E]",
         "pore-induction hinge[pore > 1.5]",
         "ROS load x ROS clearance",
+        # --- round 3 (literature: MLCK -> occludin internalisation, ROS -> ZO-1 dissociation,
+        # claudin-2 pore pathway) ---
+        # Residual diagnosis on the calibration pool: exposure x junctional internalisation rates
+        # (k_int_occ, k_int_zo1) and log-exposure x MLCK potency dominate the remaining error.
+        "exposure x occludin internalisation rate (E x k_int_occ)",
+        "exposure x ZO-1 dissociation rate (E x k_int_zo1)",
+        "exposure x claudin internalisation rate (E x k_int_cldn)",
+        "MLCK load x occludin internalisation (l_mlck x k_int_occ)",
+        "ROS load x ZO-1 dissociation (l_ros x k_int_zo1)",
+        "ROS load x claudin internalisation (l_ros x k_int_cldn)",
+        "log-exposure x MLCK potency (log_conc x mlck_potency)",
+        "occludin gate loss (l_mlck x k_int_occ + l_ros x k_int_zo1)",
+        "square[exposure] x occludin internalisation (E^2 x k_int_occ)",
+        "junction disassembly rate (k_int_occ + k_int_zo1 + k_int_cldn)",
+        "occludin loss x ZO-1 loss (l_mlck x k_int_occ x l_ros x k_int_zo1)",
+        "pore load x claudin-2 conductance (l_pore x (1 + alpha c2/kd))",
+        "cumulative stress exposure (l_ros + l_mlck) x disassembly rate",
+        "ZO-1 scaffold loss hinge[l_ros x k_int_zo1 > 0.5]",
     ]
 
     def base_fn(X):
@@ -163,6 +181,7 @@ def twin_spec():
         l_pore = E * pore
         l_death = E ** 2 * tox / (1.0 + 0.15 * E ** 2)
         e_mit = E / (1.0 + 0.15 * E ** 2)
+        k_occ = X[:, idx_map["k_int_occ"]]; k_zo1 = X[:, idx_map["k_int_zo1"]]; k_cldn = X[:, idx_map["k_int_cldn"]]
         cols += [
             l_ros, l_mlck, l_pore, l_death, e_mit,
             l_ros * l_mlck, l_ros * l_death, l_mlck * l_pore,
@@ -183,6 +202,23 @@ def twin_spec():
             np.maximum(0.0, pore - 1.5),
             l_ros * clr,
         ]
+        # ---- round-3 candidates ----
+        cols += [
+            E * k_occ,
+            E * k_zo1,
+            E * k_cldn,
+            l_mlck * k_occ,
+            l_ros * k_zo1,
+            l_ros * k_cldn,
+            X[:, 0] * mlck_p,
+            l_mlck * k_occ + l_ros * k_zo1,
+            E ** 2 * k_occ,
+            k_occ + k_zo1 + k_cldn,
+            l_mlck * k_occ * l_ros * k_zo1,
+            l_pore * (1.0 + c2a * 0.35 / c2kd),
+            (l_ros + l_mlck) * (k_occ + k_zo1 + k_cldn),
+            np.maximum(0.0, l_ros * k_zo1 - 0.5),
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -191,7 +227,7 @@ def twin_spec():
         base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
         notes="Tight-junction turnover (claudins, occludin, ZO-1, claudin-2, MLCK, ROS, viability) ODE model with TEER readout. "
-              "Hypothesis space v2 adds insult-load fluxes derived from the TJ steady states.",
+              "Hypothesis space v3 adds insult-load fluxes and junctional-internalisation coupling derived from the TJ steady states.",
     )
 
 def main(quick=False):
@@ -222,8 +258,8 @@ def main(quick=False):
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261218, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
-                    milestone_gain=0.01, cv_folds=5, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1)
+                    milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Gut epithelium RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

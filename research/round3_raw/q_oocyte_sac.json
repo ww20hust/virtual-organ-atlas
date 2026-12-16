@@ -1,0 +1,197 @@
+{
+ "query": "spindle assembly checkpoint oocyte meiosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3039280429",
+   "doi": "https://doi.org/10.1016/j.mrrev.2020.108320",
+   "title": "Mechanisms of oocyte aneuploidy associated with advanced maternal age",
+   "year": 2020,
+   "cites": 358,
+   "journal": "Mutation Research/Reviews in Mutation Research",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 223,
+   "is_retracted": false,
+   "authors": [
+    "Myy Mikwar",
+    "Amanda J MacFarlane",
+    "Francesco Marchetti"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3031226863",
+   "doi": "https://doi.org/10.1016/j.ajhg.2020.05.001",
+   "title": "Bi-allelic Missense Pathogenic Variants in TRIP13 Cause Female Infertility Characterized by Oocyte Maturation Arrest",
+   "year": 2020,
+   "cites": 133,
+   "journal": "The American Journal of Human Genetics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 35,
+   "is_retracted": false,
+   "authors": [
+    "Zhihua Zhang",
+    "Bin Li",
+    "Jing Fu",
+    "Rong Li"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3043459184",
+   "doi": "https://doi.org/10.1007/s13238-020-00756-0",
+   "title": "Biallelic mutations in CDC20 cause female infertility characterized by abnormalities in oocyte maturation and early embryonic development",
+   "year": 2020,
+   "cites": 85,
+   "journal": "Protein & Cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 15,
+   "is_retracted": false,
+   "authors": [
+    "Lin Zhao",
+    "Songguo Xue",
+    "Zhongyuan Yao",
+    "Juanzi Shi"
+   ],
+   "abstract": "Dear Editor, Previously, the Mendelian phenotypes in human oocyte maturation arrest, fertilization failure and early embryonic arrest, are largely underestimated. In recent years, “missing” Mendelian phenotypes and genes in these processes are beginning to be uncovered by us and others (Huang et al., 2014; Alazami et al., 2015; Feng et al., 2016; Xu et al., 2016; Chen et al., 2017; Sang et al., 2019). However, the genetic basis for majority of patients resulting from abnormalities in these phenotypes remains to be elucidated. The cell division cycle 20 (CDC20, HGNC:1723) is the co-activator of anaphase-promoting complex/cyclosome (APC/C) during mitosis, and plays a role in maintaining the genome by regulating spindle assembly checkpoints (Musacchio and Hardwick, 2002). In oocytes, the activation of APC/C by CDC20 is a key step in homologue disjunction and in transition from meiosis I to meiosis II (Jones, 2011). CDC20 is therefore an essential component of the mammalian cell cycle mechanism regulating both miotic and meiotic exit. Although CDC20 is an extensively studied gene, until now, no solid evidence has been provided to establish the causal relationship between CDC20 mutations and human diseases. The only report was an association study relating CDC20 mutations with idiopathic azoospermia (Li et al., 2017). Here, we identified biallelic CDC20 mutations in five infertile individuals with oocyte maturation arrest, fertilization failure, and early embryonic arrest. We investigated the effects of the corresponding mutations in cell lines and mouse oocytes and explored a p",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3210011355",
+   "doi": "https://doi.org/10.1111/acel.13489",
+   "title": "Age‐dependent integrity of the meiotic spindle assembly checkpoint in females requires Aurora kinase B",
+   "year": 2021,
+   "cites": 54,
+   "journal": "Aging Cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 49,
+   "is_retracted": false,
+   "authors": [
+    "Cecilia Soledad Blengini",
+    "Alexandra L. Nguyen",
+    "Mansour Aboelenain",
+    "Karen Schindler"
+   ],
+   "abstract": "A hallmark of advanced maternal age is a significant increase in meiotic chromosome segregation errors, resulting in early miscarriages and congenital disorders. These errors most frequently occur during meiosis I (MI). The spindle assembly checkpoint (SAC) prevents chromosome segregation errors by arresting the cell cycle until proper chromosome alignment is achieved. Unlike in mitosis, the SAC in oocytes is desensitized, allowing chromosome segregation in the presence of improperly aligned chromosomes. Whether SAC integrity further deteriorates with advancing maternal age, and if this decline contributes to increased segregation errors remains a fundamental question. In somatic cells, activation of the SAC depends upon Aurora kinase B (AURKB), which functions to monitor kinetochore-microtubule attachments and recruit SAC regulator proteins. In mice, oocyte-specific deletion of AURKB (Aurkb cKO) results in an increased production of aneuploid metaphase II-arrested eggs and premature age-related infertility. Here, we aimed to understand the cause of the short reproductive lifespan and hypothesized that SAC integrity was compromised. In comparing oocytes from young and sexually mature Aurkb cKO females, we found that SAC integrity becomes compromised rapidly with maternal age. We show that the increased desensitization of the SAC is driven by reduced expression of MAD2, ZW10 and Securin proteins, key contributors to the SAC response pathway. The reduced expression of these proteins is the result of altered protein homeostasis, likely caused by the accumulation of reactive ox",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4285388918",
+   "doi": "https://doi.org/10.1007/s00018-022-04447-3",
+   "title": "Kinesin KIF15 regulates tubulin acetylation and spindle assembly checkpoint in mouse oocyte meiosis",
+   "year": 2022,
+   "cites": 53,
+   "journal": "Cellular and Molecular Life Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 46,
+   "is_retracted": false,
+   "authors": [
+    "Yuanjing Zou",
+    "Meng‐Meng Shan",
+    "Xiang Wan",
+    "Jing‐Cai Liu"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3202497840",
+   "doi": "https://doi.org/10.1016/j.ecoenv.2021.112807",
+   "title": "Perfluorooctane sulfonate affects mouse oocyte maturation in vitro by promoting oxidative stress and apoptosis induced bymitochondrial dysfunction",
+   "year": 2021,
+   "cites": 43,
+   "journal": "Ecotoxicology and Environmental Safety",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 41,
+   "is_retracted": false,
+   "authors": [
+    "Kang-Na Wei",
+    "Xin-Jie Wang",
+    "Zhao-Cheng Zeng",
+    "Ruo-Ting Gu"
+   ],
+   "abstract": "Perfluorooctane sulphonate (PFOS), as a surfactant, is widely applied in the agricultural production activities and has become a potential menace to human health. The mechanism of its effect on the maturation of mammalian oocytes is unclear. This study explored the toxic effect of PFOS on mouse oocyte maturation in vitro. The results revealed that PFOS under a concentration of 600 μM could significantly reduce the polar body extrusion rate (PBE) of mouse oocytes and cause symmetrical cell division. Further experiments showed that PFOS resulted in the abnormal cytoskeleton of the oocytes, causing the abnormal spindles and misplaced chromosomes, as well as the impaired dynamics of actin. Moreover, PFOS exposure inhibited the process of oocyte meiosis, which reflected in the slower spindle migration and continuous activation of spindle assembly checkpoint (SAC), then ultimately increased the probability of aneuploidy. Most importantly, PFOS exposure reduced the quality of oocytes, specifically by disrupting the function of mitochondria, inducing cell oxidative stress, and triggering early apoptosis. Furthermore, the level of methylation of histones is additionally influenced. In summary, our findings showed that PFOS exposure interfered with the maturation of mouse oocytes through affecting cytoskeletal dynamics, meiotic progression, oocyte quality, and histone modifications.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3015641486",
+   "doi": "https://doi.org/10.1016/j.fertnstert.2019.12.029",
+   "title": "Human oocytes harboring damaged DNA can complete meiosis I",
+   "year": 2020,
+   "cites": 36,
+   "journal": "Fertility and Sterility",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 33,
+   "is_retracted": false,
+   "authors": [
+    "Gaudeline Rémillard‐Labrosse",
+    "Nicola L. Dean",
+    "Adélaïde Allais",
+    "Aleksandar I. Mihajlović"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3111964858",
+   "doi": "https://doi.org/10.1242/dev.196931",
+   "title": "Loss of ESRP1 blocks mouse oocyte development and leads to female infertility",
+   "year": 2020,
+   "cites": 36,
+   "journal": "Development",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 57,
+   "is_retracted": false,
+   "authors": [
+    "Luping Yu",
+    "Huiru Zhang",
+    "Xuebing Guan",
+    "Dongdong Qin"
+   ],
+   "abstract": "Alternative splicing (AS) contributes to gene diversification, but the AS program during germline development remains largely undefined. Here, we interrupted pre-mRNA splicing events controlled by epithelial splicing regulatory protein 1 (ESRP1) and found that it induced female infertility in mice. Esrp1 deletion perturbed spindle organization, chromosome alignment and metaphase-to-anaphase transformation in oocytes. The first polar body extrusion was blocked during oocyte meiosis owing to abnormal activation of spindle assembly checkpoint and insufficiency of anaphase-promoting complex/cyclosome in Esrp1-knockout oocytes. Esrp1-knockout hampered follicular development and ovulation; eventually, premature ovarian failure occurred in six-month-old Esrp1-knockout mouse. Using single-cell RNA-seq analysis, 528 aberrant AS events of maternal mRNA transcripts were revealed and were preferentially associated with microtubule cytoskeletal organization. Notably, we found that loss of ESRP1 disturbed a comprehensive set of gene-splicing sites - including those within Trb53bp1, Rac1, Bora, Kif2c, Kif23, Ndel1, Kif3a, Cenpa and Lsm14b - that potentially caused abnormal spindle organization. Collectively, our findings provide the first report elucidating the ESRP1-mediated AS program of maternal mRNA transcripts, which may contribute to oocyte meiosis and female fertility in mice.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

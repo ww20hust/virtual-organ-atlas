@@ -1,0 +1,195 @@
+{
+ "query": "alveolar epithelial injury repair regeneration fibrosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3040811143",
+   "doi": "https://doi.org/10.1038/s41556-020-0542-8",
+   "title": "Persistence of a regeneration-associated, transitional alveolar epithelial cell state in pulmonary fibrosis",
+   "year": 2020,
+   "cites": 610,
+   "journal": "Nature Cell Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 93,
+   "is_retracted": false,
+   "authors": [
+    "Yoshihiko Kobayashi",
+    "Aleksandra Tata",
+    "Arvind Konkimalla",
+    "Hiroaki Katsura"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4283758424",
+   "doi": "https://doi.org/10.3390/cells11132095",
+   "title": "Regeneration or Repair? The Role of Alveolar Epithelial Cells in the Pathogenesis of Idiopathic Pulmonary Fibrosis (IPF)",
+   "year": 2022,
+   "cites": 204,
+   "journal": "Cells",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 116,
+   "is_retracted": false,
+   "authors": [
+    "Paola Confalonieri",
+    "Maria Concetta Volpe",
+    "Justin Jacob",
+    "Serena Maiocchi"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a chronic, progressive interstitial lung disease (ILD) with unknown etiology in which gradual fibrotic scarring of the lungs leads to usual interstitial pneumonia (UIP) and, ultimately, to death. IPF affects three million people worldwide, and the only currently available treatments include the antifibrotic drugs nintedanib and pirfenidone, which effectively reduce fibrosis progression are, unfortunately, not effective in curing the disease. In recent years, the paradigm of IPF pathogenesis has shifted from a fibroblast-driven disease to an epithelium-driven disease, wherein, upon recurrent microinjuries, dysfunctional alveolar type II epithelial cells (ATII) are not only unable to sustain physiological lung regeneration but also promote aberrant epithelial-mesenchymal crosstalk. This creates a drift towards fibrosis rather than regeneration. In the context of this review article, we discuss the most relevant mechanisms involved in IPF pathogenesis with a specific focus on the role of dysfunctional ATII cells in promoting disease progression. In particular, we summarize the main causes of ATII cell dysfunction, such as aging, environmental factors, and genetic determinants. Next, we describe the known mechanisms of physiological lung regeneration by drawing a parallel between embryonic lung development and the known pathways involved in ATII-driven alveolar re-epithelization after injury. Finally, we review the most relevant interventional clinical trials performed in the last 20 years with the aim of underlining the urgency of develop",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3021946146",
+   "doi": "https://doi.org/10.3390/ijms21093188",
+   "title": "Mechanisms of ATII-to-ATI Cell Differentiation during Lung Regeneration",
+   "year": 2020,
+   "cites": 166,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 53,
+   "is_retracted": false,
+   "authors": [
+    "Mohit Aspal",
+    "Rachel L. Zemans"
+   ],
+   "abstract": "The alveolar epithelium consists of (ATI) and type II (ATII) cells. ATI cells cover the majority of the alveolar surface due to their thin, elongated shape and are largely responsible for barrier function and gas exchange. During lung injury, ATI cells are susceptible to injury, including cell death. Under some circumstances, ATII cells also die. To regenerate lost epithelial cells, ATII cells serve as progenitor cells. They proliferate to create new ATII cells and then differentiate into ATI cells [1,2,3]. Regeneration of ATI cells is critical to restore normal barrier and gas exchange function. Although the signaling pathways by which ATII cells proliferate have been explored [4,5,6,7,8,9,10,11,12], the mechanisms of ATII-to-ATI cell differentiation have not been well studied until recently. New studies have uncovered signaling pathways that mediate ATII-to-ATI differentiation. Bone morphogenetic protein (BMP) signaling inhibits ATII proliferation and promotes differentiation. Wnt/β-catenin and ETS variant transcription factor 5 (Etv5) signaling promote proliferation and inhibit differentiation. Delta-like 1 homolog (Dlk1) leads to a precisely timed inhibition of Notch signaling in later stages of alveolar repair, activating differentiation. Yes-associated protein/Transcriptional coactivator with PDZ-binding motif (YAP/TAZ) signaling appears to promote both proliferation and differentiation. We recently identified a novel transitional cell state through which ATII cells pass as they differentiate into ATI cells, and this has been validated by others in various models of l",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4384523363",
+   "doi": "https://doi.org/10.1152/ajpcell.00239.2023",
+   "title": "Senescence of alveolar epithelial progenitor cells: a critical driver of lung fibrosis",
+   "year": 2023,
+   "cites": 120,
+   "journal": "American Journal of Physiology-Cell Physiology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 154,
+   "is_retracted": false,
+   "authors": [
+    "Tanyalak Parimon",
+    "Peter Chen",
+    "Barry R. Stripp",
+    "Jiurong Liang"
+   ],
+   "abstract": "Pulmonary fibrosis comprises a range of chronic interstitial lung diseases (ILDs) that impose a significant burden on patients and public health. Among these, idiopathic pulmonary fibrosis (IPF), a disease of aging, is the most common and most severe form of ILD and is treated largely by lung transplantation. The lack of effective treatments to stop or reverse lung fibrosis-in fact, fibrosis in most organs-has sparked the need to understand causative mechanisms with the goal of identifying critical points for potential therapeutic intervention. Findings from many groups have indicated that repeated injury to the alveolar epithelium-where gas exchange occurs-leads to stem cell exhaustion and impaired alveolar repair that, in turn, triggers the onset and progression of fibrosis. Cellular senescence of alveolar epithelial progenitors is a critical cause of stemness failure. Hence, senescence impairs repair and thus contributes significantly to fibrosis. In this review, we discuss recent evidence indicating that senescence of epithelial progenitor cells impairs alveolar homeostasis and repair creating a profibrotic environment. Moreover, we discuss the impact of senescent alveolar epithelial progenitors, alveolar type 2 (AT2) cells, and AT2-derived transitional epithelial cells in fibrosis. Emerging evidence indicates that transitional epithelial cells are prone to senescence and, hence, are a new player involved in senescence-associated lung fibrosis. Understanding the complex interplay of cell types and cellular regulatory factors contributing to alveolar epithelial progenito",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3130980433",
+   "doi": "https://doi.org/10.1002/sctm.20-0526",
+   "title": "Resident Interstitial Lung Fibroblasts and their Role in Alveolar Stem Cell Niche Development, Homeostasis, Injury, and Regeneration",
+   "year": 2021,
+   "cites": 114,
+   "journal": "Stem Cells Translational Medicine",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 153,
+   "is_retracted": false,
+   "authors": [
+    "Mereena George Ushakumary",
+    "Matthew Riccetti",
+    "Anne‐Karina T. Perl"
+   ],
+   "abstract": "Developing, regenerating, and repairing a lung all require interstitial resident fibroblasts (iReFs) to direct the behavior of the epithelial stem cell niche. During lung development, distal lung fibroblasts, in the form of matrix-, myo-, and lipofibroblasts, form the extra cellular matrix (ECM), create tensile strength, and support distal epithelial differentiation, respectively. During de novo septation in a murine pneumonectomy lung regeneration model, developmental processes are reactivated within the iReFs, indicating progenitor function well into adulthood. In contrast to the regenerative activation of fibroblasts upon acute injury, chronic injury results in fibrotic activation. In murine lung fibrosis models, fibroblasts can pathologically differentiate into lineages beyond their normal commitment during homeostasis. In lung injury, recently defined alveolar niche cells support the expansion of alveolar epithelial progenitors to regenerate the epithelium. In human fibrotic lung diseases like bronchopulmonary dysplasia (BPD), idiopathic pulmonary fibrosis (IPF), and chronic obstructive pulmonary disease (COPD), dynamic changes in matrix-, myo-, lipofibroblasts, and alveolar niche cells suggest differential requirements for injury pathogenesis and repair. In this review, we summarize the role of alveolar fibroblasts and their activation stage in alveolar septation and regeneration and incorporate them into the context of human lung disease, discussing fibroblast activation stages and how they contribute to BPD, IPF, and COPD.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3091855256",
+   "doi": "https://doi.org/10.1038/s41556-020-00591-9",
+   "title": "Gli1+ mesenchymal stromal cells form a pathological niche to promote airway progenitor metaplasia in the fibrotic lung",
+   "year": 2020,
+   "cites": 114,
+   "journal": "Nature Cell Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 46,
+   "is_retracted": false,
+   "authors": [
+    "Monica Cassandras",
+    "Chaoqun Wang",
+    "Jaymin J. Kathiriya",
+    "Tatsuya Tsukui"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4223453149",
+   "doi": "https://doi.org/10.1186/s13046-022-02351-z",
+   "title": "Mouse mesenchymal stem cell-derived exosomal miR-466f-3p reverses EMT process through inhibiting AKT/GSK3β pathway via c-MET in radiation-induced lung injury",
+   "year": 2022,
+   "cites": 102,
+   "journal": "Journal of Experimental & Clinical Cancer Research",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 48,
+   "is_retracted": false,
+   "authors": [
+    "Yi Li",
+    "Zhufu Shen",
+    "Xiao Hua JIANG",
+    "Yuanyuan Wang"
+   ],
+   "abstract": "BACKGROUND: Radiation-induced lung fibrosis (RILF) is a common complication of thoracic radiotherapy. Alveolar epithelial cells play a crucial role in lung fibrosis via epithelial-mesenchymal transition (EMT). Exosomes derived from mesenchymal stem cells own the beneficial properties to repair and regeneration of damaged tissues, however the underlying mechanisms remain poorly understood. METHODS: Mouse mesenchymal stem cells-derived exosomes (mMSCs-Exo) were isolated by differential centrifugation, and their protective effects were assessed in vivo and in vitro, respectively. EMT-associated proteins were measured via western blot assay and/or immunofluorescence staining. The miRNA expression was measured by microarray assay and qPCR. Furthermore, bioinformatics prediction with KEGG analysis, luciferase assay, and rescue experiments were performed to explore the molecular mechanism underlying miR-466f-3p. RESULTS: mMSCs-Exos were efficiently isolated ranging from 90-150 nm with high expression of exosomal markers (CD63, TSG101, and CD9). mMSCs-Exos administration efficiently relieved radiation-induced lung injury with less collagen deposition and lower levels of IL-1β and IL-6. Meanwhile, in vitro results showed mMSCs-Exos treatment obviously reversed EMT process induced by radiation. Among enriched miRNA cargo in exosomes, miR-466f-3p was primarily responsible for the protective effects via inhibition of AKT/GSK3β pathway. Our mechanistic study further demonstrated that c-MET was the direct target of miR-466f-3p, whose restoration partially abrogated mMSCs-Exo-mediated inh",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3163126369",
+   "doi": "https://doi.org/10.1073/pnas.2101100118",
+   "title": "Resetting proteostasis with ISRIB promotes epithelial differentiation to attenuate pulmonary fibrosis",
+   "year": 2021,
+   "cites": 100,
+   "journal": "Proceedings of the National Academy of Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 88,
+   "is_retracted": false,
+   "authors": [
+    "Satoshi Watanabe",
+    "Nikolay S. Markov",
+    "Ziyan Lu",
+    "Raul Piseaux Aillon"
+   ],
+   "abstract": "Pulmonary fibrosis is a relentlessly progressive and often fatal disease with a paucity of available therapies. Genetic evidence implicates disordered epithelial repair, which is normally achieved by the differentiation of small cuboidal alveolar type 2 (AT2) cells into large, flattened alveolar type 1 (AT1) cells as an initiating event in pulmonary fibrosis pathogenesis. Using models of pulmonary fibrosis in young adult and old mice and a model of adult alveologenesis after pneumonectomy, we show that administration of ISRIB, a small molecule that restores protein translation by EIF2B during activation of the integrated stress response (ISR), accelerated the differentiation of AT2 into AT1 cells. Accelerated epithelial repair reduced the recruitment of profibrotic monocyte-derived alveolar macrophages and ameliorated lung fibrosis. These findings suggest a dysfunctional role for the ISR in regeneration of the alveolar epithelium after injury with implications for therapy.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "query": "reactive oxygen species spindle microtubule oocyte",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3093316121",
+   "doi": "https://doi.org/10.3390/ijms21207547",
+   "title": "Glutathione Ethyl Ester Protects In Vitro-Maturing Bovine Oocytes against Oxidative Stress Induced by Subsequent Vitrification/Warming",
+   "year": 2020,
+   "cites": 77,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 76,
+   "is_retracted": false,
+   "authors": [
+    "Tania García‐Martínez",
+    "Meritxell Vendrell-Flotats",
+    "Iris Martínez‐Rodero",
+    "Érika Alina Ordóñez-León"
+   ],
+   "abstract": "This study aimed to examine whether the addition of glutathione ethyl ester (GSH-OEt) to the in vitro maturation (IVM) medium would improve the resilience of bovine oocytes to withstand vitrification. The effects of GSH-OEt on spindle morphology, levels of reactive oxygen species (ROS), mitochondrial activity and distribution, and embryo developmental potential were assessed together with the expression of genes with a role in apoptosis (BAX, BCL2), oxidative-stress pathways (GPX1, SOD1), water channels (AQP3), implantation (IFN-τ) and gap junctions (CX43) in oocytes and their derived blastocysts. Vitrification gave rise to abnormal spindle microtubule configurations and elevated ROS levels. Supplementation of IVM medium with GSH-OEt before vitrification preserved mitochondrial distribution pattern and diminished both cytoplasmic and mitochondrial ROS contents and percentages of embryos developing beyond the 8-cell stage were similar to those recorded in fresh non-vitrified oocytes. Although not significantly different from control vitrified oocytes, vitrified oocytes after GSH-OEt treatment gave rise to similar day 8-blastocyst and hatching rates to fresh non-vitrified oocytes. No effects of GSH-OEt supplementation were noted on the targeted gene expression of oocytes and derived blastocysts, with the exception of GPX1, AQP3 and CX43 in derived blastocysts. The addition of GSH-OEt to the IVM medium before vitrification may be beneficial for embryo development presumably as the consequence of additional anti-oxidant protection during IVM.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3026725860",
+   "doi": "https://doi.org/10.1016/j.jgg.2020.04.003",
+   "title": "Why is oocyte aneuploidy increased with maternal aging?",
+   "year": 2020,
+   "cites": 64,
+   "journal": "Journal of Genetics and Genomics",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 146,
+   "is_retracted": false,
+   "authors": [
+    "Jun‐Yu Ma",
+    "Sen Li",
+    "Lei-Ning Chen",
+    "Heide Schatten"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3210011355",
+   "doi": "https://doi.org/10.1111/acel.13489",
+   "title": "Age‐dependent integrity of the meiotic spindle assembly checkpoint in females requires Aurora kinase B",
+   "year": 2021,
+   "cites": 54,
+   "journal": "Aging Cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 49,
+   "is_retracted": false,
+   "authors": [
+    "Cecilia Soledad Blengini",
+    "Alexandra L. Nguyen",
+    "Mansour Aboelenain",
+    "Karen Schindler"
+   ],
+   "abstract": "A hallmark of advanced maternal age is a significant increase in meiotic chromosome segregation errors, resulting in early miscarriages and congenital disorders. These errors most frequently occur during meiosis I (MI). The spindle assembly checkpoint (SAC) prevents chromosome segregation errors by arresting the cell cycle until proper chromosome alignment is achieved. Unlike in mitosis, the SAC in oocytes is desensitized, allowing chromosome segregation in the presence of improperly aligned chromosomes. Whether SAC integrity further deteriorates with advancing maternal age, and if this decline contributes to increased segregation errors remains a fundamental question. In somatic cells, activation of the SAC depends upon Aurora kinase B (AURKB), which functions to monitor kinetochore-microtubule attachments and recruit SAC regulator proteins. In mice, oocyte-specific deletion of AURKB (Aurkb cKO) results in an increased production of aneuploid metaphase II-arrested eggs and premature age-related infertility. Here, we aimed to understand the cause of the short reproductive lifespan and hypothesized that SAC integrity was compromised. In comparing oocytes from young and sexually mature Aurkb cKO females, we found that SAC integrity becomes compromised rapidly with maternal age. We show that the increased desensitization of the SAC is driven by reduced expression of MAD2, ZW10 and Securin proteins, key contributors to the SAC response pathway. The reduced expression of these proteins is the result of altered protein homeostasis, likely caused by the accumulation of reactive ox",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3035954729",
+   "doi": "https://doi.org/10.1016/j.reprotox.2020.06.009",
+   "title": "Chronic cadmium exposure causes oocyte meiotic arrest by disrupting spindle assembly checkpoint and maturation promoting factor",
+   "year": 2020,
+   "cites": 39,
+   "journal": "Reproductive Toxicology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 48,
+   "is_retracted": false,
+   "authors": [
+    "Feng Dong",
+    "Jian Li",
+    "Wen‐Long Lei",
+    "Feng Wang"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3016366674",
+   "doi": "https://doi.org/10.1016/j.tox.2020.152466",
+   "title": "Glyphosate Induces Metaphase II Oocyte Deterioration and Embryo Damage by Zinc Depletion and Overproduction of Reactive Oxygen Species",
+   "year": 2020,
+   "cites": 34,
+   "journal": "Toxicology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 99,
+   "is_retracted": false,
+   "authors": [
+    "Zeina A. Yahfoufi",
+    "David Bai",
+    "Sana Khan",
+    "Charalampos Chatzicharalampous"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W2999271439",
+   "doi": "https://doi.org/10.1016/j.toxicon.2020.01.006",
+   "title": "Podophyllotoxin affects porcine oocyte maturation by inducing oxidative stress-mediated early apoptosis",
+   "year": 2020,
+   "cites": 33,
+   "journal": "Toxicon",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 21,
+   "is_retracted": false,
+   "authors": [
+    "Wen‐Jie Jiang",
+    "Linlin Hu",
+    "Yanping Ren",
+    "Xiang Lu"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4285045685",
+   "doi": "https://doi.org/10.1016/j.envpol.2022.119756",
+   "title": "Glycine ameliorates MBP-induced meiotic abnormalities and apoptosis by regulating mitochondrial-endoplasmic reticulum interactions in porcine oocytes",
+   "year": 2022,
+   "cites": 30,
+   "journal": "Environmental Pollution",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 38,
+   "is_retracted": false,
+   "authors": [
+    "Lepeng Gao",
+    "Chang Zhang",
+    "Sicong Yu",
+    "Shuang Liu"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4308738106",
+   "doi": "https://doi.org/10.1016/j.theriogenology.2022.11.006",
+   "title": "Effect of bovine oocyte vitrification with EGTA and post-warming recovery with resveratrol on meiotic spindle, mitochondrial function, reactive oxygen species, and developmental competence",
+   "year": 2022,
+   "cites": 25,
+   "journal": "Theriogenology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 72,
+   "is_retracted": false,
+   "authors": [
+    "E. J. Gutierrez",
+    "Fabian Diaz",
+    "Sydney A. Talbot",
+    "K. R. Bondioli"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

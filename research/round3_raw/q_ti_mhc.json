@@ -1,0 +1,195 @@
+{
+ "query": "MHC class I loss antigen presentation immune escape",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4367550696",
+   "doi": "https://doi.org/10.1016/j.coi.2023.102329",
+   "title": "Tumor immune evasion through loss of MHC class-I antigen presentation",
+   "year": 2023,
+   "cites": 134,
+   "journal": "Current Opinion in Immunology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 49,
+   "is_retracted": false,
+   "authors": [
+    "Gülce Sarı",
+    "Kenneth L. Rock"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4392803001",
+   "doi": "https://doi.org/10.1016/j.ccell.2024.02.013",
+   "title": "Long-lasting mRNA-encoded interleukin-2 restores CD8+ T cell neoantigen immunity in MHC class I-deficient cancers",
+   "year": 2024,
+   "cites": 79,
+   "journal": "Cancer Cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 73,
+   "is_retracted": false,
+   "authors": [
+    "Jan David Beck",
+    "Mustafa Diken",
+    "M Suchan",
+    "Michael Streuber"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4282946932",
+   "doi": "https://doi.org/10.1016/j.xcrm.2022.100655",
+   "title": "RNF31 inhibition sensitizes tumors to bystander killing by innate and adaptive immune cells",
+   "year": 2022,
+   "cites": 61,
+   "journal": "Cell Reports Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 90,
+   "is_retracted": false,
+   "authors": [
+    "Zhengkui Zhang",
+    "Xiangjun Kong",
+    "Maarten Alexander Ligtenberg",
+    "Susan E. van Hal-van Veen"
+   ],
+   "abstract": "Tumor escape mechanisms for immunotherapy include deficiencies in antigen presentation, diminishing adaptive CD8+ T cell antitumor activity. Although innate natural killer (NK) cells are triggered by loss of MHC class I, their response is often inadequate. To increase tumor susceptibility to both innate and adaptive immune elimination, we performed parallel genome-wide CRISPR-Cas9 knockout screens under NK and CD8+ T cell pressure. We identify all components, RNF31, RBCK1, and SHARPIN, of the linear ubiquitination chain assembly complex (LUBAC). Genetic and pharmacologic ablation of RNF31, an E3 ubiquitin ligase, strongly sensitizes cancer cells to NK and CD8+ T cell killing. This occurs in a tumor necrosis factor (TNF)-dependent manner, causing loss of A20 and non-canonical IKK complexes from TNF receptor complex I. A small-molecule RNF31 inhibitor sensitizes colon carcinoma organoids to TNF and greatly enhances bystander killing of MHC antigen-deficient tumor cells. These results merit exploration of RNF31 inhibition as a clinical pharmacological opportunity for immunotherapy-refractory cancers.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3022714505",
+   "doi": "https://doi.org/10.3389/fonc.2020.00615",
+   "title": "Long Non-coding RNA LINC02195 as a Regulator of MHC I Molecules and Favorable Prognostic Marker for Head and Neck Squamous Cell Carcinoma",
+   "year": 2020,
+   "cites": 43,
+   "journal": "Frontiers in Oncology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 30,
+   "is_retracted": false,
+   "authors": [
+    "Hao Li",
+    "Hong‐Gang Xiong",
+    "Yao Xiao",
+    "Qi‐Chao Yang"
+   ],
+   "abstract": "The loss of major histocompatibility complex class I (MHC I) molecules is an important mechanism by which cancer cells escape immunosurveillance in head and neck squamous cell carcinoma (HNSCC). Several long non-coding RNAs (lncRNAs) have been implicated in immune response and regulation including antigen processing and presentation. However, few studies on lncRNAs regulating MHC I expression in HNSCC have been conducted. In this study, MHC I related lncRNAs were identified from the The Cancer Genome Atlas (TCGA) HNSCC database. One of the lncRNAs, long intergenic non-protein coding RNA 2195 (LINC02195), was found to be associated with genes encoding MHC I molecules and patient prognosis in the TCGA database. KEGG and GO analyses suggested that LINC02195 was closely related to antigen processing and presentation. qRT-PCR revealed high expression of LINC02195 in human HNSCC tissues and HNSCC cell lines compared with normal mucosal tissues. in situ hybridization of the HNSCC tissue microarray revealed a correlation between high LINC02195 expression and a favorable prognosis in our patient cohort. Silencing of LINC02195 decreased MHC I protein expression, as evidenced by western blotting. Multiplex immunochemistry was performed to reveal the positive correlation between high LINC02195 expression and an increased number of CD8+ and CD4+ T cells in the tumor microenvironment. Based on our study, LINC02195 is a promising prognostic marker and a target for future therapeutic interventions.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4392796905",
+   "doi": "https://doi.org/10.1371/journal.ppat.1011794",
+   "title": "Chikungunya virus infection disrupts MHC-I antigen presentation via nonstructural protein 2",
+   "year": 2024,
+   "cites": 34,
+   "journal": "PLoS Pathogens",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 89,
+   "is_retracted": false,
+   "authors": [
+    "Brian C. Ware",
+    "M. Guston Parks",
+    "Mariana Oliveira Lopes da Silva",
+    "Thomas E. Morrison"
+   ],
+   "abstract": "Infection by chikungunya virus (CHIKV), a mosquito-borne alphavirus, causes severe polyarthralgia and polymyalgia, which can last in some people for months to years. Chronic CHIKV disease signs and symptoms are associated with the persistence of viral nucleic acid and antigen in tissues. Like humans and nonhuman primates, CHIKV infection in mice results in the development of robust adaptive antiviral immune responses. Despite this, joint tissue fibroblasts survive CHIKV infection and can support persistent viral replication, suggesting that they escape immune surveillance. Here, using a recombinant CHIKV strain encoding the fluorescent protein VENUS with an embedded CD8+ T cell epitope, SIINFEKL, we observed a marked loss of both MHC class I (MHC-I) surface expression and antigen presentation by CHIKV-infected joint tissue fibroblasts. Both in vivo and ex vivo infected joint tissue fibroblasts displayed reduced cell surface levels of H2-Kb and H2-Db MHC-I proteins while maintaining similar levels of other cell surface proteins. Mutations within the methyl transferase-like domain of the CHIKV nonstructural protein 2 (nsP2) increased MHC-I cell surface expression and antigen presentation efficiency by CHIKV-infected cells. Moreover, expression of WT nsP2 alone, but not nsP2 with mutations in the methyltransferase-like domain, resulted in decreased MHC-I antigen presentation efficiency. MHC-I surface expression and antigen presentation was rescued by replacing VENUS-SIINFEKL with SIINFEKL tethered to β2-microglobulin in the CHIKV genome, which bypasses the requirement for pept",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4398168321",
+   "doi": "https://doi.org/10.1038/s41598-024-62298-3",
+   "title": "Treg-derived TGF-β1 dampens cGAS-STING signaling to downregulate the expression of class I MHC complex in multiple myeloma",
+   "year": 2024,
+   "cites": 27,
+   "journal": "Scientific Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 45,
+   "is_retracted": false,
+   "authors": [
+    "Disi Zhang",
+    "Dong Zhan",
+    "Rui Zhang",
+    "Yunyan Sun"
+   ],
+   "abstract": "Multiple myeloma (MM) progression involves diminished tumor antigen presentation and an immunosuppressive microenvironment, characterized by diminished expression of major histocompatibility complexes (MHC) class I molecule and elevated programmed death ligand 1 (PDL1) in MM cells, along with an enriched population of regulatory T cells (Tregs). To investigate Treg's influence on MM cells, we established a co-culture system using Tregs from MM patients and the MM cell lines (MM.1S and SK-MM-1) in vitro and assessed the effects of intervening in the relevant pathways connecting Tregs and MM cells in vivo. In vitro, Tregs induced transforming growth factor beta-1 (TGF-β1) production, downregulated MHC I members, and increased PDL1 expression in MM cells. Treg-derived TGF-β1 suppressed the cGAS-STING pathway, contributing to the loss of MHC I molecule expression and PDL1 upregulation. Correspondingly, neutralizing TGF-β1 or activating the cGAS-STING pathway restored MHC I and PDL1 expression, effectively countering the pro-tumorigenic effect of Tregs on MM cells in vivo. These data elucidated how Tregs influence tumor antigen presentation and immunosuppressive signal in MM cells, potentially providing therapeutic strategies, such as neutralizing TGF-β1 or activating the cGAS-STING pathway, to address the immune escape and immunosuppressive dynamics in MM.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4291582561",
+   "doi": "https://doi.org/10.1158/2326-6066.cir-22-0326",
+   "title": "Coexisting Alterations of MHC Class I Antigen Presentation and IFNγ Signaling Mediate Acquired Resistance of Melanoma to Post–PD-1 Immunotherapy",
+   "year": 2022,
+   "cites": 25,
+   "journal": "Cancer Immunology Research",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 26,
+   "is_retracted": false,
+   "authors": [
+    "Morten Nielsen",
+    "Mario Presti",
+    "Zsófia M. Sztupinszki",
+    "Agnete W.P. Jensen"
+   ],
+   "abstract": "Responses to immunotherapy can be very durable but acquired resistance leading to tumor progression often occurs. We investigated a patient with melanoma resistant to anti-programmed death 1 (anti-PD-1) who participated in the CA224-020 clinical trial (NCT01968109) and had further progression after an initial objective response to anti-PD-1 plus anti-lymphocyte activation gene 3. We found consecutive acquisition of beta-2 microglobulin (B2M) loss and impaired Janus kinase 1 (JAK1) signaling that coexisted in progressing tumor cells. Functional analyses revealed a pan T-cell immune escape phenotype, where distinct alterations mediated independent immune resistance to tumor killing by autologous CD8+ tumor-infiltrating lymphocytes (TIL; B2M loss) and CD4+ TILs (impaired JAK1 signaling). These findings shed light on the complexity of acquired resistance to immunotherapy in the post anti-PD-1 setting, indicating that coexisting altered pathways can lead to pan T-cell immune escape.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3169362489",
+   "doi": "https://doi.org/10.1097/hs9.0000000000000575",
+   "title": "Understanding the Mechanisms of Resistance to T Cell-based Immunotherapies to Develop More Favorable Strategies in Multiple Myeloma",
+   "year": 2021,
+   "cites": 21,
+   "journal": "HemaSphere",
+   "source_type": "journal",
+   "type": "editorial",
+   "refs": 15,
+   "is_retracted": false,
+   "authors": [
+    "Sungwoo Ahn",
+    "Noémie Leblay",
+    "Paola E. Neri"
+   ],
+   "abstract": "Multiple myeloma (MM) is the second most common hematologic malignancy, characterized by clonal expansion of malignant plasma cells in the bone marrow (BM). Together with genetic changes promoting cell survival, MM is associated with progressive immune dysregulation that results in a tumor microenvironment promoting disease progression and loss of immune surveillance.1 Although the advent of novel therapies has improved the outcomes of MM patients, the disease relapses in most cases and new treatment options are urgently needed. In this context, the development of cancer immunotherapeutic strategies has allowed immunotherapy to become a promising new treatment option for MM patients.2 These innovative immune-based therapies have shown encouraging results, but at present, they are limited by the ability to generate durable anti-MM responses. This article briefly reviews the status of T cell-based immunotherapies in MM and analyzes the potential mechanisms of resistance to these therapies to provide a perspective on the strategies used to generate more favorable therapies in MM. Adoptive cellular therapy using chimeric antigen receptor-transduced T cells (CAR-T) has emerged as a remarkable treatment strategy against B-cell neoplasms. The antigen-binding counterpart of the CAR is an antibody fragment, single chain variable fragment (scFv), which recognizes a membrane protein associated to a cancer cell.3 Promising results have been described for B-cell maturation antigen (BCMA)-targeted therapies in relapsed refractory MM (RRMM).4 The restricted expression of BCMA and its role",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "query": "cohesin loss oocyte aging aneuploidy",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4390064072",
+   "doi": "https://doi.org/10.1016/j.cub.2023.11.061",
+   "title": "Age-dependent loss of cohesion protection in human oocytes",
+   "year": 2023,
+   "cites": 68,
+   "journal": "Current Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 56,
+   "is_retracted": false,
+   "authors": [
+    "Bettina P. Mihalas",
+    "Gerard H. Pieper",
+    "Mansour Aboelenain",
+    "Lucy Munro"
+   ],
+   "abstract": "Aneuploid human eggs (oocytes) are a major cause of infertility, miscarriage, and chromosomal disorders. Such aneuploidies increase greatly as women age, with defective linkages between sister chromatids (cohesion) in meiosis as a common cause. We found that loss of a specific pool of the cohesin protector protein, shugoshin 2 (SGO2), may contribute to this phenomenon. Our data indicate that SGO2 preserves sister chromatid cohesion in meiosis by protecting a \"cohesin bridge\" between sister chromatids. In human oocytes, SGO2 localizes to both sub-centromere cups and the pericentromeric bridge, which spans the sister chromatid junction. SGO2 normally colocalizes with cohesin; however, in meiosis II oocytes from older women, SGO2 is frequently lost from the pericentromeric bridge and sister chromatid cohesion is weakened. MPS1 and BUB1 kinase activities maintain SGO2 at sub-centromeres and the pericentromeric bridge. Removal of SGO2 throughout meiosis I by MPS1 inhibition reduces cohesion protection, increasing the incidence of single chromatids at meiosis II. Therefore, SGO2 deficiency in human oocytes can exacerbate the effects of maternal age by rendering residual cohesin at pericentromeres vulnerable to loss in anaphase I. Our data show that impaired SGO2 localization weakens cohesion integrity and may contribute to the increased incidence of aneuploidy observed in human oocytes with advanced maternal age.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3026725860",
+   "doi": "https://doi.org/10.1016/j.jgg.2020.04.003",
+   "title": "Why is oocyte aneuploidy increased with maternal aging?",
+   "year": 2020,
+   "cites": 64,
+   "journal": "Journal of Genetics and Genomics",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 146,
+   "is_retracted": false,
+   "authors": [
+    "Jun‐Yu Ma",
+    "Sen Li",
+    "Lei-Ning Chen",
+    "Heide Schatten"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3186442659",
+   "doi": "https://doi.org/10.1016/j.cub.2021.06.076",
+   "title": "Ovulation suppression protects against chromosomal abnormalities in mouse eggs at advanced maternal age",
+   "year": 2021,
+   "cites": 58,
+   "journal": "Current Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 90,
+   "is_retracted": false,
+   "authors": [
+    "Emmanouella E. Chatzidaki",
+    "Sean T. Powell",
+    "Bart J. H. Dequeker",
+    "Johanna Gassler"
+   ],
+   "abstract": "The frequency of egg aneuploidy and trisomic pregnancies increases with maternal age. To what extent individual approaches can delay the \"maternal age effect\" is unclear because multiple causes contribute to chromosomal abnormalities in mammalian eggs. We propose that ovulation frequency determines the physiological aging of oocytes, a key aspect of which is the ability to accurately segregate chromosomes and produce euploid eggs. To test this hypothesis, ovulations were reduced using successive pregnancies, hormonal contraception, and a pre-pubertal knockout mouse model, and the effects on chromosome segregation and egg ploidy were examined. We show that each intervention reduces chromosomal abnormalities in eggs of aged mice, suggesting that ovulation reduction delays oocyte aging. The protective effect can be partly explained by retention of chromosomal Rec8-cohesin that maintains sister chromatid cohesion in meiosis. In addition, single-nucleus Hi-C (snHi-C) revealed deterioration in the 3D chromatin structure including an increase in extruded loop sizes in long-lived oocytes. Artificial cleavage of Rec8 is sufficient to increase extruded loop sizes, suggesting that cohesin complexes maintaining cohesion restrict loop extrusion. These findings suggest that ovulation suppression protects against Rec8 loss, thereby maintaining both sister chromatid cohesion and 3D chromatin structure and promoting production of euploid eggs. We conclude that the maternal age effect can be delayed in mice. An implication of this work is that long-term ovulation-suppressing conditions can p",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3177510295",
+   "doi": "https://doi.org/10.1111/acel.13428",
+   "title": "Single‐oocyte transcriptome analysis reveals aging‐associated effects influenced by life stage and calorie restriction",
+   "year": 2021,
+   "cites": 52,
+   "journal": "Aging Cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 41,
+   "is_retracted": false,
+   "authors": [
+    "Tappei Mishina",
+    "Namine Tabata",
+    "Tetsutaro Hayashi",
+    "Mika Yoshimura"
+   ],
+   "abstract": "Chromosome segregation errors in oocytes lead to the production of aneuploid eggs, which are the leading cause of pregnancy loss and of several congenital diseases such as Down syndrome. The frequency of chromosome segregation errors in oocytes increases with maternal age, especially at a late stage of reproductive life. How aging at various life stages affects oocytes differently remains poorly understood. In this study, we describe aging-associated changes in the transcriptome profile of mouse oocytes throughout reproductive life. Our single-oocyte comprehensive RNA sequencing using RamDA-seq revealed that oocytes undergo transcriptome changes at a late reproductive stage, whereas their surrounding cumulus cells exhibit transcriptome changes at an earlier stage. Calorie restriction, a paradigm that reportedly prevents aging-associated egg aneuploidy, promotes a transcriptome shift in oocytes with the up-regulation of genes involved in chromosome segregation. This shift is accompanied by the improved maintenance of chromosomal cohesin, the loss of which is a hallmark of oocyte aging and causes chromosome segregation errors. These findings have implications for understanding how oocytes undergo aging-associated functional decline throughout their reproductive life in a context-dependent manner.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3097426146",
+   "doi": "https://doi.org/10.18632/aging.104159",
+   "title": "The horse as a natural model to study reproductive aging-induced aneuploidy and weakened centromeric cohesion in oocytes",
+   "year": 2020,
+   "cites": 30,
+   "journal": "Aging",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 41,
+   "is_retracted": false,
+   "authors": [
+    "Marilena Rizzo",
+    "Nikola du Preez",
+    "Kaatje Ducheyne",
+    "Claudia Deelen"
+   ],
+   "abstract": "Aneuploidy of meiotic origin is a major contributor to age-related subfertility and an increased risk of miscarriage in women. Although age-related aneuploidy has been studied in rodents, the mare may be a more appropriate animal model to study reproductive aging. Similar to women, aged mares show reduced fertility and an increased incidence of early pregnancy loss; however, it is not known whether aging predisposes to aneuploidy in equine oocytes. We evaluated the effect of advanced mare age on (1) gene expression for cohesin components, (2) incidence of aneuploidy and (3) chromosome centromere cohesion (measured as the distance between sister kinetochores) in oocytes matured in vitro. Oocytes from aged mares showed reduced gene expression for the centromere cohesion stabilizing protein, Shugoshin 1. Moreover, in vitro matured oocytes from aged mares showed a higher incidence of aneuploidy and premature sister chromatid separation, and weakened centromeric cohesion. We therefore propose the mare as a valid model for studying effects of aging on centromeric cohesion; cohesion loss predisposes to disintegration of bivalents and premature separation of sister chromatids during the first meiotic division, leading to embryonic aneuploidy; this probably contributes to the reduced fertility and increased incidence of pregnancy loss observed in aged mares.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4405699874",
+   "doi": "https://doi.org/10.1038/s41467-024-54659-3",
+   "title": "Chromosome architecture and low cohesion bias acrocentric chromosomes towards aneuploidy during mammalian meiosis",
+   "year": 2024,
+   "cites": 16,
+   "journal": "Nature Communications",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 96,
+   "is_retracted": false,
+   "authors": [
+    "Eirini Bellou",
+    "Agata P. Zielinska",
+    "Eike Urs Mönnich",
+    "Nina Schweizer"
+   ],
+   "abstract": "Aneuploidy in eggs is a leading cause of miscarriages or viable developmental syndromes. Aneuploidy rates differ between individual chromosomes. For instance, chromosome 21 frequently missegregates, resulting in Down Syndrome. What causes chromosome-specific aneuploidy in meiosis is unclear. Chromosome 21 belongs to the class of acrocentric chromosomes, whose centromeres are located close to the chromosome end, resulting in one long and one short chromosome arm. We demonstrate that acrocentric chromosomes are generally more often aneuploid than metacentric chromosomes in porcine eggs. Kinetochores of acrocentric chromosomes are often partially covered by the short chromosome arm during meiosis I in human and porcine oocytes and orient less efficiently toward the spindle poles. These partially covered kinetochores are more likely to be incorrectly attached to the spindle. Additionally, sister chromatids of acrocentric chromosomes are held together by lower levels of cohesin, making them more vulnerable to age-dependent cohesin loss. Chromosome architecture and low cohesion therefore bias acrocentric chromosomes toward aneuploidy during mammalian meiosis.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4415790497",
+   "doi": "https://doi.org/10.1038/s43587-025-00997-w",
+   "title": "A versatile cohesion manipulation system probes female reproductive age-related egg aneuploidy",
+   "year": 2025,
+   "cites": 14,
+   "journal": "Nature Aging",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 60,
+   "is_retracted": false,
+   "authors": [
+    "Jiyeon Leem",
+    "Tom Lemonnier",
+    "Ani Khutsaidze",
+    "Lei Tian"
+   ],
+   "abstract": "Female reproductive aging is accompanied by a sharp increase in egg aneuploidy rates. Premature loss of chromosome cohesion proteins and early separation of chromosomes are thought to cause high aneuploidy rates during maternal aging. However, because cohesion loss occurs gradually throughout a woman's reproductive lifespan, and because cytoskeletal defects alone can lead to chromosomal abnormalities, the main causes of the rapid rise in aneuploidy at older reproductive ages are still unclear. In this study, we created a versatile and tunable cohesion manipulation system that enables rapid, dose-dependent degradation of the meiotic cohesin REC8 in live mouse oocytes. By coupling this system with quantitative high-resolution live imaging, we directly observed cohesion protein behavior during meiosis and tested the longstanding threshold model of aneuploidy development. Our results show that premature sister chromatid separation sharply increases only when REC8 levels drop below a critical threshold, supporting the idea of a nonlinear, vulnerability-triggering cohesion limit. We also used our system to examine how other age-related issues, such as cytoskeletal disruption and partial centromere dysfunction, can exacerbate chromatid separation in the context of weakened cohesion. This work provides a tractable oocyte platform for modeling and dissecting the multifactorial mechanisms driving female reproductive age-related egg aneuploidy.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7120083554",
+   "doi": "https://doi.org/10.1016/j.fertnstert.2026.08.100",
+   "title": "RESTORING SHUGOSHIN 1 REDUCES CHROMOSOME ERRORS IN HUMAN EGGS",
+   "year": 2026,
+   "cites": 7,
+   "journal": "Fertility and Sterility",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 71,
+   "is_retracted": false,
+   "authors": [
+    "Debojit Saha",
+    "Saba Manshaei",
+    "Tommaso Cavazza",
+    "Zuzana Holubcová"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

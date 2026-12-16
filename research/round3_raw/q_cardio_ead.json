@@ -1,0 +1,192 @@
+{
+ "query": "early afterdepolarization bifurcation action potential model",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W2998913344",
+   "doi": "https://doi.org/10.3389/fphys.2019.01545",
+   "title": "Multiple Dynamical Mechanisms of Phase-2 Early Afterdepolarizations in a Human Ventricular Myocyte Model: Involvement of Spontaneous SR Ca2+Release",
+   "year": 2020,
+   "cites": 27,
+   "journal": "Frontiers in Physiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 122,
+   "is_retracted": false,
+   "authors": [
+    "Yasutaka Kurata",
+    "Kunichika Tsumoto",
+    "Kenshi Hayashi",
+    "Ichiro Hisatome"
+   ],
+   "abstract": "Early afterdepolarization (EAD) is known to cause lethal ventricular arrhythmias in long QT syndrome (LQTS). In this study, dynamical mechanisms of EAD formation in human ventricular myocytes (HVMs) were investigated using the mathematical model developed by ten Tusscher and Panfilov (Am J Physiol Heart Circ Physiol 291, 2006). We explored how the rapid (IKr) and slow (IKs) components of delayed-rectifier K+ channel currents, L-type Ca2+ channel current (ICa L), Na+/Ca2+ exchanger current (INCX), and intracellular Ca2+ handling via the sarcoplasmic reticulum (SR) contribute to initiation, termination and modulation of phase-2 EADs during pacing in relation to bifurcation phenomena in non-paced model cells. Parameter-dependent dynamical behaviors of the non-paced model cell were determined by calculating stabilities of equilibrium points (EPs) and limit cycles, and bifurcation points to construct bifurcation diagrams. Action potentials (APs) and EADs during pacing were reproduced by numerical simulations for constructing phase diagrams of the paced model cell dynamics. Results are summarized as follows: (1) A modified version of the ten Tusscher-Panfilov model with accelerated ICaL inactivation could reproduce bradycardia-related EADs in LQTS type 2 and β-adrenergic stimulation-induced EADs in LQTS type 1. (2) Two types of EADs with different initiation mechanisms, ICaL reactivation-dependent and spontaneous SR Ca2+ release-mediated EADs, were detected. (3) Termination of EADs (AP repolarization) during pacing depended on the slow activation of IKs. (4) Spontaneous SR Ca2+ r",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3129248275",
+   "doi": "https://doi.org/10.1007/s11071-021-06255-z",
+   "title": "Characterizing mixed-mode oscillations shaped by canard and bifurcation structure in a three-dimensional cardiac cell model",
+   "year": 2021,
+   "cites": 25,
+   "journal": "Nonlinear Dynamics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 64,
+   "is_retracted": false,
+   "authors": [
+    "Yaru Liu",
+    "Shenquan Liu"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3112085950",
+   "doi": "https://doi.org/10.1016/j.bpj.2020.11.2264",
+   "title": "Circadian Rhythms of Early Afterdepolarizations and Ventricular Arrhythmias in a Cardiomyocyte Model",
+   "year": 2020,
+   "cites": 25,
+   "journal": "Biophysical Journal",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 91,
+   "is_retracted": false,
+   "authors": [
+    "Casey O. Diekman",
+    "Ning Wei"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3186207191",
+   "doi": "https://doi.org/10.1063/5.0055965",
+   "title": "Dynamical analysis of early afterdepolarization patterns in a biophysically detailed cardiac model",
+   "year": 2021,
+   "cites": 17,
+   "journal": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 49,
+   "is_retracted": false,
+   "authors": [
+    "Roberto Barrio",
+    "M. A. Martínez",
+    "Esther Pueyo",
+    "Sergio Serrano"
+   ],
+   "abstract": "Arrhythmogenic early afterdepolarizations (EADs) are investigated in a biophysically detailed mathematical model of a rabbit ventricular myocyte, providing their location in the parameter phase space and describing their dynamical mechanisms. Simulations using the Sato model, defined by 27 state variables and 177 parameters, are conducted to generate electrical action potentials (APs) for different values of the pacing cycle length and other parameters related to sodium and calcium concentrations. A detailed study of the different AP patterns with or without EADs is carried out, showing the presence of a high variety of temporal AP configurations with chaotic and quasiperiodic behaviors. Regions of bistability are identified and, importantly, linked to transitions between different behaviors. Using sweeping techniques, one-, two-, and three-parameter phase spaces are provided, allowing ascertainment of the role of the selected parameters as well as location of the transition regions. A Devil's staircase, with symbolic sequence analysis, is proposed to describe transitions in the ratio between the number of voltage (EAD and AP) peaks and the number of APs. To conclude, the obtained results are linked to recent studies for low-dimensional models and a conjecture is made for the internal dynamical structure of the transition region from non-EAD to EAD behavior using fold and cusp bifurcations and maximal canards.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4404918322",
+   "doi": "https://doi.org/10.1063/5.0230834",
+   "title": "Fast–slow analysis and bifurcations in the generation of the early afterdepolarization phenomenon in a realistic mathematical human ventricular myocyte model",
+   "year": 2024,
+   "cites": 5,
+   "journal": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 54,
+   "is_retracted": false,
+   "authors": [
+    "Hiroyuki Kitajima",
+    "Toru Yazawa",
+    "Roberto Barrio"
+   ],
+   "abstract": "Early afterdepolarizations (EADs) are spontaneous oscillations in membrane potential that occur during the repolarization phase of the action potential. EADs can trigger ventricular arrhythmias, such as Torsades de Pointes, in patients with long QT syndromes. Understanding the theoretical mechanisms behind EAD generation and developing strategies to suppress them are crucial. In this study, we employed bifurcation analysis along with a new fast-slow decomposition method on the O'Hara model of human ventricular myocytes. Our goal was to examine how the calcium ion concentration in the network sarcoplasmic reticulum (NSR) influences the generation of EADs in the context of reduced rapid delayed rectifier K+ current. Our findings identified nine distinct EAD states that coexist and can be controlled by slight adjustments to the NSR calcium ion concentration at a single time point.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3030098110",
+   "doi": "https://doi.org/10.3390/math8060880",
+   "title": "Bifurcations and Slow-Fast Analysis in a Cardiac Cell Model for Investigation of Early Afterdepolarizations",
+   "year": 2020,
+   "cites": 24,
+   "journal": "Mathematics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 29,
+   "is_retracted": false,
+   "authors": [
+    "Roberto Barrio",
+    "M. A. Martínez",
+    "Lucía Pérez",
+    "Esther Pueyo"
+   ],
+   "abstract": "In this study, we teased out the dynamical mechanisms underlying the generation of arrhythmogenic early afterdepolarizations (EADs) in a three-variable model of a mammalian ventricular cell. Based on recently published studies, we consider a 1-fast, 2-slow variable decomposition of the system describing the cellular action potential. We use sweeping techniques, such as the spike-counting method, and bifurcation and continuation methods to identify parametric regions with EADs. We show the existence of isolas of periodic orbits organizing the different EAD patterns and we provide a preliminary classification of our fast–slow decomposition according to the involved dynamical phenomena. This investigation represents a basis for further studies into the organization of EAD patterns in the parameter space and the involved bifurcations.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4376959431",
+   "doi": "https://doi.org/10.1007/s40324-023-00328-2",
+   "title": "Dynamics of excitable cells: spike-adding phenomena in action",
+   "year": 2023,
+   "cites": 4,
+   "journal": "SeMA Journal",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 61,
+   "is_retracted": false,
+   "authors": [
+    "Roberto Barrio",
+    "Santiago González-Varas Ibáñez",
+    "J. A. Jover-Galtier",
+    "Álvaro Lozano Rojo"
+   ],
+   "abstract": "We study the dynamics of action potentials of some electrically excitable cells: neurons and cardiac muscle cells. Bursting, following a fast–slow dynamics, is the most characteristic behavior of these dynamical systems, and the number of spikes may change due to spike-adding phenomenon. Using analytical and numerical methods we give, by focusing on the paradigmatic 3D Hindmarsh–Rose neuron model, a review of recent results on the global organization of the parameter space of neuron models with bursting regions occurring between saddle-node and homoclinic bifurcations (fold/hom bursting). We provide a generic overview of the different bursting regimes that appear in the parametric phase space of the model and the bifurcations among them. These techniques are applied in two realistic frameworks: insect movement gait changes and the appearance of Early Afterdepolarizations in cardiac dynamics.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3202043067",
+   "doi": "https://doi.org/10.1142/s0218127421501790",
+   "title": "Bifurcation Analysis on a Generation of Early Afterdepolarization in a Mathematical Cardiac Model",
+   "year": 2021,
+   "cites": 5,
+   "journal": "International Journal of Bifurcation and Chaos",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 44,
+   "is_retracted": false,
+   "authors": [
+    "Hiroyuki Kitajima",
+    "Toru Yazawa"
+   ],
+   "abstract": "Electrical activity occurs in the cell membrane of cardiomyocytes. This electrical activity forms the action potential that generates pumping of the heart. An abnormality in the action potential turns into arrhythmia, which may cause sudden death. Studies of arrhythmias using mathematical models are important to reduce the risk of sudden death. In this study, we investigate bifurcations related to the generation of early afterdepolarizations (EADs) in a mathematical model. We clarify the transition process from a normal state to a persistent EAD through a transient EAD while changing only one parameter (multiple of conductance of L-type calcium channel current) value. The dependence of the transient EAD generation on parameters is shown through bifurcation analysis in a [Na]i-parameterized system.",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

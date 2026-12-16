@@ -1,0 +1,188 @@
+{
+ "query": "agent-based model tumour immune interactions",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3043922033",
+   "doi": "https://doi.org/10.1016/j.bjae.2020.04.006",
+   "title": "Anaesthesia, analgesia, and the surgical stress response",
+   "year": 2020,
+   "cites": 385,
+   "journal": "BJA Education",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 23,
+   "is_retracted": false,
+   "authors": [
+    "Barbara Cusack",
+    "Donal J. Buggy"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4214671776",
+   "doi": "https://doi.org/10.1002/jcsm.12910",
+   "title": "Addressing unmet needs for people with cancer cachexia: recommendations from a multistakeholder workshop",
+   "year": 2022,
+   "cites": 39,
+   "journal": "Journal of Cachexia Sarcopenia and Muscle",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 33,
+   "is_retracted": false,
+   "authors": [
+    "José M. Garcia",
+    "Richard Francis Dunne",
+    "Kristen Santiago",
+    "Lisa Martin"
+   ],
+   "abstract": "In October 2020, LUNGevity Foundation hosted 75 participants for a comprehensive Unmet Needs Workshop focused on addressing the needs of patients with cancer cachexia and their caregivers. A unique aspect of this workshop was that it centred on the patient perspective and yielded active involvement of patients, caregivers, patient advocates, clinicians, scientists, investigators, industry representatives, and regulators. Participants met virtually to discuss the state of the science, identify clinical and research gaps, and develop concrete action plans. Three needs emerged: (i) need to expand education about cancer cachexia among patients, caregivers, and clinicians; (ii) need to increase evidence, resources, and insurance coverage for medical nutritional and physical therapy for patients with cancer cachexia; and (iii) need to refine preclinical research, definition, diagnostic criteria, biomarkers, clinical trial inclusion criteria, and clinically meaningful endpoints to develop and implement effective therapies. This paper summarizes the diverse perspectives presented during the workshop, describes the key themes, and outlines recommendations made by this multistakeholder group to effectively meet the needs of people with cancer cachexia and their caregivers. Patients with cancer often experience progressive weight loss.1 Indeed, unintentional weight loss often precipitates the first visit and subsequent diagnosis of cancer. Such weight loss, or cachexia, is particularly common in patients with cancers of the head and neck, lung, and gastrointestinal tract and contribut",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3087795120",
+   "doi": "https://doi.org/10.1136/esmoopen-2020-000770",
+   "title": "Sex differences in cancer chemotherapy effects, and why we need to reconsider BSA-based dosing of chemotherapy",
+   "year": 2020,
+   "cites": 39,
+   "journal": "ESMO Open",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 21,
+   "is_retracted": false,
+   "authors": [
+    "Dorothea Wagner"
+   ],
+   "abstract": "One sees only what one knows. Johann Wolfgang von Goethe Thus we ignore what we don’t know. In oncology, it is traditionally assumed that men and women are equal. As a result, sex differences in treatment effects and the biology of non-sex-related cancers have largely been ignored in the last decades. However, the observation of increased chemotherapy toxicity in women is not new. Although overall insufficiently studied, available data from different types of tumours1. Cristina V. Mahachie J. Mauer M. et al. Association of patient sex with chemotherapy-related toxic effects: a retrospective analysis of the PETACC-3 trial conducted by the EORTC gastrointestinal group.http://www.ncbi.nlm.nih.gov/pubmed/29800044JAMA Oncol. 2018; 4: 1003-1006doi:10.1001/jamaoncol.2018.1080Google Scholar, 2. Singh S. Parulekar W. Murray N. et al. Influence of sex on toxicity and treatment outcome in small-cell lung cancer.http://www.ncbi.nlm.nih.gov/pubmed/15681530J Clin Oncol. 2005; 23: 850-856doi:10.1200/JCO.2005.03.171Google Scholar, 3. Klimm B. Reineke T. Haverkamp H. et al. Role of hematotoxicity and sex in patients with Hodgkin's lymphoma: an analysis from the German Hodgkin Study Group.http://www.ncbi.nlm.nih.gov/pubmed/16204002J Clin Oncol. 2005; 23: 8003-8011doi:10.1200/JCO.2005.205.60Google Scholar, 4.van den Berg H. Paulussen M. Le Teuff G. et al. Impact of gender on efficacy and acute toxicity of alkylating agent -based chemotherapy in Ewing sarcoma: secondary analysis of the Euro-Ewing99-R1 trial.http://www.ncbi.nlm.nih.gov/pubmed/26271204Eur J Cancer. 2015; 51: 2453-2464doi:10.1016",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3102039662",
+   "doi": "https://doi.org/10.1038/s41598-020-76291-z",
+   "title": "Patient-derived ovarian cancer explants: preserved viability and histopathological features in long-term agitation-based cultures",
+   "year": 2020,
+   "cites": 38,
+   "journal": "Scientific Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 75,
+   "is_retracted": false,
+   "authors": [
+    "Sofia Coelho Abreu",
+    "FERNANDA ATILA BARBOSA NUNES DA SILVA",
+    "Rita Gabriela Pedrosa Ribeiro Mendes",
+    "Teresa F. Mendes"
+   ],
+   "abstract": "Ovarian carcinoma (OvC) remains a major therapeutic challenge due to its propensity to develop resistance after an initial response to chemotherapy. Interactions of tumour cells with the surrounding microenvironment play a role in tumour survival, invasion capacity and drug resistance. Cancer models that retain tissue architecture and tumour microenvironment components are therefore essential to understand drug response and resistance mechanisms. Herein, our goal was to develop a long-term OvC patient-derived explant (OvC-PDE) culture strategy in which architecture and cell type heterogeneity of the original tumour would be retained. Samples from 25 patients with distinct OvC types and one with a benign tumour, were cultured for 30 days in agitation-based culture systems with 100% success rate. OvC-PDE cultures retained the original tumour architecture and main cellular components: epithelial cells, fibroblasts and immune cells. Epithelial cells kept their original levels of proliferation and apoptosis. Moreover, the major extracellular components, such as collagen-I and -IV, were retained in explants. OvC-PDE cultures were exposed to standard-of-care chemotherapeutics agents for 2 weeks, attesting the ability of the platform for drug assays employing cyclic drug exposure regimens. We established an OvC-PDE dynamic culture in which tumour architecture and cell type heterogeneity were preserved for the different OvC types, replicating features of the original tumour and compatible with long-term drug exposure for drug efficacy and resistance studies.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4380225121",
+   "doi": "https://doi.org/10.3390/nu15112592",
+   "title": "Role of Vitamin D in Head and Neck Cancer—Immune Function, Anti-Tumour Effect, and Its Impact on Patient Prognosis",
+   "year": 2023,
+   "cites": 34,
+   "journal": "Nutrients",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 347,
+   "is_retracted": false,
+   "authors": [
+    "Katarzyna Starska"
+   ],
+   "abstract": "Head and neck squamous cell carcinoma (HNSCC) describes a heterogeneous group of human neoplasms of the head and neck with high rates of morbidity and mortality, constituting about 3% of all cancers and ~1.5% of all cancer deaths. HNSCC constituted the seventh most prevalent human malignancy and the most common human cancer in the world in 2020, according to multi-population observations conducted by the GLOBOCAN group. Since approximately 60-70% of patients present with stage III/IV neoplastic disease, HNSCC is still one of the leading causes of death in cancer patients worldwide, with an overall survival rate that is too low, not exceeding 40-60% of these patients. Despite the application of newer surgical techniques and the implementation of modern combined oncological treatment, the disease often follows a fatal course due to frequent nodal metastases and local neoplastic recurrences. The role of micronutrients in the initiation, development, and progression of HNSCC has been the subject of considerable research. Of particular interest has been vitamin D, the pleiotropic biologically active fat-soluble family of secosteroids (vitamin-D-like steroids), which constitutes a key regulator of bone, calcium, and phosphate homeostasis, as well as carcinogenesis and the further development of various neoplasms. Considerable evidence suggests that vitamin D plays a key role in cellular proliferation, angiogenesis, immunity, and cellular metabolism. A number of basic science, clinical, and epidemiological studies indicate that vitamin D has multidirectional biological effects and",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4412925204",
+   "doi": "https://doi.org/10.3389/frai.2025.1624877",
+   "title": "From data-driven cities to data-driven tumors: dynamic digital twins for adaptive oncology",
+   "year": 2025,
+   "cites": 28,
+   "journal": "Frontiers in Artificial Intelligence",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 33,
+   "is_retracted": false,
+   "authors": [
+    "İrem Karaman",
+    "Burhan Sebin"
+   ],
+   "abstract": "IntroductionOncology is undergoing a transformation due to the advent of digital twin technology, which enables precision therapy by creating synchronized virtual copies of physical systems. Unlike static models, dynamic digital twins continually integrate multimodal patient data such as clinical, imaging, and molecular data, to simulate therapy scenarios and direct real-time therapeutic decisions (1). The success of smart city digital twins, which control complicated systems like traffic and energy in real time, provides a model for oncology (2). Like cities, tumors are dynamic, multiscale systems shaped by therapy, immunological responses, and genetic alterations. There must be less trial-and-error in cancer care if we can use dynamic, learning-based twins to practice therapy instead of static ones that rely on pre-treatment snapshots, which miss this progression. The Limits of Static Oncology TwinsStatic oncology twins are often created from a single pre-treatment dataset, which includes imaging and genetic profiles, and used to predict first medication responses. However, when tumors adapt into their environment and therapy, these one-time models lose accuracy, failing to predict emergent resistance mutations and microenvironmental modifications (3). Static twins are unable to detect early signals of relapse or toxicity because they exclude longitudinal indicators such as ctDNA kinetics, biomarker signatures, and routine labs, as well as real-time physiological data from wearables (4). Moreover, while assays like Oncotype DX and spatial cell‐type mapping inform initial ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4399909300",
+   "doi": "https://doi.org/10.1111/jcmm.18403",
+   "title": "Unravelling infiltrating T‐cell heterogeneity in kidney renal clear cell carcinoma: Integrative single‐cell and spatial transcriptomic profiling",
+   "year": 2024,
+   "cites": 26,
+   "journal": "Journal of Cellular and Molecular Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 106,
+   "is_retracted": false,
+   "authors": [
+    "Haiqing Chen",
+    "Haoyuan Zuo",
+    "Jinbang Huang",
+    "Jie Liu"
+   ],
+   "abstract": "Kidney renal clear cell carcinoma (KIRC) pathogenesis intricately involves immune system dynamics, particularly the role of T cells within the tumour microenvironment. Through a multifaceted approach encompassing single-cell RNA sequencing, spatial transcriptome analysis and bulk transcriptome profiling, we systematically explored the contribution of infiltrating T cells to KIRC heterogeneity. Employing high-density weighted gene co-expression network analysis (hdWGCNA), module scoring and machine learning, we identified a distinct signature of infiltrating T cell-associated genes (ITSGs). Spatial transcriptomic data were analysed using robust cell type decomposition (RCTD) to uncover spatial interactions. Further analyses included enrichment assessments, immune infiltration evaluations and drug susceptibility predictions. Experimental validation involved PCR experiments, CCK-8 assays, plate cloning assays, wound-healing assays and Transwell assays. Six subpopulations of infiltrating and proliferating T cells were identified in KIRC, with notable dynamics observed in mid- to late-stage disease progression. Spatial analysis revealed significant correlations between T cells and epithelial cells across varying distances within the tumour microenvironment. The ITSG-based prognostic model demonstrated robust predictive capabilities, implicating these genes in immune modulation and metabolic pathways and offering prognostic insights into drug sensitivity for 12 KIRC treatment agents. Experimental validation underscored the functional relevance of PPIB in KIRC cell proliferation, ",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4412994052",
+   "doi": "https://doi.org/10.1007/s00285-025-02253-6",
+   "title": "Topological classification of tumour-immune interactions and dynamics",
+   "year": 2025,
+   "cites": 16,
+   "journal": "Journal of Mathematical Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 67,
+   "is_retracted": false,
+   "authors": [
+    "Jingjie Yang",
+    "Heidi Fang",
+    "Jagdeep Dhesi",
+    "Iris H. R. Yoon"
+   ],
+   "abstract": "The complex and dynamic crosstalk between tumour and immune cells results in tumours that can exhibit distinct qualitative behaviours-elimination, equilibrium, and escape-and intricate spatial patterns, yet share similar cell configurations in the early stages. We offer a topological approach to analyse time series of spatial data of cell locations (including tumour cells and macrophages) in order to predict malignant behaviour. We propose four topological vectorisations specialised to such cell data: persistence images of Vietoris-Rips and radial filtrations at static time points, and persistence images for zigzag filtrations and persistence vineyards varying in time. To demonstrate the approach, synthetic data are generated from an agent-based model with varying parameters. We compare the performance of topological summaries in predicting-with logistic regression at various time steps-whether tumour niches surrounding blood vessels are present at the end of the simulation, as a proxy for metastasis (i.e., tumour escape). We find that both static and time-dependent methods accurately identify perivascular niche formation, significantly earlier than simpler markers such as the number of tumour cells and the macrophage phenotype ratio. We find additionally that dimension 0 persistence applied to macrophage data, representing multi-scale clusters of the spatial arrangement of macrophages, performs best at this classification task at early time steps, prior to full tumour development, and performs even better when time-dependent data are included; in contrast, topological meas",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

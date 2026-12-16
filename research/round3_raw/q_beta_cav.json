@@ -1,0 +1,171 @@
+{
+ "query": "CaV1.2 calcium channel beta cell insulin secretion",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4286586945",
+   "doi": "https://doi.org/10.3390/ijms23158097",
+   "title": "Hyperinsulinemic Hypoglycemia Associated with a CaV1.2 Variant with Mixed Gain- and Loss-of-Function Effects",
+   "year": 2022,
+   "cites": 9,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 38,
+   "is_retracted": false,
+   "authors": [
+    "Sebastian Kummer",
+    "Susanne Rinné",
+    "Gunnar Seemann",
+    "Nadine Bachmann"
+   ],
+   "abstract": "The voltage-dependent L-type calcium channel isoform CaV1.2 is critically involved in many physiological processes, e.g., in cardiac action potential formation, electromechanical coupling and regulation of insulin secretion by beta cells. Gain-of-function mutations in the calcium voltage-gated channel subunit alpha 1 C (CACNA1C) gene, encoding the CaV1.2 α1-subunit, cause Timothy syndrome (TS), a multisystemic disorder that includes autism spectrum disorders and long QT (LQT) syndrome. Strikingly, TS patients frequently suffer from hypoglycemia of yet unproven origin. Using next-generation sequencing, we identified a novel heterozygous CACNA1C mutation in a patient with congenital hyperinsulinism (CHI) and associated hypoglycemic episodes. We characterized the electrophysiological phenotype of the mutated channel using voltage-clamp recordings and in silico action potential modeling experiments. The identified CaV1.2L566P mutation causes a mixed electrophysiological phenotype of gain- and loss-of-function effects. In silico action potential modeling supports that this mixed electrophysiological phenotype leads to a tissue-specific impact on beta cells compared to cardiomyocytes. Thus, CACNA1C variants may be associated with non-syndromic hyperinsulinemic hypoglycemia without long-QT syndrome, explained by very specific electrophysiological properties of the mutated channel. We discuss different biochemical characteristics and clinical impacts of hypoglycemia in the context of CACNA1C variants and show that these may be associated with significant morbidity for Timothy Syndr",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4402827499",
+   "doi": "https://doi.org/10.1038/s44319-024-00246-y",
+   "title": "Kinesin-1 mediates proper ER folding of the CaV1.2 channel and maintains mouse glucose homeostasis",
+   "year": 2024,
+   "cites": 5,
+   "journal": "EMBO Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 126,
+   "is_retracted": false,
+   "authors": [
+    "Yosuke Tanaka",
+    "Atena Farkhondeh",
+    "Wenxing Yang",
+    "Hitoshi Ueno"
+   ],
+   "abstract": "Glucose-stimulated insulin secretion (GSIS) from pancreatic beta cells is a principal mechanism for systemic glucose homeostasis, of which regulatory mechanisms are still unclear. Here we show that kinesin molecular motor KIF5B is essential for GSIS through maintaining the voltage-gated calcium channel CaV1.2 levels, by facilitating an Hsp70-to-Hsp90 chaperone exchange to pass through the quality control in the endoplasmic reticulum (ER). Phenotypic analyses of KIF5B conditional knockout (cKO) mouse beta cells revealed significant abolishment of glucose-stimulated calcium transients, which altered the behaviors of insulin granules via abnormally stabilized cortical F-actin. KIF5B and Hsp90 colocalize to microdroplets on ER sheets, where CaV1.2 but not Kir6.2 is accumulated. In the absence of KIF5B, CaV1.2 fails to be transferred from Hsp70 to Hsp90 via STIP1, and is likely degraded via the proteasomal pathway. KIF5B and Hsc70 overexpression increased CaV1.2 expression via enhancing its chaperone binding. Thus, ER sheets may serve as the place of KIF5B- and Hsp90-dependent chaperone exchange, which predominantly facilitates CaV1.2 production in beta cells and properly enterprises GSIS against diabetes.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4200516584",
+   "doi": "https://doi.org/10.1016/j.bbrc.2021.12.016",
+   "title": "The CLOCK protein regulates insulin secretion related with L-type calcium channels in rat pancreatic beta cells",
+   "year": 2021,
+   "cites": 9,
+   "journal": "Biochemical and Biophysical Research Communications",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 30,
+   "is_retracted": false,
+   "authors": [
+    "Linlin Tian",
+    "Xiaodong Li",
+    "Ding Yi",
+    "Minli Li"
+   ],
+   "abstract": "",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4388670496",
+   "doi": "https://doi.org/10.1007/s12020-023-03589-z",
+   "title": "HCV affects KATP channels through GnT-IVa-mediated N-glycosylation of GLUT2 on the surface of pancreatic β-cells leading to impaired insulin secretion",
+   "year": 2023,
+   "cites": 5,
+   "journal": "Endocrine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 32,
+   "is_retracted": false,
+   "authors": [
+    "Ben Niu",
+    "Lijing Ma",
+    "Lixuan Yao",
+    "Yating Zhang"
+   ],
+   "abstract": "PURPOSE: To explore the mechanism of insulin secretion dysfunction in pancreatic beta cells induced by N-glycosylation mediated by an infection from the hepatitis C virus (HCV). METHODS: Min6 cell models infected with HCV and stimulated with glucose were constructed. Meanwhile, an HCV-infected animal model and a type 2 diabetes mellitus (T2DM) rat model were constructed. Glucose uptake in the Min6 cells was detected, and insulin secretion was detected by ELISA. Flow cytometry, immunofluorescence staining, Western blotting, RT-qPCR, and lectin blotting were used to detect the expression levels of related proteins and mRNA, as well as the level of N-glycosylation. HE staining was used to observe the pathological changes in the pancreatic tissue, and an oral glucose tolerance test (OGTT) was used to evaluate the glucose tolerance of the rats. RESULTS: Compared with the NC group, the expression levels of GnT-IVa, GLUT2, galectin-9, and voltage-dependent calcium channel 1.2 (Cav1.2) were significantly downregulated in the HCV-infected group. The ATP-sensitive potassium channel (KATP) component proteins SUR1 and Kir6.2 were significantly upregulated, while intracellular glucose intake and insulin secretion decreased, N-glycosylation levels and ATP levels significantly decreased, and the overexpression of GnT-IVa reversed the effect of the HCV infection. However, treatment with the glycosylation inhibitor kifunensine (KIF) or the KATP channel activator diazine (Dia) reversed the effects of the overexpression of GnT-IVa. In the animal experiments, HE staining revealed serious patho",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7169196157",
+   "doi": "https://doi.org/10.5281/zenodo.21387172",
+   "title": "Dataset: Does pathologically seeded TDP-43 exit the retina via anterograde axonal transport along the optic tract to midbrain hubs, enter the systemic circulation inside extracellular vesicles, and subsequently traffic into pancreatic beta-cells to accelerate type 2 diabetes phenotypes? - PathMap Experiment #000065",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source_type": "repository",
+   "type": "dataset",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Joshua Dungan"
+   ],
+   "abstract": "Interactive Data Viewer: Read, View, and Print from Day 1 Use our fully interactive viewer to view, read, and print this research data right from Day 1: https://pathmap.org/viewer.php?id=65 Artificial General Intelligence LLC Claim Evaluated: Does pathologically seeded TDP-43 exit the retina via anterograde axonal transport along the optic tract to midbrain hubs, enter the systemic circulation inside extracellular vesicles, and subsequently traffic into pancreatic beta-cells to accelerate type 2 diabetes phenotypes? This dataset contains the raw JSON execution trace, verified verbatim quotes, and MeSH-aligned logic gates generated by PathMap Studio's Veridical Enforcement engine. 🔍 Novel & Overlooked Insights TDP-43 pathology is not confined to the CNS; recent findings indicate that the phosphorylated TDP-43 additionally deposits in peripheral tissues, including skeletal muscle and intramuscular nerves. Pathogenic proteins can use the circulatory system for dissemination, as promising advancements have been achieved in seed amplification assays for the protein, in its quantification in plasma extracellular vesicles. There is potential for biomarker development using cryptic peptides, as this study proposes cryptic peptides in serum extracellular vesicles as a novel candidate diagnostic biomarker of SALS. The communication between organs is bidirectional; this is a non-cell-autonomous process driven by muscle-derived miR-126a-5p extracellular vesicles (EVs). Therapeutic modulation is possible, as PrimeC is a fixed-dose oral combination of celecoxib and ciprofloxacin designed",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3035610475",
+   "doi": "https://doi.org/10.2337/db20-2093-p",
+   "title": "2093-P: Tetraspanin7-Mediated Inhibition of Beta-Cell Voltage-Dependent Calcium Channels Regulates Glucose-Stimulated Insulin Secretion",
+   "year": 2020,
+   "cites": 0,
+   "journal": "Diabetes",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Matthew T. Dickerson",
+    "Prasanna K. Dadi",
+    "Regan B. Butterworth",
+    "David Aaron Jacobson"
+   ],
+   "abstract": "Tetraspanin7-mediated inhibition of β-cell voltage-dependent Ca2+ channels regulates glucose-stimulated insulin secretion. Glucose-stimulated insulin secretion (GSIS) is regulated by Ca2+ influx into pancreatic β-cells through voltage-dependent Ca2+ channels (VDCCs). As some tetraspanin (TSPAN) transmembrane proteins control Ca2+ handling they may also modulate GSIS. TSPAN7 is the most abundant TSPAN in mouse and human islets. TSPAN7 autoantibodies are also found in type 1 diabetic serum, suggesting a link between TSPAN7 and diabetes. The aim herein was to determine if TSPAN7 controls β-cell Ca2+ handling and insulin secretion. Immunofluorescence imaging of mouse and human pancreatic slices indicated that TSPAN7 is highly expressed in β- and α-cells. shRNA-mediated TSPAN7 knockdown (KD) in mouse and human β-cells augmented glucose-stimulated Ca2+ influx (by 32.3±9.5% and 33.8±15.1% respectively) as well as KCl-stimulated Ca2+ influx (45 mM; 34.5±9.6%, human). Mouse β-cell Ca2+ oscillation frequency was also accelerated by TSPAN7 KD (by 29.4±10.1%). As TSPANs interact with and regulate VDCCs, we examined the effect of TSPAN7 on VDCC currents. TSPAN7 KD increased peak L-type VDCC currents in mouse and human β-cells (by 4.1±1.3 pA/pF and 2.0±0.9 pA/pF respectively). Heterologous expression of TSPAN7 with L-type VDCCs in HEK293 cells also decreased VDCC currents (CaV1.2: 4.3±1.8 pA/pF; CaV1.3: 17.5±5.4 pA/pF) and reduced KCl-stimulated (50 mM) Ca2+ influx (CaV1.2: 51.0±7.1%; CaV1.3: 28.4±7.5%). Furthermore, TSPAN7 coimmunoprecipitated with CaV1.2 and CaV1.3 from primary human β",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 6.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3010957459",
+   "doi": "https://doi.org/10.1096/fj.202000367",
+   "title": "The 2019 FASEB Science Research Conference on Ion Channel Regulation: Molecules to Disease, July 7‐12, 2019, Lisbon, Portugal",
+   "year": 2020,
+   "cites": 0,
+   "journal": "The FASEB Journal",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 12,
+   "is_retracted": false,
+   "authors": [
+    "Henry M. Colecraft",
+    "Rajesh Khanna"
+   ],
+   "abstract": "Each year, a series of Science Research Conferences (SRCs) are sponsored by The Federation of American Societies for Experimental Biology (FASEB), a non-profit federation of 29 research societies representing 130,000 scientists, that allows experimental biologists to meet in a relaxing, collegial atmosphere and explore new approaches to current research areas. The Ion Channel Regulation Conference: Molecules to Disease was held in Lisbon, Portugal, July 7-12, 2019 at the Lisbon Marriott Hotel. The conference focused on the latest research on mechanisms of ion channel regulation, its impact on the physiology of diverse cell types, and the potential for targeting ion channel regulation in drug development. Accounting for ~1%-2% of genes in the human genome, ion channels control many essential cellular and physiological processes including; neuronal firing and synaptic transmission, muscle contraction, hormonal secretion, fluid homeostasis, gastric acidification, and gene expression. Inherited or de novo mutations in ion channels (the so-called “channelopathies”) underlie devastating human diseases such as; epilepsy, autism, chronic pain, cystic fibrosis, diabetes, and lethal cardiac arrhythmias. Not surprisingly, ion channels not only represent important targets for existing therapeutics, but also hold vast untapped potential for future drug development efforts. This FASEB SRC plays a vital role in fueling the engine of discovery in this vital research area by bringing together, in a concentrated, intense week, leading investigators from diverse fields to share the latest and",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 6.5 y"
+   ]
+  }
+ ]
+}

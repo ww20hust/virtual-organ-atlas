@@ -1,0 +1,195 @@
+{
+ "query": "gene regulatory network neural stem cell differentiation model",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4302010984",
+   "doi": "https://doi.org/10.1038/s41586-022-05279-8",
+   "title": "Inferring and perturbing cell fate regulomes in human brain organoids",
+   "year": 2022,
+   "cites": 375,
+   "journal": "Nature",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 83,
+   "is_retracted": false,
+   "authors": [
+    "Jonas Simon Fleck",
+    "Sophie Martina Johanna Jansen",
+    "Damian Wollny",
+    "Fides Lea Zenk"
+   ],
+   "abstract": "Self-organizing neural organoids grown from pluripotent stem cells1-3 combined with single-cell genomic technologies provide opportunities to examine gene regulatory networks underlying human brain development. Here we acquire single-cell transcriptome and accessible chromatin data over a dense time course in human organoids covering neuroepithelial formation, patterning, brain regionalization and neurogenesis, and identify temporally dynamic and brain-region-specific regulatory regions. We developed Pando-a flexible framework that incorporates multi-omic data and predictions of transcription-factor-binding sites to infer a global gene regulatory network describing organoid development. We use pooled genetic perturbation with single-cell transcriptome readout to assess transcription factor requirement for cell fate and state regulation in organoids. We find that certain factors regulate the abundance of cell fates, whereas other factors affect neuronal cell states after differentiation. We show that the transcription factor GLI3 is required for cortical fate establishment in humans, recapitulating previous research performed in mammalian model systems. We measure transcriptome and chromatin accessibility in normal or GLI3-perturbed cells and identify two distinct GLI3 regulomes that are central to telencephalic fate decisions: one regulating dorsoventral patterning with HES4/5 as direct GLI3 targets, and one controlling ganglionic eminence diversification later in development. Together, we provide a framework for how human model systems and single-cell technologies can be l",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3119231555",
+   "doi": "https://doi.org/10.1038/s41467-020-20598-y",
+   "title": "Single cell transcriptomic analysis of human pluripotent stem cell chondrogenesis",
+   "year": 2021,
+   "cites": 179,
+   "journal": "Nature Communications",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 63,
+   "is_retracted": false,
+   "authors": [
+    "Chia‐Lung Wu",
+    "Amanda R. Dicks",
+    "Nancy S. Steward",
+    "Ruhang Tang"
+   ],
+   "abstract": "The therapeutic application of human induced pluripotent stem cells (hiPSCs) for cartilage regeneration is largely hindered by the low yield of chondrocytes accompanied by unpredictable and heterogeneous off-target differentiation of cells during chondrogenesis. Here, we combine bulk RNA sequencing, single cell RNA sequencing, and bioinformatic analyses, including weighted gene co-expression analysis (WGCNA), to investigate the gene regulatory networks regulating hiPSC differentiation under chondrogenic conditions. We identify specific WNTs and MITF as hub genes governing the generation of off-target differentiation into neural cells and melanocytes during hiPSC chondrogenesis. With heterocellular signaling models, we further show that WNT signaling produced by off-target cells is responsible for inducing chondrocyte hypertrophy. By targeting WNTs and MITF, we eliminate these cell lineages, significantly enhancing the yield and homogeneity of hiPSC-derived chondrocytes. Collectively, our findings identify the trajectories and molecular mechanisms governing cell fate decision in hiPSC chondrogenesis, as well as dynamic transcriptome profiles orchestrating chondrocyte proliferation and differentiation.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3008864689",
+   "doi": "https://doi.org/10.1016/j.cub.2020.01.004",
+   "title": "Epidermal structure and differentiation",
+   "year": 2020,
+   "cites": 128,
+   "journal": "Current Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 13,
+   "is_retracted": false,
+   "authors": [
+    "Rebecca S. Moreci",
+    "Terry Lechler"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4214650867",
+   "doi": "https://doi.org/10.1007/s00018-022-04208-2",
+   "title": "Gene regulatory network from cranial neural crest cells to osteoblast differentiation and calvarial bone development",
+   "year": 2022,
+   "cites": 67,
+   "journal": "Cellular and Molecular Life Sciences",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 166,
+   "is_retracted": false,
+   "authors": [
+    "Junguang Liao",
+    "Yuping Huang",
+    "Qiang Wang",
+    "Sisi Chen"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3177596996",
+   "doi": "https://doi.org/10.1093/genetics/iyab097",
+   "title": "The neural crest cell hypothesis: no unified explanation for domestication",
+   "year": 2021,
+   "cites": 56,
+   "journal": "Genetics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 73,
+   "is_retracted": false,
+   "authors": [
+    "Martin Johnsson",
+    "Rie Henriksen",
+    "Dominic Wright"
+   ],
+   "abstract": "A few years ago, Wilkins et al. (2014) advanced the neural crest cell hypothesis of domestication as an explanation for the “domestication syndrome” in animals, which refers to a collection of characteristic traits associated with domestication. Since then, the neural crest cell hypothesis has risen to become arguably the most popular explanation for the genetics of the initial phase of the domestication process (Zeder 2017; Thomas and Kirby 2018; Kikusui et al. 2019; Zanella et al. 2019). Neural crest cells contribute to many different parts of the vertebrate body. They are the origin of most of the peripheral nervous system including parasympathetic and sympathetic ganglia, the enteric nervous system and sensory ganglia; sensory receptor cells in the skin; pigment cells, except in the retina; endocrine cells in the adrenal medulla and thyroid; the frontal part of the head, including bone, connective tissues, and muscle; and parts of the cardiovascular system (reviewed by Dupin et al. 2006). The neural crest cell hypothesis was motivated by a search for common factors between tameness and other domestication syndrome traits, and an apparent similarity between domestic animals and humans with neurocristopathies, posited by Wilkins et al. (2014). They hypothesized that if tameness is mainly caused by changes in the adrenal glands, selection on tameness might change neural crest development to cause correlated changes such as brain size reduction, floppy ears, altered facial shape, and altered pigmentation. The hypothesis entails that a reduction in neural crest cell prolifer",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3092005204",
+   "doi": "https://doi.org/10.1007/s13238-020-00791-x",
+   "title": "Deciphering primate retinal aging at single-cell resolution",
+   "year": 2020,
+   "cites": 52,
+   "journal": "Protein & Cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 15,
+   "is_retracted": false,
+   "authors": [
+    "Si Wang",
+    "Yuxuan Zheng",
+    "Qingqing Li",
+    "Xiaojuan He"
+   ],
+   "abstract": "Dear Editor, The retina is a light-sensitive highly-organized tissue, which is vulnerable to aging and age-related retinal diseases. Specifically, progressive retinal degeneration leads to visual function deterioration and vision impairment in the elderly (Lin et al., 2016). In diseases such as age-related macular degeneration (AMD), retinitis pigmentosa (RP) and diabetic retinopathy (DR), pathological process lacking effective treatments profoundly and negatively impact on the quality of life in the elderly (Lin et al., 2016; Chen et al., 2019). Thus, an in-depth molecular assessment of the mechanisms driving retinal aging is of urgent scientific and medical importance. The retina comprises a layered structure with neural retina and a layer of retinal pigment epithelium (RPE). The neural retina consists of elaborate neuronal circuitry for the detection of visual information whereas the RPE and adjacent choroid layer (a vascularized and pigmented connective tissue) provide nutrition and physical and metabolic support. The neural retina layer mainly contains three demarcated cellular populations, photoreceptors (PRs), interneurons and retinal ganglion cells (RGCs). PRs, including rod and cone photoreceptors (Rod and Cone for abbreviation), convert light into an electrical signal and then transfer it to interneurons (bipolar cells, for instance). Interneurons then transmit the signal to RGCs, whose axons coalesce into the optic nerve projecting to the visual cortex. In addition, the neural retina layer contains many other cells, for example, Müller glial cells (Müller), which",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4390011121",
+   "doi": "https://doi.org/10.1038/s41467-023-44103-3",
+   "title": "Deciphering driver regulators of cell fate decisions from single-cell transcriptomics data with CEFCON",
+   "year": 2023,
+   "cites": 37,
+   "journal": "Nature Communications",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 89,
+   "is_retracted": false,
+   "authors": [
+    "Peizhuo Wang",
+    "Wen Xiao",
+    "Han Li",
+    "Lang Peng"
+   ],
+   "abstract": "Single-cell technologies enable the dynamic analyses of cell fate mapping. However, capturing the gene regulatory relationships and identifying the driver factors that control cell fate decisions are still challenging. We present CEFCON, a network-based framework that first uses a graph neural network with attention mechanism to infer a cell-lineage-specific gene regulatory network (GRN) from single-cell RNA-sequencing data, and then models cell fate dynamics through network control theory to identify driver regulators and the associated gene modules, revealing their critical biological processes related to cell states. Extensive benchmarking tests consistently demonstrated the superiority of CEFCON in GRN construction, driver regulator identification, and gene module identification over baseline methods. When applied to the mouse hematopoietic stem cell differentiation data, CEFCON successfully identified driver regulators for three developmental lineages, which offered useful insights into their differentiation from a network control perspective. Overall, CEFCON provides a valuable tool for studying the underlying mechanisms of cell fate decisions from single-cell RNA-seq data.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W2988591024",
+   "doi": "https://doi.org/10.1089/ten.tea.2019.0202",
+   "title": "Wnt-Notch Signaling Interactions During Neural and Astroglial Patterning of Human Stem Cells",
+   "year": 2020,
+   "cites": 37,
+   "journal": "Tissue Engineering Part A",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 61,
+   "is_retracted": false,
+   "authors": [
+    "Julie Bejoy",
+    "Brent M. Bijonowski",
+    "Mark Marzano",
+    "Richard Jeske"
+   ],
+   "abstract": "The human brain formation involves complicated processing, which is regulated by a gene regulatory network influenced by different signaling pathways. The cross-regulatory interactions between elements of different pathways affect the process of cell fate assignment during neural and astroglial tissue patterning. In this study, the interactions between Wnt and Notch pathways, the two major pathways that influence neural and astroglial differentiation of human induced pluripotent stem cells (hiPSCs) individually, were investigated. In particular, the synergistic effects of Wnt-Notch pathway on the neural patterning processes along the anterior-posterior or dorsal-ventral axis of hiPSC-derived cortical spheroids were explored. The human cortical spheroids derived from hiPSCs were treated with Wnt activator CHIR99021 (CHIR), Wnt inhibitor IWP4, and Notch inhibitor (N-[N-(3,5-difluorophenacetyl)-l-alanyl]-S-phenylglycine t-butyl ester [DAPT]) individually, or in combinations (CHIR + DAPT, IWP4 + DAPT). The results suggest that CHIR + DAPT can promote Notch signaling, similar or higher than CHIR alone, whereas IWP4 + DAPT reduces Notch activity compared to IWP4 alone. Also, CHIR + DAPT promoted hindbrain marker HOXB4 expression more consistently than CHIR alone, while IWP4 + DAPT promoted Olig2 expression, indicating the synergistic effects distinctly different from that of the individual small molecule. In addition, IWP4 simultaneously promoted dorsal and ventral identity. The patterned neural spheroids can be switched for astroglial differentiation using bone morphogenetic pro",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

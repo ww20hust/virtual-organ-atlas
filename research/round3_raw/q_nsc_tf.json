@@ -1,0 +1,190 @@
+{
+ "query": "transcription factor cascade neurogenesis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4399886291",
+   "doi": "https://doi.org/10.1016/j.cell.2024.05.048",
+   "title": "TERT activation targets DNA methylation and multiple aging hallmarks",
+   "year": 2024,
+   "cites": 122,
+   "journal": "Cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 86,
+   "is_retracted": false,
+   "authors": [
+    "Hong Seok Shim",
+    "Jonathan Iaconelli",
+    "Xiaoying Shang",
+    "Jiexi Li"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3202619192",
+   "doi": "https://doi.org/10.1016/j.phrs.2021.105932",
+   "title": "Hippocampal miR-206-3p participates in the pathogenesis of depression via regulating the expression of BDNF",
+   "year": 2021,
+   "cites": 105,
+   "journal": "Pharmacological Research",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 50,
+   "is_retracted": false,
+   "authors": [
+    "Wei Guan",
+    "Dawei Xu",
+    "Chun-Hui Ji",
+    "Chengniu Wang"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4399283822",
+   "doi": "https://doi.org/10.3390/cells13110966",
+   "title": "Photobiomodulation Therapy on Brain: Pioneering an Innovative Approach to Revolutionize Cognitive Dynamics",
+   "year": 2024,
+   "cites": 104,
+   "journal": "Cells",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 168,
+   "is_retracted": false,
+   "authors": [
+    "Tahsin Nairuz",
+    "Sangwoo-Cho",
+    "Jong-Ha Lee"
+   ],
+   "abstract": "Photobiomodulation (PBM) therapy on the brain employs red to near-infrared (NIR) light to treat various neurological and psychological disorders. The mechanism involves the activation of cytochrome c oxidase in the mitochondrial respiratory chain, thereby enhancing ATP synthesis. Additionally, light absorption by ion channels triggers the release of calcium ions, instigating the activation of transcription factors and subsequent gene expression. This cascade of events not only augments neuronal metabolic capacity but also orchestrates anti-oxidant, anti-inflammatory, and anti-apoptotic responses, fostering neurogenesis and synaptogenesis. It shows promise for treating conditions like dementia, stroke, brain trauma, Parkinson's disease, and depression, even enhancing cognitive functions in healthy individuals and eliciting growing interest within the medical community. However, delivering sufficient light to the brain through transcranial approaches poses a significant challenge due to its limited penetration into tissue, prompting an exploration of alternative delivery methods such as intracranial and intranasal approaches. This comprehensive review aims to explore the mechanisms through which PBM exerts its effects on the brain and provide a summary of notable preclinical investigations and clinical trials conducted on various brain disorders, highlighting PBM's potential as a therapeutic modality capable of effectively impeding disease progression within the organism-a task often elusive with conventional pharmacological interventions.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3185784360",
+   "doi": "https://doi.org/10.1038/s41592-021-01216-1",
+   "title": "A 4D single-cell protein atlas of transcription factors delineates spatiotemporal patterning during embryogenesis",
+   "year": 2021,
+   "cites": 87,
+   "journal": "Nature Methods",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 184,
+   "is_retracted": false,
+   "authors": [
+    "Xuehua Ma",
+    "Zhiguang Zhao",
+    "Long Xiao",
+    "Weina Xu"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3174806214",
+   "doi": "https://doi.org/10.3390/cells10071638",
+   "title": "Role of a Heat Shock Transcription Factor and the Major Heat Shock Protein Hsp70 in Memory Formation and Neuroprotection",
+   "year": 2021,
+   "cites": 85,
+   "journal": "Cells",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 194,
+   "is_retracted": false,
+   "authors": [
+    "Olga G. Zatsepina",
+    "Michael B. Evgen’ev",
+    "David G. Garbuz"
+   ],
+   "abstract": "Heat shock proteins (Hsps) represent the most evolutionarily ancient, conserved, and universal system for protecting cells and the whole body from various types of stress. Among Hsps, the group of proteins with a molecular weight of 70 kDa (Hsp70) plays a particularly important role. These proteins are molecular chaperones that restore the native conformation of partially denatured proteins after exposure to proteotoxic forms of stress and are critical for the folding and intracellular trafficking of de novo synthesized proteins under normal conditions. Hsp70s are expressed at high levels in the central nervous system (CNS) of various animals and protect neurons from various types of stress, including heat shock, hypoxia, and toxins. Numerous molecular and behavioral studies have indicated that Hsp70s expressed in the CNS are important for memory formation. These proteins contribute to the folding and transport of synaptic proteins, modulate signaling cascades associated with synaptic activation, and participate in mechanisms of neurotransmitter release. In addition, HSF1, a transcription factor that is activated under stress conditions and mediates Hsps transcription, is also involved in the transcription of genes encoding many synaptic proteins, whose levels are increased in neurons under stress and during memory formation. Thus, stress activates the molecular mechanisms of memory formation, thereby allowing animals to better remember and later avoid potentially dangerous stimuli. Finally, Hsp70 has significant protective potential in neurodegenerative diseases. Increasin",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3185761874",
+   "doi": "https://doi.org/10.1242/dev.186460",
+   "title": "Segmentation and patterning of the vertebrate hindbrain",
+   "year": 2021,
+   "cites": 76,
+   "journal": "Development",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 182,
+   "is_retracted": false,
+   "authors": [
+    "Robb K. Krumlauf",
+    "David G. Wilkinson"
+   ],
+   "abstract": "During early development, the hindbrain is sub-divided into rhombomeres that underlie the organisation of neurons and adjacent craniofacial tissues. A gene regulatory network of signals and transcription factors establish and pattern segments with a distinct anteroposterior identity. Initially, the borders of segmental gene expression are imprecise, but then become sharply defined, and specialised boundary cells form. In this Review, we summarise key aspects of the conserved regulatory cascade that underlies the formation of hindbrain segments. We describe how the pattern is sharpened and stabilised through the dynamic regulation of cell identity, acting in parallel with cell segregation. Finally, we discuss evidence that boundary cells have roles in local patterning, and act as a site of neurogenesis within the hindbrain.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W2999387404",
+   "doi": "https://doi.org/10.3390/ijms21020451",
+   "title": "Neurogenesis and Specification of Retinal Ganglion Cells",
+   "year": 2020,
+   "cites": 74,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 215,
+   "is_retracted": false,
+   "authors": [
+    "Kim Tuyen Nguyen-Ba-Charvet",
+    "Alexandra Rebsam"
+   ],
+   "abstract": "Across all species, retinal ganglion cells (RGCs) are the first retinal neurons generated during development, followed by the other retinal cell types. How are retinal progenitor cells (RPCs) able to produce these cell types in a specific and timely order? Here, we will review the different models of retinal neurogenesis proposed over the last decades as well as the extrinsic and intrinsic factors controlling it. We will then focus on the molecular mechanisms, especially the cascade of transcription factors that regulate, more specifically, RGC fate. We will also comment on the recent discovery that the ciliary marginal zone is a new stem cell niche in mice contributing to retinal neurogenesis, especially to the generation of ipsilateral RGCs. Furthermore, RGCs are composed of many different subtypes that are anatomically, physiologically, functionally, and molecularly defined. We will summarize the different classifications of RGC subtypes and will recapitulate the specification of some of them and describe how a genetic disease such as albinism affects neurogenesis, resulting in profound visual deficits.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4316494400",
+   "doi": "https://doi.org/10.1093/genetics/iyac184",
+   "title": "Drosophila postembryonic nervous system development: a model for the endocrine control of development",
+   "year": 2023,
+   "cites": 66,
+   "journal": "Genetics",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 217,
+   "is_retracted": false,
+   "authors": [
+    "James William Truman",
+    "Lynn M. Riddiford"
+   ],
+   "abstract": "During postembryonic life, hormones, including ecdysteroids, juvenile hormones, insulin-like peptides, and activin/TGFβ ligands act to transform the larval nervous system into an adult version, which is a fine-grained mosaic of recycled larval neurons and adult-specific neurons. Hormones provide both instructional signals that make cells competent to undergo developmental change and timing cues to evoke these changes across the nervous system. While touching on all the above hormones, our emphasis is on the ecdysteroids, ecdysone and 20-hydroxyecdysone (20E). These are the prime movers of insect molting and metamorphosis and are involved in all phases of nervous system development, including neurogenesis, pruning, arbor outgrowth, and cell death. Ecdysteroids appear as a series of steroid peaks that coordinate the larval molts and the different phases of metamorphosis. Each peak directs a stereotyped cascade of transcription factor expression. The cascade components then direct temporal programs of effector gene expression, but the latter vary markedly according to tissue and life stage. The neurons read the ecdysteroid titer through various isoforms of the ecdysone receptor, a nuclear hormone receptor. For example, at metamorphosis the pruning of larval neurons is mediated through the B isoforms, which have strong activation functions, whereas subsequent outgrowth is mediated through the A isoform through which ecdysteroids play a permissive role to allow local tissue interactions to direct outgrowth. The major circulating ecdysteroid can also change through development. D",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

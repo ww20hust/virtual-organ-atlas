@@ -1,0 +1,192 @@
+{
+ "query": "hepatocyte lipotoxicity ER stress reactive oxygen species",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4365513189",
+   "doi": "https://doi.org/10.3390/biology12040595",
+   "title": "From Non-Alcoholic Fatty Liver to Hepatocellular Carcinoma: A Story of (Mal)Adapted Mitochondria",
+   "year": 2023,
+   "cites": 38,
+   "journal": "Biology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 131,
+   "is_retracted": false,
+   "authors": [
+    "Ricardo Amorim",
+    "Carina C. Magalhães",
+    "Fernanda Borges",
+    "Paulo Jorge Oliveira"
+   ],
+   "abstract": "Non-alcoholic fatty liver disease (NAFLD) is a global pandemic affecting 25% of the world's population and is a serious health and economic concern worldwide. NAFLD is mainly the result of unhealthy dietary habits combined with sedentary lifestyle, although some genetic contributions to NAFLD have been documented. NAFLD is characterized by the excessive accumulation of triglycerides (TGs) in hepatocytes and encompasses a spectrum of chronic liver abnormalities, ranging from simple steatosis (NAFL) to steatohepatitis (NASH), significant liver fibrosis, cirrhosis, and hepatocellular carcinoma. Although the molecular mechanisms that cause the progression of steatosis to severe liver damage are not fully understood, metabolic-dysfunction-associated fatty liver disease is strong evidence that mitochondrial dysfunction plays a significant role in the development and progression of NAFLD. Mitochondria are highly dynamic organelles that undergo functional and structural adaptations to meet the metabolic requirements of the cell. Alterations in nutrient availability or cellular energy needs can modify mitochondria formation through biogenesis or the opposite processes of fission and fusion and fragmentation. In NAFL, simple steatosis can be seen as an adaptive response to storing lipotoxic free fatty acids (FFAs) as inert TGs due to chronic perturbation in lipid metabolism and lipotoxic insults. However, when liver hepatocytes' adaptive mechanisms are overburdened, lipotoxicity occurs, contributing to reactive oxygen species (ROS) formation, mitochondrial dysfunction, and endoplasmi",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4402601854",
+   "doi": "https://doi.org/10.1007/978-3-031-63657-8_18",
+   "title": "Nonalcoholic Fatty Liver Disease and Staging of Hepatic Fibrosis",
+   "year": 2024,
+   "cites": 35,
+   "journal": "Advances in experimental medicine and biology",
+   "source_type": "book series",
+   "type": "book-chapter",
+   "refs": 279,
+   "is_retracted": false,
+   "authors": [
+    "Atilla Engin"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4311532683",
+   "doi": "https://doi.org/10.1016/j.fct.2022.113554",
+   "title": "Luteolin ameliorates palmitate-induced lipotoxicity in hepatocytes by mediating endoplasmic reticulum stress and autophagy",
+   "year": 2022,
+   "cites": 30,
+   "journal": "Food and Chemical Toxicology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 79,
+   "is_retracted": false,
+   "authors": [
+    "Chun‐Yin Huang",
+    "Haw‐Wen Chen",
+    "Chia‐Wen Lo",
+    "Yu-Ru Wang"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4409377934",
+   "doi": "https://doi.org/10.1155/jfbc/6134296",
+   "title": "Curcumin‐Loaded Mesenchymal Stem Cell‐Derived Exosomes: A Potential Effective Strategy for NAFLD",
+   "year": 2025,
+   "cites": 8,
+   "journal": "Journal of Food Biochemistry",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 29,
+   "is_retracted": false,
+   "authors": [
+    "Ruixi Luo",
+    "Jing Zhang",
+    "Peng Chen",
+    "La Wang"
+   ],
+   "abstract": "The aim of this study was to construct curcumin‐loaded mesenchymal stem cell‐derived exosomes (Cur‐exos) and explore their effects on nonalcoholic fatty liver disease (NAFLD) models both in vitro and in vivo. Cur‐exos were prepared using three common drug‐loading techniques—incubation, sonication, and freeze–thaw cycles. Among these, Cur‐exos prepared via repeated freeze–thawing demonstrated higher encapsulation efficiency and drug‐loading rates than those produced by other methods. In vitro, Cur‐exos exhibited enhanced stability, were efficiently taken up by hepatocytes, and mitigated palmitic acid (PA)–induced lipotoxicity in HepG2 cells. Moreover, Cur‐exos significantly ameliorated liver damage in NAFLD model mice, reduced inflammation, decreased reactive oxygen species (ROS) levels, and mitigated endoplasmic reticulum (ER) stress. Additionally, Cur‐exos effectively regulated lipid metabolism disorders and improved impaired glucose tolerance. Overall, we demonstrate that, compared with free curcumin, Cur‐exos significantly improve curcumin stability and offer superior therapeutic effects in NAFLD mouse models. This study provides a novel approach for developing treatments for NAFLD.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4407330774",
+   "doi": "https://doi.org/10.1002/cbf.70057",
+   "title": "Protective Effect of Carvedilol Against Oxidative Stress Induced by Palmitic Acid in Primary Rat Hepatocytes",
+   "year": 2025,
+   "cites": 1,
+   "journal": "Cell Biochemistry and Function",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 50,
+   "is_retracted": false,
+   "authors": [
+    "Sandra Serna Salas",
+    "Turtushikh Damba",
+    "Manon Buist‐Homan",
+    "Han J. Moshage"
+   ],
+   "abstract": "Hepatocyte lipotoxicity (HL) is an important factor in the pathogenesis of Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD). It is defined as the detrimental effects of exposure to (excessive) amounts of toxic lipid species, leading to increased mitochondrial β-oxidation, oxidative stress (OxS), and organellar dysfunction. Carvedilol (CV) is a β-adrenergic blocker with antioxidant properties. To elucidate whether CV protects hepatocytes against lipotoxicity induced by palmitic acid (PA) by reducing OxS and endoplasmic reticulum (ER) stress. Primary rat hepatocytes (rHep) were used. Lipotoxicity was induced by PA (1 mmol/L). Cell damage was evaluated by Sytox Green staining. Mitochondrial generation of reactive oxygen species (mROS) was assessed by MitoSox. mRNA and protein expression were measured by qPCR and Western blot, respectively. Lipid accumulation was measured by Oil Red O staining and triglyceride (TG) content. PA induced cell death in > 80% of cells and increased mROS generation. PA increased mRNA expression of ER stress markers CHOP and sXBP1 and slightly increased lipid accumulation. Expression of the β-oxidation-related gene Cpt1a was increased. CV (10 µmol/L) significantly reduced PA-induced cell death to control levels (< 8% of total cells), and mROS generation and expression of the mitochondrial antioxidant enzymes Sod2 and Cat were increased by 40% by CV in the presence of PA. CV did not change the expression of ER stress markers. CV, added before PA, protects rHep against PA-induced cytotoxicity by reducing OxS and increasing the expression",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7160776539",
+   "doi": "https://doi.org/10.21608/aps.2025.408678.1242",
+   "title": "Multiple aspects of pathogenesis of non-alcoholic fatty liver disease and possible treatments",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Archives of Pharmaceutical Sciences Ain Shams University",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Sarah Elrashdy",
+    "Sayed Seif Eldin",
+    "Naglaa Mohamed El-Lakkany",
+    "Sara A. Wahdan"
+   ],
+   "abstract": "Nonalcoholic fatty liver disease (NAFLD) is an urgent health concern affecting a wide range of population. The increasing prevalence of NAFLD is attributed to the elevated rate of obesity and diabetes. It is characterized by accumulation of lipids in hepatocytes namely steatosis which may be complicated to non-alcoholic steatohepatitis (NASH), and to the more aggressive forms fibrosis, cirrhosis, and eventually hepatocellular carcinoma. NAFLD is the hepatic manifestation of the metabolic syndrome accompanied by increased body weight, type 2 diabetes mellitus (T2DM), and insulin resistance (IR). Different multiple hits participated in the pathogenesis of NAFLD as feeding habits, genetic and epigenetic factors, IR, denovolipogenesis (DNL), augmentation of inflammatory events, the stress exerted by the reactive oxygen species (ROS), endoplasmic reticulum (ER) stress, the impact of the environment surrondings, and gut dysbiosis. The defective liver capacity to digest excess fats give rise to lipotoxicity, deficiency of antioxidant defenses, generation of ROS, defects in mitochondrial functions, and inflammation. The documented treatments for NAFLD categorized into two possibilities which are pharmacological and non-pharmacological treatment. The latter involved lifestyle modifications as weight loss and exercise, surgery as laproscopic sleeve gastrectomy (LSG) and another type the Roux-en-Y gastric bypass, as well as fecal microbial transplantation. The pharmacological drugs included drugs targeting hepatic fat accumulation as inhibitors of sodium glucose co-transporter 2 (SGLT",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7225764691",
+   "doi": null,
+   "title": "2026-02-12",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+   "source_type": "repository",
+   "type": "dissertation",
+   "refs": 202,
+   "is_retracted": false,
+   "authors": [
+    "Laura Fàbrega"
+   ],
+   "abstract": "[eng] Metabolic-associated steatotic liver disease (MASLD) is the most prevalent liver disease worldwide, with a global prevalence of 25%. Its progression to more advanced stages, such as metabolic-associated steatohepatitis (MASH), is associated with a high incidence of hepatocellular carcinoma (HCC). This type of carcinoma is the most common liver cancer and ranks as the fourth leading cause of new cancer cases worldwide, the second leading cause of cancer-related death in men, and the sixth in women, with an approximate ratio of 4:1, which has been linked to a protective role of estrogens against HCC development. HCC carries a poor prognosis, with frequent recurrences and metastases. Despite significant improvements in MASH diagnosis and HCC treatment over the past 20 years, available biomarkers and therapies remain limited. Most studies indicate that men diagnosed at younger ages are more likely to present larger tumors, with higher rates of macrovascular invasion and extrahepatic dissemination, and consequently are more likely to undergo liver transplantation than women. During disease progression, chronic endoplasmic reticulum (ER) stress drives MASH progression to HCC. The ER maintains physical contacts with mitochondria through mitochondria-associated membranes (MAM), and both organelles exhibit functional crosstalk that is affected by changes in membrane composition. STARD1 and SAB (SH3BP5) are two proteins localized in the outer mitochondrial membrane (OMM), whose expression is induced by ER stress. SAB activation through phosphorylation by JNK, a stress-activated",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3215164611",
+   "doi": null,
+   "title": "Investigation of novel target proteins for preventing hepatic lipotoxicity",
+   "year": 2021,
+   "cites": 0,
+   "journal": "YUHSpace (Yonsei University Medical Library)",
+   "source_type": "repository",
+   "type": "dissertation",
+   "refs": 85,
+   "is_retracted": false,
+   "authors": [
+    "이다현"
+   ],
+   "abstract": "Saturated fatty acid (SFA)-induced lipotoxicity is caused by the accumulation of reactive oxygen species (ROS), which is associated with damaged mitochondria and endoplasmic reticulum (ER) stress. Moreover, lipotoxicity is a crucial pathogenic feature of nonalcoholic steatohepatitis (NASH). The KEAP1 (kelch like ECH associated protein 1)-NRF2 (nuclear factor, erythroid 2 like 2) pathway is a pivotal defense mechanism against lipotoxicity. SQSTM1/p62 has a cytoprotective role against lipotoxicity through activation of the noncanonical KEAP1-NRF2 pathway in hepatocytes. However, the underlying mechanisms and physiological relevance of this pathway have not been clearly defined. Autophagy is required for the clearance of protein aggregates or damaged mitochondria to maintain cellular metabolic homeostasis. ULK1 (unc-51 like autophagy activating kinase 1) is involved in the initiation of autophagy; however, its role in lipotoxicity-induced cell death in hepatocytes and mouse liver has not been elucidated. In Part 1, I found that ULK1 potentiates the interaction between KEAP1 and the autophagy receptor protein SQSTM1, thereby mediating NRF2 activation in a manner requiring SQSTM1-dependent autophagic KEAP1 degradation. Furthermore, ULK1 is required for the autophagic removal of damaged mitochondria (mitophagy) and to enhance binding between SQSTM1 and PINK1 (PTEN induced kinase 1), then has cytoprotective role against lipotoxicity. In Part 2, I demonstrated that NRF2-mediated induction of SQSTM1 activates the noncanonical KEAP1-NRF2 pathway under lipotoxic conditions. Furthermor",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 5.5 y",
+    "repository record"
+   ]
+  }
+ ]
+}

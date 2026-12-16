@@ -1,0 +1,194 @@
+{
+ "query": "bursting electrical activity pancreatic beta cells",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3136946714",
+   "doi": "https://doi.org/10.3389/fphys.2021.612233",
+   "title": "Assessing Different Temporal Scales of Calcium Dynamics in Networks of Beta Cell Populations",
+   "year": 2021,
+   "cites": 39,
+   "journal": "Frontiers in Physiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 129,
+   "is_retracted": false,
+   "authors": [
+    "Jan Zmazek",
+    "Maša Skelin Klemen",
+    "Rene Markovič",
+    "Jurij Dolenšek"
+   ],
+   "abstract": "Beta cells within the pancreatic islets of Langerhans respond to stimulation with coherent oscillations of membrane potential and intracellular calcium concentration that presumably drive the pulsatile exocytosis of insulin. Their rhythmic activity is multimodal, resulting from networked feedback interactions of various oscillatory subsystems, such as the glycolytic, mitochondrial, and electrical/calcium components. How these oscillatory modules interact and affect the collective cellular activity, which is a prerequisite for proper hormone release, is incompletely understood. In the present work, we combined advanced confocal Ca2+ imaging in fresh mouse pancreas tissue slices with time series analysis and network science approaches to unveil the glucose-dependent characteristics of different oscillatory components on both the intra- and inter-cellular level. Our results reveal an interrelationship between the metabolically driven low-frequency component and the electrically driven high-frequency component, with the latter exhibiting the highest bursting rates around the peaks of the slow component and the lowest around the nadirs. Moreover, the activity, as well as the average synchronicity of the fast component, considerably increased with increasing stimulatory glucose concentration, whereas the stimulation level did not affect any of these parameters in the slow component domain. Remarkably, in both dynamical components, the average correlation decreased similarly with intercellular distance, which implies that intercellular communication affects the synchronicity of bo",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4200106504",
+   "doi": "https://doi.org/10.3389/fphys.2021.781581",
+   "title": "Symbiosis of Electrical and Metabolic Oscillations in Pancreatic β-Cells",
+   "year": 2021,
+   "cites": 35,
+   "journal": "Frontiers in Physiology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 76,
+   "is_retracted": false,
+   "authors": [
+    "Isabella Marinelli",
+    "Patrick A. Fletcher",
+    "Arthur Sherman",
+    "Leslie S. Satin"
+   ],
+   "abstract": "Insulin is secreted in a pulsatile pattern, with important physiological ramifications. In pancreatic β-cells, which are the cells that synthesize insulin, insulin exocytosis is elicited by pulses of elevated intracellular Ca2+ initiated by bursts of electrical activity. In parallel with these electrical and Ca2+ oscillations are oscillations in metabolism, and the periods of all of these oscillatory processes are similar. A key question that remains unresolved is whether the electrical oscillations are responsible for the metabolic oscillations via the effects of Ca2+, or whether the metabolic oscillations are responsible for the electrical oscillations due to the effects of ATP on ATP-sensitive ion channels? Mathematical modeling is a useful tool for addressing this and related questions as modeling can aid in the design of well-focused experiments that can test the predictions of particular models and subsequently be used to improve the models in an iterative fashion. In this article, we discuss a recent mathematical model, the Integrated Oscillator Model (IOM), that was the product of many years of development. We use the model to demonstrate that the relationship between calcium and metabolism in beta cells is symbiotic: in some contexts, the electrical oscillations drive the metabolic oscillations, while in other contexts it is the opposite. We provide new insights regarding these results and illustrate that what might at first appear to be contradictory data are actually compatible when viewed holistically with the IOM.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3161603908",
+   "doi": "https://doi.org/10.1007/s11071-021-06514-z",
+   "title": "Geometric analysis of mixed-mode oscillations in a model of electrical activity in human beta-cells",
+   "year": 2021,
+   "cites": 31,
+   "journal": "Nonlinear Dynamics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 39,
+   "is_retracted": false,
+   "authors": [
+    "Simone Battaglin",
+    "Morten Gram Pedersen"
+   ],
+   "abstract": "Human pancreatic beta-cells may exhibit complex mixed-mode oscillatory electrical activity, which underlies insulin secretion. A recent biophysical model of human beta-cell electrophysiology can simulate such bursting behavior, but a mathematical understanding of the model’s dynamics is still lacking. Here we exploit time-scale separation to simplify the original model to a simpler three-dimensional model that retains the behavior of the original model and allows us to apply geometric singular perturbation theory to investigate the origin of mixed-mode oscillations. Changing a parameter modeling the maximal conductance of a potassium current, we find that the reduced model possesses a singular Hopf bifurcation that results in small-amplitude oscillations, which go through a period-doubling sequence and chaos until the birth of a large-scale return mechanism and bursting dynamics. The theory of folded node singularities provide insight into the bursting dynamics further away from the singular Hopf bifurcation and the eventual transition to simple spiking activity. Numerical simulations confirm that the insight obtained from the analysis of the reduced model can be lifted back to the original model.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4388851752",
+   "doi": "https://doi.org/10.1113/jp284982",
+   "title": "KATP channel activity and slow oscillations in pancreatic beta cells are regulated by mitochondrial ATP production",
+   "year": 2023,
+   "cites": 20,
+   "journal": "The Journal of Physiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 40,
+   "is_retracted": false,
+   "authors": [
+    "Jeremías Corradi",
+    "Benjamin M. Thompson",
+    "Patrick A. Fletcher",
+    "Richard Bertram"
+   ],
+   "abstract": "Pancreatic beta cells secrete insulin in response to plasma glucose. The ATP-sensitive potassium channel (KATP ) links glucose metabolism to islet electrical activity in these cells by responding to increased cytosolic [ATP]/[ADP]. It was recently proposed that pyruvate kinase (PK) in close proximity to beta cell KATP locally produces the ATP that inhibits KATP activity. This proposal was largely based on the observation that applying phosphoenolpyruvate (PEP) and ADP to the cytoplasmic side of excised inside-out patches inhibited KATP . To test the relative contributions of local vs. mitochondrial ATP production, we recorded KATP activity using mouse beta cells and INS-1 832/13 cells. In contrast to prior reports, we could not replicate inhibition of KATP activity by PEP + ADP. However, when the pH of the PEP solutions was not corrected for the addition of PEP, strong channel inhibition was observed as a result of the well-known action of protons to inhibit KATP . In cell-attached recordings, perifusing either a PK activator or an inhibitor had little or no effect on KATP channel closure by glucose, further suggesting that PK is not an important regulator of KATP . In contrast, addition of mitochondrial inhibitors robustly increased KATP activity. Finally, by measuring the [ATP]/[ADP] responses to imposed calcium oscillations in mouse beta cells, we found that oxidative phosphorylation could raise [ATP]/[ADP] even when ADP was at its nadir during the burst silent phase, in agreement with our mathematical model. These results indicate that ATP produced by mitochondrial oxid",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4388900788",
+   "doi": "https://doi.org/10.1103/physreve.108.054409",
+   "title": "Both electrical and metabolic coupling shape the collective multimodal activity and functional connectivity patterns in beta cell collectives: A computational model perspective",
+   "year": 2023,
+   "cites": 19,
+   "journal": "Physical review. E",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 85,
+   "is_retracted": false,
+   "authors": [
+    "Marko Šterk",
+    "Uroš Barać",
+    "Andraž Stožer",
+    "Marko Gosak"
+   ],
+   "abstract": "Pancreatic beta cells are coupled excitable oscillators that synchronize their activity via different communication pathways. Their oscillatory activity manifests itself on multiple timescales and consists of bursting electrical activity, subsequent oscillations in the intracellular Ca^{2+}, as well as oscillations in metabolism and exocytosis. The coordination of the intricate activity on the multicellular level plays a key role in the regulation of physiological pulsatile insulin secretion and is incompletely understood. In this paper, we investigate theoretically the principles that give rise to the synchronized activity of beta cell populations by building up a phenomenological multicellular model that incorporates the basic features of beta cell dynamics. Specifically, the model is composed of coupled slow and fast oscillatory units that reflect metabolic processes and electrical activity, respectively. Using a realistic description of the intercellular interactions, we study how the combination of electrical and metabolic coupling generates collective rhythmicity and shapes functional beta cell networks. It turns out that while electrical coupling solely can synchronize the responses, the addition of metabolic interactions further enhances coordination, the spatial range of interactions increases the number of connections in the functional beta cell networks, and ensures a better consistency with experimental findings. Moreover, our computational results provide additional insights into the relationship between beta cell heterogeneity, their activity profiles, and fun",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4307850722",
+   "doi": "https://doi.org/10.1016/j.mbs.2022.108927",
+   "title": "Machine learning provides insight into models of heterogeneous electrical activity in human beta-cells",
+   "year": 2022,
+   "cites": 7,
+   "journal": "Mathematical Biosciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 59,
+   "is_retracted": false,
+   "authors": [
+    "Daniele Andrean",
+    "Morten Gram Pedersen"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4400187896",
+   "doi": "https://doi.org/10.1109/tcsi.2024.3412732",
+   "title": "Local Activity Principle: Cause of Insulin Secretion by Pancreatic β-cells",
+   "year": 2024,
+   "cites": 6,
+   "journal": "IEEE Transactions on Circuits and Systems I Regular Papers",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 40,
+   "is_retracted": false,
+   "authors": [
+    "Maheshwar Pd. Sah",
+    "Alon Ascoli",
+    "Ronald Tetzlaff",
+    "Vetriveeran Rajamani"
+   ],
+   "abstract": "This paper investigates the essential role of local activity theorem in pancreatic$\\beta $-cells in the process of insulin secretion. It is shown that the ion channels in$\\beta $-cells distributed over the pancreas are in fact generic memristors from the perspective of electrical circuit theory. Through our comprehensive analyses and extensive simulations from the Chay-Keizer Pancreatic$\\beta $-model, Phantom Bursting Model (PBM)-I and PBM-II, this paper rigorously provides an ambient proof that the secretion and release of the insulin in the form of bursting or action potential are possible only when it satisfies the condition of local activity theorem. The local activity principle is analyzed by the small signal admittance function, pole zero diagram, and edge of chaos theorem. It is shown that the external stimulus or cell parameters chosen within the subset of the locally domain regime where the negative real part of the admittance function and the positive real part of the zeros (equivalent to the Eigen values) lead to the generation of complicated electrical signals in pancreatic$\\beta $-cells. The examples presented in this paper demonstrate the local activity theorem is a novel and efficient tool for testing whether the secretion of insulin by pancreatic$\\beta $-cells are possible or not. It follows from our in-depth analysis that the local activity is essential for the synthesis, secretion, and release of insulin by pancreatic$\\beta $-cells. This principle serves as a critical condition, highlighting the intrinsic role of cellular dynamics in insulin regulation and",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4309404854",
+   "doi": "https://doi.org/10.1016/j.chaos.2022.112857",
+   "title": "Dynamical behavior of pancreatic β cells with memductance flux coupling: Considering nodal properties and wave propagation in the excitable media",
+   "year": 2022,
+   "cites": 4,
+   "journal": "Chaos Solitons & Fractals",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 27,
+   "is_retracted": false,
+   "authors": [
+    "Karthikeyan Rajgopal",
+    "Anitha Karthikeyan",
+    "Varun Raj"
+   ],
+   "abstract": "",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

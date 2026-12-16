@@ -1,0 +1,77 @@
+{
+ "query": "RyR2 calcium leak SERCA catecholaminergic polymorphic ventricular tachycardia",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4383556496",
+   "doi": "https://doi.org/10.1016/j.bjae.2023.05.004",
+   "title": "Cardiac muscle physiology",
+   "year": 2023,
+   "cites": 15,
+   "journal": "BJA Education",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 32,
+   "is_retracted": false,
+   "authors": [
+    "Peter Szedlak",
+    "Derek S. Steele",
+    "Philip Morgan Hopkins"
+   ],
+   "abstract": "Learning objectivesBy reading this article, you should be able to:•Recall the principal ion channels and currents involved in the cardiac action potential.•Describe the mechanisms underlying excitation-contraction coupling.•Relate the structure of myofilaments to their function in health and disease.•Discuss the metabolic pathways that provide energy for cardiac muscle contraction. Key points•Resting membrane potential arises from ionic concentration gradients across the cell membrane coupled with varying membrane permeability to each ion. Potassium concentration has dominant influence because of its high membrane permeability.•The characteristic shape of the cardiac action potential is a result of distinct sodium, calcium and potassium channels. Genetic variants affecting these channels have been linked to numerous congenital arrhythmia syndromes.•Type 2 ryanodine receptor plays a central role in calcium-induced calcium release and the activation of excitation-contraction coupling.•Abnormalities in cellular calcium handling and myofilament structure have been identified as important underlying mechanisms in cardiomyopathies and heart failure.•An understanding of metabolic remodelling and cellular energetics in heart failure may provide future therapeutic options. By reading this article, you should be able to:•Recall the principal ion channels and currents involved in the cardiac action potential.•Describe the mechanisms underlying excitation-contraction coupling.•Relate the structure of myofilaments to their function in health and disease.•Discuss the metabolic pathways t",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7162328214",
+   "doi": "https://doi.org/10.1016/j.acvd.2026.03.098",
+   "title": "The CPVT-associated R169Q RyR2 mutation increases ventricular arrhythmogenesis by enhancing RyR2 channel opening at low cytosolic calcium concentrations",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Archives of cardiovascular diseases",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Célia Oughlis",
+    "Garance E. Gérard",
+    "Romain Perrier",
+    "Jean‐Pierre Bénitah"
+   ],
+   "abstract": "",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4398760383",
+   "doi": "https://doi.org/10.1093/cvr/cvae108",
+   "title": "Phosphodiesterase-mediated modulation of subcellular cAMP levels to reduce heart failure",
+   "year": 2024,
+   "cites": 1,
+   "journal": "Cardiovascular Research",
+   "source_type": "journal",
+   "type": "editorial",
+   "refs": 12,
+   "is_retracted": false,
+   "authors": [
+    "Maurizio Forte",
+    "Giacomo Frati",
+    "Sebastiano Sciarretta"
+   ],
+   "abstract": "This editorial refers to ‘Gene therapy with phosphodiesterases 2A and 4B ameliorates heart failure and arrhythmias by improving subcellular cAMP compartmentation’, by N. Pavlaki et al., https://doi.org/10.1093/cvr/cvae094. Heart failure (HF) still represents a major health concern, also due to a not complete characterization of the molecular mechanisms underlying the disease progression. Despite recent advancements in therapeutic strategies, which include the use of angiotensin receptor neprilysin inhibitors (ARNi), sodium-glucose cotransporter-2 (SGLT2) inhibitors, or soluble guanylate cyclase stimulators (sGC), the prognosis of HF remains poor, still showing a high mortality.1 Chronic stimulation of beta-adrenergic receptors (β-ARs) represents a hallmark of patients with HF. While acute activation of β-ARs exerts physiological ionotropic and chronotropic responses preserving cardiac function, a sustained activation causes β-ARs desensitization and generates detrimental effects inducing adverse cardiac remodelling, arrhythmias, and hypertrophy of cardiomyocytes. Once activated by catecholamines, β-ARs exert their biological effects through adenylyl cyclase (AC)-mediated cyclic adenosine monophosphate (cAMP) synthesis, which activates protein kinase A (PKA) and Epac (exchange protein directly activated by cAMP).2 PKA phosphorylates different substrates involved in cardiac excitation–contraction coupling such as L-type Ca2+ channels, ryanodine receptors (RyR2s), and sarcoplasmic/endoplasmic reticulum calcium ATPase (SERCA).2 Deregulated RyR2 phosphorylation and activation in",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 2.5 y"
+   ]
+  }
+ ]
+}

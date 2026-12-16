@@ -9,20 +9,20 @@
   "n_test": 540
  },
  "evolved": {
-  "score": 0.8720701375887259,
-  "r2": 0.8720701375887259,
-  "rmse": 0.20496042697576577,
-  "mae": 0.12043997134197873,
+  "score": 0.8720516356827891,
+  "r2": 0.8720516356827891,
+  "rmse": 0.20497524768051958,
+  "mae": 0.12042835980306758,
   "n_genes": 4,
-  "origin": "gen101:verifier_sweep:M-cell x I_Kr share"
+  "origin": "gen66:verifier_sweep:M-cell x I_Kr share"
  },
  "gate": {
-  "delta_mean": 0.025804070862011315,
-  "delta_median": 0.0025483198028912993,
-  "ci_low": 0.014980765983745203,
-  "ci_high": 0.038904903984006534,
+  "delta_mean": 0.025797995326409185,
+  "delta_median": 0.0025228196558631875,
+  "ci_low": 0.01500854711111321,
+  "ci_high": 0.03884824297427771,
   "p_one_sided": 0.0,
-  "frac_improved": 0.6722222222222223,
+  "frac_improved": 0.6703703703703704,
   "significant": true,
   "n": 540
  },

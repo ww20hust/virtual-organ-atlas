@@ -1,0 +1,184 @@
+{
+ "query": "merotelic attachment aneuploidy",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4225298439",
+   "doi": "https://doi.org/10.3390/cells11091531",
+   "title": "Polar Chromosomes—Challenges of a Risky Path",
+   "year": 2022,
+   "cites": 22,
+   "journal": "Cells",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 227,
+   "is_retracted": false,
+   "authors": [
+    "Kruno Vukušić",
+    "Iva M. Tolić"
+   ],
+   "abstract": "The process of chromosome congression and alignment is at the core of mitotic fidelity. In this review, we discuss distinct spatial routes that the chromosomes take to align during prometaphase, which are characterized by distinct biomolecular requirements. Peripheral polar chromosomes are an intriguing case as their alignment depends on the activity of kinetochore motors, polar ejection forces, and a transition from lateral to end-on attachments to microtubules, all of which can result in the delayed alignment of these chromosomes. Due to their undesirable position close to and often behind the spindle pole, these chromosomes may be particularly prone to the formation of erroneous kinetochore-microtubule interactions, such as merotelic attachments. To prevent such errors, the cell employs intricate mechanisms to preposition the spindle poles with respect to chromosomes, ensure the formation of end-on attachments in restricted spindle regions, repair faulty attachments by error correction mechanisms, and delay segregation by the spindle assembly checkpoint. Despite this protective machinery, there are several ways in which polar chromosomes can fail in alignment, mis-segregate, and lead to aneuploidy. In agreement with this, polar chromosomes are present in certain tumors and may even be involved in the process of tumorigenesis.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4384664128",
+   "doi": "https://doi.org/10.1007/s10577-023-09727-7",
+   "title": "Twenty years of merotelic kinetochore attachments: a historical perspective",
+   "year": 2023,
+   "cites": 15,
+   "journal": "Chromosome Research",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 144,
+   "is_retracted": false,
+   "authors": [
+    "Daniela Cimini"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3195664672",
+   "doi": "https://doi.org/10.1007/s10577-021-09669-y",
+   "title": "Computer simulation of merotelic kinetochore-microtubule attachments: corona size is more important than other cell parameters",
+   "year": 2021,
+   "cites": 3,
+   "journal": "Chromosome Research",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 47,
+   "is_retracted": false,
+   "authors": [
+    "Maxim A. Krivov",
+    "Fazoil I. Ataullakhanov",
+    "Pavel S. Ivanov"
+   ],
+   "abstract": "",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3045412805",
+   "doi": "https://doi.org/10.1007/978-3-030-54568-0_15",
+   "title": "Evaluation of the Effect of Cell Parameters on the Number of Microtubule Merotelic Attachments in Metaphase Using a Three-Dimensional Computer Model",
+   "year": 2020,
+   "cites": 2,
+   "journal": "Advances in intelligent systems and computing",
+   "source_type": "book series",
+   "type": "conference-paper",
+   "refs": 20,
+   "is_retracted": false,
+   "authors": [
+    "Maxim A. Krivov",
+    "Fazoil I. Ataullakhanov",
+    "Pavel S. Ivanov"
+   ],
+   "abstract": "",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 6.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4403501256",
+   "doi": "https://doi.org/10.1093/jmcb/mjae045",
+   "title": "Aurora B/AIR-2 regulates sister centromere resolution and CENP-A/HCP-3 organization to prevent merotelic attachments",
+   "year": 2024,
+   "cites": 1,
+   "journal": "Journal of Molecular Cell Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 61,
+   "is_retracted": false,
+   "authors": [
+    "Yue Wang",
+    "Charmaine Yan Yu Wong",
+    "Karen Wing Yee Yuen"
+   ],
+   "abstract": "During cell division, the accurate capture of sister kinetochores that are built on the centromeres of chromosomes by microtubules emanating from opposite spindle poles governs faithful chromosome segregation. To ensure sister chromatids separate correctly, sister centromeres undergo resolution to achieve bipolar orientation prior to microtubule attachments. Failure of centromere resolution increases the frequency of merotelic attachments, with microtubules from opposite poles attaching to the same sister kinetochore, causing lagging chromosome, aneuploidy, and even cancer progression. The Aurora B-mediated tension-sensing machinery to correct erroneous kinetochore-microtubule attachments has been well studied. However, preventative mechanisms to avoid merotelic attachments that occur in the earlier mitotic stage are poorly understood. In this study, we found that inactivation of mitotic kinase Aurora B/AIR-2 increases merotelic attachments in Caenorhabditis elegans. On one hand, Aurora B/AIR-2-deficient cells exhibit a delay in the occurrence of centromere resolution and a disruption in targeting condensin II components to chromatin. On the other hand, loss of Aurora B/AIR-2 results in an increased localization of centromeric proteins CENP-A/HCP-3 and M18BP1/KNL-2 as well as the kinetochore protein MIS-12 on chromatin, which may generate ectopic kinetochores causing erroneous attachments. To conclude, this study elucidated that Aurora B/AIR-2 regulates sister centromere resolution and CENP-A/HCP-3 deposition to actively prevent merotely and chromosome instability in cells.",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 2.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3113052354",
+   "doi": "https://doi.org/10.1093/neuonc/noaa215.084",
+   "title": "KINETOCHORE MISREGULATION IN GLIOBLASTOMA AND OTHER CANCERS",
+   "year": 2020,
+   "cites": 1,
+   "journal": "Neuro-Oncology",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Jake Herman",
+    "Jun Zhu",
+    "Jennifer G. DeLuca",
+    "Patrick J. Paddison"
+   ],
+   "abstract": "Aneuploidy is a hallmark of most late stage cancers and contributes to tumor cell evolution, invasiveness, therapy resistance, and recurrence. A major cause of aneuploidy is lagging anaphase chromosomes that have merotelic kinetochore (KT) attachments in mitosis. In this scenario, a KT (i.e., the proteinaceous structure assembled onto centromeres in mitosis) is bound to microtubules (MTs) emanating from both spindle poles, causing chromosome mis-segregation. “Background” chromosome missegregation likely contributes to the initiation of multiple cancers, including glioblastoma (GBM), where chr 7 gain and chr 10 loss are early events. However, we have found that in GBM and transformed cells activation of the RAS signaling pathway significantly increases lagging anaphase chromosomes, and, as a result, aneuploidy and tumor heterogeneity. However, the underlying mechanism of RAS-induced chromosome instability has remained elusive. Here we present one possible cause: MAPK-driven KT stress. The hallmarks of KT stress include chronic KT-MT attachment instability in mitosis, dramatic changes in KT morphology, and increases in merotelic KT attachments and chromosome segregation errors. KT stress is lethal to cancer cells. However, stressed cells survive by relying on BUB1B/BubR1 activity to strengthen KT-MT attachments. We first observed KT stress in GBM patient isolates, where ~60–70% display its hallmarks. We subsequently found that RAS or MEK activity is sufficient to induce KT stress in both CNS and non-CNS derived cell types. We propose that KT stress is caused by aberrant mitot",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 6.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7126825964",
+   "doi": null,
+   "title": "Exploring the role of nuclear transport and chromatin state in micronucleus stability",
+   "year": 2024,
+   "cites": 0,
+   "journal": "ResearchWorks at the University of Washington (University of Washington)",
+   "source_type": "repository",
+   "type": "dissertation",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Molly G. Zych"
+   ],
+   "abstract": "Micronuclei (MN) form when missegregated chromatin recruits its own nuclear envelope after mitosis. MN are byproducts of genome instability, are defective in performing most nuclear functions, and cause further aneuploidy and DNA damage. MN are unstable and their rupture can activate immune signaling and metastatic pathways, contributing to cancer progression. Many studies have identified mechanisms that contribute to MN rupture. Defects in nuclear envelope protein recruitment lead to rupture and are influenced by spindle position or chromosome identity. Chromosome size influences MN stability through lamin B1 and nuclear pore complex recruitment, while gene density influences stability through lamina organization, though the mechanism behind this is not known. While most nuclear functions are altered in MN, it’s still not well understood how or if these erroneous functions also contribute to MN rupture. In this work, I first investigate how gene density influences the stability of small MN, MN containing short chromosomes, in Chapter 2. I find that histone modifications are influential on small MN rupture, where heterochromatin contributes to lamina gaps and instability. This occurs through nuclear growth, which is largely influenced by nuclear transport and recruitment of RCC1, a RanGEF. Euchromatic MN, which are stable, are especially depleted for RCC1, whereas heterochromatic MN have higher RCC1 recruitment. In addition to this defect in small MN, I identify growth as a new contributor to MN rupture and find that all MN have an export defect that leads to growth, lamina",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 2.5 y",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4308468585",
+   "doi": "https://doi.org/10.7554/elife.83287.sa1",
+   "title": "Decision letter: Augmin prevents merotelic attachments by promoting proper arrangement of bridging and kinetochore fibers",
+   "year": 2022,
+   "cites": 0,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "peer-review",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [],
+   "abstract": "Article Figures and data Abstract Editor's evaluation Introduction Results Discussion Materials and methods Data availability References Decision letter Author response Article and author information Metrics Abstract The human mitotic spindle is made of microtubules nucleated at centrosomes, at kinetochores, and from pre-existing microtubules by the augmin complex. However, it is unknown how the augmin-mediated nucleation affects distinct microtubule classes and thereby mitotic fidelity. Here, we use superresolution microscopy to analyze the previously indistinguishable microtubule arrangements within the crowded metaphase plate area and demonstrate that augmin is vital for the formation of uniformly arranged parallel units consisting of sister kinetochore fibers connected by a bridging fiber. This ordered geometry helps both prevent and resolve merotelic attachments. Whereas augmin-nucleated bridging fibers prevent merotelic attachments by creating a nearly parallel and highly bundled microtubule arrangement unfavorable for creating additional attachments, augmin-nucleated k-fibers produce robust force required to resolve errors during anaphase. STED microscopy revealed that bridging fibers were impaired twice as much as k-fibers following augmin depletion. The complete absence of bridging fibers from a significant portion of kinetochore pairs, especially in the inner part of the spindle, resulted in the specific reduction of the interkinetochore distance. Taken together, we propose a model where augmin promotes mitotic fidelity by generating assemblies consisting of bridg",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 4.5 y"
+   ]
+  }
+ ]
+}

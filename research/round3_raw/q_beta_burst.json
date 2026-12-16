@@ -1,0 +1,28 @@
+{
+ "query": "beta cell electrical activity bursting calcium insulin secretion",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4402325931",
+   "doi": "https://doi.org/10.7302/23754",
+   "title": "The Relationship Between Metabolism and Calcium in Producing Islet Pulsatility",
+   "year": 2024,
+   "cites": 0,
+   "journal": "Deep Blue (University of Michigan)",
+   "source_type": "repository",
+   "type": "dissertation",
+   "refs": 248,
+   "is_retracted": false,
+   "authors": [
+    "Benjamin M. Thompson"
+   ],
+   "abstract": "Type 2 diabetes mellitus (T2DM) is characterized by impaired pancreatic beta cell function and insulin resistance. Insulin is secreted from beta cells in response to elevated blood glucose in a pulsatile fashion with periods of 3-5 minutes and this pulsatility is impaired in T2DM. Mathematical models have been employed to explain how the pulses are generated. The Integrated Oscillator Model (IOM) consists of electrical and metabolic oscillators that communicate through feedback loops. In the IOM, Ca2+ regulates glycolytic efflux by stimulating pyruvate dehydrogenase (PDH), resulting in increased ATP production. Simultaneously, Ca2+ facilitates ATP hydrolysis by activation of Ca2+-ATPases. Thus, oscillations in cytosolic Ca2+ produces oscillations in ATP/ADP which then act on K(ATP) conductance to change islet membrane potential. The goal of this dissertation is to understand how interactions between metabolism and calcium mediate pulsatile insulin secretion and how both acute and chronic forms of glucose regulation exist and operate via different mechanisms. We first tested the hypothesis that chronic glucose exposure not only closes K(ATP) channels but induces a shift in islet glucose sensitivity by regulating the number of K(ATP) channels resident in the plasma membrane. We found that islets exposed to high glucose during overnight culture became more sensitive to acute glucose, as evidenced by a shift in the threshold where bursting was observed; exposure to diazoxide (Dz) overnight produced this same shift. High glucose and secreted insulin shifted the threshold towards",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 2.5 y",
+    "repository record"
+   ]
+  }
+ ]
+}

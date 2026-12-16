@@ -55,6 +55,9 @@ class RSIConfig:
     verify_scan_every: int = 1       # round 2: every K generations run a verifier-guided sweep over ALL inactive genes
                                      #          (accept the single best CV-improving addition) and a pruning pass
     ridge_grid: tuple = (1e-3, 1e-2, 1e-1)   # ridge chosen per structure by inner CV (verifier-tuned regularisation)
+    cv_repeats: int = 1              # round 3: repeated k-fold CV on the calibration pool (different fold seeds);
+                                     #          averaged over repeats to stabilise structure selection
+    conformal_level: float = 0.90    # round 3: split/cross-conformal interval level on calibration out-of-fold residuals
 
 
 def _bucket_metric(task, y, p):
@@ -173,15 +176,20 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
     Q = twin.q
 
     use_cv = bool(cfg.cv_folds and cfg.cv_folds > 1)
+    _repeats = 1
+    _folds = []
     if use_cv:
         # Verifier = k-fold cross-validation on calibration data (train + dev).  Weights are
         # always closed-form ridge/logistic refits inside each fold, so selection is at the
         # level of architecture genes and cannot exploit noise in a single 15 % dev split.
         X_cal = np.vstack([X_tr, X_dev]); y_cal = np.concatenate([y_tr, y_dev])
         sw_cal = np.concatenate([sw, sw]) if sw is not None else None
-        _fold_id = np.arange(len(X_cal)) % cfg.cv_folds
-        np.random.default_rng(cfg.seed + 17).shuffle(_fold_id)
-        _folds = [(np.where(_fold_id != f)[0], np.where(_fold_id == f)[0]) for f in range(cfg.cv_folds)]
+        _repeats = max(1, int(cfg.cv_repeats))
+        _folds = []
+        for _r in range(_repeats):
+            _fold_id = np.arange(len(X_cal)) % cfg.cv_folds
+            np.random.default_rng(cfg.seed + 17 + 101 * _r).shuffle(_fold_id)
+            _folds += [(np.where(_fold_id != f)[0], np.where(_fold_id == f)[0]) for f in range(cfg.cv_folds)]
         _cv_cache = {}
 
         _ridge_log = {}
@@ -530,6 +538,33 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
                                       "baseline_r2": float(r2_score(y_te[m], mean_0[m])),
                                       "evolved_r2": float(r2_score(y_te[m], mean_b[m]))}
 
+    # ---- round-3 cross-conformal intervals: out-of-fold residuals on the calibration
+    # pool give a distribution-free |residual| quantile q; the held-out test coverage is
+    # then measured honestly (no test data used to compute q).
+    conformal = {}
+    if task == "regression":
+        try:
+            res_oof = np.empty(len(y_cal))
+            for tr_i, va_i in _folds:
+                th_f = twin.fit_closed_form(best["genes"], X_cal[tr_i], y_cal[tr_i],
+                                            ridge=ridge_for(best["genes"]),
+                                            weights=(sw_cal[tr_i] if sw_cal is not None else None))
+                res_oof[va_i] = np.asarray(twin.predict(th_f, best["genes"], X_cal[va_i])) - y_cal[va_i]
+            # average residuals over repeats (each point appears _repeats times)
+            n_cal = len(y_cal)
+            res_avg = res_oof.reshape(_repeats, n_cal).mean(axis=0) if len(res_oof) == _repeats * n_cal else res_oof[:n_cal]
+            a = np.abs(res_avg)
+            n_r = len(a)
+            k_q = int(np.ceil((n_r + 1) * cfg.conformal_level)) / n_r
+            q_hat = float(np.quantile(a, min(1.0, k_q), method="higher"))
+            cov_test = float(np.mean(np.abs(y_te - mean_b) <= q_hat))
+            cov_cal = float(np.mean(a <= q_hat))
+            conformal = {"level": float(cfg.conformal_level), "q_hat": q_hat,
+                         "coverage_calibration_oof": cov_cal, "coverage_test": cov_test,
+                         "mean_width": float(2.0 * q_hat), "method": "cross-conformal (repeated out-of-fold residuals)"}
+        except Exception as e:  # noqa
+            conformal = {"error": str(e)}
+
     # calibration diagnostics on test
     cal = {}
     if task == "classification":
@@ -547,12 +582,13 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
         "baseline_dev": ({"score": float(verify_score(theta0, genes0)), "r2": float(verify_score(theta0, genes0))}
                          if use_cv else twin.score(theta0, genes0, X_dev, y_dev)),
         "verifier": {"type": "kfold_cv" if use_cv else "dev_split", "folds": int(cfg.cv_folds) if use_cv else 1,
+                     "repeats": int(max(1, cfg.cv_repeats)) if use_cv else 1,
                      "n_calibration": int(len(X_tr) + (len(X_dev) if use_cv else 0))},
         "evolved": {**evo_metrics, "n_genes": twin.complexity(best["genes"]), "origin": best["origin"]},
         "gate": gate, "tier": tier, "improved": improved,
         "probes": {"permutation_pass_rate": float(perm_rate), "permutation_n": cfg.permutation_probe,
                    "leakage_delta": float(leak_delta), "leakage_flag": leak_flag},
-        "calibration": cal, "slices": slices,
+        "calibration": cal, "conformal": conformal, "slices": slices,
         "history": gen_log,
         "milestones": milestones,
         "architecture": {

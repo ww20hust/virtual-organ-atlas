@@ -1,0 +1,198 @@
+{
+ "query": "bleomycin pulmonary fibrosis model",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3009979587",
+   "doi": "https://doi.org/10.1038/s41467-020-14344-7",
+   "title": "Inhalation of lung spheroid cell secretome and exosomes promotes lung repair in pulmonary fibrosis",
+   "year": 2020,
+   "cites": 455,
+   "journal": "Nature Communications",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 59,
+   "is_retracted": false,
+   "authors": [
+    "Phuong‐Uyen Dinh",
+    "Dipti Paudel",
+    "Hayden N. Brochu",
+    "Kristen D. Popowski"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a fatal and incurable form of interstitial lung disease in which persistent injury results in scar tissue formation. As fibrosis thickens, the lung tissue loses the ability to facilitate gas exchange and provide cells with needed oxygen. Currently, IPF has few treatment options and no effective therapies, aside from lung transplant. Here we present a series of studies utilizing lung spheroid cell-secretome (LSC-Sec) and exosomes (LSC-Exo) by inhalation to treat different models of lung injury and fibrosis. Analysis reveals that LSC-Sec and LSC-Exo treatments could attenuate and resolve bleomycin- and silica-induced fibrosis by reestablishing normal alveolar structure and decreasing both collagen accumulation and myofibroblast proliferation. Additionally, LSC-Sec and LSC-Exo exhibit superior therapeutic benefits than their counterparts derived from mesenchymal stem cells in some measures. We showed that an inhalation treatment of secretome and exosome exhibited therapeutic potential for lung regeneration in two experimental models of pulmonary fibrosis.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4306751663",
+   "doi": "https://doi.org/10.1016/j.redox.2022.102509",
+   "title": "Inhibition of ferroptosis and iron accumulation alleviates pulmonary fibrosis in a bleomycin model",
+   "year": 2022,
+   "cites": 306,
+   "journal": "Redox Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 92,
+   "is_retracted": false,
+   "authors": [
+    "Zhuo Pei",
+    "Yifei Qin",
+    "Xianghui Fu",
+    "Fengfan Yang"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a chronic progressive disease characterized by excessive proliferation of fibroblasts and excessive accumulation of extracellular matrix (ECM). Ferroptosis is a novel form of cell death characterized by the lethal accumulation of iron and lipid peroxidation, which is associated with many diseases. Our study addressed the potential role played by ferroptosis and iron accumulation in the progression of pulmonary fibrosis. We found that the inducers of pulmonary fibrosis and injury, namely, bleomycin (BLM) and lipopolysaccharide (LPS), induced ferroptosis of lung epithelial cells. Both the ferroptosis inhibitor liproxstatin-1 (Lip-1) and the iron chelator deferoxamine (DFO) alleviated the symptoms of pulmonary fibrosis induced by bleomycin or LPS. TGF-β stimulation upregulated the expression of transferrin receptor protein 1 (TFRC) in the human lung fibroblast cell line (MRC-5) and mouse primary lung fibroblasts, resulting in increased intracellular Fe2+, which promoted the transformation of fibroblasts into myofibroblasts. Mechanistically, TGF-β enhanced the expression and nuclear localization of the transcriptional coactivator tafazzin (TAZ), which combined with the transcription factor TEA domain protein (TEAD)-4 to promote the transcription of TFRC. In addition, elevated Fe2+ failed to induce the ferroptosis of fibroblasts, which might be related to the regulation of iron export and lipid metabolism. Finally, we specifically knocked out TFRC expression in fibroblasts in mice, and compared with those in the control mice, the symptoms o",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3026647502",
+   "doi": "https://doi.org/10.1186/s10020-020-00173-3",
+   "title": "Pirfenidone alleviates pulmonary fibrosis in vitro and in vivo through regulating Wnt/GSK-3β/β-catenin and TGF-β1/Smad2/3 signaling pathways",
+   "year": 2020,
+   "cites": 236,
+   "journal": "Molecular Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 32,
+   "is_retracted": false,
+   "authors": [
+    "Qun Lv",
+    "Jianjun Wang",
+    "Changqing Xu",
+    "Xuqing Huang"
+   ],
+   "abstract": "BACKGROUND: Pirfenidone (PFD) is effective for pulmonary fibrosis (PF), but its action mechanism has not been fully explained. This study explored the signaling pathways involved in anti-fibrosis role of PFD, thus laying a foundation for clinical application. METHODS: Pulmonary fibrosis mice models were constructed by bleomycin (BLM), and TGF-β1 was used to treat human fetal lung fibroblasts (HLFs). Then, PFD was added into treated mice and cells alone or in combination with β-catenin vector. The pathological changes, inflammatory factors levels, and Collagen I levels in mice lung tissues were assessed, as well as the activity of HLFs was measured. Levels of indices related to extracellular matrix, epithelial-mesenchymal transition (EMT), Wnt/GSK-3β/β-catenin and TGF-β1/Smad2/3 signaling pathways were determined in tissues or cells. RESULTS: After treatment with BLM, the inflammatory reaction and extracellular matrix deposition in mice lung tissues were serious, which were alleviated by PFD and aggravated by the addition of β-catenin. In HLFs, PFD reduced the activity of HLFs induced by TGF-β1, inhibited levels of vimentin and N-cadherin and promoted levels of E-cadherin, whereas β-catenin produced the opposite effects to PFD. In both tissues and cells, Wnt/GSK-3β/β-catenin and TGF-β1/Smad2/3 signaling pathways were activated, which could be suppressed by PFD. CONCLUSIONS: PFD alleviated pulmonary fibrosis in vitro and in vivo through regulating Wnt/GSK-3β/β-catenin and TGF-β1/Smad2/3 signaling pathways, which might further improve the action mechanism of anti-fibrosis effe",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3011528304",
+   "doi": "https://doi.org/10.1183/13993003.01105-2019",
+   "title": "The importance of interventional timing in the bleomycin model of pulmonary fibrosis",
+   "year": 2020,
+   "cites": 231,
+   "journal": "European Respiratory Journal",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 43,
+   "is_retracted": false,
+   "authors": [
+    "Philipp Kolb",
+    "Chandak Upagupta",
+    "Megan Vierhout",
+    "Ehab A. Ayaub"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a complex disease of unknown aetiology, which makes drug development challenging. Single administration of bleomycin directly to the lungs of mice is a widely used experimental model for studying pulmonary fibrogenesis and evaluating the effect of therapeutic antifibrotic strategies. The model works by inducing an early inflammatory phase, which transitions into fibrosis after 5-7 days. This initial inflammation makes therapeutic timing crucial. To accurately assess antifibrotic efficacy, the intervention should inhibit fibrosis without impacting early inflammation. Studies published between 2008 and 2019 using the bleomycin model to investigate pulmonary fibrosis were retrieved from PubMed, and study characteristics were analysed. Intervention-based studies were classified as either preventative (starting <7 days after bleomycin installation) or therapeutic (>7 days). In addition, studies were cross-referenced with current major clinical trials to assess the availability of preclinical rationale.A total of 976 publications were evaluated. 726 investigated potential therapies, of which 443 (61.0%) were solely preventative, 166 (22.9%) were solely therapeutic and 105 (14.5%) were both. Of the 443 preventative studies, only 70 (15.8%) characterised inflammation during the model's early inflammatory phase. In the reported 145 IPF clinical trials investigating 93 compounds/combinations, only 25 (26.9%) interventions had any preclinical data on bleomycin available on PubMed. Since 2008, we observed a shift (from <5% to 37.4%) in the number ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3187676233",
+   "doi": "https://doi.org/10.1002/jev2.12124",
+   "title": "Human bronchial epithelial cell‐derived extracellular vesicle therapy for pulmonary fibrosis via inhibition of TGF‐β‐WNT crosstalk",
+   "year": 2021,
+   "cites": 203,
+   "journal": "Journal of Extracellular Vesicles",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 63,
+   "is_retracted": false,
+   "authors": [
+    "Tsukasa Kadota",
+    "Yu Fujita",
+    "Jun Araya",
+    "Naoaki Watanabe"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is characterized by devastating and progressive lung parenchymal fibrosis, resulting in poor patient prognosis. An aberrant recapitulation of developmental lung gene expression, including genes for transforming growth factor (TGF)-β and WNT, has been widely implicated in the pathogenic IPF wound healing process that results from repetitive alveolar epithelial injury. Extracellular vesicles (EVs) have been shown to carry bioactive molecules and to be involved in various physiological and pathological processes. Here, we demonstrate that, by attenuating WNT signalling, human bronchial epithelial cell-derived EVs (HBEC EVs) inhibit TGF-β mediated induction of both myofibroblast differentiation and lung epithelial cellular senescence. This effect of HBEC EVs is more pronounced than that observed with mesenchymal stem cell-derived EVs. Mechanistically, the HBEC EV microRNA (miRNA) cargo is primarily responsible for attenuating both myofibroblast differentiation and cellular senescence. This attenuation occurs via inhibition of canonical and non-canonical WNT signalling pathways. Among enriched miRNA species present in HBEC EVs, miR-16, miR-26a, miR-26b, miR-141, miR-148a, and miR-200a are mechanistically involved in reducing WNT5A and WNT10B expression in LFs, and in reducing WNT3A, WNT5A, and WNT10B expression in HBECs. Mouse models utilizing intratracheal administration of EVs demonstrate efficient attenuation of bleomycin-induced lung fibrosis development accompanied by reduced expression of both β-catenin and markers of cellular senescence",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4283263465",
+   "doi": "https://doi.org/10.1126/sciadv.abn7162",
+   "title": "Inhaled siRNA nanoparticles targeting IL11 inhibit lung fibrosis and improve pulmonary function post-bleomycin challenge",
+   "year": 2022,
+   "cites": 201,
+   "journal": "Science Advances",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 59,
+   "is_retracted": false,
+   "authors": [
+    "Xin Bai",
+    "Guolin Zhao",
+    "Qijing Chen",
+    "Zhongyu Li"
+   ],
+   "abstract": "Interleukin-11 (IL-11) is a profibrotic cytokine essential for the differentiation of fibroblasts into collagen-secreting, actin alpha 2, smooth muscle-positive (ACTA2+) myofibroblasts, driving processes underlying the pathogenesis of idiopathic pulmonary fibrosis (IPF). Here, we developed an inhalable and mucus-penetrative nanoparticle (NP) system incorporating siRNA against IL11 (siIL11@PPGC NPs) and investigated therapeutic potential for the treatment of IPF. NPs are formulated through self-assembly of a biodegradable PLGA-PEG diblock copolymer and a self-created cationic lipid-like molecule G0-C14 to enable efficient transmucosal delivery of siIL11. Noninvasive aerosol inhalation hindered fibroblast differentiation and reduced ECM deposition via inhibition of ERK and SMAD2. Furthermore, siIL11@PPGC NPs significantly diminished fibrosis development and improved pulmonary function in a mouse model of bleomycin-induced pulmonary fibrosis without inducing systemic toxicity. This work presents a versatile NP platform for the locally inhaled delivery of siRNA therapeutics and exhibits promising clinical potential in the treatment of numerous respiratory diseases, including IPF.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4400208286",
+   "doi": "https://doi.org/10.1038/s41588-024-01819-2",
+   "title": "Mapping spatially resolved transcriptomes in human and mouse pulmonary fibrosis",
+   "year": 2024,
+   "cites": 195,
+   "journal": "Nature Genetics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 75,
+   "is_retracted": false,
+   "authors": [
+    "Lovisa Franzén",
+    "Martina Olsson Lindvall",
+    "Michael H. Hühn",
+    "Victoria Ptasinski"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a progressive lung disease with poor prognosis and limited treatment options. Efforts to identify effective treatments are thwarted by limited understanding of IPF pathogenesis and poor translatability of available preclinical models. Here we generated spatially resolved transcriptome maps of human IPF (n = 4) and bleomycin-induced mouse pulmonary fibrosis (n = 6) to address these limitations. We uncovered distinct fibrotic niches in the IPF lung, characterized by aberrant alveolar epithelial cells in a microenvironment dominated by transforming growth factor beta signaling alongside predicted regulators, such as TP53 and APOE. We also identified a clear divergence between the arrested alveolar regeneration in the IPF fibrotic niches and the active tissue repair in the acutely fibrotic mouse lung. Our study offers in-depth insights into the IPF transcriptional landscape and proposes alveolar regeneration as a promising therapeutic strategy for IPF.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3046711385",
+   "doi": "https://doi.org/10.1016/j.phymed.2020.153298",
+   "title": "Biochanin-A ameliorates pulmonary fibrosis by suppressing the TGF-β mediated EMT, myofibroblasts differentiation and collagen deposition in in vitro and in vivo systems",
+   "year": 2020,
+   "cites": 177,
+   "journal": "Phytomedicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 51,
+   "is_retracted": false,
+   "authors": [
+    "Sai Balaji Andugulapati",
+    "Karthik Gourishetti",
+    "Satya Krishna Tirunavalli",
+    "Taslim B. Shaikh"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

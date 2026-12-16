@@ -1,0 +1,194 @@
+{
+ "query": "VLDL triglyceride secretion liver",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3153867501",
+   "doi": "https://doi.org/10.1016/j.molmet.2021.101238",
+   "title": "Metabolic-associated fatty liver disease and lipoprotein metabolism",
+   "year": 2021,
+   "cites": 779,
+   "journal": "Molecular Metabolism",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 254,
+   "is_retracted": false,
+   "authors": [
+    "Jöerg Heeren",
+    "Ludger Scheja"
+   ],
+   "abstract": "BACKGROUND: Non-alcoholic fatty liver disease, or as recently proposed 'metabolic-associated fatty liver disease' (MAFLD), is characterized by pathological accumulation of triglycerides and other lipids in hepatocytes. This common disease can progress from simple steatosis to steatohepatitis, and eventually end-stage liver diseases. MAFLD is closely related to disturbances in systemic energy metabolism, including insulin resistance and atherogenic dyslipidemia. SCOPE OF REVIEW: The liver is the central organ in lipid metabolism by secreting very low density lipoproteins (VLDL) and, on the other hand, by internalizing fatty acids and lipoproteins. This review article discusses recent research addressing hepatic lipid synthesis, VLDL production, and lipoprotein internalization as well as the lipid exchange between adipose tissue and the liver in the context of MAFLD. MAJOR CONCLUSIONS: Liver steatosis in MAFLD is triggered by excessive hepatic triglyceride synthesis utilizing fatty acids derived from white adipose tissue (WAT), de novo lipogenesis (DNL) and endocytosed remnants of triglyceride-rich lipoproteins. In consequence of high hepatic lipid content, VLDL secretion is enhanced, which is the primary cause of complex dyslipidemia typical for subjects with MAFLD. Interventions reducing VLDL secretory capacity attenuate dyslipidemia while they exacerbate MAFLD, indicating that the balance of lipid storage versus secretion in hepatocytes is a critical parameter determining disease outcome. Proof of concept studies have shown that promoting lipid storage and energy combustio",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3135648199",
+   "doi": "https://doi.org/10.1016/j.jhep.2021.02.027",
+   "title": "Fructose- and sucrose- but not glucose-sweetened beverages promote hepatic de novo lipogenesis: A randomized controlled trial",
+   "year": 2021,
+   "cites": 266,
+   "journal": "Journal of Hepatology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 51,
+   "is_retracted": false,
+   "authors": [
+    "Bettina Geidl",
+    "Michel Hochuli",
+    "Ágota Németh",
+    "Anita Eberl"
+   ],
+   "abstract": "BACKGROUND & AIMS: Excessive fructose intake is associated with increased de novo lipogenesis, blood triglycerides, and hepatic insulin resistance. We aimed to determine whether fructose elicits specific effects on lipid metabolism independently of excessive caloric intake. METHODS: A total of 94 healthy men were studied in this double-blind, randomized trial. They were assigned to daily consumption of sugar-sweetened beverages (SSBs) containing moderate amounts of fructose, sucrose (fructose-glucose disaccharide) or glucose (80 g/day) in addition to their usual diet or SSB abstinence (control group) for 7 weeks. De novo fatty acid (FA) and triglyceride synthesis, lipolysis and plasma free FA (FFA) oxidation were assessed by tracer methodology. RESULTS: Daily intake of beverages sweetened with free fructose and fructose combined with glucose (sucrose) led to a 2-fold increase in basal hepatic fractional secretion rates (FSR) compared to control (median FSR %/day: sucrose 20.8 (p = 0.0015); fructose 19.7 (p = 0.013); control 9.1). Conversely, the same amounts of glucose did not change FSR (median of FSR %/day 11.0 (n.s.)). Fructose intake did not change basal secretion of newly synthesized VLDL-triglyceride, nor did it alter rates of peripheral lipolysis, nor total FA and plasma FFA oxidation. Total energy intake was similar across groups. CONCLUSIONS: Regular consumption of both fructose- and sucrose-sweetened beverages in moderate doses - associated with stable caloric intake - increases hepatic FA synthesis even in a basal state; this effect is not observed after glucose ",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4224066461",
+   "doi": "https://doi.org/10.3390/ijms23084300",
+   "title": "Emerging Evidence of Pathological Roles of Very-Low-Density Lipoprotein (VLDL)",
+   "year": 2022,
+   "cites": 131,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 240,
+   "is_retracted": false,
+   "authors": [
+    "Jih-Kai Huang",
+    "Hsiang‐Chun Lee"
+   ],
+   "abstract": "Embraced with apolipoproteins (Apo) B and Apo E, triglyceride-enriched very-low-density lipoprotein (VLDL) is secreted by the liver into circulation, mainly during post-meal hours. Here, we present a brief review of the physiological role of VLDL and a systemic review of the emerging evidence supporting its pathological roles. VLDL promotes atherosclerosis in metabolic syndrome (MetS). VLDL isolated from subjects with MetS exhibits cytotoxicity to atrial myocytes, induces atrial myopathy, and promotes vulnerability to atrial fibrillation. VLDL levels are affected by a number of endocrinological disorders and can be increased by therapeutic supplementation with cortisol, growth hormone, progesterone, and estrogen. VLDL promotes aldosterone secretion, which contributes to hypertension. VLDL induces neuroinflammation, leading to cognitive dysfunction. VLDL levels are also correlated with chronic kidney disease, autoimmune disorders, and some dermatological diseases. The extra-hepatic secretion of VLDL derived from intestinal dysbiosis is suggested to be harmful. Emerging evidence suggests disturbed VLDL metabolism in sleep disorders and in cancer development and progression. In addition to VLDL, the VLDL receptor (VLDLR) may affect both VLDL metabolism and carcinogenesis. Overall, emerging evidence supports the pathological roles of VLDL in multi-organ diseases. To better understand the fundamental mechanisms of how VLDL promotes disease development, elucidation of the quality control of VLDL and of the regulation and signaling of VLDLR should be indispensable. With this, succ",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4399395069",
+   "doi": "https://doi.org/10.1038/s41467-024-49224-x",
+   "title": "PNPLA3 is a triglyceride lipase that mobilizes polyunsaturated fatty acids to facilitate hepatic secretion of large-sized very low-density lipoprotein",
+   "year": 2024,
+   "cites": 121,
+   "journal": "Nature Communications",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 87,
+   "is_retracted": false,
+   "authors": [
+    "Scott M. Johnson",
+    "Hanmei Bao",
+    "Cailin E. McMahon",
+    "Yongbin Chen"
+   ],
+   "abstract": "The I148M variant of PNPLA3 is closely associated with hepatic steatosis. Recent evidence indicates that the I148M mutant functions as an inhibitor of PNPLA2/ATGL-mediated lipolysis, leaving the role of wild-type PNPLA3 undefined. Despite showing a triglyceride hydrolase activity in vitro, PNPLA3 has yet to be established as a lipase in vivo. Here, we show that PNPLA3 preferentially hydrolyzes polyunsaturated triglycerides, mobilizing polyunsaturated fatty acids for phospholipid desaturation and enhancing hepatic secretion of triglyceride-rich lipoproteins. Under lipogenic conditions, mice with liver-specific knockout or acute knockdown of PNPLA3 exhibit aggravated liver steatosis and reduced plasma VLDL-triglyceride levels. Similarly, I148M-knockin mice show decreased hepatic triglyceride secretion during lipogenic stimulation. Our results highlight a specific context whereby the wild-type PNPLA3 facilitates the balance between hepatic triglyceride storage and secretion, and suggest the potential contribution of a loss-of-function by the I148M variant to the development of fatty liver disease in humans.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3133249754",
+   "doi": "https://doi.org/10.1002/hep.31771",
+   "title": "Liver‐Specific Deletion of Mouse Tm6sf2 Promotes Steatosis, Fibrosis, and Hepatocellular Cancer",
+   "year": 2021,
+   "cites": 117,
+   "journal": "Hepatology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 43,
+   "is_retracted": false,
+   "authors": [
+    "Elizabeth P. Newberry",
+    "Zoe Hall",
+    "Yan Xie",
+    "Elizabeth A. Molitor"
+   ],
+   "abstract": "BACKGROUND AND AIMS: Human transmembrane 6 superfamily 2 (TM6SF2) variant rs58542926 is associated with NAFLD and HCC. However, conflicting reports in germline Tm6sf2 knockout mice suggest no change or decreased very low density lipoprotein (VLDL) secretion and either unchanged or increased hepatic steatosis, with no increased fibrosis. We generated liver-specific Tm6Sf2 knockout mice (Tm6 LKO) to study VLDL secretion and the impact on development and progression of NAFLD. APPROACH AND RESULTS: Two independent lines of Tm6 LKO mice exhibited spontaneous hepatic steatosis. Targeted lipidomic analyses showed increased triglyceride species whose distribution and abundance phenocopied findings in mice with liver-specific deletion of microsomal triglyceride transfer protein. The VLDL triglyceride secretion was reduced with small, underlipidated particles and unchanged or increased apolipoprotein B. Liver-specific adeno-associated viral, serotype 8 (AAV8) rescue using either wild-type or mutant E167K-Tm6 reduced hepatic steatosis and improved VLDL secretion. The Tm6 LKO mice fed a high milk-fat diet for 3 weeks exhibited increased steatosis and fibrosis, and those phenotypes were further exacerbated when mice were fed fibrogenic, high fat/fructose diets for 20 weeks. In two models of HCC, either neonatal mice injected with streptozotocin (NASH/STAM) and high-fat fed or with diethylnitrosamine injection plus fibrogenic diet feeding, Tm6 LKO mice exhibited increased steatosis, greater tumor burden, and increased tumor area versus Tm6 flox controls. Additionally, diethylnitrosamine-",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4390967733",
+   "doi": "https://doi.org/10.1161/circresaha.123.323284",
+   "title": "VLDL Biogenesis and Secretion: It Takes a Village",
+   "year": 2024,
+   "cites": 110,
+   "journal": "Circulation Research",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 174,
+   "is_retracted": false,
+   "authors": [
+    "Willemien Heerema-van Zwol",
+    "Bart van de Sluis",
+    "Henry N. Ginsberg",
+    "Jan Albert Kuivenhoven"
+   ],
+   "abstract": "The production and secretion of VLDLs (very-low-density lipoproteins) by hepatocytes has a direct impact on liver fat content, as well as the concentrations of cholesterol and triglycerides in the circulation and thus affects both liver and cardiovascular health, respectively. Importantly, insulin resistance, excess caloric intake, and lack of physical activity are associated with overproduction of VLDL, hepatic steatosis, and increased plasma levels of atherogenic lipoproteins. Cholesterol and triglycerides in remnant particles generated by VLDL lipolysis are risk factors for atherosclerotic cardiovascular disease and have garnered increasing attention over the last few decades. Presently, however, increased risk of atherosclerosis is not the only concern when considering today's cardiometabolic patients, as they often also experience hepatic steatosis, a prevalent disorder that can progress to steatohepatitis and cirrhosis. This duality of metabolic risk highlights the importance of understanding the molecular regulation of the biogenesis of VLDL, the lipoprotein that transports triglycerides and cholesterol out of the liver. Fortunately, there has been a resurgence of interest in the intracellular assembly, trafficking, degradation, and secretion of VLDL by hepatocytes, which has led to many exciting new molecular insights that are the topic of this review. Increasing our understanding of the biology of this pathway will aid to the identification of novel therapeutic targets to improve both the cardiovascular and the hepatic health of cardiometabolic patients. This revie",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3094053337",
+   "doi": "https://doi.org/10.1002/hep.31604",
+   "title": "Hepatocyte Nuclear Factor 4α Prevents the Steatosis‐to‐NASH Progression by Regulating p53 and Bile Acid Signaling (in mice)",
+   "year": 2021,
+   "cites": 97,
+   "journal": "Hepatology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 40,
+   "is_retracted": false,
+   "authors": [
+    "Yanyong Xu",
+    "Yingdong Zhu",
+    "Shuwei Hu",
+    "Yang Xu"
+   ],
+   "abstract": "BACKGROUND AND AIMS: Hepatocyte nuclear factor 4α (HNF4α) is highly enriched in the liver, but its role in the progression of nonalcoholic liver steatosis (NAFL) to NASH has not been elucidated. In this study, we investigated the effect of gain or loss of HNF4α function on the development and progression of NAFLD in mice. APPROACH AND RESULTS: Overexpression of human HNF4α protected against high-fat/cholesterol/fructose (HFCF) diet-induced steatohepatitis, whereas loss of Hnf4α had opposite effects. HNF4α prevented hepatic triglyceride accumulation by promoting hepatic triglyceride lipolysis, fatty acid oxidation, and VLDL secretion. Furthermore, HNF4α suppressed the progression of NAFL to NASH. Overexpression of human HNF4α inhibited HFCF diet-induced steatohepatitis in control mice but not in hepatocyte-specific p53-/- mice. In HFCF diet-fed mice lacking hepatic Hnf4α, recapitulation of hepatic expression of HNF4α targets cholesterol 7α-hydroxylase and sterol 12α-hydroxylase and normalized hepatic triglyceride levels and attenuated steatohepatitis. CONCLUSIONS: The current study indicates that HNF4α protects against diet-induced development and progression of NAFLD by coordinating the regulation of lipolytic, p53, and bile acid signaling pathways. Targeting hepatic HNF4α may be useful for treatment of NASH.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3135668090",
+   "doi": "https://doi.org/10.1093/cvr/cvab076",
+   "title": "Pharmacological treatment with FGF21 strongly improves plasma cholesterol metabolism to reduce atherosclerosis",
+   "year": 2021,
+   "cites": 92,
+   "journal": "Cardiovascular Research",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 56,
+   "is_retracted": false,
+   "authors": [
+    "Cong Liu",
+    "Milena Schönke",
+    "Enchen Zhou",
+    "Zhuang Li"
+   ],
+   "abstract": "AIMS: Fibroblast growth factor (FGF) 21, a key regulator of energy metabolism, is currently evaluated in humans for treatment of type 2 diabetes and non-alcoholic steatohepatitis. However, the effects of FGF21 on cardiovascular benefit, particularly on lipoprotein metabolism in relation to atherogenesis, remain elusive. METHODS AND RESULTS: Here, the role of FGF21 in lipoprotein metabolism in relation to atherosclerosis development was investigated by pharmacological administration of a half-life extended recombinant FGF21 protein to hypercholesterolaemic APOE*3-Leiden.CETP mice, a well-established model mimicking atherosclerosis initiation and development in humans. FGF21 reduced plasma total cholesterol, explained by a reduction in non-HDL-cholesterol. Mechanistically, FGF21 promoted brown adipose tissue (BAT) activation and white adipose tissue (WAT) browning, thereby enhancing the selective uptake of fatty acids from triglyceride-rich lipoproteins into BAT and into browned WAT, consequently accelerating the clearance of the cholesterol-enriched remnants by the liver. In addition, FGF21 reduced body fat, ameliorated glucose tolerance and markedly reduced hepatic steatosis, related to up-regulated hepatic expression of genes involved in fatty acid oxidation and increased hepatic VLDL-triglyceride secretion. Ultimately, FGF21 largely decreased atherosclerotic lesion area, which was mainly explained by the reduction in non-HDL-cholesterol as shown by linear regression analysis, decreased lesion severity, and increased atherosclerotic plaque stability index. CONCLUSION: FGF2",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

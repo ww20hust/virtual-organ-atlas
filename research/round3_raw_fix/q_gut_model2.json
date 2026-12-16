@@ -1,0 +1,190 @@
+{
+ "query": "mathematical model intestinal epithelial barrier",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3001499398",
+   "doi": "https://doi.org/10.1016/j.impact.2020.100209",
+   "title": "Effects of ingested food-grade titanium dioxide, silicon dioxide, iron (III) oxide and zinc oxide nanoparticles on an in vitro model of intestinal epithelium: Comparison between monoculture vs. a mucus-secreting coculture model",
+   "year": 2020,
+   "cites": 41,
+   "journal": "NanoImpact",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 60,
+   "is_retracted": false,
+   "authors": [
+    "Ikjot Singh Sohal",
+    "Glen M. DeLoid",
+    "Kevin S. O’Fallon",
+    "Peter C. W. Gaines"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4412599948",
+   "doi": "https://doi.org/10.1016/j.dmd.2025.100130",
+   "title": "A primary human Gut/Liver microphysiological system to estimate human oral bioavailability",
+   "year": 2025,
+   "cites": 21,
+   "journal": "Drug Metabolism and Disposition",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 44,
+   "is_retracted": false,
+   "authors": [
+    "Yassen Abbas",
+    "Morné van Wyk",
+    "Hailey Sze",
+    "James Christophi"
+   ],
+   "abstract": "Oral bioavailability is a crucial pharmacokinetic (PK) parameter optimized by drug developers working on new therapeutic compounds. The goal is to obtain adequate systemic exposure and to establish safe and effective therapeutic dosages. Critical to optimizing oral bioavailability is understanding a compound's susceptibility to first-pass metabolism, determined by the intricate relationship between gut absorption, metabolism, and hepatic metabolism. Efforts to model this relationship in vitro have led to the emergence of microphysiological systems (MPSs) that consist of multiple, fluidically linked organs. Here, we describe an MPS that links the gut and liver, capable of simulating both oral and intravenous dosing routes and is made up of entirely primary human cells: a gut barrier tissue comprised of an intestinal epithelial monolayer derived from the human jejunum, and a liver microtissue, derived from primary human hepatocytes. Functionality of gut and liver tissues is maintained in coculture enabling the PK investigation of oral compounds. We combine the primary Gut/Liver MPS with a mechanistic mathematical model to generate organ-specific PK parameters and estimate human oral bioavailability and its components: the fraction absorbed (Fa), the fraction escaping gut wall elimination (Fg), and the fraction escaping hepatic elimination (Fh). We used the CYP3A-mediated compound midazolam, which is subjected to both intestinal and hepatic extraction, to demonstrate the transformative potential of the primary Gut/Liver MPS to mechanistically model the PKs of oral compounds in",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3208220295",
+   "doi": "https://doi.org/10.1111/cts.13179",
+   "title": "Predictive approaches in inflammatory bowel disease",
+   "year": 2021,
+   "cites": 4,
+   "journal": "Clinical and Translational Science",
+   "source_type": "journal",
+   "type": "letter",
+   "refs": 7,
+   "is_retracted": false,
+   "authors": [
+    "Philippe Pinton"
+   ],
+   "abstract": "The authors report the successful development of a mathematical model of inflammatory bowel disease (IBD) structured in two compartments and combining ulcerative colitis (UC) and Crohn’s disease (CD).1 IBDs are multifacets and multi-omics diseases.2 Different features contribute to responsiveness to treatments and would need to be carefully considered in parametric predictive models. The immune system presents some plasticity, and one clinical phenotype can activate different inflammatory pathways and respond differently to therapies. As introduced by the authors, UC and CD are two heterogeneous and different diseases, for which immunology is a backbone but not identical.1, 3 Their biology is different and leads to different diagnosis, treatment, and monitoring approaches.4 The application of the model to CD therapies is provided.5 Current data suggest that CD is a multiple entity—inflammation is not homogeneous along the colon—and that interleukins pathways and mechanisms of action of potential treatments implicate several tissue layers.1-3 An alternative to the proposed model would be then five gut compartments: ileum, ascending, transverse, descending colon, and sigmoid colon–rectum, each divided into subepithelial tissues, lymph nodes, and epithelium. It would allow tissue level spatial considerations for inflammation. Gut compartments would be connected through the blood compartment, and each would have associated epithelial and mucosal layers. The epithelial layer would be healthy, active, damaged, or remodeled. Active and damaged layers would possibly revert but remo",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4403055426",
+   "doi": "https://doi.org/10.1093/imammb/dqae017",
+   "title": "Modelling the influence of vitamin D and probiotic supplementation on the microbiome and immune response",
+   "year": 2024,
+   "cites": 8,
+   "journal": "Mathematical Medicine and Biology A Journal of the IMA",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 46,
+   "is_retracted": false,
+   "authors": [
+    "S.J. Franks",
+    "Joanne L. Dunster",
+    "Simon Richard Carding",
+    "Janet M. Lord"
+   ],
+   "abstract": "The intestinal microbiota play a critical role in human health and disease, maintaining metabolic and immune/inflammatory health, synthesizing essential vitamins and amino acids and maintaining intestinal barrier integrity. The aim of this paper is to develop a mathematical model to describe the complex interactions between the microbiota, vitamin D/vitamin D receptor (VDR) pathway, epithelial barrier and immune response in order to understand better the effects of supplementation with probiotics and vitamin D. This is motivated by emerging data indicating the beneficial effects of vitamin D and probiotics individually and when combined. We propose a system of ordinary differential equations determining the time evolution of intestinal bacterial populations, concentration of the VDR:1,25(OH)$_{2}$D complex in epithelial and immune cells, the epithelial barrier and the immune response. The model shows that administration of probiotics and/or vitamin D upregulates the VDR complex, which enhances barrier function and protects against intestinal inflammation. The model also suggests co-supplementation to be superior to individual supplements. We explore the effects of inflammation on the populations of commensal and pathogenic bacteria and the vitamin D/VDR pathway and discuss the value of gathering additional experimental data motivated by the modelling insights.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4401317126",
+   "doi": "https://doi.org/10.3791/66759",
+   "title": "Quantification of Cytokine-Induced Cell Death in Human Colonic Organoids Using Live Fluorescence Microscopy",
+   "year": 2024,
+   "cites": 3,
+   "journal": "Journal of Visualized Experiments",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 31,
+   "is_retracted": false,
+   "authors": [
+    "Peter F. Flood",
+    "Kenneth Nally"
+   ],
+   "abstract": "Intestinal epithelial cell (IEC) death is increased in patients with inflammatory bowel diseases (IBD) such as ulcerative colitis (UC) and Crohn's disease (CD). This can contribute to defects in intestinal barrier function, exacerbation of inflammation, and disease immunopathogenesis. Cytokines and death receptor ligands are partially responsible for this increase in IEC death. IBD-relevant cytokines, such as TNF-α and IFN-γ, are cytotoxic to IECs both independently and in combination. This protocol describes a simple and practical assay to quantify cytokine-induced cytotoxicity in CD patient-derived colonic organoids using a fluorescent cell death dye (SYTOX Green Nucleic Acid Stain), live fluorescence microscopy, and open-source image analysis software. We also demonstrate how to use the Bliss independence mathematical model to calculate a coefficient of perturbagen interaction (CPI) based on organoid cytotoxicity. The CPI can be used to determine if interactions between cytokine combinations or other types of perturbagens are antagonistic, additive, or synergistic. This protocol can be implemented to investigate the cytotoxic activity of cytokines and other perturbagens using patient-derived colonic organoids.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4416718923",
+   "doi": "https://doi.org/10.1038/s41598-025-26132-8",
+   "title": "Modelling the influence of vitamin D and probiotics on inflammation and the intestinal microbiota in older adults",
+   "year": 2025,
+   "cites": 1,
+   "journal": "Scientific Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 72,
+   "is_retracted": false,
+   "authors": [
+    "S.J. Franks",
+    "Joanne L. Dunster",
+    "Simon Richard Carding",
+    "Janet M. Lord"
+   ],
+   "abstract": "The relationship between the intestinal microbiota and human health during ageing is an area of increasing interest due to increasing health challenges experienced by ageing populations. This paper develops a mathematical model describing the age-related biological changes associated with alterations to the microbiota, vitamin D levels, immunosenescence and inflammageing to determine the likely impact of manipulating the intestinal microbiota with dietary components. Age-dependent parameters are incorporated into a previously developed model to determine the evolution of intestinal bacterial populations, vitamin D receptor:1,25 dihydroxyvitamin D levels, epithelial barrier integrity and immune response with increasing age. Results suggest an age-related decline in both innate and adaptive immunity, weakening of the intestinal barrier, elevation in systemic inflammation and reduced serum vitamin D, resulting in individuals over 60 years old becoming vitamin D deficient (<50 nmol/L). Numerical simulations indicate that administration of probiotics and/or vitamin D supplements upregulates the VDR complex at all ages, which helps restore epithelial barrier function, particularly in older adults in whom the intestinal barrier has been compromised. The greatest benefit is derived from co-supplementation with probiotics and age-dependent doses of vitamin D. Finally, the value of gathering additional experimental data motivated by the modelling insights is discussed.",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4405774276",
+   "doi": "https://doi.org/10.1101/2024.12.23.630175",
+   "title": "Mathematical Modeling of Estrogen-Mediated Inflammation in the Gut and Immune System",
+   "year": 2024,
+   "cites": 1,
+   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 25,
+   "is_retracted": false,
+   "authors": [
+    "Ariel M. Lighty",
+    "Mohammad Aminul Islam",
+    "Brenda Jane Smith",
+    "Ashlee N. Ford Versypt"
+   ],
+   "abstract": "Postmenopausal osteoporosis is a chronic inflammatory disease characterized by decreased bone mass and increased bone fracture risk. Estrogen deficiency during menopause plays a major role in post-menopausal osteoporosis by influencing bone, immune, and gut cell activity. In the gut, estrogen loss decreases tight junction proteins that bind epithelial cells of the intestinal barrier together. This increases gut permeability and alters the balance of T cells, increasing inflammatory T helper (Th17) cells and decreasing anti-inflammatory regulatory T cells (Tregs). Prebiotic dietary fibers are a promising treatment modality for gut-mediated inflammation and bone loss associated with estrogen deficiency. In a previous study, we investigated the effect of butyrate (a prebiotic by-product) on Treg levels in the gut, blood, and bone starting with healthy conditions. However, a gap remains in our mechanistic understanding of how estrogen affects systemic inflammation separately and in combination with prebiotic fibers. We developed a two-compartment dynamic model of estrogen in the gut and immune system to investigate the mechanisms of gut-mediated inflammation induced by estrogen-deficient conditions. Our initial model contains ODEs for estrogen, naive T cells, Tregs, and Th17 cells in gut and blood compartments. Estrogen is modeled using physiological mass balance equations considering its production, migration, and elimination. We integrate our estrogen model with an adapted version of our previous butyrate model, adding a population balance for Th17 cells and terms for bidirec",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 2.5 y",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4229024799",
+   "doi": "https://doi.org/10.1097/jsm.0000000000001124",
+   "title": "2023 CASEM Poster Presentations",
+   "year": 2023,
+   "cites": 1,
+   "journal": "Clinical Journal of Sport Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [],
+   "abstract": "The Differences in Pain and Cardiovascular Responses Between Male and Female Athletes During a Cold Pressor Test Geoffrey Dover, PhD, CAT(C), ATC, Tristan Castonguay, MSc, CAT(C), Matylda Lentini, BSc, CAT(C), and Ilana Patlan, BSc Affiliation: Concordia University, Montreal, Quebec, Canada. Objective: In the general population, there is evidence that women experience more pain than men, but this has not been fully evaluated in athletes. Therefore, the purpose of our study was to measure the differences in pain and cardiovascular variables between male and female athletes during a painful cold pressor task. Study Design: Two groups, pre–post test design. Subjects: Sixty healthy male university athletes (age = 22.9 ± 2.2 years, height = 179.3 ± 9.6 cm, weight = 89.1 ± 12.2 kg) and 60 healthy female university athletes (age = 22.5 ± 2.5 years, height = 164.8 ± 6.7 cm, weight = 64.9 ± 9.2 kg) participated in the study. Intervention: We used the cold pressor task, which requires the participant to immerse their hand in cold water for 3 minutes to induce pain and to increase blood pressure. Outcome measures: We measured pressure pain thresholds (PPT) at the upper extremity and lower extremity before and after the cold pressor task. We used the numeric pain rating scale to assess pain, and we measured heart rate, systolic blood pressure, and diastolic blood pressure before, during, and after the cold pressor task. Results: All participants experienced a significant amount of pain during the cold pressor task. There was no difference in pain during the cold pressor task between th",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 3.5 y"
+   ]
+  }
+ ]
+}

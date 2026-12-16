@@ -191,6 +191,24 @@ def twin_spec():
         "narrow window x late phase",
         "malonyl-CoA brake on CPT1 (FAO inhibition)",
         "lipogenic flux vs CPT1 capacity (ACC x FAS / CPT1)",
+        # --- round 3 (literature: chrononutrition / circadian mistiming, PNPLA3-DNL,
+        # mitochondrial FAO capacity, VLDL/MTP export bottleneck, lipotoxic ROS) ---
+        # Residual diagnosis on the calibration pool pointed at meal-frequency curvature,
+        # meal frequency x lipolysis (ATGL), FFA load x VLDL export and glycolytic flux.
+        "square[n_meals] (meal-frequency curvature)",
+        "meal frequency x lipolysis (n_meals x ATGL)",
+        "meal load x lipolysis (meal_size x ATGL)",
+        "meal load x FAO capacity (meal_size x CPT1)",
+        "FFA load : VLDL export ratio (ffa_base / VLDL)",
+        "FFA load x VLDL saturation hinge[vldl_max < 0.2]",
+        "circadian mistiming load (n_meals x late phase x compressed window)",
+        "nocturnal lipogenic load (meals x late phase / insulin sensitivity)",
+        "glycolytic clearance x meal load (PFK x meal_size)",
+        "glycolytic clearance x meal frequency (PFK x n_meals)",
+        "DNL x insulin resistance (DNL capacity x (1.5 - ins_sens))",
+        "lipotoxic ROS load (ffa_base x (1 - CPT1/1.2))",
+        "VLDL export saturation (1 - exp(-vldl_max / 0.24))",
+        "hepatic lipid retention index (DNL + FFA uptake) / (FAO + VLDL)",
     ]
 
     def base_fn(X):
@@ -225,15 +243,34 @@ def twin_spec():
             X[:, 12] * (1.3 - X[:, 10] * X[:, 11] / 2.25),
             X[:, 10] * X[:, 11] / (X[:, 12] + 0.3),
         ]
+        # ---- round-3 candidates ----
+        nm = X[:, 0]; ms = X[:, 1]; win = X[:, 2]; ph = X[:, 3]; ffa = X[:, 4]
+        ins = X[:, 7]; cpt = X[:, 12]; atgl = X[:, 13]; vldl = X[:, 14]; pfk = X[:, 15]
+        cols += [
+            nm ** 2,
+            nm * atgl,
+            ms * atgl,
+            ms * cpt,
+            ffa / np.maximum(vldl, 1e-3),
+            ffa * np.maximum(0.0, 0.2 - vldl) * 10.0,
+            nm * ph * (1.0 - win),
+            nm * ph / np.maximum(ins, 0.2),
+            pfk * ms,
+            pfk * nm,
+            dnl * (1.5 - ins),
+            ffa * np.maximum(0.0, 1.0 - cpt / 1.2),
+            1.0 - np.exp(-vldl / 0.24),
+            (dnl + ffa) / (cpt + vldl + 0.3),
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
         slug="hepatocyte", title="Virtual Hepatocyte", slug_zh="虚拟肝细胞",
         base_fn=base_fn, base_names=names, inter_fn=inter_fn, inter_names=inter_names,
         base_sign=sign, task="regression", prior_w=prior, prior_b=0.0,
-        max_active_genes=10, raw_feature_names=DIM,
+        max_active_genes=12, raw_feature_names=DIM,
         notes="Rule-based hepatocyte metabolic network (glycolysis, DNL, FAO, VLDL, lipolysis) under periodic nutrient inputs. "
-              "Hypothesis space v2 adds flux ratios, load integrals and threshold hinges from the lipid mass balance.",
+              "Hypothesis space v3 adds chrononutrition, lipotoxicity and VLDL-export terms from the lipid mass balance.",
     )
 
 def main(quick=False):
@@ -266,8 +303,8 @@ def main(quick=False):
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261216, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
-                    milestone_gain=0.01, cv_folds=5, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1)
+                    milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Hepatocyte RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4),

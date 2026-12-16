@@ -1,0 +1,180 @@
+{
+ "query": "insulin secretion granule pool readily releasable",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3134861059",
+   "doi": "https://doi.org/10.1186/s12915-021-00966-w",
+   "title": "GRK2 regulates GLP-1R-mediated early phase insulin secretion in vivo",
+   "year": 2021,
+   "cites": 18,
+   "journal": "BMC Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 102,
+   "is_retracted": false,
+   "authors": [
+    "Alba C. Arcones",
+    "Rocío Vila‐Bedmar",
+    "Mercedes Mirasierra",
+    "Marta Cruces‐Sande"
+   ],
+   "abstract": "BACKGROUND: Insulin secretion from the pancreatic β-cell is finely modulated by different signals to allow an adequate control of glucose homeostasis. Incretin hormones such as glucagon-like peptide-1 (GLP-1) act as key physiological potentiators of insulin release through binding to the G protein-coupled receptor GLP-1R. Another key regulator of insulin signaling is the Ser/Thr kinase G protein-coupled receptor kinase 2 (GRK2). However, whether GRK2 affects insulin secretion or if GRK2 can control incretin actions in vivo remains to be analyzed. RESULTS: Using GRK2 hemizygous mice, isolated pancreatic islets, and model β-cell lines, we have uncovered a relevant physiological role for GRK2 as a regulator of incretin-mediated insulin secretion in vivo. Feeding, oral glucose gavage, or administration of GLP-1R agonists in animals with reduced GRK2 levels (GRK2+/- mice) resulted in enhanced early phase insulin release without affecting late phase secretion. In contrast, intraperitoneal glucose-induced insulin release was not affected. This effect was recapitulated in isolated islets and correlated with the increased size or priming efficacy of the readily releasable pool (RRP) of insulin granules that was observed in GRK2+/- mice. Using nanoBRET in β-cell lines, we found that stimulation of GLP-1R promoted GRK2 association to this receptor and that GRK2 protein and kinase activity were required for subsequent β-arrestin recruitment. CONCLUSIONS: Overall, our data suggest that GRK2 is an important negative modulator of GLP-1R-mediated insulin secretion and that GRK2-interfering",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4323344587",
+   "doi": "https://doi.org/10.7554/elife.82821.sa2",
+   "title": "Author response: Functional hierarchy among different Rab27 effectors involved in secretory granule exocytosis",
+   "year": 2023,
+   "cites": 0,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "peer-review",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Kunli Zhao",
+    "Kohichi Matsunaga",
+    "Kouichi Mizuno",
+    "Hao Wang"
+   ],
+   "abstract": "Article Figures and data Abstract Editor's evaluation Introduction Results Discussion Materials and methods Data availability References Decision letter Author response Article and author information Metrics Abstract The Rab27 effectors are known to play versatile roles in regulated exocytosis. In pancreatic beta cells, exophilin-8 anchors granules in the peripheral actin cortex, whereas granuphilin and melanophilin mediate granule fusion with and without stable docking to the plasma membrane, respectively. However, it is unknown whether these coexisting effectors function in parallel or in sequence to support the whole insulin secretory process. Here, we investigate their functional relationships by comparing the exocytic phenotypes in mouse beta cells simultaneously lacking two effectors with those lacking just one of them. Analyses of prefusion profiles by total internal reflection fluorescence microscopy suggest that melanophilin exclusively functions downstream of exophilin-8 to mobilize granules for fusion from the actin network to the plasma membrane after stimulation. The two effectors are physically linked via the exocyst complex. Downregulation of the exocyst component affects granule exocytosis only in the presence of exophilin-8. The exocyst and exophilin-8 also promote fusion of granules residing beneath the plasma membrane prior to stimulation, although they differentially act on freely diffusible granules and those stably docked to the plasma membrane by granuphilin, respectively. This is the first study to diagram the multiple intracellular pathways of granu",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 3.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4306793358",
+   "doi": "https://doi.org/10.7554/elife.79433.sa2",
+   "title": "Author response: Phorbolester-activated Munc13-1 and ubMunc13-2 exert opposing effects on dense-core vesicle secretion",
+   "year": 2022,
+   "cites": 0,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "peer-review",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Sébastien Houy",
+    "Joana S Martins",
+    "Noa Lipstein",
+    "Jakob Balslev Sørensen"
+   ],
+   "abstract": "Article Figures and data Abstract Editor's evaluation Introduction Results Discussion Materials and methods Data availability References Decision letter Author response Article and author information Metrics Abstract Munc13 proteins are priming factors for SNARE-dependent exocytosis, which are activated by diacylglycerol (DAG)-binding to their C1-domain. Several Munc13 paralogs exist, but their differential roles are not well understood. We studied the interdependence of phorbolesters (DAG mimics) with Munc13-1 and ubMunc13-2 in mouse adrenal chromaffin cells. Although expression of either Munc13-1 or ubMunc13-2 stimulated secretion, phorbolester was only stimulatory for secretion when ubMunc13-2 expression dominated, but inhibitory when Munc13-1 dominated. Accordingly, phorbolester stimulated secretion in wildtype cells, or cells overexpressing ubMunc13-2, but inhibited secretion in Munc13-2/Unc13b knockout (KO) cells or in cells overexpressing Munc13-1. Phorbolester was more stimulatory in the Munc13-1/Unc13a KO than in WT littermates, showing that endogenous Munc13-1 limits the effects of phorbolester. Imaging showed that ubMunc13-2 traffics to the plasma membrane with a time-course matching Ca2+-dependent secretion, and trafficking is independent of Synaptotagmin-7 (Syt7). However, in the absence of Syt7, phorbolester became inhibitory for both Munc13-1 and ubMunc13-2-driven secretion, indicating that stimulatory phorbolester x Munc13-2 interaction depends on functional pairing with Syt7. Overall, DAG/phorbolester, ubMunc13-2 and Syt7 form a stimulatory triad for dense-",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 4.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4323344598",
+   "doi": "https://doi.org/10.7554/elife.82821.sa0",
+   "title": "Editor's evaluation: Functional hierarchy among different Rab27 effectors involved in secretory granule exocytosis",
+   "year": 2022,
+   "cites": 0,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "peer-review",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Jonathan S. Bogan"
+   ],
+   "abstract": "Article Figures and data Abstract Editor's evaluation Introduction Results Discussion Materials and methods Data availability References Decision letter Author response Article and author information Metrics Abstract The Rab27 effectors are known to play versatile roles in regulated exocytosis. In pancreatic beta cells, exophilin-8 anchors granules in the peripheral actin cortex, whereas granuphilin and melanophilin mediate granule fusion with and without stable docking to the plasma membrane, respectively. However, it is unknown whether these coexisting effectors function in parallel or in sequence to support the whole insulin secretory process. Here, we investigate their functional relationships by comparing the exocytic phenotypes in mouse beta cells simultaneously lacking two effectors with those lacking just one of them. Analyses of prefusion profiles by total internal reflection fluorescence microscopy suggest that melanophilin exclusively functions downstream of exophilin-8 to mobilize granules for fusion from the actin network to the plasma membrane after stimulation. The two effectors are physically linked via the exocyst complex. Downregulation of the exocyst component affects granule exocytosis only in the presence of exophilin-8. The exocyst and exophilin-8 also promote fusion of granules residing beneath the plasma membrane prior to stimulation, although they differentially act on freely diffusible granules and those stably docked to the plasma membrane by granuphilin, respectively. This is the first study to diagram the multiple intracellular pathways of granu",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 4.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4323344605",
+   "doi": "https://doi.org/10.7554/elife.82821.sa1",
+   "title": "Decision letter: Functional hierarchy among different Rab27 effectors involved in secretory granule exocytosis",
+   "year": 2022,
+   "cites": 0,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "peer-review",
+   "refs": 42,
+   "is_retracted": false,
+   "authors": [],
+   "abstract": "Article Figures and data Abstract Editor's evaluation Introduction Results Discussion Materials and methods Data availability References Decision letter Author response Article and author information Metrics Abstract The Rab27 effectors are known to play versatile roles in regulated exocytosis. In pancreatic beta cells, exophilin-8 anchors granules in the peripheral actin cortex, whereas granuphilin and melanophilin mediate granule fusion with and without stable docking to the plasma membrane, respectively. However, it is unknown whether these coexisting effectors function in parallel or in sequence to support the whole insulin secretory process. Here, we investigate their functional relationships by comparing the exocytic phenotypes in mouse beta cells simultaneously lacking two effectors with those lacking just one of them. Analyses of prefusion profiles by total internal reflection fluorescence microscopy suggest that melanophilin exclusively functions downstream of exophilin-8 to mobilize granules for fusion from the actin network to the plasma membrane after stimulation. The two effectors are physically linked via the exocyst complex. Downregulation of the exocyst component affects granule exocytosis only in the presence of exophilin-8. The exocyst and exophilin-8 also promote fusion of granules residing beneath the plasma membrane prior to stimulation, although they differentially act on freely diffusible granules and those stably docked to the plasma membrane by granuphilin, respectively. This is the first study to diagram the multiple intracellular pathways of granu",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 4.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4312287884",
+   "doi": "https://doi.org/10.7554/elife.79433.sa0",
+   "title": "Editor's evaluation: Phorbolester-activated Munc13-1 and ubMunc13-2 exert opposing effects on dense-core vesicle secretion",
+   "year": 2022,
+   "cites": 0,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "peer-review",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Axel T. Brünger"
+   ],
+   "abstract": "Article Figures and data Abstract Editor's evaluation Introduction Results Discussion Materials and methods Data availability References Decision letter Author response Article and author information Metrics Abstract Munc13 proteins are priming factors for SNARE-dependent exocytosis, which are activated by diacylglycerol (DAG)-binding to their C1-domain. Several Munc13 paralogs exist, but their differential roles are not well understood. We studied the interdependence of phorbolesters (DAG mimics) with Munc13-1 and ubMunc13-2 in mouse adrenal chromaffin cells. Although expression of either Munc13-1 or ubMunc13-2 stimulated secretion, phorbolester was only stimulatory for secretion when ubMunc13-2 expression dominated, but inhibitory when Munc13-1 dominated. Accordingly, phorbolester stimulated secretion in wildtype cells, or cells overexpressing ubMunc13-2, but inhibited secretion in Munc13-2/Unc13b knockout (KO) cells or in cells overexpressing Munc13-1. Phorbolester was more stimulatory in the Munc13-1/Unc13a KO than in WT littermates, showing that endogenous Munc13-1 limits the effects of phorbolester. Imaging showed that ubMunc13-2 traffics to the plasma membrane with a time-course matching Ca2+-dependent secretion, and trafficking is independent of Synaptotagmin-7 (Syt7). However, in the absence of Syt7, phorbolester became inhibitory for both Munc13-1 and ubMunc13-2-driven secretion, indicating that stimulatory phorbolester x Munc13-2 interaction depends on functional pairing with Syt7. Overall, DAG/phorbolester, ubMunc13-2 and Syt7 form a stimulatory triad for dense-",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 4.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4312390347",
+   "doi": "https://doi.org/10.7554/elife.79433.sa1",
+   "title": "Decision letter: Phorbolester-activated Munc13-1 and ubMunc13-2 exert opposing effects on dense-core vesicle secretion",
+   "year": 2022,
+   "cites": 0,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "peer-review",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [],
+   "abstract": "Article Figures and data Abstract Editor's evaluation Introduction Results Discussion Materials and methods Data availability References Decision letter Author response Article and author information Metrics Abstract Munc13 proteins are priming factors for SNARE-dependent exocytosis, which are activated by diacylglycerol (DAG)-binding to their C1-domain. Several Munc13 paralogs exist, but their differential roles are not well understood. We studied the interdependence of phorbolesters (DAG mimics) with Munc13-1 and ubMunc13-2 in mouse adrenal chromaffin cells. Although expression of either Munc13-1 or ubMunc13-2 stimulated secretion, phorbolester was only stimulatory for secretion when ubMunc13-2 expression dominated, but inhibitory when Munc13-1 dominated. Accordingly, phorbolester stimulated secretion in wildtype cells, or cells overexpressing ubMunc13-2, but inhibited secretion in Munc13-2/Unc13b knockout (KO) cells or in cells overexpressing Munc13-1. Phorbolester was more stimulatory in the Munc13-1/Unc13a KO than in WT littermates, showing that endogenous Munc13-1 limits the effects of phorbolester. Imaging showed that ubMunc13-2 traffics to the plasma membrane with a time-course matching Ca2+-dependent secretion, and trafficking is independent of Synaptotagmin-7 (Syt7). However, in the absence of Syt7, phorbolester became inhibitory for both Munc13-1 and ubMunc13-2-driven secretion, indicating that stimulatory phorbolester x Munc13-2 interaction depends on functional pairing with Syt7. Overall, DAG/phorbolester, ubMunc13-2 and Syt7 form a stimulatory triad for dense-",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 4.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3170017402",
+   "doi": null,
+   "title": "Efecto de los niveles de GRK2 en la modulación de la homeostasis glucémica en situaciones fisiopatológicas.: Influence of GRK2 levels in the modulation of glucose homeostasis in health and disease",
+   "year": 2020,
+   "cites": 0,
+   "journal": "Dialnet (Universidad de la Rioja)",
+   "source_type": "repository",
+   "type": "dissertation",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Alba C. Arcones"
+   ],
+   "abstract": "La regulacion de la homeostasis glucemica es esencial en la adaptacion a diferentes estados nutricionales, y su alteracion esta asociada a diversos desordenes metabolicos. La quinasa de receptores acoplados a proteinas G (GRK2) constituye un importante nodo en la regulacion del metabolismo debido a su singular capacidad de modular tanto receptores acoplados a proteinas G (GPCRs) como la via de la insulina. Se ha descrito que los niveles o actividad de GRK2 estan elevados en pacientes y modelos animales de obesidad y resistencia a insulina, pero su contribucion a la diferente predisposicion a estas condiciones, segun el sexo y/o la edad, asi como su papel en la homeostasis glucemica en situaciones no patologicas, aun no ha sido completamente caracterizado.\nEn esta tesis describimos que la regulacion de los niveles de GRK2 es importante en la adaptacion fisiologica a diferentes estados nutricionales. Ratones hemicigotos para GRK2 (GRK2+/-) muestran una mayor secrecion de insulina tras la ingesta, tras una administracion oral de glucosa o en respuesta a ligandos mimeticos de incretinas, como los agonistas del receptor del peptido similar al glucagon tipo 1 (GLP-1R). La mayor liberacion de insulina se produce desde el conjunto de granulos listos para liberarse (RRP), lo que afecta especificamente a la fase temprana de la secrecion de insulina. Ni la fisiologia pancreatica basica ni la via canonica de secrecion de insulina se ven afectadas por cambios en la dosis de GRK2, lo que se confirmo tambien en islotes aislados. Ademas, GRK2 se recluta al GLP1-R activado y tanto la protei",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 6.5 y",
+    "repository record"
+   ]
+  }
+ ]
+}

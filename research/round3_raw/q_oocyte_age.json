@@ -1,0 +1,195 @@
+{
+ "query": "oocyte mitochondrial dysfunction aging meiosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3039280429",
+   "doi": "https://doi.org/10.1016/j.mrrev.2020.108320",
+   "title": "Mechanisms of oocyte aneuploidy associated with advanced maternal age",
+   "year": 2020,
+   "cites": 358,
+   "journal": "Mutation Research/Reviews in Mutation Research",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 223,
+   "is_retracted": false,
+   "authors": [
+    "Myy Mikwar",
+    "Amanda J MacFarlane",
+    "Francesco Marchetti"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4409644116",
+   "doi": "https://doi.org/10.1016/j.scib.2025.04.045",
+   "title": "Human oocyte quality and reproductive health",
+   "year": 2025,
+   "cites": 51,
+   "journal": "Science Bulletin",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 163,
+   "is_retracted": false,
+   "authors": [
+    "Zhihua Zhang",
+    "Tianyu Wu",
+    "Qing Sang",
+    "Lei Wang"
+   ],
+   "abstract": "Declining female fertility is a health issue that has received broad global attention. Oocyte quality is the key limiting factor of female fertility, and key processes affecting oocyte quality involve the secretion of and response to hormones, ovarian function, oogenesis, oocyte maturation, and meiosis. However, compared with other species, the research and understanding of human oocyte quality and human reproductive health is limited. This review highlights our current understanding of the physiological factors and pathological factors related to human oocyte quality and discusses potential treatments. In terms of physiology, we discuss the regulation of the hypothalamic-pituitary-gonadal axis, granulosa cells, key subcellular structures, maternal mRNA homeostasis, the extracellular matrix, the maternal microenvironment, and multi-omics resources related to human oocyte quality. In terms of pathology, we review hypothalamic-pituitary-gonadal defects, ovarian dysfunction (including premature ovarian insufficiency and polycystic ovary syndrome), human oocyte development defects, and aging. In terms of the pathological aspects of human oocyte development and quality defects, nearly half of the reported pathogenic genes are involved in meiosis, while the remainder are involved in maternal mRNA regulation, the subcortical maternal complex, zona pellucida formation, ion channels, protein transport, and mitochondrial function. Furthermore, we outline the emerging scientific prospects and challenges for future explorations of the biological mechanisms behind infertility and the de",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3016848251",
+   "doi": "https://doi.org/10.1016/j.jevs.2020.103022",
+   "title": "Equine Aging and the Oocyte: A Potential Model for Reproductive Aging in Women",
+   "year": 2020,
+   "cites": 36,
+   "journal": "Journal of Equine Veterinary Science",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 101,
+   "is_retracted": false,
+   "authors": [
+    "Elaine M. Carnevale",
+    "Giovana D. Catandi",
+    "Kyle J Fresa"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4206390273",
+   "doi": "https://doi.org/10.1093/stmcls/sxab002",
+   "title": "DDX04+ Stem Cells in the Ovaries of Postmenopausal Women: Existence and Differentiation Potential",
+   "year": 2022,
+   "cites": 15,
+   "journal": "Stem Cells",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 74,
+   "is_retracted": false,
+   "authors": [
+    "Meng Wu",
+    "Zhiyong Lu",
+    "Qingqing Zhu",
+    "Lingwei Ma"
+   ],
+   "abstract": "Ovarian aging is a pacemaker with multiple organ dysfunction. Recently, stem cells with the ability to generate new oocytes have been identified, which provides the possibility of stem cell therapy for ovarian aging. Several studies have revealed the existence of stem cells in the human postmenopausal ovary. In this study, we describe a new method using magnetic-activated cell sorting combined with differential adhesion to isolate DDX4+ stem cells from ovaries of postmenopausal women and show that the cells exhibit similar gene expression profiles and growth characteristics with primitive germ cells. Furthermore, the DDX4+ stem cells could enter the meiosis stage and differentiation into oocytes. The RNA-seq data of the differentiated oocytes shows that mitochondrial metabolism may play an important role in the oogenesis process of the DDX4+ stem cells. Through using the human ovarian cortical fragments transplantation model, we indicated that the GFP-DDX4+ stem cells differentiated into some GFP positive oocyte-like structure in vivo. Our study provided a new method for the isolation of DDX4+ stem cells from the ovaries of postmenopausal women and confirmed the ability of these stem cells to differentiate into oocytes.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4401592220",
+   "doi": "https://doi.org/10.1016/j.mito.2024.101946",
+   "title": "PKD regulates mitophagy to prevent oxidative stress and mitochondrial dysfunction during mouse oocyte maturation",
+   "year": 2024,
+   "cites": 11,
+   "journal": "Mitochondrion",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 91,
+   "is_retracted": false,
+   "authors": [
+    "Yaping Liu",
+    "Bing He",
+    "Wenxin Wang",
+    "Wen‐Lin Pan"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3185877843",
+   "doi": "https://doi.org/10.18632/aging.203328",
+   "title": "GAS6 ameliorates advanced age-associated meiotic defects in mouse oocytes by modulating mitochondrial function",
+   "year": 2021,
+   "cites": 19,
+   "journal": "Aging",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 41,
+   "is_retracted": false,
+   "authors": [
+    "Kyeoung‐Hwa Kim",
+    "Eun‐Young Kim",
+    "Kyung‐Ah Lee"
+   ],
+   "abstract": "Previously, we reported that the silencing of growth arrest-specific gene 6 (Gas6) expression in oocytes impairs cytoplasmic maturation by suppressing mitophagy and inducing mitochondrial dysfunction, resulting in fertilization failure. Here, we show that oocyte aging is accompanied by an increase in meiotic defects associated with chromosome misalignment and abnormal spindle organization. Intriguingly, decreased Gas6 mRNA and protein expression were observed in aged oocytes from older females. We further explored the effect of GAS6 on the quality and fertility of aged mouse oocytes using a GAS6 rescue analysis. After treatment with the GAS6 protein, aged oocytes matured normally to the meiosis II (MII) stage. Additionally, maternal age-related meiotic defects were reduced by GAS6 protein microinjection. Restoring GAS6 ameliorated the mitochondrial dysfunction induced by maternal aging. Ultimately, GAS6-rescued MII oocytes exhibited increased ATP levels, reduced ROS levels and elevated glutathione (GSH) levels, collectively indicating improved mitochondrial function in aged oocytes. Thus, the age-associated decrease in oocyte quality was prevented by restoring GAS6. Importantly, GAS6 protein microinjection in aged oocytes also rescued fertility. We conclude that GAS6 improves mitochondrial function to achieve sufficient cytoplasmic maturation and attenuates maternal age-related meiotic errors, thereby efficiently safeguarding oocyte quality and fertility.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4224232695",
+   "doi": "https://doi.org/10.1016/j.fct.2022.113051",
+   "title": "Toxic effects of 4-methylimidazole on the maturation and fertilization of mouse oocytes",
+   "year": 2022,
+   "cites": 13,
+   "journal": "Food and Chemical Toxicology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 30,
+   "is_retracted": false,
+   "authors": [
+    "Yajuan Lu",
+    "Hanyu Tang",
+    "Junjie Xu",
+    "Fei Sun"
+   ],
+   "abstract": "",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4304013756",
+   "doi": "https://doi.org/10.1530/rep-22-0192",
+   "title": "Multidrug resistance transporter-1 dysfunction perturbs meiosis and Ca2+ homeostasis in oocytes",
+   "year": 2022,
+   "cites": 9,
+   "journal": "Reproduction",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 67,
+   "is_retracted": false,
+   "authors": [
+    "Dalileh Nabi",
+    "Davide Bosi",
+    "Neha Gupta",
+    "Nidhi A. Thaker"
+   ],
+   "abstract": "In brief: Oocyte quality remains the most important and unsolved issue in reproduction. Our data show that multidrug resistance transporters and oocyte mitochondria are involved in determining oocyte quality in a mouse model. Abstract: Multidrug resistance transporter-1 (MDR-1) is a transmembrane ATP-dependent effluxer present in organs that transport a variety of xenobiotics and by-products. Previous findings by our group demonstrated that this transporter is also present in the oocyte mitochondrial membrane and that its mutation led to abnormal mitochondrial homeostasis. Considering the importance of these organelles in the female gamete, we assessed the impact of MDR-1 dysfunction on mouse oocyte quality, with a particular focus on the meiotic spindle organization, aneuploidies, Ca2+ homeostasis, ATP production and mtDNA mutations. Our results demonstrate that young Mdr1a mutant mice produce oocytes characterized by lower quality, with a significant delay in the germinal vesicle to germinal vesicle breakdown transition, an increased percentage of symmetric divisions, chromosome misalignments and a severely altered meiotic spindle shape compared to the wild types. Mutant oocytes exhibit 7000 more SNPs in the exomic DNA and twice the amount of mitochondrial DNA (mtDNA) SNPs compared to the wild-type ones. Ca2+ analysis revealed the inability of MDR-1 mutant oocytes to manage Ca2+ storage content and oscillations in response to several stimuli, and ATP quantification shows that mutant oocytes trend toward lower ATP levels compared to wild types. Finally, 1-year-old mutant o",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

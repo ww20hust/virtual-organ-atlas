@@ -1,0 +1,196 @@
+{
+ "query": "kinesin spindle bipolarity oocyte meiosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4285388918",
+   "doi": "https://doi.org/10.1007/s00018-022-04447-3",
+   "title": "Kinesin KIF15 regulates tubulin acetylation and spindle assembly checkpoint in mouse oocyte meiosis",
+   "year": 2022,
+   "cites": 53,
+   "journal": "Cellular and Molecular Life Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 46,
+   "is_retracted": false,
+   "authors": [
+    "Yuanjing Zou",
+    "Meng‐Meng Shan",
+    "Xiang Wan",
+    "Jing‐Cai Liu"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4211065954",
+   "doi": "https://doi.org/10.7554/elife.72872",
+   "title": "Multiple motors cooperate to establish and maintain acentrosomal spindle bipolarity in C. elegans oocyte meiosis",
+   "year": 2022,
+   "cites": 20,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 66,
+   "is_retracted": false,
+   "authors": [
+    "Gabriel Cavin-Meza",
+    "Michelle M Kwan",
+    "Sarah M. Wignall"
+   ],
+   "abstract": "While centrosomes organize spindle poles during mitosis, oocyte meiosis can occur in their absence. Spindles in human oocytes frequently fail to maintain bipolarity and consequently undergo chromosome segregation errors, making it important to understand the mechanisms that promote acentrosomal spindle stability. To this end, we have optimized the auxin-inducible degron system in Caenorhabditis elegans to remove the factors from pre-formed oocyte spindles within minutes and assess the effects on spindle structure. This approach revealed that dynein is required to maintain the integrity of acentrosomal poles; removal of dynein from bipolar spindles caused pole splaying, and when coupled with a monopolar spindle induced by depletion of the kinesin-12 motor KLP-18, dynein depletion led to a complete dissolution of the monopole. Surprisingly, we went on to discover that following monopole disruption, individual chromosomes were able to reorganize local microtubules and re-establish a miniature bipolar spindle that mediated chromosome segregation. This revealed the existence of redundant microtubule sorting forces that are undetectable when KLP-18 and dynein are active. We found that the kinesin-5 family motor BMK-1 provides this force, uncovering the first evidence that kinesin-5 contributes to C. elegans meiotic spindle organization. Altogether, our studies have revealed how multiple motors are working synchronously to establish and maintain bipolarity in the absence of centrosomes.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3092025683",
+   "doi": "https://doi.org/10.1371/journal.pgen.1008751",
+   "title": "C. elegans CLASP/CLS-2 negatively regulates membrane ingression throughout the oocyte cortex and is required for polar body extrusion",
+   "year": 2020,
+   "cites": 19,
+   "journal": "PLoS Genetics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 69,
+   "is_retracted": false,
+   "authors": [
+    "Aleesa J. Schlientz",
+    "Bruce A. Bowerman"
+   ],
+   "abstract": "The requirements for oocyte meiotic cytokinesis during polar body extrusion are not well understood. In particular, the relationship between the oocyte meiotic spindle and polar body contractile ring dynamics remains largely unknown. We have used live cell imaging and spindle assembly defective mutants lacking the function of CLASP/CLS-2, kinesin-12/KLP-18, or katanin/MEI-1 to investigate the relationship between meiotic spindle structure and polar body extrusion in C. elegans oocytes. We show that spindle bipolarity and chromosome segregation are not required for polar body contractile ring formation and chromosome extrusion in klp-18 mutants. In contrast, oocytes with similarly severe spindle assembly defects due to loss of CLS-2 or MEI-1 have penetrant and distinct polar body extrusion defects: CLS-2 is required early for contractile ring assembly or stability, while MEI-1 is required later for contractile ring constriction. We also show that CLS-2 both negatively regulates membrane ingression throughout the oocyte cortex during meiosis I, and influences the dynamics of the central spindle-associated proteins Aurora B/AIR-2 and MgcRacGAP/CYK-4. We suggest that proper regulation by CLS-2 of both oocyte cortical stiffness and central spindle protein dynamics may influence contractile ring assembly during polar body extrusion in C. elegans oocytes.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4402187170",
+   "doi": "https://doi.org/10.1371/journal.pgen.1011373",
+   "title": "The doublecortin-family kinase ZYG-8DCLK1 regulates microtubule dynamics and motor-driven forces to promote the stability of C. elegans acentrosomal spindles",
+   "year": 2024,
+   "cites": 5,
+   "journal": "PLoS Genetics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 73,
+   "is_retracted": false,
+   "authors": [
+    "Emily R. Czajkowski",
+    "Yuntong Zou",
+    "Nikita S. Divekar",
+    "Sarah M. Wignall"
+   ],
+   "abstract": "Although centrosomes help organize spindles in most cell types, oocytes of most species lack these structures. During acentrosomal spindle assembly in C. elegans oocytes, microtubule minus ends are sorted outwards away from the chromosomes where they form poles, but then these outward forces must be balanced to form a stable bipolar structure. Simultaneously, microtubule dynamics must be precisely controlled to maintain spindle length and organization. How forces and dynamics are tuned to create a stable bipolar structure is poorly understood. Here, we have gained insight into this question through studies of ZYG-8, a conserved doublecortin-family kinase; the mammalian homolog of this microtubule-associated protein is upregulated in many cancers and has been implicated in cell division, but the mechanisms by which it functions are poorly understood. We found that ZYG-8 depletion from oocytes resulted in overelongated spindles with pole and midspindle defects. Importantly, experiments with monopolar spindles revealed that ZYG-8 depletion led to excess outward forces within the spindle and suggested a potential role for this protein in regulating the force-generating motor BMK-1/kinesin-5. Further, we found that ZYG-8 is also required for proper microtubule dynamics within the oocyte spindle and that kinase activity is required for its function during both meiosis and mitosis. Altogether, our findings reveal new roles for ZYG-8 in oocytes and provide insights into how acentrosomal spindles are stabilized to promote faithful meiosis.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4413336671",
+   "doi": "https://doi.org/10.1038/s44319-025-00539-w",
+   "title": "Kif11-haploinsufficient oocytes reveal spatially differential requirements for chromosome biorientation",
+   "year": 2025,
+   "cites": 4,
+   "journal": "EMBO Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 37,
+   "is_retracted": false,
+   "authors": [
+    "Tappei Mishina",
+    "Aurélien Courtois",
+    "Shuhei M. Yoshida",
+    "Kohei Asai"
+   ],
+   "abstract": "Bipolar spindle assembly and chromosome biorientation are prerequisites for chromosome segregation during cell division. The kinesin motor KIF11 (also widely known as Eg5) drives spindle bipolarization by sliding antiparallel microtubules bidirectionally, elongating a spherical spindle into a bipolar-shaped structure in acentrosomal oocytes. During meiosis I, this process stretches homologous chromosome pairs, establishing chromosome biorientation at the spindle equator. The quantitative requirement for KIF11 in acentrosomal spindle bipolarization and homologous chromosome biorientation remains unclear. Here, using a genetic strategy to modulate KIF11 expression levels, we show that Kif11 haploinsufficiency impairs spindle elongation, leading to the formation of a partially bipolarized spindle during meiosis I in mouse oocytes. While the partially bipolarized spindle allows chromosome stretching in the inner region of its equator, it fails to do so in the outer region, where merotelic kinetochore-microtubule attachments are favored to form. These findings demonstrate the necessity of biallelic functional Kif11 for bipolar spindle assembly in acentrosomal oocytes and reveal a spatially differential requirement for homologous chromosome biorientation within the spindle.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7203620078",
+   "doi": "https://doi.org/10.64898/2026.08.14.744973",
+   "title": "KIFC1 overexpression induces monopolar spindles by preventing centrosome separation during rapid cleavage divisions",
+   "year": 2026,
+   "cites": 1,
+   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 56,
+   "is_retracted": false,
+   "authors": [
+    "Takahiro Yamamoto",
+    "Ai Kiyomitsu",
+    "Ming Yang",
+    "Tomomi Kiyomitsu"
+   ],
+   "abstract": "Bipolar spindle assembly is essential for accurate chromosome segregation. KIFC1, a conserved Ran- regulated minus-end-directed kinesin-14 motor, accumulates in the nucleus during interphase and promotes chromatin-mediated spindle assembly during mitosis and meiosis. In human oocytes, reduced KIFC1 levels destabilize meiotic spindles, a defect that can be rescued by increasing KIFC1 expression. However, how KIFC1 expression levels affect mitotic spindle stability during cleavage divisions in vertebrates remains unclear. Here, we show that whereas an approximately 50% reduction in KIFC1 causes no detectable defects in spindle assembly, approximately 10-fold overexpression of KIFC1 induces monopolar spindle formation, leading to chromosome mis-segregation and embryonic lethality in medaka early embryos. KIFC1 overexpression results in ectopic centrosomal localization during interphase, impairing the separation of duplicated centrosomes before mitotic entry. Analyses of KIFC1 mutants demonstrated that these centrosome separation defects require KIFC1’s microtubule-binding and motor activities and are further enhanced by deletion of KIFC1’s nuclear localization sequences. Together, our findings demonstrate that tight regulation of KIFC1 expression and its nuclear sequestration is essential for the proper separation and positioning of duplicated centrosomes before mitotic entry, thereby ensuring efficient bipolar spindle assembly during the rapid cleavage divisions of vertebrate embryos. Highlights KIFC1 accumulates in the nucleus and at the embryonic spindle midplane via the Ra",
+   "quality": "preprint",
+   "quality_reasons": [
+    "preprint",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3032700029",
+   "doi": "https://doi.org/10.1242/bio.052308",
+   "title": "Microtubule assembly and pole coalescence: early steps in C. elegans oocyte meiosis I spindle assembly",
+   "year": 2020,
+   "cites": 22,
+   "journal": "Biology Open",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 44,
+   "is_retracted": false,
+   "authors": [
+    "Chien-Hui Chuang",
+    "Aleesa J. Schlientz",
+    "Jie Yang",
+    "Bruce A. Bowerman"
+   ],
+   "abstract": "How oocytes assemble bipolar meiotic spindles in the absence of centrosomes as microtubule organizing centers remains poorly understood. We have used live cell imaging in Caenorhabditis elegans to investigate requirements for the nuclear lamina and for conserved regulators of microtubule dynamics during oocyte meiosis I spindle assembly, assessing these requirements with respect to recently identified spindle assembly steps. We show that the nuclear lamina is required for microtubule bundles to form a peripheral cage-like structure that appears shortly after oocyte nuclear envelope breakdown and surrounds the oocyte chromosomes, although bipolar spindles still assembled in its absence. Although two conserved regulators of microtubule nucleation, RAN-1 and γ-tubulin, are not required for bipolar spindle assembly, both contribute to normal levels of spindle-associated microtubules and spindle assembly dynamics. Finally, the XMAP215 ortholog ZYG-9 and the nearly identical minus-end directed kinesins KLP-15/16 are required for proper assembly of the early cage-like structure of microtubule bundles, and for early spindle pole foci to coalesce into a bipolar structure. Our results provide a framework for assigning molecular mechanisms to recently described steps in C. elegans oocyte meiosis I spindle assembly.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4386796174",
+   "doi": "https://doi.org/10.1002/ctm2.1222",
+   "title": "Mechanism of spindle assembly regulated by the human oocyte microtubule organizing centre in human oocytes",
+   "year": 2023,
+   "cites": 3,
+   "journal": "Clinical and Translational Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 9,
+   "is_retracted": false,
+   "authors": [
+    "Tianyu Wu",
+    "Qing Sang",
+    "Lei Wang"
+   ],
+   "abstract": "In female meiosis, the immature germinal vesicle (GV) oocyte is matured with two reductional divisions, which requires a meiotic spindle to segregate chromosomes sequentially. The abnormal spindle assembly of meiosis I leads to oocyte metaphase I (MI) arrest or chromosome abnormalities.1 Clinically, the meiotic spindle of human oocyte is often unstable, which induces chromosome segregation errors, and is a leading cause of infertility, miscarriage and congenital defects. However, the mechanism of spindle assembly in human oocytes was not understood for decades.2 The mechanism of spindle assembly was initially investigated in mitotic cells. During mitosis, opposite-paired centrosomes are responsible for microtubule polymerization and bipolar spindle assembly. Centrosomes consist of a pair of centrioles surrounded by pericentriolar material (PCM) that is composed of multiple proteins required for microtubule localization or polymerization.3 Compared to mitotic cells, centrosomes are eliminated during oogenesis and absent from the meiotic spindle assembly of oocytes in most organisms including humans. In terms of the mechanism of spindle assembly in mouse oocytes that are well investigated previously, the function of canonical paired centrosomes is replaced by several acentriole microtubule organizing centres (aMTOCs) that only retain the PCM components. With the meiosis resumption, multiple aMTOCs are initiated to polymerize microtubules in the cytoplasm of mouse oocytes.4 The aMTOCs migrate to the nucleus and decondense on the nuclear envelope.5, 6 And then, the aMTOCs are s",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

@@ -224,6 +224,22 @@ def twin_spec():
         "M-cell x hERG loss hinge x low total reserve",
         "M-cell x hERG loss hinge x I_CaL gain (pca)",
         "log(1 + 1/I_Kr) x M-cell",
+        # --- round 3 (literature: late-I_Na + CaMKII / Ca-handling synergy; EAD as a threshold
+        # bifurcation in repolarisation reserve; transmural dispersion) ---
+        # Residual diagnosis on the calibration pool: the remaining error is heteroscedastic
+        # (it grows with the predicted log-hazard) and correlates with 1/I_Kr x endocardium.
+        "late-Na x NCX (gnal gain x gncx gain)",
+        "late-Na x RyR2 leak (gnal gain x ryr)",
+        "late-Na x SERCA loss (gnal gain / SERCA2a)",
+        "Ca/Na overload load: late-Na gain x RyR2 / SERCA2a",
+        "EAD window: M-cell x (1/reserve) x (1 + late-Na gain) x (1 + ICaL gain)",
+        "endocardial 1/I_Kr x late-Na gain",
+        "M-cell x (1/reserve) x severe hERG-loss hinge[gkr < -2.5]",
+        "M-cell x square[1/reserve]",
+        "M-cell x bradycardia x 1/reserve",
+        "late-Na gain x bradycardia x 1/reserve",
+        "M-cell x hinge[1/reserve > 1.2]",
+        "M-cell x square[late-Na gain]",
     ]
 
     def base_fn(X):
@@ -301,6 +317,24 @@ def twin_spec():
             mcell * np.maximum(0.0, -1.5 - X[:, 4]) * (1.0 + np.maximum(0.0, X[:, 3])),
             np.log1p(1.0 / np.maximum(gkr, 1e-3)) * mcell,
         ]
+        # ---- round-3 candidates ----
+        ryr = 2.0 ** X[:, 13]; serca = np.maximum(2.0 ** X[:, 14], 1e-3)
+        inv_res = 1.0 / np.maximum(repol, 1e-3)
+        inal_gain = np.maximum(0.0, X[:, 1]); ical_gain = np.maximum(0.0, X[:, 3])
+        cols += [
+            inal_gain * np.maximum(2.0 ** X[:, 7], 1e-3),
+            inal_gain * ryr,
+            inal_gain / serca,
+            inal_gain * ryr / serca,
+            mcell * inv_res * (1.0 + inal_gain) * (1.0 + ical_gain),
+            endo * (1.0 / np.maximum(gkr, 1e-3)) * inal_gain,
+            mcell * inv_res * severe,
+            mcell * inv_res ** 2,
+            mcell * X[:, 15] * inv_res,
+            inal_gain * X[:, 15] * inv_res,
+            mcell * np.maximum(0.0, inv_res - 1.2),
+            mcell * inal_gain ** 2,
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -311,7 +345,7 @@ def twin_spec():
         max_active_genes=8,
         raw_feature_names=["log2_mult_" + c for c in CHANNELS] + ["rate_log", "endo", "mcell"],
         notes="ORd (O'Hara 2011) human ventricular myocyte; mutation library over 15 conductances. "
-              "Hypothesis space v2 adds charge-balance, reserve-composition and Ca-handling terms.",
+              "Hypothesis space v3 adds charge-balance, reserve-composition, Ca-handling and late-Na/CaMKII synergy terms.",
     )
 
 def main(quick=False):
@@ -349,8 +383,8 @@ def main(quick=False):
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261215, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
-                    milestone_gain=0.01, cv_folds=5, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1)
+                    milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Cardiomyocyte RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4),

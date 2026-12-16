@@ -1,0 +1,194 @@
+{
+ "query": "physics-informed machine learning model discovery",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4286781802",
+   "doi": "https://doi.org/10.1017/9781009089517",
+   "title": "Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control",
+   "year": 2022,
+   "cites": 1551,
+   "journal": "Cambridge University Press eBooks",
+   "source_type": "ebook platform",
+   "type": "book",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Steven L. Brunton",
+    "J. Nathan Kutz"
+   ],
+   "abstract": "Data-driven discovery is revolutionizing how we model, predict, and control complex systems. Now with Python and MATLAB®, this textbook trains mathematical scientists and engineers for the next generation of scientific discovery by offering a broad overview of the growing intersection of data-driven methods, machine learning, applied optimization, and classical fields of engineering mathematics and mathematical physics. With a focus on integrating dynamical systems modeling and control with modern methods in applied machine learning, this text includes methods that were chosen for their relevance, simplicity, and generality. Topics range from introductory to research-level material, making it accessible to advanced undergraduate and beginning graduate students from the engineering and physical sciences. The second edition features new chapters on reinforcement learning and physics-informed machine learning, significant new sections throughout, and chapter exercises. Online supplementary material – including lecture videos per section, homeworks, data, and code in MATLAB®, Python, Julia, and R – available on databookuw.com.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4383955976",
+   "doi": "https://doi.org/10.1038/s43017-023-00450-9",
+   "title": "Differentiable modelling to unify machine learning and physical models for geosciences",
+   "year": 2023,
+   "cites": 753,
+   "journal": "Nature Reviews Earth & Environment",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 182,
+   "is_retracted": false,
+   "authors": [
+    "Chaopeng Shen",
+    "Alison Appling",
+    "Pierre Gentine",
+    "Toshiyuki Bandai"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4384561839",
+   "doi": "https://doi.org/10.1038/s42256-023-00685-7",
+   "title": "Encoding physics to learn reaction–diffusion processes",
+   "year": 2023,
+   "cites": 264,
+   "journal": "Nature Machine Intelligence",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 113,
+   "is_retracted": false,
+   "authors": [
+    "Chengping Rao",
+    "Pu Ren",
+    "Qi Wang",
+    "Oral Büyüköztürk"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4412654790",
+   "doi": "https://doi.org/10.1021/acsnano.5c04200",
+   "title": "Artificial Intelligence for Materials Discovery, Development, and Optimization",
+   "year": 2025,
+   "cites": 262,
+   "journal": "ACS Nano",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 476,
+   "is_retracted": false,
+   "authors": [
+    "Benediktus Madika",
+    "Aditi Saha",
+    "Chaeyul Kang",
+    "Batzorig Buyantogtokh"
+   ],
+   "abstract": "This review highlights the recent transformative impact of artificial intelligence (AI), machine learning (ML), and deep learning (DL) on materials science, emphasizing their applications in materials discovery, development, and optimization. AI-driven methods have revolutionized materials discovery through structure generation, property prediction, high-throughput (HT) screening, and computational design while advancing development with improved characterization and autonomous experimentation. Optimization has also benefited from AI's ability to enhance materials design and processes. The review will introduce fundamental AI and ML concepts, including supervised learning, unsupervised learning, semi-supervised learning, and reinforcement learning (RL), alongside advanced DL models such as recurrent neural networks (RNNs), convolutional neural networks (CNNs), graph neural networks (GNNs), generative models, and Transformer-based models, which are critical for analyzing complex material data sets. It also covers core topics in materials informatics, including structure-property relationships, material descriptors, quantitative structure-property relationships (QSPR), and strategies for managing missing data and small data sets. Despite these advancements, challenges such as inconsistent data quality, limited model interpretability, and a lack of standardized data-sharing frameworks persist. Future efforts will focus on improving robustness, integrating causal reasoning and physics-informed AI, and leveraging multimodal models to enhance scalability and transparency, unlocki",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W2956158403",
+   "doi": "https://doi.org/10.1109/access.2020.3023625",
+   "title": "A Unified Sparse Optimization Framework to Learn Parsimonious Physics-Informed Models From Data",
+   "year": 2020,
+   "cites": 257,
+   "journal": "IEEE Access",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 46,
+   "is_retracted": false,
+   "authors": [
+    "Kathleen P. Champion",
+    "Peng Zheng",
+    "Aleksandr Y. Aravkin",
+    "Steven L. Brunton"
+   ],
+   "abstract": "Machine learning (ML) is redefining what is possible in data-intensive fields of science and engineering. However, applying ML to problems in the physical sciences comes with a unique set of challenges: scientists want physically interpretable models that can (i) generalize to predict previously unobserved behaviors, (ii) provide effective forecasting predictions (extrapolation), and (iii) be certifiable. Autonomous systems will necessarily interact with changing and uncertain environments, motivating the need for models that can accurately extrapolate based on physical principles (e.g. Newton's universal second law for classical mechanics, F = ma). Standard ML approaches have shown impressive performance for predicting dynamics in an interpolatory regime, but the resulting models often lack interpretability and fail to generalize. We build on a sparse regression framework that discovers governing dynamical systems models from data, selecting relevant terms in the dynamics from a library of possible functions. Our critically enabling innovation introduces a relaxed version of a sparse optimization framework that allows the use of non-convex sparsity promoting regularization functions and addresses three open challenges in scientific problems and data sets: (i) robust handling of outliers and corrupt data within noisy sensor measurements, (ii) parametric dependencies in candidate library functions, and (iii) the imposition of physical constraints. By explicitly addressing these open challenges, the integrated and unified algorithm developed provides a significant advancement",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4405257673",
+   "doi": "https://doi.org/10.1002/aenm.202403876",
+   "title": "Recent Advances in Machine Learning‐Assisted Multiscale Design of Energy Materials",
+   "year": 2024,
+   "cites": 229,
+   "journal": "Advanced Energy Materials",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 535,
+   "is_retracted": false,
+   "authors": [
+    "Bohayra Mortazavi"
+   ],
+   "abstract": "This review highlights recent advances in machine learning (ML)‐assisted design of energy materials. Initially, ML algorithms were successfully applied to screen materials databases by establishing complex relationships between atomic structures and their resulting properties, thus accelerating the identification of candidates with desirable properties. Recently, the development of highly accurate ML interatomic potentials and generative models has not only improved the robust prediction of physical properties, but also significantly accelerated the discovery of materials. In the past couple of years, ML methods have enabled high‐precision first‐principles predictions of electronic and optical properties for large systems, providing unprecedented opportunities in materials science. Furthermore, ML‐assisted microstructure reconstruction and physics‐informed solutions for partial differential equations have facilitated the understanding of microstructure–property relationships. Most recently, the seamless integration of various ML platforms has led to the emergence of autonomous laboratories that combine quantum mechanical calculations, large language models, and experimental validations, fundamentally transforming the traditional approach to novel materials synthesis. While highlighting the aforementioned recent advances, existing challenges are also discussed. Ultimately, ML is expected to fully integrate atomic‐scale simulations, reverse engineering, process optimization, and device fabrication, empowering autonomous and generative energy system design. This will drive tra",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4388020128",
+   "doi": "https://doi.org/10.1038/s41563-023-01705-y",
+   "title": "Anion optimization for bifunctional surface passivation in perovskite solar cells",
+   "year": 2023,
+   "cites": 218,
+   "journal": "Nature Materials",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 33,
+   "is_retracted": false,
+   "authors": [
+    "Jian Xu",
+    "Hao Chen",
+    "Luke Grater",
+    "Cheng Liu"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4405622351",
+   "doi": "https://doi.org/10.48550/arxiv.2408.12171",
+   "title": "Recent Advances on Machine Learning for Computational Fluid Dynamics: A Survey",
+   "year": 2024,
+   "cites": 210,
+   "journal": "arXiv",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 189,
+   "is_retracted": false,
+   "authors": [
+    "Haixin Wang",
+    "Yadi Cao",
+    "Zijie Huang",
+    "Yuxuan Liu"
+   ],
+   "abstract": "This paper explores the recent advancements in enhancing Computational Fluid Dynamics (CFD) tasks through Machine Learning (ML) techniques. We begin by introducing fundamental concepts, traditional methods, and benchmark datasets, then examine the various roles ML plays in improving CFD. The literature systematically reviews papers in recent five years and introduces a novel classification for forward modeling: Data-driven Surrogates, Physics-Informed Surrogates, and ML-assisted Numerical Solutions. Furthermore, we also review the latest ML methods in inverse design and control, offering a novel classification and providing an in-depth discussion. Then we highlight real-world applications of ML for CFD in critical scientific and engineering disciplines, including aerodynamics, combustion, atmosphere & ocean science, biology fluid, plasma, symbolic regression, and reduced order modeling. Besides, we identify key challenges and advocate for future research directions to address these challenges, such as multi-scale representation, physical knowledge encoding, scientific foundation model and automatic scientific discovery. This review serves as a guide for the rapidly expanding ML for CFD community, aiming to inspire insights for future advancements. We draw the conclusion that ML is poised to significantly transform CFD research by enhancing simulation accuracy, reducing computational time, and enabling more complex analyses of fluid dynamics. The paper resources can be viewed at https://github.com/WillDreamer/Awesome-AI4CFD.",
+   "quality": "preprint-established",
+   "quality_reasons": [
+    "preprint",
+    "repository record"
+   ]
+  }
+ ]
+}

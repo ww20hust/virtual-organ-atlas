@@ -1,0 +1,114 @@
+{
+ "query": "mathematical model oocyte meiosis spindle",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3172697598",
+   "doi": "https://doi.org/10.1096/fj.202100970",
+   "title": "The 2021 FASEB Virtual Catalyst Conference on Imaging Cells to Organisms for Basic Science and Medical Research, April 14, 2021",
+   "year": 2021,
+   "cites": 2,
+   "journal": "The FASEB Journal",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Andrews Akwasi Agbleke",
+    "Andrew Seeber",
+    "Thomas R. Broker"
+   ],
+   "abstract": "The Federation of American Societies for Experimental Biology (FASEB) virtual Catalyst Conference on Imaging Cells to Organisms for Basic Science and Medical Research was held on April 14, 2021, using the Zoom platform (Zoom Video Communications, Inc., San Jose, CA, USA). This FASEB Catalyst Conference was part of the African Seminar Series launched by the Sena Institute of Technology (SIT; Penyi, Ghana) on February 17, 2021, to bring researchers across the African Continent together and expand their access to conferences. The inaugural African Seminar Series presentation was given by Dr. Tom Broker (Professor of Biochemistry and Molecular Biology, University of Alabama at Birmingham, Birmingham, AL, USA) on \"Early electron microscopic studies of DNA structures, genome organization, and gene expression in prokaryotes and eukaryotes.\" This was followed by Dr. Andrew Seeber (Center for Advanced Imaging, Harvard University, Cambridge, MA, USA) on March 17, with a presentation on \"Chromatin mobility and precision genome engineering.\" And most recently, on May 19, Dr. Gisele Miranda (Chan-Zuckerberg Imaging Scientist, KTH Royal Institute of Technology, Stockholm, Sweden) presented on \"Image analysis using open software.\" A key objective of the series is to promote collaborations between African researchers and scientists globally in the basic sciences and medical research. Through the African Seminar Series, we intend to empower young researchers returning to the continent to continue to work in the basic sciences, ensure that a strong basic science foundation will support the c",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 5.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4226158645",
+   "doi": "https://doi.org/10.7554/elife.73808.sa2",
+   "title": "Author response: A coarse-grained NADH redox model enables inference of subcellular metabolic fluxes from fluorescence lifetime imaging",
+   "year": 2021,
+   "cites": 0,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "peer-review",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Xingbo Yang",
+    "Gloria Ha",
+    "Daniel J. Needleman"
+   ],
+   "abstract": "Article Figures and data Abstract Editor's evaluation Introduction Results Discussion Materials and methods Appendix 1 Appendix 2 Appendix 3 Appendix 4 Appendix 5 Appendix 6 Appendix 7 Data availability References Decision letter Author response Article and author information Metrics Abstract Mitochondrial metabolism is of central importance to diverse aspects of cell and developmental biology. Defects in mitochondria are associated with many diseases, including cancer, neuropathology, and infertility. Our understanding of mitochondrial metabolism in situ and dysfunction in diseases are limited by the lack of techniques to measure mitochondrial metabolic fluxes with sufficient spatiotemporal resolution. Herein, we developed a new method to infer mitochondrial metabolic fluxes in living cells with subcellular resolution from fluorescence lifetime imaging of NADH. This result is based on the use of a generic coarse-grained NADH redox model. We tested the model in mouse oocytes and human tissue culture cells subject to a wide variety of perturbations by comparing predicted fluxes through the electron transport chain (ETC) to direct measurements of oxygen consumption rate. Interpreting the fluorescence lifetime imaging microscopy measurements of NADH using this model, we discovered a homeostasis of ETC flux in mouse oocytes: perturbations of nutrient supply and energy demand of the cell do not change ETC flux despite significantly impacting NADH metabolic state. Furthermore, we observed a subcellular spatial gradient of ETC flux in mouse oocytes and found that this gradient is ",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 5.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4243271745",
+   "doi": "https://doi.org/10.7554/elife.73808.sa1",
+   "title": "Decision letter: A coarse-grained NADH redox model enables inference of subcellular metabolic fluxes from fluorescence lifetime imaging",
+   "year": 2021,
+   "cites": 0,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "peer-review",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [],
+   "abstract": "Article Figures and data Abstract Editor's evaluation Introduction Results Discussion Materials and methods Appendix 1 Appendix 2 Appendix 3 Appendix 4 Appendix 5 Appendix 6 Appendix 7 Data availability References Decision letter Author response Article and author information Metrics Abstract Mitochondrial metabolism is of central importance to diverse aspects of cell and developmental biology. Defects in mitochondria are associated with many diseases, including cancer, neuropathology, and infertility. Our understanding of mitochondrial metabolism in situ and dysfunction in diseases are limited by the lack of techniques to measure mitochondrial metabolic fluxes with sufficient spatiotemporal resolution. Herein, we developed a new method to infer mitochondrial metabolic fluxes in living cells with subcellular resolution from fluorescence lifetime imaging of NADH. This result is based on the use of a generic coarse-grained NADH redox model. We tested the model in mouse oocytes and human tissue culture cells subject to a wide variety of perturbations by comparing predicted fluxes through the electron transport chain (ETC) to direct measurements of oxygen consumption rate. Interpreting the fluorescence lifetime imaging microscopy measurements of NADH using this model, we discovered a homeostasis of ETC flux in mouse oocytes: perturbations of nutrient supply and energy demand of the cell do not change ETC flux despite significantly impacting NADH metabolic state. Furthermore, we observed a subcellular spatial gradient of ETC flux in mouse oocytes and found that this gradient is ",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 5.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4245863884",
+   "doi": "https://doi.org/10.7554/elife.73808.sa0",
+   "title": "Editor's evaluation: A coarse-grained NADH redox model enables inference of subcellular metabolic fluxes from fluorescence lifetime imaging",
+   "year": 2021,
+   "cites": 0,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "peer-review",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Lydia W.S. Finley"
+   ],
+   "abstract": "Article Figures and data Abstract Editor's evaluation Introduction Results Discussion Materials and methods Appendix 1 Appendix 2 Appendix 3 Appendix 4 Appendix 5 Appendix 6 Appendix 7 Data availability References Decision letter Author response Article and author information Metrics Abstract Mitochondrial metabolism is of central importance to diverse aspects of cell and developmental biology. Defects in mitochondria are associated with many diseases, including cancer, neuropathology, and infertility. Our understanding of mitochondrial metabolism in situ and dysfunction in diseases are limited by the lack of techniques to measure mitochondrial metabolic fluxes with sufficient spatiotemporal resolution. Herein, we developed a new method to infer mitochondrial metabolic fluxes in living cells with subcellular resolution from fluorescence lifetime imaging of NADH. This result is based on the use of a generic coarse-grained NADH redox model. We tested the model in mouse oocytes and human tissue culture cells subject to a wide variety of perturbations by comparing predicted fluxes through the electron transport chain (ETC) to direct measurements of oxygen consumption rate. Interpreting the fluorescence lifetime imaging microscopy measurements of NADH using this model, we discovered a homeostasis of ETC flux in mouse oocytes: perturbations of nutrient supply and energy demand of the cell do not change ETC flux despite significantly impacting NADH metabolic state. Furthermore, we observed a subcellular spatial gradient of ETC flux in mouse oocytes and found that this gradient is ",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 5.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7146702009",
+   "doi": null,
+   "title": "Quantitative analysis of the oocyte quality changes and the fertilization Ca²⁺ wave in C. elegans",
+   "year": 2021,
+   "cites": 0,
+   "journal": "Kobe University Repository Kernel (Kobe University)",
+   "source_type": "repository",
+   "type": "dissertation",
+   "refs": 115,
+   "is_retracted": false,
+   "authors": [
+    "Momoko Imakubo"
+   ],
+   "abstract": "Oocytes acquire the ability to support fertilization and development during meiotic maturation through processes, such as the breakdown of the germinal vesicle, chromosome condensation, spindle formation, and accumulation of mRNA and protein required for development. The fertilization and developmental ability of oocytes affects not only fertilization and early embryonic development but also the establishment and maintenance of pregnancy and fetal development. However, the mechanisms of phenomena in oocytes related to fertilization and developmental ability remain poorly understood. Oocyte quality is an important factor for success of embryonic development. The fertilization and developmental ability of oocytes, referred to as oocyte quality, decreases with increasing maternal age.A decline in female reproduction is one of the earliest hallmarks of aging, which increases the risk of infertility, birth defects, and miscarriage. Age-related decreases in oocyte quality are thought to cause infertility in many animals, including invertebrates and mammals. However, the mechanisms of the age-related decreases in oocyte quality have not yet been fully understood. The Ca 2+ waves occur during fertilization in almost all animal species and trigger the oocyte activation. Oocytes arrested in meiosis are activated by propagation of intracellular Ca 2+ waves at fertilization. The Ca 2+ waves trigger multi-faceted cellular processes, including resumption of meiosis, cortical granule exocytosis, and formation of the pronucleus, which are required for embryo development. Although the ferti",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 5.5 y",
+    "repository record"
+   ]
+  }
+ ]
+}

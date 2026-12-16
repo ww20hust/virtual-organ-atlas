@@ -1,0 +1,198 @@
+{
+ "query": "cross-validation feature selection stability",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3004127313",
+   "doi": "https://doi.org/10.1093/bioinformatics/btaa046",
+   "title": "Consensus features nested cross-validation",
+   "year": 2020,
+   "cites": 290,
+   "journal": "Bioinformatics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 28,
+   "is_retracted": false,
+   "authors": [
+    "Saeid Parvandeh",
+    "Hung‐Wen Yeh",
+    "Martin P. Paulus",
+    "Brett Allen McKinney"
+   ],
+   "abstract": "SUMMARY: Feature selection can improve the accuracy of machine-learning models, but appropriate steps must be taken to avoid overfitting. Nested cross-validation (nCV) is a common approach that chooses the classification model and features to represent a given outer fold based on features that give the maximum inner-fold accuracy. Differential privacy is a related technique to avoid overfitting that uses a privacy-preserving noise mechanism to identify features that are stable between training and holdout sets. We develop consensus nested cross-validation (cnCV) that combines the idea of feature stability from differential privacy with nCV. Feature selection is applied in each inner fold and the consensus of top features across folds is used as a measure of feature stability or reliability instead of classification accuracy, which is used in standard nCV. We use simulated data with main effects, correlation and interactions to compare the classification accuracy and feature selection performance of the new cnCV with standard nCV, Elastic Net optimized by cross-validation, differential privacy and private evaporative cooling (pEC). We also compare these methods using real RNA-seq data from a study of major depressive disorder. The cnCV method has similar training and validation accuracy to nCV, but cnCV has much shorter run times because it does not construct classifiers in the inner folds. The cnCV method chooses a more parsimonious set of features with fewer false positives than nCV. The cnCV method has similar accuracy to pEC and cnCV selects stable features between folds",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4400495379",
+   "doi": "https://doi.org/10.1016/j.egyr.2024.07.002",
+   "title": "Random forest with feature selection and K-fold cross validation for predicting the electrical and thermal efficiencies of air based photovoltaic-thermal systems",
+   "year": 2024,
+   "cites": 118,
+   "journal": "Energy Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 38,
+   "is_retracted": false,
+   "authors": [
+    "Taha Ait Tchakoucht",
+    "Badr Elkari",
+    "Yassine Chaibi",
+    "T. Kousksou"
+   ],
+   "abstract": "The recent global energy transition policies emphasize the utilization of renewable sources as a primary energy solution. Solar energy systems , in particular, offer significant advantages in terms of cost-effectiveness and environmental friendliness. This work focuses on the modeling of a photovoltaic-thermal (PV/T) air-based system using machine learning (ML) techniques. The primary contribution lies in estimating the electrical and thermal efficiencies of the PV/T system through the application of the random forest (RF) technique and K-fold cross-validation. The results obtained are notably impressive when compared to the most commonly used techniques reported in the literature: Artificial Neural Networks (ANN), Support Vector Machine (SVM), and linear regression (LR). The assessment demonstrates that Random Forest outperforms these techniques in predicting both Electrical efficiency and Thermal efficiency with R² values of 99.9996 % and 81.2 % respectively, and MAE of 0.0034 and 2.64 respectively. Furthermore, selecting the most important features for electrical efficiency not only reduced the processing time but also improved the performance. The Random Forest model exhibited robust stability and demonstrated strong generalization capabilities, as evidenced by its consistent and promising electrical efficiency performance across a 10-fold cross-validation assessment. The proposed method could be a key solution to accurately model the electrical and thermal performances and serve as an alternative to traditional physical modeling approaches.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4386564702",
+   "doi": "https://doi.org/10.1002/adma.202305192",
+   "title": "Machine Learning Paves the Way for High Entropy Compounds Exploration: Challenges, Progress, and Outlook",
+   "year": 2023,
+   "cites": 92,
+   "journal": "Advanced Materials",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 202,
+   "is_retracted": false,
+   "authors": [
+    "Xuhao Wan",
+    "Zeyuan Li",
+    "Wei Yu",
+    "Anyang Wang"
+   ],
+   "abstract": "Machine learning (ML) has emerged as a powerful tool in the research field of high entropy compounds (HECs), which have gained worldwide attention due to their vast compositional space and abundant regulatability. However, the complex structure space of HEC poses challenges to traditional experimental and computational approaches, necessitating the adoption of machine learning. Microscopically, machine learning can model the Hamiltonian of the HEC system, enabling atomic-level property investigations, while macroscopically, it can analyze macroscopic material characteristics such as hardness, melting point, and ductility. Various machine learning algorithms, both traditional methods and deep neural networks, can be employed in HEC research. Comprehensive and accurate data collection, feature engineering, and model training and selection through cross-validation are crucial for establishing excellent ML models. ML also holds promise in analyzing phase structures and stability, constructing potentials in simulations, and facilitating the design of functional materials. Although some domains, such as magnetic and device materials, still require further exploration, machine learning's potential in HEC research is substantial. Consequently, machine learning has become an indispensable tool in understanding and exploiting the capabilities of HEC, serving as the foundation for the new paradigm of Artificial-intelligence-assisted material exploration.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3129194432",
+   "doi": "https://doi.org/10.3389/fgene.2021.611506",
+   "title": "Feature Selection Stability and Accuracy of Prediction Models for Genomic Prediction of Residual Feed Intake in Pigs Using Machine Learning",
+   "year": 2021,
+   "cites": 81,
+   "journal": "Frontiers in Genetics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 50,
+   "is_retracted": false,
+   "authors": [
+    "Miriam Piles",
+    "Rob Bergsma",
+    "Daniel Gianola",
+    "Hélène Gilbert"
+   ],
+   "abstract": "Feature selection (FS, i.e., selection of a subset of predictor variables) is essential in high-dimensional datasets to prevent overfitting of prediction/classification models and reduce computation time and resources. In genomics, FS allows identifying relevant markers and designing low-density SNP chips to evaluate selection candidates. In this research, several univariate and multivariate FS algorithms combined with various parametric and non-parametric learners were applied to the prediction of feed efficiency in growing pigs from high-dimensional genomic data. The objective was to find the best combination of feature selector, SNP subset size, and learner leading to accurate and stable (i.e., less sensitive to changes in the training data) prediction models. Genomic best linear unbiased prediction (GBLUP) without SNP pre-selection was the benchmark. Three types of FS methods were implemented: (i) filter methods: univariate (univ.dtree, spearcor) or multivariate (cforest, mrmr), with random selection as benchmark; (ii) embedded methods: elastic net and least absolute shrinkage and selection operator (LASSO) regression; (iii) combination of filter and embedded methods. Ridge regression, support vector machine (SVM), and gradient boosting (GB) were applied after pre-selection performed with the filter methods. Data represented 5,708 individual records of residual feed intake to be predicted from the animal's own genotype. Accuracy (stability of results) was measured as the median (interquartile range) of the Spearman correlation between observed and predicted data in a 10",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3044530853",
+   "doi": "https://doi.org/10.1007/s00234-020-02502-z",
+   "title": "Prediction of pituitary adenoma surgical consistency: radiomic data mining and machine learning on T2-weighted MRI",
+   "year": 2020,
+   "cites": 81,
+   "journal": "Neuroradiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 41,
+   "is_retracted": false,
+   "authors": [
+    "Renato Cuocolo",
+    "Lorenzo Ugga",
+    "Domenico Solari",
+    "Sergio Corvino"
+   ],
+   "abstract": "PURPOSE: Pituitary macroadenoma consistency can influence the ease of lesion removal during surgery, especially when using a transsphenoidal approach. Unfortunately, it is not assessable on standard qualitative MRI. Radiomic texture analysis could help in extracting mineable quantitative tissue characteristics. We aimed to assess the accuracy of texture analysis combined with machine learning in the preoperative evaluation of pituitary macroadenoma consistency in patients undergoing endoscopic endonasal surgery. METHODS: Data of 89 patients (68 soft and 21 fibrous macroadenomas) who underwent MRI and transsphenoidal surgery at our institution were retrospectively reviewed. After manual segmentation, radiomic texture features were extracted from original and filtered MR images. Feature stability analysis and a multistep feature selection were performed. After oversampling to balance the classes, 80% of the data was used for hyperparameter tuning via stratified 5-fold cross-validation, while a 20% hold-out set was employed for its final testing, using an Extra Trees ensemble meta-algorithm. The reference standard was based on surgical findings. RESULTS: A total of 1118 texture features were extracted, of which 741 were stable. After removal of low variance (n = 4) and highly intercorrelated (n = 625) parameters, recursive feature elimination identified a subset of 14 features. After hyperparameter tuning, the Extra Trees classifier obtained an accuracy of 93%, sensitivity of 100%, and specificity of 87%. The area under the receiver operating characteristic and precision-recal",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4402071909",
+   "doi": "https://doi.org/10.1186/s12859-024-05917-0",
+   "title": "PSSM-Sumo: deep learning based intelligent model for prediction of sumoylation sites using discriminative features",
+   "year": 2024,
+   "cites": 79,
+   "journal": "BMC Bioinformatics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 44,
+   "is_retracted": false,
+   "authors": [
+    "Salman A. Khan",
+    "Salman Ali AlQahtani",
+    "Sumaiya Noor",
+    "Nijad Ahmad"
+   ],
+   "abstract": "Post-translational modifications (PTMs) are fundamental to essential biological processes, exerting significant influence over gene expression, protein localization, stability, and genome replication. Sumoylation, a PTM involving the covalent addition of a chemical group to a specific protein sequence, profoundly impacts the functional diversity of proteins. Notably, identifying sumoylation sites has garnered significant attention due to their crucial roles in proteomic functions and their implications in various diseases, including Parkinson's and Alzheimer's. Despite the proposal of several computational models for identifying sumoylation sites, their effectiveness could be improved by the limitations associated with conventional learning methodologies. In this study, we introduce pseudo-position-specific scoring matrix (PsePSSM), a robust computational model designed for accurately predicting sumoylation sites using an optimized deep learning algorithm and efficient feature extraction techniques. Moreover, to streamline computational processes and eliminate irrelevant and noisy features, sequential forward selection using a support vector machine (SFS-SVM) is implemented to identify optimal features. The multi-layer Deep Neural Network (DNN) is a robust classifier, facilitating precise sumoylation site prediction. We meticulously assess the performance of PSSM-Sumo through a tenfold cross-validation approach, employing various statistical metrics such as the Matthews Correlation Coefficient (MCC), accuracy, sensitivity, specificity, and the Area under the ROC Curve (AUC)",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4407084952",
+   "doi": "https://doi.org/10.1186/s13040-024-00415-8",
+   "title": "XGBoost-enhanced ensemble model using discriminative hybrid features for the prediction of sumoylation sites",
+   "year": 2025,
+   "cites": 70,
+   "journal": "BioData Mining",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 59,
+   "is_retracted": false,
+   "authors": [
+    "Salman A. Khan",
+    "Sumaiya Noor",
+    "Tahir Javed",
+    "Afshan Naseem"
+   ],
+   "abstract": "Posttranslational modifications (PTMs) are essential for regulating protein localization and stability, significantly affecting gene expression, biological functions, and genome replication. Among these, sumoylation a PTM that attaches a chemical group to protein sequences-plays a critical role in protein function. Identifying sumoylation sites is particularly important due to their links to Parkinson's and Alzheimer's. This study introduces XGBoost-Sumo, a robust model to predict sumoylation sites by integrating protein structure and sequence data. The model utilizes a transformer-based attention mechanism to encode peptides and extract evolutionary features through the PsePSSM-DWT approach. By fusing word embeddings with evolutionary descriptors, it applies the SHapley Additive exPlanations (SHAP) algorithm for optimal feature selection and uses eXtreme Gradient Boosting (XGBoost) for classification. XGBoost-Sumo achieved an impressive accuracy of 99.68% on benchmark datasets using 10-fold cross-validation and 96.08% on independent samples. This marks a significant improvement, outperforming existing models by 10.31% on training data and 2.74% on independent tests. The model's reliability and high performance make it a valuable resource for researchers, with strong potential for applications in pharmaceutical development.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4221041352",
+   "doi": "https://doi.org/10.1007/s11547-022-01468-7",
+   "title": "Diffusion-weighted MRI radiomics of spine bone tumors: feature stability and machine learning-based classification performance",
+   "year": 2022,
+   "cites": 69,
+   "journal": "La radiologia medica",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 25,
+   "is_retracted": false,
+   "authors": [
+    "Salvatore Gitto",
+    "Marco Bologna",
+    "Valentina Corino",
+    "Ilaria Emili"
+   ],
+   "abstract": "PURPOSE: To evaluate stability and machine learning-based classification performance of radiomic features of spine bone tumors using diffusion- and T2-weighted magnetic resonance imaging (MRI). MATERIAL AND METHODS: This retrospective study included 101 patients with histology-proven spine bone tumor (22 benign; 38 primary malignant; 41 metastatic). All tumor volumes were manually segmented on morphologic T2-weighted sequences. The same region of interest (ROI) was used to perform radiomic analysis on ADC map. A total of 1702 radiomic features was considered. Feature stability was assessed through small geometrical transformations of the ROIs mimicking multiple manual delineations. Intraclass correlation coefficient (ICC) quantified feature stability. Feature selection consisted of stability-based (ICC > 0.75) and significance-based selections (ranking features by decreasing Mann-Whitney p-value). Class balancing was performed to oversample the minority (i.e., benign) class. Selected features were used to train and test a support vector machine (SVM) to discriminate benign from malignant spine tumors using tenfold cross-validation. RESULTS: A total of 76.4% radiomic features were stable. The quality metrics for the SVM were evaluated as a function of the number of selected features. The radiomic model with the best performance and the lowest number of features for classifying tumor types included 8 features. The metrics were 78% sensitivity, 68% specificity, 76% accuracy and AUC 0.78. CONCLUSION: SVM classifiers based on radiomic features extracted from T2- and diffusion-we",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

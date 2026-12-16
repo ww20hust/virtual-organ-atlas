@@ -1,0 +1,196 @@
+{
+ "query": "gut barrier dysfunction bacterial translocation",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3007924994",
+   "doi": "https://doi.org/10.1210/jendso/bvz039",
+   "title": "Intestinal Barrier Dysfunction, LPS Translocation, and Disease Development",
+   "year": 2020,
+   "cites": 925,
+   "journal": "Journal of the Endocrine Society",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 117,
+   "is_retracted": false,
+   "authors": [
+    "Siddhartha S. Ghosh",
+    "Jing Wang",
+    "Paul J. Yannie",
+    "Shobha Ghosh"
+   ],
+   "abstract": "The intestinal barrier is complex and consists of multiple layers, and it provides a physical and functional barrier to the transport of luminal contents to systemic circulation. While the epithelial cell layer and the outer/inner mucin layer constitute the physical barrier and are often referred to as the intestinal barrier, intestinal alkaline phosphatase (IAP) produced by epithelial cells and antibacterial proteins secreted by Panneth cells represent the functional barrier. While antibacterial proteins play an important role in the host defense against gut microbes, IAP detoxifies bacterial endotoxin lipopolysaccharide (LPS) by catalyzing the dephosphorylation of the active/toxic Lipid A moiety, preventing local inflammation as well as the translocation of active LPS into systemic circulation. The causal relationship between circulating LPS levels and the development of multiple diseases underscores the importance of detailed examination of changes in the \"layers\" of the intestinal barrier associated with disease development and how this dysfunction can be attenuated by targeted interventions. To develop targeted therapies for improving intestinal barrier function, it is imperative to have a deeper understanding of the intestinal barrier itself, the mechanisms underlying the development of diseases due to barrier dysfunction (eg, high circulating LPS levels), the assessment of intestinal barrier function under diseased conditions, and of how individual layers of the intestinal barrier can be beneficially modulated to potentially attenuate the development of associated di",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3036543183",
+   "doi": "https://doi.org/10.1053/j.gastro.2020.04.077",
+   "title": "Contribution of the Intestinal Microbiome and Gut Barrier to Hepatic Disorders",
+   "year": 2020,
+   "cites": 523,
+   "journal": "Gastroenterology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 182,
+   "is_retracted": false,
+   "authors": [
+    "Daniel M. Chopyk",
+    "Arash Grakoui"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3165508634",
+   "doi": "https://doi.org/10.1016/j.jhep.2020.11.013",
+   "title": "The microbiota in cirrhosis and its role in hepatic decompensation",
+   "year": 2021,
+   "cites": 307,
+   "journal": "Journal of Hepatology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 152,
+   "is_retracted": false,
+   "authors": [
+    "Jonel Trebicka",
+    "Jane Macnaughtan",
+    "Bernd Schnabl",
+    "Debbie Lindsay Shawcross"
+   ],
+   "abstract": "Cirrhosis - the common end-stage of chronic liver disease - is associated with a cascade of events, of which intestinal bacterial overgrowth and dysbiosis are central. Bacterial toxins entering the portal or systemic circulation can directly cause hepatocyte death, while dysbiosis also affects gut barrier function and increases bacterial translocation, leading to infections, systemic inflammation and vasodilation, which contribute to acute decompensation and organ failure. Acute decompensation and its severe forms, pre-acute-on-chronic liver failure (ACLF) and ACLF, are characterised by sudden organ dysfunction (and failure) and high short-term mortality. Patients with pre-ACLF and ACLF present with high-grade systemic inflammation, usually precipitated by proven bacterial infection and/or severe alcoholic hepatitis. However, no precipitant is identified in 30% of these patients, in whom bacterial translocation from the gut microbiota is assumed to be responsible for systemic inflammation and decompensation. Different microbiota profiles may influence the rate of decompensation and thereby outcome in these patients. Thus, targeting the microbiota is a promising strategy for the prevention and treatment of acute decompensation, pre-ACLF and ACLF. Approaches include the use of antibiotics such as rifaximin, faecal microbial transplantation and enterosorbents (e.g. Yaq-001), which bind microbial factors without exerting a direct effect on bacterial growth kinetics. This review focuses on the role of microbiota in decompensation and strategies targeting microbiota to prevent ac",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3093138997",
+   "doi": "https://doi.org/10.1186/s13054-020-03327-1",
+   "title": "Gut-liver crosstalk in sepsis-induced liver injury",
+   "year": 2020,
+   "cites": 282,
+   "journal": "Critical Care",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 87,
+   "is_retracted": false,
+   "authors": [
+    "Jian Sun",
+    "Jingxiao Zhang",
+    "Xiangfeng Wang",
+    "Fuxi Ji"
+   ],
+   "abstract": "Sepsis is characterized by a dysregulated immune response to infection leading to life-threatening organ dysfunction. Sepsis-induced liver injury is recognized as a powerful independent predictor of mortality in the intensive care unit. During systemic infections, the liver regulates immune defenses via bacterial clearance, production of acute-phase proteins (APPs) and cytokines, and metabolic adaptation to inflammation. Increased levels of inflammatory cytokines and impaired bacterial clearance and disrupted metabolic products can cause gut microbiota dysbiosis and disruption of the intestinal mucosal barrier. Changes in the gut microbiota play crucial roles in liver injury during sepsis. Bacterial translocation and resulting intestinal inflammation lead to a systemic inflammatory response and acute liver injury. The gut-liver crosstalk is a potential target for therapeutic interventions. This review analyzes the underlying mechanisms for the gut-liver crosstalk in sepsis-induced liver injury.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3024738561",
+   "doi": "https://doi.org/10.3748/wjg.v26.i18.2187",
+   "title": "Role of gut microbiota on intestinal barrier function in acute pancreatitis",
+   "year": 2020,
+   "cites": 273,
+   "journal": "World Journal of Gastroenterology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 48,
+   "is_retracted": false,
+   "authors": [
+    "Xue-Yang Li",
+    "Cong He",
+    "Yin Zhu",
+    "Nonghua Lü"
+   ],
+   "abstract": "Acute pancreatitis (AP) is a common gastrointestinal disorder. Approximately 15%-20% of patients develop severe AP. Systemic inflammatory response syndrome and multiple organ dysfunction syndrome may be caused by the massive release of inflammatory cytokines in the early stage of severe AP, followed by intestinal dysfunction and pancreatic necrosis in the later stage. A study showed that 59% of AP patients had associated intestinal barrier injury, with increased intestinal mucosal permeability, leading to intestinal bacterial translocation, pancreatic tissue necrosis and infection, and the occurrence of multiple organ dysfunction syndrome. However, the real effect of the gut microbiota and its metabolites on intestinal barrier function in AP remains unclear. This review summarizes the alterations in the intestinal flora and its metabolites during AP development and progression to unveil the mechanism of gut failure in AP.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3090508437",
+   "doi": "https://doi.org/10.1186/s40168-020-00920-y",
+   "title": "β-glucan attenuates cognitive impairment via the gut-brain axis in diet-induced obese mice",
+   "year": 2020,
+   "cites": 263,
+   "journal": "Microbiome",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 82,
+   "is_retracted": false,
+   "authors": [
+    "Hongli Shi",
+    "Yinghua Yu",
+    "Danhong Lin",
+    "Peng Zheng"
+   ],
+   "abstract": "BACKGROUND: \"Western\" style dietary patterns are characterized by a high proportion of highly processed foods rich in fat and low in fiber. This diet pattern is associated with a myriad of metabolic dysfunctions, including neuroinflammation and cognitive impairment. β-glucan, the major soluble fiber in oat and barley grains, is fermented in the lower gastrointestinal tract, potentially impacting the microbial ecosystem and thus may improve elements of cognition and brain function via the gut-brain axis. The present study aimed to evaluate the effect of β-glucan on the microbiota gut-brain axis and cognitive function in an obese mouse model induced by a high-fat and fiber-deficient diet (HFFD). RESULTS: After long-term supplementation for 15 weeks, β-glucan prevented HFFD-induced cognitive impairment assessed behaviorally by object location, novel object recognition, and nesting building tests. In the hippocampus, β-glucan countered the HFFD-induced microglia activation and its engulfment of synaptic puncta, and upregulation of proinflammatory cytokine (TNF-α, IL-1β, and IL-6) mRNA expression. Also, in the hippocampus, β-glucan significantly promoted PTP1B-IRS-pAKT-pGSK3β-pTau signaling for synaptogenesis, improved the synaptic ultrastructure examined by transmission electron microscopy, and increased both pre- and postsynaptic protein levels compared to the HFFD-treated group. In the colon, β-glucan reversed HFFD-induced gut barrier dysfunction increased the thickness of colonic mucus (Alcian blue and mucin-2 glycoprotein immunofluorescence staining), increased the levels o",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3169858558",
+   "doi": "https://doi.org/10.3389/fimmu.2021.678360",
+   "title": "Prebiotic Inulin and Sodium Butyrate Attenuate Obesity-Induced Intestinal Barrier Dysfunction by Induction of Antimicrobial Peptides",
+   "year": 2021,
+   "cites": 229,
+   "journal": "Frontiers in Immunology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 71,
+   "is_retracted": false,
+   "authors": [
+    "Julia Beisner",
+    "Louisa Filipe Rosa",
+    "Valentina Kaden-Volynets",
+    "Iris Stolzer"
+   ],
+   "abstract": "Defects in the mucosal barrier have been associated with metabolic diseases such as obesity and non-alcoholic fatty liver disease (NAFLD). Mice fed a Western-style diet (WSD) develop obesity and are characterized by a diet-induced intestinal barrier dysfunction, bacterial endotoxin translocation and subsequent liver steatosis. To examine whether inulin or sodium butyrate could improve gut barrier dysfunction, C57BL/6 mice were fed a control diet or a WSD ± fructose supplemented with either 10% inulin or 5% sodium butyrate for 12 weeks respectively. Inulin and sodium butyrate attenuated hepatosteatitis in the WSD-induced obesity mouse model by reducing weight gain, liver weight, plasma and hepatic triglyceride level. Furthermore, supplementation with inulin or sodium butyrate induced expression of Paneth cell α-defensins and matrix metalloproteinase-7 (MMP7), which was impaired by the WSD and particularly the fructose-added WSD. Effects on antimicrobial peptide function in the ileum were accompanied by induction of β-defensin-1 and tight junction genes in the colon resulting in improved intestinal permeability and endotoxemia. Organoid culture of small intestinal crypts revealed that the short chain fatty acids (SCFA) butyrate, propionate and acetate, fermentation products of inulin, induce Paneth cell α-defensin expression in vitro, and that histone deacetylation and STAT3 might play a role in butyrate-mediated induction of α-defensins. In summary, inulin and sodium butyrate attenuate diet-induced barrier dysfunction and induce expression of Paneth cell antimicrobials. The ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3043167826",
+   "doi": "https://doi.org/10.1186/s12877-020-01644-2",
+   "title": "Dysbiosis, gut barrier dysfunction and inflammation in dementia: a pilot study",
+   "year": 2020,
+   "cites": 204,
+   "journal": "BMC Geriatrics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 62,
+   "is_retracted": false,
+   "authors": [
+    "Vanessa Stadlbauer",
+    "Lara Engertsberger",
+    "Irina Komarova",
+    "Nicole Feldbacher"
+   ],
+   "abstract": "BACKGROUND: Dementia is an increasing public health threat worldwide. The pathogenesis of dementia has not been fully elucidated yet. Inflammatory processes are hypothesized to play an important role as a driver for cognitive decline but the origin of inflammation is not clear. We hypothesize that disturbances in gut microbiome composition, gut barrier dysfunction, bacterial translocation and resulting inflammation are associated with cognitive dysfunction in dementia. METHODS: To test this hypothesis, a cohort of 23 patients with dementia and 18 age and sex matched controls without cognitive impairments were studied. Gut microbiome composition, gut barrier dysfunction, bacterial translocation and inflammation were assessed from stool and serum samples. Malnutrition was assessed by Mini Nutritional Assessment Short Form (MNA-SF), detailed information on drug use was collected. Microbiome composition was assessed by 16S rRNA sequencing, QIIME 2 and Calypso 7.14 tools. RESULTS: Dementia was associated with dysbiosis characterized by differences in beta diversity and changes in taxonomic composition. Gut permeability was increased as evidenced by increased serum diamine oxidase (DAO) levels and systemic inflammation was confirmed by increased soluble cluster of differentiation 14 levels (sCD14). BMI and statin use had the strongest impact on microbiome composition. CONCLUSION: Dementia is associated with changes in gut microbiome composition and increased biomarkers of gut permeability and inflammation. Lachnospiraceae NK4A136 group as potential butyrate producer was reduced i",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

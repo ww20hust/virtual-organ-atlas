@@ -1,0 +1,198 @@
+{
+ "query": "calcium activated potassium channel beta cell",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4388851752",
+   "doi": "https://doi.org/10.1113/jp284982",
+   "title": "KATP channel activity and slow oscillations in pancreatic beta cells are regulated by mitochondrial ATP production",
+   "year": 2023,
+   "cites": 20,
+   "journal": "The Journal of Physiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 40,
+   "is_retracted": false,
+   "authors": [
+    "Jeremías Corradi",
+    "Benjamin M. Thompson",
+    "Patrick A. Fletcher",
+    "Richard Bertram"
+   ],
+   "abstract": "Pancreatic beta cells secrete insulin in response to plasma glucose. The ATP-sensitive potassium channel (KATP ) links glucose metabolism to islet electrical activity in these cells by responding to increased cytosolic [ATP]/[ADP]. It was recently proposed that pyruvate kinase (PK) in close proximity to beta cell KATP locally produces the ATP that inhibits KATP activity. This proposal was largely based on the observation that applying phosphoenolpyruvate (PEP) and ADP to the cytoplasmic side of excised inside-out patches inhibited KATP . To test the relative contributions of local vs. mitochondrial ATP production, we recorded KATP activity using mouse beta cells and INS-1 832/13 cells. In contrast to prior reports, we could not replicate inhibition of KATP activity by PEP + ADP. However, when the pH of the PEP solutions was not corrected for the addition of PEP, strong channel inhibition was observed as a result of the well-known action of protons to inhibit KATP . In cell-attached recordings, perifusing either a PK activator or an inhibitor had little or no effect on KATP channel closure by glucose, further suggesting that PK is not an important regulator of KATP . In contrast, addition of mitochondrial inhibitors robustly increased KATP activity. Finally, by measuring the [ATP]/[ADP] responses to imposed calcium oscillations in mouse beta cells, we found that oxidative phosphorylation could raise [ATP]/[ADP] even when ADP was at its nadir during the burst silent phase, in agreement with our mathematical model. These results indicate that ATP produced by mitochondrial oxid",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4393016325",
+   "doi": "https://doi.org/10.3389/fnsyn.2024.1349984",
+   "title": "Participation of calcium-permeable AMPA receptors in the regulation of epileptiform activity of hippocampal neurons",
+   "year": 2024,
+   "cites": 13,
+   "journal": "Frontiers in Synaptic Neuroscience",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 40,
+   "is_retracted": false,
+   "authors": [
+    "В. П. Зинченко",
+    "I. Yu. Teplov",
+    "Artem Mikhailovich Kosenkov",
+    "Sergei G. Gaidin"
+   ],
+   "abstract": "Introduction: Epileptiform activity is the most striking result of hyperexcitation of a group of neurons that can occur in different brain regions and then spread to other sites. Later it was shown that these rhythms have a cellular correlate in vitro called paroxysmal depolarization shift (PDS). In 13-15 DIV neuron-glial cell culture, inhibition of the GABA(A) receptors induces bursts of action potential in the form of clasters PDS and oscillations of intracellular Ca2+ concentration ([Ca2+]i). We demonstrate that GABAergic neurons expressing calcium-permeable AMPA receptors (CP-AMPARs) as well as Kv7-type potassium channels regulate hippocampal glutamatergic neurons' excitability during epileptiform activity in culture. Methods: A combination of whole-cell patch-clamp in current clamp mode and calcium imaging microscopy was used to simultaneously register membrane potential and [Ca2+]i level. To identify GABAergic cell cultures were fixed and stained with antibodies against glutamate decarboxylase GAD 65/67 and neuron-specific enolase (NSE) after vital [Ca2+]i imaging. Results and discussion: It was shown that CP-AMPARs are involved in the regulation of the PDS clusters and [Ca2+]i pulses accompanied them. Activation of CP-AMPARs of GABAergic neurons is thought to cause the release of GABA, which activates the GABA(B) receptors of other GABAergic interneurons. It is assumed that activation of these GABA(B) receptors leads to the release of beta-gamma subunits of Gi protein, which activate potassium channels, resulting in hyperpolarization and inhibition of these interneur",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4367625097",
+   "doi": "https://doi.org/10.3390/ijms24098084",
+   "title": "PIMT Controls Insulin Synthesis and Secretion through PDX1",
+   "year": 2023,
+   "cites": 10,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 37,
+   "is_retracted": false,
+   "authors": [
+    "Rahul Sharma",
+    "Sujay Krishna Maity",
+    "Partha Chakrabarti",
+    "Madhumohan Rao Katika"
+   ],
+   "abstract": "Pancreatic beta cell function is an important component of glucose homeostasis. Here, we investigated the function of PIMT (PRIP-interacting protein with methyl transferase domain), a transcriptional co-activator binding protein, in the pancreatic beta cells. We observed that the protein levels of PIMT, along with key beta cell markers such as PDX1 (pancreatic and duodenal homeobox 1) and MafA (MAF bZIP transcription factor A), were reduced in the beta cells exposed to hyperglycemic and hyperlipidemic conditions. Consistently, PIMT levels were reduced in the pancreatic islets isolated from high fat diet (HFD)-fed mice. The RNA sequencing analysis of PIMT knockdown beta cells identified that the expression of key genes involved in insulin secretory pathway, Ins1 (insulin 1), Ins2 (insulin 2), Kcnj11 (potassium inwardly-rectifying channel, subfamily J, member 11), Kcnn1 (potassium calcium-activated channel subfamily N member 1), Rab3a (member RAS oncogene family), Gnas (GNAS complex locus), Syt13 (synaptotagmin 13), Pax6 (paired box 6), Klf11 (Kruppel-Like Factor 11), and Nr4a1 (nuclear receptor subfamily 4, group A, member 1) was attenuated due to PIMT depletion. PIMT ablation in the pancreatic beta cells and in the rat pancreatic islets led to decreased protein levels of PDX1 and MafA, resulting in the reduction in glucose-stimulated insulin secretion (GSIS). The results from the immunoprecipitation and ChIP experiments revealed the interaction of PIMT with PDX1 and MafA, and its recruitment to the insulin promoter, respectively. Importantly, PIMT ablation in beta cells res",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4415726764",
+   "doi": "https://doi.org/10.33594/000000823",
+   "title": "Identification of Novel Kv1.3 Channel-Interacting Proteins Using Proximity Labelling in T-Cells",
+   "year": 2025,
+   "cites": 8,
+   "journal": "Cellular Physiology and Biochemistry",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 108,
+   "is_retracted": false,
+   "authors": [
+    "Dilpreet Kour",
+    "Christine A Bowen",
+    "Upasna Srivastava",
+    "Hai Minh Nguyen"
+   ],
+   "abstract": "BACKGROUND/AIMS: Potassium channels regulate membrane potential, calcium flux, cellular activation and effector functions of adaptive and innate immune cells. The voltage-activated Kv1.3 channel is an important regulator of T cell-mediated autoimmunity and microglia-mediated neuroinflammation. Kv1.3 channels, via protein-protein interactions, are localized with key immune proteins and pathways, enabling functional coupling between K+ efflux and immune mechanisms. METHODS: To gain insights into proteins and pathways that interact with Kv1.3 channels, we applied a proximity-labeling proteomics approach to characterize protein interactors of the Kv1.3 channel in activated T-cells. Biotin ligase TurboID was fused to either N or C termini of Kv1.3, stably expressed in Jurkat T cells, and biotinylated proteins in proximity to Kv1.3 were enriched and quantified by mass spectrometry. RESULTS: We identified over 1,800 Kv1.3 interactors including known interactors (beta-integrins, Stat1), although the majority were novel. We found that the N-terminus of Kv1.3 preferentially interacts with protein synthesis and protein trafficking machinery, while the C-terminus interacts with immune signaling and cell junction proteins. T-cell Kv1.3 interactors we found consisted of 335 cell surface proteins, including T-cell receptor complex, mitochondrial, calcium and cytokine-mediated signaling pathway, and lymphocyte migration proteins. 178 Kv1.3 interactors in T-cells also represent genetic risk factors for T cell-mediated autoimmunity, including STIM1, which was further validated using co-immun",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3198936310",
+   "doi": "https://doi.org/10.1080/21655979.2021.1973775",
+   "title": "Long noncoding RNA KCNMB2-AS1 promotes the development of esophageal cancer by modulating the miR-3194-3p/PYGL axis",
+   "year": 2021,
+   "cites": 14,
+   "journal": "Bioengineered",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 55,
+   "is_retracted": false,
+   "authors": [
+    "Jiwen Xu",
+    "Xiaoyan Liu",
+    "Xueting Liu",
+    "Yunlai Zhi"
+   ],
+   "abstract": "Esophageal cancer (ESCA), as a common cancer worldwide, is a main cause of cancer-related mortality. Comprehensive studies on molecular mechanism of ESCA have been carried out. Though numerous long noncoding RNAs (lncRNAs) was reported to participate in the occurrence and development of ESCA, the potential role of lncRNA potassium calcium-activated channel subfamily M regulatory beta subunit 2 (KCNMB2) antisense RNA 1 (KCNMB2-AS1) in ESCA remains to be discovered. This study intends to investigate the detailed function and molecular mechanism of KCNMB2-AS1 in ESCA. Gene expression was evaluated by reverse transcription quantitative polymerase chain reaction (RT-qPCR). Cell proliferation was examined by Cell Counting Kit-8 (CCK-8) assay and colony formation assay. Cell invasion and migration were measured by wound healing assay and Transwell assay. Luciferase reporter assay was adopted to validate the interaction between KCNMB2-AS1 and miR-3194-3p. Western blotting was performed to assess protein levels. We discovered that KCNMB2-AS1 was significantly upregulated in ESCA. KCNMB2-AS1 downregulation suppressed the growth, invasion, migration and stemness of ESCA cells. KCNMB2-AS1 bound with miR-3194-3p, and glycogen phosphorylase L (PYGL) was a direct target of miR-3194-3p. KCNMB2-AS1 upregulated PYGL expression by directly binding with miR-3194-3p. Additionally, PYGL overexpression abolished the inhibitory influence of KCNMB2-AS1 depletion on ESCA cell behaviors. Collectively, lncRNA KCNMB2-AS1 promotes ESCA development through targeting the miR-3194-3p/ PYGL axis, which migh",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4327914815",
+   "doi": "https://doi.org/10.1089/bioe.2022.0036",
+   "title": "Endoplasmic Reticulum Calcium Mediates Drosophila Wing Development",
+   "year": 2023,
+   "cites": 9,
+   "journal": "Bioelectricity",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 107,
+   "is_retracted": false,
+   "authors": [
+    "Laura Faith George",
+    "Mikaela L Follmer",
+    "Emily Fontenoy",
+    "Hannah R. Moran"
+   ],
+   "abstract": "Background: The temporal dynamics of morphogen presentation impacts transcriptional responses and tissue patterning. However, the mechanisms controlling morphogen release are far from clear. We found that inwardly rectifying potassium (Irk) channels regulate endogenous transient increases in intracellular calcium and bone morphogenetic protein (BMP/Dpp) release for Drosophila wing development. Inhibition of Irk channels reduces BMP/Dpp signaling, and ultimately disrupts wing morphology. Ion channels impact development of several tissues and organisms in which BMP signaling is essential. In neurons and pancreatic beta cells, Irk channels modulate membrane potential to affect intracellular Ca++ to control secretion of neurotransmitters and insulin. Based on Irk activity in neurons, we hypothesized that electrical activity controls endoplasmic reticulum (ER) Ca++ release into the cytoplasm to regulate the release of BMP. Materials and Methods: To test this hypothesis, we reduced expression of four proteins that control ER calcium, Stromal interaction molecule 1 (Stim), Calcium release-activated calcium channel protein 1 (Orai), SarcoEndoplasmic Reticulum Calcium ATPase (SERCA), small conductance calcium-activated potassium channel (SK), and Bestrophin 2 (Best2) using RNAi and documented wing phenotypes. We use live imaging to study calcium and Dpp release within pupal wings and larval wing discs. Additionally, we employed immunohistochemistry to characterize Small Mothers Against Decapentaplegic (SMAD) phosphorylation downstream of the BMP/Dpp pathway following RNAi knockdown.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3211847162",
+   "doi": "https://doi.org/10.1002/mdc3.13369",
+   "title": "Myoclonus‐Dystonia Presentation of ATM Gene Mutation in a Canadian Mennonite",
+   "year": 2021,
+   "cites": 8,
+   "journal": "Movement Disorders Clinical Practice",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 14,
+   "is_retracted": false,
+   "authors": [
+    "Jacky Ganguly",
+    "Mellany Tuesta Bernaola",
+    "Sharan L. Goobie",
+    "Asuri Narayan Prasad"
+   ],
+   "abstract": "A 14-year-old female of Canadian Old Colony Mennonite ancestry, product of non-consanguineous union, with normal perinatal history and mild motor developmental delay, presented with gradual onset and progressive involuntary neck jerks and jerky tremulous movements in hands (especially during writing) over a period of 12 months. She had history of occasional gait imbalance in her early childhood, which was non-progressive. There was no history of coordination difficulty or tendency to fall. There was no relevant family history. However, one of her maternal aunts suffered from leukemia (Fig. 1). On examination, there were no telangiectasias. Dystonic neck movements with predominant retrocollis, associated with mild left torticollis and right laterocollis were observed. Myoclonic movements were noted in the hands, on outstretched posture and during writing, which were not stimulus sensitive. Extraocular movements, speech, and cognition were normal. Tone, power, and reflexes were normal in all four limbs. No pyramidal, parkinsonian, or cerebellar signs were noted. Scale for the assessment and rating of ataxia (SARA) score was 0/40. Gait was normal including tandem gait (Video 1). Magnetic resonance imaging (MRI) brain was normal. With a provisional diagnosis of myoclonus-dystonia syndrome (DYT-SGCE), a DYT11 genetics for epsilon-sarcoglycan gene was done and was reported normal. Whole exome sequencing revealed pathogenic compound heterozygous mutations in the ATM gene-missense c.6200C > A (p.Ala2067Asp) in one allele and nonsense c.5932G > T (p.Glu1978Ter) in the other. IgG (7.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3022273618",
+   "doi": "https://doi.org/10.1155/2020/3260728",
+   "title": "BKCa Mediates Dysfunction in High Glucose Induced Mesangial Cell Injury via TGF-β1/Smad2/3 Signaling Pathways",
+   "year": 2020,
+   "cites": 8,
+   "journal": "International Journal of Endocrinology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 27,
+   "is_retracted": false,
+   "authors": [
+    "Zhigui Wu",
+    "Wenxian Yin",
+    "Mengqi Sun",
+    "Yuankai Si"
+   ],
+   "abstract": "OBJECTIVE: To explore the role and mechanism of BKCa in diabetic kidney disease. METHODS: Rat mesangial cells (MCs) HBZY-1 were cultured with high glucose to simulate the high-glucose environment of diabetic kidney disease in vivo. The effects of large conductance calcium-activated potassium channel (BKCa) on proliferation, migration, and apoptosis of HBZY-1 cells were observed. The contents of transforming growth factor beta 1 (TGF-β1), Smad2/3, collagen IV (Col IV), and fibronectin (FN) in the extracellular matrix were also observed. RESULTS: High glucose significantly damaged HBZY-1 cells, which enhanced the ability of cell proliferation, migration, and apoptosis, and increased the secretion of Col IV and FN. Inhibition of BKCa and TGF-β1/Smad2/3 signaling pathways can inhibit the proliferation, migration, and apoptosis of HBZY-1 cells and suppress the secretion of Col IV and FN. The effect of excitation is the opposite. CONCLUSIONS: BKCa regulates mesangial cell proliferation, migration, apoptosis, and secretion of Col IV and FN and is associated with TGF-β1/Smad2/3 signaling pathway.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

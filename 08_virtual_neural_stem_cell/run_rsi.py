@@ -153,6 +153,27 @@ def twin_spec():
         "Wnt x BMP (dorsal-ventral antagonism)",
         "tf_neuro x tf_prog",
         "astrocytic TF x Notch (Hes1-dependent astrogliogenesis)",
+        # --- round 3 (literature: brain-organoid cell-fate regulomes; Notch/ERK/SHH control of
+        # cortical glia vs neurons; Wnt-Notch interactions in neural/astroglial patterning) ---
+        # Residual diagnosis on the calibration pool: tf_neuro x inh_n_to_a dominates the remaining
+        # error (the neurogenic TF dosage interacts with the N->A repression weight), and the
+        # outcome is nearly bimodal (all-or-none fate), so switch-like terms are added.
+        "neurogenic TF x N->A repression (tf_neuro x inh_n_to_a)",
+        "oligo TF x O->N repression (tf_oligo x inh_o_to_n)",
+        "oligo TF x N->A repression (tf_oligo x inh_n_to_a)",
+        "progenitor TF x A->N repression (tf_prog x inh_a_to_n)",
+        "fate switch: tanh[ring drive - 0.5]",
+        "fate switch: tanh[neurogenic priming - astrocytic priming]",
+        "Notch gate on neurogenic TF (exp(notch) x tf_neuro)",
+        "progenitor-to-neuron ratio ((wnt+fgf) / (notch+bmp+il6))",
+        "bimodal commit: square[exp(tf_neuro) x uN]",
+        "morphogen balance (wnt+fgf+shh) - (notch+bmp) x TF dominance",
+        "gliogenic shift: exp(tf_astro) / (1 + exp(tf_neuro))",
+        "TF dosage log-ratio (tf_neuro - tf_astro)",
+        "neurogenic TF x FGF (tf_neuro x fgf)",
+        "neurogenic TF x Wnt (tf_neuro x wnt)",
+        "Sox2/Neurog2 mutual antagonism (tf_prog x tf_neuro)",
+        "cross-inhibition load from astrocyte lineage (inh_a_to_n x exp(tf_astro))",
     ]
 
     def base_fn(X):
@@ -206,6 +227,27 @@ def twin_spec():
             X[:, idx_map["tf_neuro"]] * X[:, idx_map["tf_prog"]],
             tfa * notch,
         ]
+        # ---- round-3 candidates ----
+        a2n = X[:, idx_map["inh_n_to_a"]]; o2n = X[:, idx_map["inh_o_to_n"]]
+        n2a = X[:, idx_map["inh_a_to_n"]]; n2o = X[:, idx_map["inh_n_to_o"]]
+        cols += [
+            X[:, idx_map["tf_neuro"]] * a2n,
+            X[:, idx_map["tf_oligo"]] * o2n,
+            X[:, idx_map["tf_oligo"]] * a2n,
+            X[:, idx_map["tf_prog"]] * n2a,
+            np.tanh(ring - 0.5),
+            np.tanh(uN - uA),
+            np.exp(notch) * tfn,
+            (wnt + fgf) / (notch + bmp + il6 + 0.1),
+            (tfn * uN) ** 2,
+            (wnt + fgf + shh - notch - bmp) * tfn / (tfn + tfa + tfo),
+            tfa / (1.0 + tfn),
+            X[:, idx_map["tf_neuro"]] - X[:, idx_map["tf_astro"]],
+            tfn * fgf,
+            tfn * wnt,
+            tfp * tfn,
+            n2a * tfa,
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -244,8 +286,8 @@ def main(quick=False):
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261222, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
-                    milestone_gain=0.01, cv_folds=5, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1)
+                    milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Neural stem cell RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

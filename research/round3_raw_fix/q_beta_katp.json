@@ -1,0 +1,193 @@
+{
+ "query": "KATP channel insulin secretion glucose",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3095557901",
+   "doi": "https://doi.org/10.1016/j.cmet.2020.10.007",
+   "title": "Pyruvate Kinase Controls Signal Strength in the Insulin Secretory Pathway",
+   "year": 2020,
+   "cites": 159,
+   "journal": "Cell Metabolism",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 75,
+   "is_retracted": false,
+   "authors": [
+    "Sophie L. Lewandowski",
+    "Rebecca L. Cardone",
+    "Hannah R. Foster",
+    "Thuong Ho"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4283155695",
+   "doi": "https://doi.org/10.1016/j.cmet.2022.06.003",
+   "title": "Metabolic cycles and signals for insulin secretion",
+   "year": 2022,
+   "cites": 134,
+   "journal": "Cell Metabolism",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 185,
+   "is_retracted": false,
+   "authors": [
+    "Matthew J. Merrins",
+    "Barbara E. Corkey",
+    "Richard Glenn Kibbey",
+    "Marc Prentki"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3022130002",
+   "doi": "https://doi.org/10.1038/s41574-020-0351-y",
+   "title": "New insights into KATP channel gene mutations and neonatal diabetes mellitus",
+   "year": 2020,
+   "cites": 130,
+   "journal": "Nature Reviews Endocrinology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 171,
+   "is_retracted": false,
+   "authors": [
+    "Tanadet Pipatpolkai",
+    "Samuel Usher",
+    "Phillip J. Stansfeld",
+    "Frances Mary Ashcroft"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3099310113",
+   "doi": "https://doi.org/10.1172/jci140046",
+   "title": "Gs/Gq signaling switch in β cells defines incretin effectiveness in diabetes",
+   "year": 2020,
+   "cites": 124,
+   "journal": "Journal of Clinical Investigation",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 76,
+   "is_retracted": false,
+   "authors": [
+    "Okechi S. Oduori",
+    "Naoya Murao",
+    "Kenju Shimomura",
+    "Harumi Takahashi"
+   ],
+   "abstract": "By restoring glucose-regulated insulin secretion, glucagon-like peptide-1-based (GLP-1-based) therapies are becoming increasingly important in diabetes care. Normally, the incretins GLP-1 and glucose-dependent insulinotropic polypeptide (GIP) jointly maintain normal blood glucose levels by stimulation of insulin secretion in pancreatic β cells. However, the reason why only GLP-1-based drugs are effective in improving insulin secretion after presentation of diabetes has not been resolved. ATP-sensitive K+ (KATP) channels play a crucial role in coupling the systemic metabolic status to β cell electrical activity for insulin secretion. Here, we have shown that persistent membrane depolarization of β cells due to genetic (β cell-specific Kcnj11-/- mice) or pharmacological (long-term exposure to sulfonylureas) inhibition of the KATP channel led to a switch from Gs to Gq in a major amplifying pathway of insulin secretion. The switch determined the relative insulinotropic effectiveness of GLP-1 and GIP, as GLP-1 can activate both Gq and Gs, while GIP only activates Gs. The findings were corroborated in other models of persistent depolarization: a spontaneous diabetic KK-Ay mouse and nondiabetic human and mouse β cells of pancreatic islets chronically treated with high glucose. Thus, a Gs/Gq signaling switch in β cells exposed to chronic hyperglycemia underlies the differential insulinotropic potential of incretins in diabetes.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3014637403",
+   "doi": "https://doi.org/10.2337/db19-1130",
+   "title": "Glucose-Stimulated Insulin Secretion Fundamentally Requires H2O2 Signaling by NADPH Oxidase 4",
+   "year": 2020,
+   "cites": 98,
+   "journal": "Diabetes",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 50,
+   "is_retracted": false,
+   "authors": [
+    "Lydie Plecitá‐Hlavatá",
+    "Martin Jabůrek",
+    "Blanka Holendová",
+    "Jan A. Tauber"
+   ],
+   "abstract": "NADPH facilitates glucose-stimulated insulin secretion (GSIS) in pancreatic islets (PIs) of β-cells through an as yet unknown mechanism. We found NADPH oxidase isoform 4 (NOX4) to be the main producer of cytosolic H2O2, which is essential for GSIS; an increase in ATP alone was insufficient for GSIS. The fast GSIS phase was absent from PIs from NOX4-null, β-cell-specific knockout mice (NOX4βKO) (though not from NOX2 knockout mice) and from NOX4-silenced or catalase-overexpressing INS-1E cells. Lentiviral NOX4 overexpression or H2O2 rescued GSIS in PIs from NOX4βKO mice. NOX4 silencing suppressed Ca2+ oscillations, and the patch-clamped KATP channel opened more frequently when glucose was high. Mitochondrial H2O2, decreasing upon GSIS, provided alternative redox signaling when 2-oxo-isocaproate or fatty acid oxidation formed superoxides through electron-transfer flavoprotein:Q-oxidoreductase. Unlike GSIS, such insulin secretion was blocked with mitochondrial antioxidant SkQ1. Both NOX4 knockout and NOX4βKO mice exhibited impaired glucose tolerance and peripheral insulin resistance. Thus, the redox signaling previously suggested to cause β-cells to self-check hypothetically induces insulin resistance when it is absent. In conclusion, increases in ATP and H2O2 constitute an essential signal that switches on insulin exocytosis for glucose and branched-chain oxoacids as secretagogues (it does so partially for fatty acids). Redox signaling could be impaired by cytosolic antioxidants; hence, those targeting mitochondria should be preferred for clinical applications to treat (pre)di",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4286487966",
+   "doi": "https://doi.org/10.1038/s41467-022-31103-y",
+   "title": "A critical role of the mechanosensor PIEZO1 in glucose-induced insulin secretion in pancreatic β-cells",
+   "year": 2022,
+   "cites": 86,
+   "journal": "Nature Communications",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 50,
+   "is_retracted": false,
+   "authors": [
+    "Yingying Ye",
+    "Mohammad Barghouth",
+    "Haiqiang Dou",
+    "Cheng Luan"
+   ],
+   "abstract": "Glucose-induced insulin secretion depends on β-cell electrical activity. Inhibition of ATP-regulated potassium (KATP) channels is a key event in this process. However, KATP channel closure alone is not sufficient to induce β-cell electrical activity; activation of a depolarizing membrane current is also required. Here we examine the role of the mechanosensor ion channel PIEZO1 in this process. Yoda1, a specific PIEZO1 agonist, activates a small membrane current and thereby triggers β-cell electrical activity with resultant stimulation of Ca2+-influx and insulin secretion. Conversely, the PIEZO1 antagonist GsMTx4 reduces glucose-induced Ca2+-signaling, electrical activity and insulin secretion. Yet, PIEZO1 expression is elevated in islets from human donors with type-2 diabetes (T2D) and a rodent T2D model (db/db mouse), in which insulin secretion is reduced. This paradox is resolved by our finding that PIEZO1 translocates from the plasmalemma into the nucleus (where it cannot influence the membrane potential of the β-cell) under experimental conditions emulating T2D (high glucose culture). β-cell-specific Piezo1-knockout mice show impaired glucose tolerance in vivo and reduced glucose-induced insulin secretion, β-cell electrical activity and Ca2+ elevation in vitro. These results implicate mechanotransduction and activation of PIEZO1, via intracellular accumulation of glucose metabolites, as an important physiological regulator of insulin secretion.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3207943086",
+   "doi": "https://doi.org/10.1002/j.2040-4603.2021.tb00189.x",
+   "title": "Beta‐Cell Ion Channels and Their Role in Regulating Insulin Secretion",
+   "year": 2021,
+   "cites": 60,
+   "journal": "Comprehensive physiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 310,
+   "is_retracted": false,
+   "authors": [
+    "Benjamin M. Thompson",
+    "Leslie S. Satin"
+   ],
+   "abstract": "Beta cells of the pancreatic islet express many different types of ion channels. These channels reside in the β-cell plasma membrane as well as subcellular organelles and their coordinated activity and sensitivity to metabolism regulate glucose-dependent insulin secretion. Here, we review the molecular nature, expression patterns, and functional roles of many β-cell channels, with an eye toward explaining the ionic basis of glucose-induced insulin secretion. Our primary focus is on KATP and voltage-gated Ca2+ channels as these primarily regulate insulin secretion; other channels in our view primarily help to sculpt the electrical patterns generated by activated β-cells or indirectly regulate metabolism. Lastly, we discuss why understanding the physiological roles played by ion channels is important for understanding the secretory defects that occur in type 2 diabetes. © 2021 American Physiological Society. Compr Physiol 11:1-21, 2021.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4377087983",
+   "doi": "https://doi.org/10.2337/dbi22-0030",
+   "title": "KATP Channels and the Metabolic Regulation of Insulin Secretion in Health and Disease: The 2022 Banting Medal for Scientific Achievement Award Lecture",
+   "year": 2023,
+   "cites": 56,
+   "journal": "Diabetes",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 76,
+   "is_retracted": false,
+   "authors": [
+    "Frances Mary Ashcroft"
+   ],
+   "abstract": "Diabetes is characterized by elevation of plasma glucose due to an insufficiency of the hormone insulin and is associated with both inadequate insulin secretion and impaired insulin action. The Banting Medal for Scientific Achievement Commemorates the work of Sir Frederick Banting, a member of the team that first used insulin to treat a patient with diabetes almost exactly one hundred years ago on 11 January 1922. This article is based on my Banting lecture of 2022 and concerns the mechanism of glucose-stimulated insulin secretion from pancreatic β-cells, with an emphasis on the metabolic regulation of the KATP channel. This channel plays a central role in insulin release. Its closure in response to metabolically generated changes in the intracellular concentrations of ATP and MgADP stimulates β-cell electrical activity and insulin granule exocytosis. Activating mutations in KATP channel genes that impair the ability of the channel to respond to ATP give rise to neonatal diabetes. Impaired KATP channel regulation may also play a role in type 2 diabetes. I conjecture that KATP channel closure in response to glucose is reduced because of impaired glucose metabolism, which fails to generate a sufficient increase in ATP. Consequently, glucose-stimulated β-cell electrical activity is less. As ATP is also required for insulin granule exocytosis, both reduced exocytosis and less β-cell electrical activity may contribute to the reduction in insulin secretion. I emphasize that what follows is not a definitive review of the topic but a personal account of the contribution of my team ",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "query": "Notch signaling neural stem cells",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3047461816",
+   "doi": "https://doi.org/10.1016/j.stem.2020.07.006",
+   "title": "A Widespread Neurogenic Potential of Neocortical Astrocytes Is Induced by Injury",
+   "year": 2020,
+   "cites": 139,
+   "journal": "Cell stem cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 41,
+   "is_retracted": false,
+   "authors": [
+    "Margherita Zamboni",
+    "Enric Llorens-Bobadilla",
+    "Jens Peter Magnusson",
+    "Jonas Frisén"
+   ],
+   "abstract": "Parenchymal astrocytes have emerged as a potential reservoir for new neurons in non-neurogenic brain regions. It is currently unclear how astrocyte neurogenesis is controlled molecularly. Here we show that Notch signaling-deficient astrocytes can generate new neurons after injury. Using single-cell RNA sequencing, we found that, when Notch signaling is blocked, astrocytes transition to a neural stem cell-like state. However, only after injury do a few of these primed astrocytes unfold a neurogenic program, including a self-amplifying progenitor-like state. Further, reconstruction of the trajectories of individual cells allowed us to uncouple astrocyte neurogenesis from reactive gliosis, which occur along independent branches. Finally, we show that cortical neurogenesis molecularly recapitulates canonical subventricular zone neurogenesis with remarkable fidelity. Our study supports a widespread potential of parenchymal astrocytes to function as dormant neural stem cells.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3121043932",
+   "doi": "https://doi.org/10.1016/j.celrep.2020.108615",
+   "title": "Familial Alzheimer’s Disease Mutations in PSEN1 Lead to Premature Human Stem Cell Neurogenesis",
+   "year": 2021,
+   "cites": 131,
+   "journal": "Cell Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 75,
+   "is_retracted": false,
+   "authors": [
+    "Charles Arber",
+    "Christopher Edward James Lovejoy",
+    "Lachlan Harris",
+    "Nanet Willumsen"
+   ],
+   "abstract": "Mutations in presenilin 1 (PSEN1) or presenilin 2 (PSEN2), the catalytic subunit of γ-secretase, cause familial Alzheimer's disease (fAD). We hypothesized that mutations in PSEN1 reduce Notch signaling and alter neurogenesis. Expression data from developmental and adult neurogenesis show relative enrichment of Notch and γ-secretase expression in stem cells, whereas expression of APP and β-secretase is enriched in neurons. We observe premature neurogenesis in fAD iPSCs harboring PSEN1 mutations using two orthogonal systems: cortical differentiation in 2D and cerebral organoid generation in 3D. This is partly driven by reduced Notch signaling. We extend these studies to adult hippocampal neurogenesis in mutation-confirmed postmortem tissue. fAD cases show mutation-specific effects and a trend toward reduced abundance of newborn neurons, supporting a premature aging phenotype. Altogether, these results support altered neurogenesis as a result of fAD mutations and suggest that neural stem cell biology is affected in aging and disease.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3008864689",
+   "doi": "https://doi.org/10.1016/j.cub.2020.01.004",
+   "title": "Epidermal structure and differentiation",
+   "year": 2020,
+   "cites": 128,
+   "journal": "Current Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 13,
+   "is_retracted": false,
+   "authors": [
+    "Rebecca S. Moreci",
+    "Terry Lechler"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W2999635898",
+   "doi": "https://doi.org/10.1126/scitranslmed.aau3538",
+   "title": "GDNF rescues the fate of neural progenitor grafts by attenuating Notch signals in the injured spinal cord in rodents",
+   "year": 2020,
+   "cites": 111,
+   "journal": "Science Translational Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 84,
+   "is_retracted": false,
+   "authors": [
+    "Mohamad Khazaei",
+    "Christopher S. Ahuja",
+    "Hiroaki Nakashima",
+    "Narihito Nagoshi"
+   ],
+   "abstract": "Neural progenitor cell (NPC) transplantation is a promising strategy for the treatment of spinal cord injury (SCI). In this study, we show that injury-induced Notch activation in the spinal cord microenvironment biases the fate of transplanted NPCs toward astrocytes in rodents. In a screen for potential clinically relevant factors to modulate Notch signaling, we identified glial cell-derived neurotrophic factor (GDNF). GDNF attenuates Notch signaling by mediating delta-like 1 homolog (DLK1) expression, which is independent of GDNF's effect on cell survival. When transplanted into a rodent model of cervical SCI, GDNF-expressing human-induced pluripotent stem cell-derived NPCs (hiPSC-NPCs) demonstrated higher differentiation toward a neuronal fate compared to control cells. In addition, expression of GDNF promoted endogenous tissue sparing and enhanced electrical integration of transplanted cells, which collectively resulted in improved neurobehavioral recovery. CRISPR-induced knockouts of the DLK1 gene in GDNF-expressing hiPSC-NPCs attenuated the effect on functional recovery, demonstrating that this effect is partially mediated through DLK1 expression. These results represent a mechanistically driven optimization of hiPSC-NPC therapy to redirect transplanted cells toward a neuronal fate and enhance their integration.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3046494947",
+   "doi": "https://doi.org/10.7554/elife.59733",
+   "title": "Activation of a neural stem cell transcriptional program in parenchymal astrocytes",
+   "year": 2020,
+   "cites": 98,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 48,
+   "is_retracted": false,
+   "authors": [
+    "Jens Peter Magnusson",
+    "Margherita Zamboni",
+    "Giuseppe Santopolo",
+    "Jeff Eron Mold"
+   ],
+   "abstract": "Adult neural stem cells, located in discrete brain regions, generate new neurons throughout life. These stem cells are specialized astrocytes, but astrocytes in other brain regions do not generate neurons under physiological conditions. After stroke, however, striatal astrocytes undergo neurogenesis in mice, triggered by decreased Notch signaling. We used single-cell RNA sequencing to characterize neurogenesis by Notch-depleted striatal astrocytes in vivo. Striatal astrocytes were located upstream of neural stem cells in the neuronal lineage. As astrocytes initiated neurogenesis, they became transcriptionally very similar to subventricular zone stem cells, progressing through a near-identical neurogenic program. Surprisingly, in the non-neurogenic cortex, Notch-depleted astrocytes also initiated neurogenesis. Yet, these cortical astrocytes, and many striatal ones, stalled before entering transit-amplifying divisions. Infusion of epidermal growth factor enabled stalled striatal astrocytes to resume neurogenesis. We conclude that parenchymal astrocytes are latent neural stem cells and that targeted interventions can guide them through their neuronal differentiation.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3120810184",
+   "doi": "https://doi.org/10.1021/acs.est.0c06479",
+   "title": "Effects of Nanoplastics and Butyl Methoxydibenzoylmethane on Early Zebrafish Embryos Identified by Single-Cell RNA Sequencing",
+   "year": 2021,
+   "cites": 97,
+   "journal": "Environmental Science & Technology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 100,
+   "is_retracted": false,
+   "authors": [
+    "Yuxuan Liu",
+    "Yonghua Wang",
+    "Xin Long Ling",
+    "Zhenhua Yan"
+   ],
+   "abstract": "Nanoplastics with small particle sizes and high surface area/volume ratios easily absorb environmental pollutants and affect their bioavailability. In this study, polystyrene nanoplastic beads (PS-NPBs) with a particle size of 100 nm and butyl methoxydibenzoylmethane (BMDBM) sunscreen in personal-care products were chosen as target pollutants to study their developmental toxicity and interactive effects on zebrafish embryos. The exposure period was set from 2 to 12 h postfertilization (hpf). BMDBM and PS-NPBs significantly upregulated genes related to antioxidant enzymes and downregulated the gene expression of aromatase and DNA methyltransferases, but the influenced genes were not exactly the same. The combined exposure reduced the adverse effects on the expression of all genes. With the help of the single-cell RNA sequencing technology, neural mid cells were identified as the target cells of both pollutants, and brain development, head development, and the notch signaling pathway were the functions they commonly altered. The key genes and functions that are specifically affected by BMDBM and/or PS-NPBs were identified. BMDBM mainly affects the differentiation and fate of neurons in the central nervous system through the regulation of her5, her6, her11, lfng, pax2a, and fgfr4. The PS-NPBs regulate the expression of olig2, foxg1a, fzd8b, six3a, rx1, lhx2b, nkx2.1a, and sfrp5 to alter nervous system development, retinal development, and stem cell differentiation. The phenotypic responses of zebrafish larvae at 120 hpf were tested, and significant inhibition of locomotor acti",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3001242230",
+   "doi": "https://doi.org/10.1016/j.devcel.2019.12.015",
+   "title": "Silencing Trisomy 21 with XIST in Neural Stem Cells Promotes Neuronal Differentiation",
+   "year": 2020,
+   "cites": 96,
+   "journal": "Developmental Cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 84,
+   "is_retracted": false,
+   "authors": [
+    "Jan T. Czerminski",
+    "Jeanne Bentley Lawrence"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4382789892",
+   "doi": "https://doi.org/10.3389/fnins.2023.1179011",
+   "title": "Notch signaling as a master regulator of adult neurogenesis",
+   "year": 2023,
+   "cites": 93,
+   "journal": "Frontiers in Neuroscience",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 99,
+   "is_retracted": false,
+   "authors": [
+    "Aikaterini Lampada",
+    "Verdon Taylor"
+   ],
+   "abstract": "Neurogenesis ceases in most regions of the mammalian brain before or shortly after birth, however, in a few restricted brain regions, the production of new neurons proceeds into adulthood. Neural stem cells (NSCs) in these neurogenic zones are integrated into niches that control their activity and fate. Most stem cells in the adult brain are mitotically inactive and these cells can remain quiescent for months or even years. One of the key questions is what are the molecular mechanisms that regulate NSC maintenance and differentiation. Notch signaling has been shown to be a critical regulator of stem cell activity and maintenance in many tissues including in the nervous system. In this mini-review we discuss the roles of Notch signaling and the functions of the different Notch receptors and ligands in regulating neurogenesis in the adult murine brain. We review the functions of Notch signaling components in controlling NSC quiescence and entry into cell cycle and neurogenesis.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

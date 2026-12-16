@@ -1,0 +1,195 @@
+{
+ "query": "quantitative systems pharmacology liver",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3045877203",
+   "doi": "https://doi.org/10.1186/s12974-020-01899-x",
+   "title": "CD36-mediated uptake of myelin debris by macrophages and microglia reduces neuroinflammation",
+   "year": 2020,
+   "cites": 201,
+   "journal": "Journal of Neuroinflammation",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 52,
+   "is_retracted": false,
+   "authors": [
+    "Elien Grajchen",
+    "Elien Wouters",
+    "Britt van de Haterd",
+    "Mansour Haidar"
+   ],
+   "abstract": "BACKGROUND: The presence of foamy macrophages and microglia containing intracellular myelin remnants is a pathological hallmark of neurodegenerative disorders such as multiple sclerosis (MS). Despite the importance of myelin internalization in affecting both central nervous system repair and neuroinflammation, the receptors involved in myelin clearance and their impact on the phagocyte phenotype and lesion progression remain to be clarified. METHODS: Flow cytometry, quantitative PCR, and immunohistochemistry were used to define the mRNA and protein abundance of CD36 in myelin-containing phagocytes. The impact of CD36 and nuclear factor erythroid 2-related factor 2 (NRF2) on the phagocytic and inflammatory features of macrophages and microglia was assessed using a pharmacological CD36 inhibitor (sulfo-N-succinimidyl oleate) and Nrf2-/- bone marrow-derived macrophages. Finally, the experimental autoimmune encephalomyelitis (EAE) model was used to establish the impact of CD36 inhibition on neuroinflammation and myelin phagocytosis in vivo. RESULTS: Here, we show that the fatty acid translocase CD36 is required for the uptake of myelin debris by macrophages and microglia, and that myelin internalization increased CD36 expression through NRF2. Pharmacological inhibition of CD36 promoted the inflammatory properties of myelin-containing macrophages and microglia in vitro, which was paralleled by a reduced activity of the anti-inflammatory lipid-sensing liver X receptors and peroxisome proliferator-activated receptors. By using the EAE model, we provide evidence that CD36 is essent",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4386917241",
+   "doi": "https://doi.org/10.1080/15548627.2023.2261758",
+   "title": "Artesunate Sensitizes human hepatocellular carcinoma to sorafenib via exacerbating AFAP1L2-SRC-FUNDC1 axis-dependent mitophagy",
+   "year": 2023,
+   "cites": 100,
+   "journal": "Autophagy",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 36,
+   "is_retracted": false,
+   "authors": [
+    "Zhaochen Ma",
+    "Wenjia Chen",
+    "Yudong Liu",
+    "Lingxiang Yu"
+   ],
+   "abstract": "Sorafenib is the most widely used first-line drug for the treatment of the advanced hepatocellular carcinoma (HCC). Unfortunately, sorafenib resistance often limits its therapeutic efficacy. To evaluate the efficacy of artesunate against sorafenib-resistant HCC and to investigate its underlying pharmacological mechanisms, a \"sorafenib resistance related gene-ART candidate target\" interaction network was constructed, and a signaling axis consisting with artesunate candidate target AFAP1L2 and sorafenib target SRC, and the downstream FUNDC1-dependent mitophagy was identified as a major contributor to the sorafenib resistance and a potential way of artesunate to mitigate resistance. Notably, our clinical data demonstrated that AFAP1L2 expression in HCC tissues was markedly higher than that in adjacent non-cancerous liver tissues (P < 0.05), and high AFAP1L2 expression was also significantly associated with an unfavorable overall survival of HCC patients (P < 0.05). Experimentally, AFAP1L2 was overexpressed in sorafenib resistant cells, leading to the activation of downstream SRC-FUNDC1 signaling axis, further blocking the FUNDC1 recruitment of LC3B to mitochondria and inhibiting the activation of mitophagy, based on both in vitro and in vivo systems. Moreover, artesunate significantly enhanced the inhibitory effects of sorafenib on resistant cells and tumors by inducing excessive mitophagy. Mechanically, artesunate reduced the expression of AFAP1L2 protein, suppressed the phosphorylation levels of SRC and FUNDC1 proteins, promoted the FUNDC1 recruitment of massive LC3B to mito",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3024845488",
+   "doi": "https://doi.org/10.7326/m20-1550",
+   "title": "Pharmacokinetics of Lopinavir and Ritonavir in Patients Hospitalized With Coronavirus Disease 2019 (COVID-19)",
+   "year": 2020,
+   "cites": 83,
+   "journal": "Annals of Internal Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 5,
+   "is_retracted": false,
+   "authors": [
+    "Christian Schoergenhofer",
+    "Bernd Jilma",
+    "Thomas Stimpfl",
+    "Mario Karolyi"
+   ],
+   "abstract": "Letters12 May 2020Pharmacokinetics of Lopinavir and Ritonavir in Patients Hospitalized With Coronavirus Disease 2019 (COVID-19)FREEChristian Schoergenhofer, MD, PhD, Bernd Jilma, MD, Thomas Stimpfl, PhD, Mario Karolyi, MD, and Alexander Zoufaly, MDChristian Schoergenhofer, MD, PhDMedical University of Vienna, Vienna, Austria (C.S., B.J., T.S.), Bernd Jilma, MDMedical University of Vienna, Vienna, Austria (C.S., B.J., T.S.), Thomas Stimpfl, PhDMedical University of Vienna, Vienna, Austria (C.S., B.J., T.S.), Mario Karolyi, MDKaiser-Franz-Josef-Hospital, Vienna, Austria (M.K., A.Z.), and Alexander Zoufaly, MDKaiser-Franz-Josef-Hospital, Vienna, Austria (M.K., A.Z.)Author, Article, and Disclosure Informationhttps://doi.org/10.7326/M20-1550 SectionsAboutVisual AbstractPDF ToolsAdd to favoritesDownload CitationsTrack CitationsPermissions ShareFacebookTwitterLinkedInRedditEmail Background: The coronavirus disease 2019 (COVID-19) pandemic has rapidly spread around the world, and the lack of effective treatment has fueled a global search for the \"magic bullet\" against the disease caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2). As of 29 April 2020, a total of 997 COVID-19 trials were registered at ClinicalTrials.gov, of which more than 30 are investigating the effects of lopinavir and ritonavir. Lopinavir is the main antiviral agent, whereas ritonavir acts as a pharmacokinetic \"booster\" that increases lopinavir plasma concentrations by inhibiting cytochrome 3A4 enzymes (1). The combination is an approved antiretroviral therapy for adults with HIV-1 infection.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4285590279",
+   "doi": "https://doi.org/10.1002/cac2.12332",
+   "title": "Snail acetylation by autophagy‐derived acetyl‐coenzyme A promotes invasion and metastasis of KRAS ‐ LKB1 co‐mutated lung cancer cells",
+   "year": 2022,
+   "cites": 78,
+   "journal": "癌症：英文版",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 103,
+   "is_retracted": false,
+   "authors": [
+    "Jang Hee Han",
+    "Yong Keon Kim",
+    "Hakhyun Kim",
+    "Jooyoung Lee"
+   ],
+   "abstract": "BACKGROUND: Autophagy is elevated in metastatic tumors and is often associated with active epithelial-to-mesenchymal transition (EMT). However, the extent to which EMT is dependent on autophagy is largely unknown. This study aimed to identify the mechanisms by which autophagy facilitates EMT. METHODS: We employed a liquid chromatography-based metabolomic approach with kirsten rat sarcoma viral oncogene (KRAS) and liver kinase B1 (LKB1) gene co-mutated (KL) cells that represent an autophagy/EMT-coactivated invasive lung cancer subtype for the identification of metabolites linked to autophagy-driven EMT activation. Molecular mechanisms of autophagy-driven EMT activation were further investigated by quantitative real-time polymerase chain reaction (qRT-PCR), Western blotting analysis, immunoprecipitation, immunofluorescence staining, and metabolite assays. The effects of chemical and genetic perturbations on autophagic flux were assessed by two orthogonal approaches: microtubule-associated protein 1A/1B-light chain 3 (LC3) turnover analysis by Western blotting and monomeric red fluorescent protein-green fluorescent protein (mRFP-GFP)-LC3 tandem fluorescent protein quenching assay. Transcription factor EB (TFEB) activity was measured by coordinated lysosomal expression and regulation (CLEAR) motif-driven luciferase reporter assay. Experimental metastasis (tail vein injection) mouse models were used to evaluate the impact of calcium/calmodulin-dependent protein kinase kinase 2 (CAMKK2) or ATP citrate lyase (ACLY) inhibitors on lung metastasis using IVIS luciferase imaging system",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3104674729",
+   "doi": null,
+   "title": "Gadolinium Magnetic Resonance Imaging",
+   "year": 2021,
+   "cites": 73,
+   "journal": "StatPearls",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 12,
+   "is_retracted": false,
+   "authors": [
+    "Michael A. Ibrahim",
+    "Bita Hazhirkarzar",
+    "Arthur B. Dublin"
+   ],
+   "abstract": "Contrast agents are pharmaceuticals that increase the information content of diagnostic images. They serve to improve the sensitivity and specificity of diagnostic images by altering the intrinsic properties of tissues, which influence the fundamental mechanisms of contrast. Strategic localization of the agent can regionally change the tissue properties and result in preferential enhancement. MRI is unique among diagnostic modalities because it uses more than one intrinsic property of the tissue being imaged. All other diagnostic imaging modalities depend on one inherent tissue property for image formation. Further, MRI is neither quantitatively nor parametrically singular in its contrast mechanism, as is computed tomography. The determinants of signal intensity and contrast in MRI are spin density (p), susceptibility (x), proton relaxation (T and T), and motion (diffusion and perfusion). Each is a tissue characteristic that influences MRI signal intensity and, in theory, a parameter that can be manipulated pharmacologically for the purpose of contrast enhancement. All four contrast agents approved for clinical use alter the relaxation times of tissues. Three MRI contrast agents have been approved for clinical use in the United States as of 1994. Six more MRI contrast agents were approved by FDA for clinical use from 1995 through 2017: gadopentetate dimeglumine (gadolinium diethylene triamine pentaacetic acid (Gd-DTPA), gadodiamide (gadolinium diethylene triamine penta-acetic acid bis-methylamide (GD-DTPA-BMA), Gadoteridol (Gadolinium-1,4,7- tris (carboxymethyl)-10-(2' hydr",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3126256045",
+   "doi": "https://doi.org/10.1210/clinem/dgaa364",
+   "title": "Insulin Resistance and Hyperinsulinemia: the Egg and the Chicken",
+   "year": 2021,
+   "cites": 70,
+   "journal": "The Journal of Clinical Endocrinology & Metabolism",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 8,
+   "is_retracted": false,
+   "authors": [
+    "Muhammad A Abdul‐Ghani",
+    "Ralph A. DeFronzo"
+   ],
+   "abstract": "Insulin resistance and hyperinsulinemia are closely associated (1). It is widely recognized that a dynamic relationship exists between insulin secretion and insulin resistance in which worsening insulin action (ie, insulin resistance) triggers an increase in insulin secretion, and the hyperinsulinemia compensates for the defect in insulin action. Based on this relationship between insulin secretion and insulin resistance, the prevailing paradigm of the natural history of type 2 diabetes mellitus (T2DM) was formulated that insulin resistance is the primary defect in individuals destined to develop T2DM, and compensatory hyperinsulinemia ensues to offset the diminished efficacy in insulin action. Hyperglycemia develops only when the β-cell fails to augment its insulin secretion and compensate for insulin resistance (1). Indeed, severe insulin resistance preceding or accompanied by hyperinsulinemia can be detected long before the development of T2DM (2). However, the coexistence of insulin resistance and hyperinsulinemia does not establish a causal relationship between the 2, nor does it define which defect, insulin resistance or increased insulin, precedes the other. Using data obtained in Pima Indians with the euglycemic insulin clamp and oral glucose tolerance test (OGTT), we pointed out in 1997 (1) that the results were consistent with β-cell hypersecretion of insulin as the primary defect followed by the development of insulin resistance secondary to the resultant hyperinsulinemia (3). In the past several years, other studies (reviewed in [4]) have challenged this “centra",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3084140974",
+   "doi": "https://doi.org/10.1021/acsnano.0c05912",
+   "title": "Biomolecular Ultrasound Imaging of Phagolysosomal Function",
+   "year": 2020,
+   "cites": 68,
+   "journal": "ACS Nano",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 54,
+   "is_retracted": false,
+   "authors": [
+    "Bill Ling",
+    "Justin W. Lee",
+    "David Maresca",
+    "Audrey Lee‐Gosselin"
+   ],
+   "abstract": "Phagocytic clearance and lysosomal processing of pathogens and debris are essential functions of the innate immune system. However, the assessment of these functions in vivo is challenging because most nanoscale contrast agents compatible with noninvasive imaging techniques are made from nonbiodegradable synthetic materials that do not undergo regular lysosomal degradation. To overcome this challenge, we describe the use of an all-protein contrast agent to directly visualize and quantify phagocytic and lysosomal activities in vivo by ultrasound imaging. This contrast agent is based on gas vesicles (GVs), a class of air-filled protein nanostructures naturally expressed by buoyant microbes. Using a combination of ultrasound imaging, pharmacology, immunohistology, and live-cell optical microscopy, we show that after intravenous injection, GVs are cleared from circulation by liver-resident macrophages. Once internalized, the GVs undergo lysosomal degradation, resulting in the elimination of their ultrasound contrast. By noninvasively monitoring the temporal dynamics of GV-generated ultrasound signal in circulation and in the liver and fitting them with a pharmacokinetic model, we can quantify the rates of phagocytosis and lysosomal degradation in living animals. We demonstrate the utility of this method by showing how these rates are perturbed in two models of liver dysfunction: phagocyte deficiency and nonalcoholic fatty liver disease. The combination of proteolytically degradable nanoscale contrast agents and quantitative ultrasound imaging thus enables noninvasive functional",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4386284808",
+   "doi": "https://doi.org/10.3390/livers3030032",
+   "title": "Perspective on Quantitative Structure–Toxicity Relationship (QSTR) Models to Predict Hepatic Biotransformation of Xenobiotics",
+   "year": 2023,
+   "cites": 67,
+   "journal": "Livers",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 55,
+   "is_retracted": false,
+   "authors": [
+    "Mansi Rai",
+    "Namuna Paudel",
+    "Mesevilhou Sakhrie",
+    "Donato Gemmati"
+   ],
+   "abstract": "Biotransformation refers to the metabolic conversion of endogenous and xenobiotic chemicals into more hydrophilic substances. Xenobiotic biotransformation is accomplished by a restricted number of enzymes with broad substrate specificities. The biotransformation of xenobiotics is catalyzed by various enzyme systems that can be divided into four categories based on the reaction they catalyze. The primary concentration is in cytochrome P450, while the CYP enzymes responsible for xenobiotic biotransformation are located within the hepatic endoplasmic reticulum (microsomes). Cytochrome P450 (CYP450) enzymes are also present in extrahepatic tissues. Enzymes catalyzing biotransformation reactions often determine the intensity and duration of the action of drugs and play a key role in chemical toxicity and chemical tumorigenesis. The structure of a given biotransforming enzyme may differ among individuals, which can cause differences in the rates of xenobiotic biotransformation. The study of the molecular mechanisms underlying chemical liver injury is fundamental for preventing or devising new modalities of treatment for liver injury using chemicals. Active metabolites arise from the biotransformation of a parent drug compound using one or more xenobiotic-processing enzymes to generate metabolites with different pharmacological or toxicological properties. Understanding how exogenous chemicals (xenobiotics) are metabolized, distributed, and eliminated is critical to determining the impact of these compounds on human health. Computational tools such as Biotransformer have been deve",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "query": "ATP ADP KATP channel metabolism secretion coupling",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4378527952",
+   "doi": "https://doi.org/10.3390/metabo13060697",
+   "title": "Metabolic Role of GABA in the Secretory Function of Pancreatic β-Cells: Its Hypothetical Implication in β-Cell Degradation in Type 2 Diabetes",
+   "year": 2023,
+   "cites": 23,
+   "journal": "Metabolites",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 35,
+   "is_retracted": false,
+   "authors": [
+    "Jorge Tamarit‐Rodriguez"
+   ],
+   "abstract": "The stimulus-secretion coupling of a glucose-induced release is generally attributed to the metabolism of the hexose in the β-cells in the glycolytic pathway and the citric acid cycle. Glucose metabolism generates an increased cytosolic concentration of ATP and of the ATP/ADP ratio that closes the ATP-dependent K+-channel at the plasma membrane. The resultant depolarization of the β-cells opens voltage-dependent Ca2+-channels at the plasma membrane that triggers the exocytosis of insulin secretory granules. The secretory response is biphasic with a first and transient peak followed by a sustained phase. The first phase is reproduced by a depolarization of the β-cells with high extracellular KCl maintaining the KATP-channels open with diazoxide (triggering phase); the sustained phase (amplifying phase) depends on the participation of metabolic signals that remain to be determined. Our group has been investigating for several years the participation of the β-cell GABA metabolism in the stimulation of insulin secretion by three different secretagogues (glucose, a mixture of L-leucine plus L-glutamine, and some branched chain alpha-ketoacids, BCKAs). They stimulate a biphasic secretion of insulin accompanied by a strong suppression of the intracellular islet content of gamma-aminobutyric acid (GABA). As the islet GABA release simultaneously decreased, it was concluded that this resulted from an increased GABA shunt metabolism. The entrance of GABA into the shunt is catalyzed by GABA transaminase (GABAT) that transfers an amino group between GABA and alpha-ketoglutarate, resulti",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4220928879",
+   "doi": "https://doi.org/10.1007/s13340-022-00576-z",
+   "title": "Metabolism-secretion coupling in glucose-stimulated insulin secretion",
+   "year": 2022,
+   "cites": 19,
+   "journal": "Diabetology International",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 53,
+   "is_retracted": false,
+   "authors": [
+    "Hisamitsu Ishihara"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7220394233",
+   "doi": "https://doi.org/10.67224/ioasdjmps.2026.v03i04.005",
+   "title": "The Role of Potassium and Calcium Ion Channels in Membrane Potential Regulation and Diabetes Mellitus",
+   "year": 2026,
+   "cites": 0,
+   "journal": "IOASD Journal of Medical and Pharmaceutical Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 18,
+   "is_retracted": false,
+   "authors": [
+    "Udegbulem Daniel Nwanneamaka",
+    "Nnodim Johnkennedy",
+    "Nwodo Divine Akachukwu",
+    "Ezeagwuna Chiamaka"
+   ],
+   "abstract": "Potassium (K+) and calcium (Ca2+) ion channels are important regulators of cell electrical activity, membrane potential, intracellular calcium homeostasis, hormone production, vascular tone, neuronal excitability and metabolic function. Their coordinated activity is especially crucial in pancreatic β-cells, where variations in membrane potential act as the electrical coupling between glucose metabolism and insulin release. In healthy β-cells, glucose metabolism increases the intracellular ATP/ADP ratio, closes ATP-sensitive potassium (KATP) channels, depolarises the membrane, activates voltage-dependent calcium channels and increases cytosolic Ca2+, which induces insulin granule exocytosis. Potassium channels of several types, including voltage-dependent potassium channels and calcium-activated potassium channels, then regulate the pattern of electrical activity and membrane repolarisation. Thus, calcium channels not only constitute sources of intracellular Ca2+ but also play an essential part in the stimulus secretion coupling mechanism. In diabetes mellitus altered expression, activity and control of potassium and calcium channels can affect membrane potential, calcium homeostasis and insulin production. Hyperglycaemia, lipotoxicity, oxidative stress, mitochondrial dysfunction, inflammation and advanced glycation can alter ion-channel function and lead to β-cell failure. Similar channel anomalies are seen in vascular smooth muscle, endothelial cells, neurones and erythrocytes, possibly contributing to vascular dysfunction, diabetic neuropathy and other consequences. The k",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7221598403",
+   "doi": "https://doi.org/10.1093/lifemeta/loag033",
+   "title": "One glucokinase, two tales of GLP-1 and insulin secretion",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Life Metabolism",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 15,
+   "is_retracted": false,
+   "authors": [
+    "Xu Wang",
+    "Tong-Jin Zhao"
+   ],
+   "abstract": "Glucose sensing in intestinal L cells has long been attributed to GK-catalyzed ATP production. A recent study in Vita revises this model, showing that glucose-bound GK closes KATP and triggers GLP-1 secretion without an ATP rise, separating nutrient sensing from metabolic permission and revealing how the same sensor is read in two distinct modes. Glucose is both a fundamental metabolic fuel and a major nutritional cue coordinating whole-body energy homeostasis. Following nutrient ingestion, glucagon-like peptide-1 (GLP-1) is released from enteroendocrine L cells to orchestrate postprandial metabolism through actions on pancreatic islets, the gastrointestinal tract, the nervous system, and other tissues [1–3]. For decades, glucose-triggered GLP-1 secretion in L cells has largely been viewed through the canonical framework of metabolic–electrical coupling. In this model, glucose enters the cell and is phosphorylated by glucokinase (GK), fueling glycolysis and mitochondrial oxidation. The resulting increase in the ATP/ADP ratio closes ATP-sensitive potassium (KATP) channels, depolarizes the plasma membrane, and ultimately promotes Ca2+-dependent hormone exocytosis. This framework closely resembles the textbook model of glucose-stimulated insulin secretion in pancreatic β cells [4–7]. Classic electrophysiological studies established KATP channels as a crucial bridge between glucose metabolism and β-cell electrical activity [4, 5], embedding a seemingly intuitive assumption into the field that GK acts primarily as a metabolic enzyme and that glucose must be metabolized before it",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7160053682",
+   "doi": "https://doi.org/10.1055/s-0046-1819914",
+   "title": "Different functional states of KATP channels in alpha-cells and beta-cells as revealed by the inhibition of mitochondrial ATP production.",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Diabetologie und Stoffwechsel",
+   "source_type": "journal",
+   "type": "conference-paper",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "M Parambath",
+    "Ingo Rustenbeck"
+   ],
+   "abstract": "Introduction Like beta-cells, pancreatic alpha-cells express glucokinase and KATP channels, but opposite to the reaction of beta cells, increasing glucose levels inhibit glucagon secretion. Recently, we observed that in contrast to beta-cells, alpha-cells show only a modest increase in the ATP/ADP ratio in response to glucose and no increase at all in response to alpha-ketoisocaproic acid (KIC) or glutamine plus BCH. This argues against an alpha-cell-intrinsic recognition of nutrients as regulator of glucagon secretion. To better understand the stimulus-secretion-coupling of the alpha-cells, we characterized the depolarizing and hyperpolarizing effects of KATP channel blockers and inhibitors of mitochondrial ATP production. Materials and methods Islets from NMRI mice were isolated and dispersed into single beta-cells and alpha-cells. To increase the share of alpha-cells for single cell experiments, islets were pretreated with the beta-cell toxic compound alloxan. Alloxan did not affect the viability of alpha-cells. The membrane potential of the single cells was measured using the perforated-patch technique. In addition to the cellular capacitance the identity of beta-cells and alpha-cells was verified by immunofluorescence after the experiment. Single alpha- and beta-cells were perifused with a bath medium which initially contained 5 mM glucose which was lowered to 1 mM before the addition of the depolarizing test compounds. Results In the presence of 1 mM glucose single alpha-cells were less polarized than beta-cells. The difference ranged between 10 and 25 mV, reflecting ",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4414624028",
+   "doi": "https://doi.org/10.7302/26962",
+   "title": "Novel Mechanisms of Islet Oscillations",
+   "year": 2025,
+   "cites": 0,
+   "journal": "Deep Blue (University of Michigan)",
+   "source_type": "repository",
+   "type": "dissertation",
+   "refs": 322,
+   "is_retracted": false,
+   "authors": [
+    "Liu, Chante"
+   ],
+   "abstract": "Type 2 diabetes (T2D), defined as elevated fasting and postprandial glucose, results from insulin resistance and impaired insulin secretion. Insulin is secreted by pancreatic beta cells in response to elevated glucose and exhibits pulsatility with periods of 3-5 minutes. This dissertation will explore novel mechanisms that underly pulsatile insulin secretion. My central hypothesis is that islet pulsatility can be accounted for by understanding the underlying ion channel and metabolic feedback mechanisms intrinsic to the pancreatic beta cell. We will explore basal pulsatility, changes in oscillations in the development of type 2 diabetes (T2D), and the role of store-operated calcium entry (SOCE) in oscillations. The Integrated Oscillator Model (IOM) can explain pulsatile secretion seen in subthreshold glucose. We hypothesize that glycolytic oscillations will drive pulsatile basal insulin secretion. To test this, we exposed isolated mouse islets to low glucose and observed spontaneous oscillations in ATP/ADP and secretion. After measuring cytosolic ATP/ADP and Ca2+ simultaneously in low glucose, we found that both oscillations were out of phase, which differed from the IOM. We next imposed glucose pulses on islets and found that secretory pulses were triggered by elevated ATP/ADP and not Ca2+. Interestingly, Ca2+-dependent ATPases may mediate tight coupling between ATP/ADP and Ca2+ in low glucose. Increasing cAMP increased the secretory and metabolic pulses independently of Ca2+, suggesting an amplifying role for cAMP in basal secretion. The study thus supports a novel mechan",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4399688948",
+   "doi": "https://doi.org/10.2337/db24-1734-p",
+   "title": "1734-P: ADP Privation of Human Beta-Cell Mitochondria by Pyruvate Kinase",
+   "year": 2024,
+   "cites": 0,
+   "journal": "Diabetes",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "INMA RUZ-MALDONADO",
+    "Rebecca L. Cardone",
+    "Richard Glenn Kibbey"
+   ],
+   "abstract": "Introduction & Objective: A revised mechanism for glucose stimulated insulin secretion (GSIS) in beta-cells endorses that pyruvate kinase (PK) outcompetes oxidative phosphorylation (OxPhos) for ADP and generate the ATP/ADP ratio to close KATP channels. Here we investigate how PK deprives mitochondria of ADP. Methods: Competition between OxPhos vs. PK for ADP was assessed by monitoring OxPhos-dependent oxygen consumption rate (OCR) in intact and permeabilized human islets using allosteric, nutrient modulation of enzyme and mitochondrial function including substrate transport. Results: Up and down titration of mitochondrial coupling ruled out significant substrate-driven OxPhos. Phosphoenolpyruvate (PEP) decreased OxPhos-dependent OCR in a dose-dependent manner when ADP was limiting (33±0.6, 40±1.3 and 59±0.7% reduction by PEP at 156, 313 and 625µM, respectively; p<0.0001). At submaximal PEP, the PK activator PKa1 further reduced respiration 10µM (55±2.3% reduction respect to PEP; p<0.01). At maximal PEP, 4mM of the PK inhibitor L-phenylalanine partially improved OxPhos by 65±1.8% (p<0.0001). Likewise, 10mM creatine rescued OCR by 35% (p<0.0001) OxPhos by regenerating intramitochondrial ADP. PEP inhibition of OxPhos required 1) PEP hydrolysis to pyruvate by PK, 2) ADP/ATP exchange, and 3) ADP privation but 4) did not inhibit leak pathways 5) regardless of whether electrons entered at Complex I, II, III, or IV. Conclusion: PEP metabolism by PK starves OxPhos by ristricting mitochondrial ADP availability in human beta-cells. These data are consistent with the newly proposed rol",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 2.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4294636547",
+   "doi": "https://doi.org/10.7554/elife.79422.sa2",
+   "title": "Author response: β-cell deletion of the PKm1 and PKm2 isoforms of pyruvate kinase in mice reveals their essential role as nutrient sensors for the KATP channel",
+   "year": 2022,
+   "cites": 0,
+   "journal": "eLife",
+   "source_type": "journal",
+   "type": "peer-review",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Hannah R. Foster",
+    "Thuong Ho",
+    "Evgeniy S. Potapenko",
+    "Sophia M. Sdao"
+   ],
+   "abstract": "Article Figures and data Abstract Editor's evaluation Introduction Results Discussion Materials and methods Data availability References Decision letter Author response Article and author information Metrics Abstract Pyruvate kinase (PK) and the phosphoenolpyruvate (PEP) cycle play key roles in nutrient-stimulated KATP channel closure and insulin secretion. To identify the PK isoforms involved, we generated mice lacking β-cell PKm1, PKm2, and mitochondrial PEP carboxykinase (PCK2) that generates mitochondrial PEP. Glucose metabolism was found to generate both glycolytic and mitochondrially derived PEP, which triggers KATP closure through local PKm1 and PKm2 signaling at the plasma membrane. Amino acids, which generate mitochondrial PEP without producing glycolytic fructose 1,6-bisphosphate to allosterically activate PKm2, signal through PKm1 to raise ATP/ADP, close KATP channels, and stimulate insulin secretion. Raising cytosolic ATP/ADP with amino acids is insufficient to close KATP channels in the absence of PK activity or PCK2, indicating that KATP channels are primarily regulated by PEP that provides ATP via plasma membrane-associated PK, rather than mitochondrially derived ATP. Following membrane depolarization, the PEP cycle is involved in an 'off-switch' that facilitates KATP channel reopening and Ca2+ extrusion, as shown by PK activation experiments and β-cell PCK2 deletion, which prolongs Ca2+ oscillations and increases insulin secretion. In conclusion, the differential response of PKm1 and PKm2 to the glycolytic and mitochondrial sources of PEP influences the β-ce",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 4.5 y"
+   ]
+  }
+ ]
+}

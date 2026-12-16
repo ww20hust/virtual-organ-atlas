@@ -9,20 +9,20 @@
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9528869882089799,
-  "r2": 0.9528869882089799,
-  "rmse": 0.4051790913291779,
-  "mae": 0.3085110775708828,
-  "n_genes": 6,
-  "origin": "gen97:refit+add_gene"
+  "score": 0.9614549899809801,
+  "r2": 0.9614549899809801,
+  "rmse": 0.3664887716822442,
+  "mae": 0.2760438826973572,
+  "n_genes": 8,
+  "origin": "gen8:verifier_sweep:ROS x biorientation rate (ROS x k_bi)"
  },
  "gate": {
-  "delta_mean": 0.052828645226671946,
-  "delta_median": 0.009719253647401506,
-  "ci_low": 0.03208458770258049,
-  "ci_high": 0.07535527681971801,
+  "delta_mean": 0.08268472150785008,
+  "delta_median": 0.02146210536218647,
+  "ci_low": 0.058593595563657265,
+  "ci_high": 0.10956624252496906,
   "p_one_sided": 0.0,
-  "frac_improved": 0.5805555555555556,
+  "frac_improved": 0.6180555555555556,
   "significant": true,
   "n": 720
  },
@@ -30,19 +30,21 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.7583344789979253,
+  "leakage_delta": -0.8608046930461876,
   "leakage_flag": false
  },
  "active_interactions": [
-  "ros x nuc",
   "ros x cohesin",
-  "MT destabilisation by ROS (catastrophe load)",
-  "error-correction collapse under ROS (aurora x k_corr x (1 - 0.18·ros))",
+  "ros x k_corr",
   "syntelic error rate x ROS",
-  "biorientation rate x nuc (attachment flux)"
+  "SAC slippage time curvature square[tau_sac]",
+  "ROS x MT reserve (ROS x mt0)",
+  "ROS x biorientation rate (ROS x k_bi)",
+  "ROS x SAC slippage (ROS x tau_sac)",
+  "MT turnover under ROS (ros x cata / nuc)"
  ],
- "brier": 0.0031029219597616922,
- "ece": 0.02373480071124469,
+ "brier": 0.002483751128669064,
+ "ece": 0.019002213241226366,
  "training": {
   "train": 1320,
   "dev": 360,

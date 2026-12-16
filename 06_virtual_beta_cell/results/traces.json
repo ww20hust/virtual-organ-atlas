@@ -40,55 +40,59 @@
  "history": [
   {
    "gen": 1,
-   "best_dev_fitness": 0.6994725937577514,
-   "best_dev_score": 0.7024725937577514,
-   "best_dev_split_score": 0.6958111589399062,
-   "n_genes": 1,
-   "accepted": 1,
+   "best_dev_fitness": 0.7170410485884412,
+   "best_dev_score": 0.7230410485884412,
+   "best_dev_split_score": 0.7180975652099262,
+   "n_genes": 2,
+   "accepted": 2,
    "tried": 28,
    "sigma": 0.2167,
-   "origin": "gen1:verifier_sweep:K_ATP open fraction at stim glucose",
+   "origin": "gen1:residual_scan:non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)",
    "active_interactions": [
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 2,
-   "best_dev_fitness": 0.7026695472140928,
-   "best_dev_score": 0.7086695472140928,
-   "best_dev_split_score": 0.7084801033424297,
-   "n_genes": 2,
-   "accepted": 1,
+   "best_dev_fitness": 0.7204875220264706,
+   "best_dev_score": 0.7324875220264706,
+   "best_dev_split_score": 0.7333424587007924,
+   "n_genes": 4,
+   "accepted": 2,
    "tried": 28,
    "sigma": 0.21344950000000001,
-   "origin": "gen2:verifier_sweep:gk_atp_max x atp_max",
+   "origin": "gen2:residual_scan:KCa gain x potentiation (kca_gain x potentiation)",
    "active_interactions": [
     "gk_atp_max x atp_max",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "KCa gain x potentiation (kca_gain x potentiation)",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 3,
-   "best_dev_fitness": 0.7083377070978535,
-   "best_dev_score": 0.7173377070978535,
-   "best_dev_split_score": 0.7092740794984376,
-   "n_genes": 3,
+   "best_dev_fitness": 0.7278190254827056,
+   "best_dev_score": 0.7398190254827056,
+   "best_dev_split_score": 0.7363277905906236,
+   "n_genes": 4,
    "accepted": 1,
    "tried": 28,
    "sigma": 0.2102477575,
-   "origin": "gen3:verifier_sweep:gk_atp_max x atp_katp_ki",
+   "origin": "gen3:prune:KCa gain x potentiation (kca_gain x potentiation)",
    "active_interactions": [
     "gk_atp_max x atp_max",
     "gk_atp_max x atp_katp_ki",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 4,
-   "best_dev_fitness": 0.7094099746348768,
-   "best_dev_score": 0.7214099746348768,
-   "best_dev_split_score": 0.7131604527180935,
-   "n_genes": 4,
+   "best_dev_fitness": 0.729217972196646,
+   "best_dev_score": 0.744217972196646,
+   "best_dev_split_score": 0.7398721243583787,
+   "n_genes": 5,
    "accepted": 1,
    "tried": 28,
    "sigma": 0.2070940411375,
@@ -97,15 +101,16 @@
     "gk_atp_max x atp_max",
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 5,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 1,
    "tried": 28,
    "sigma": 0.20398763052043747,
@@ -115,15 +120,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 6,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
@@ -133,15 +139,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 7,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
@@ -151,15 +158,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 8,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
@@ -169,15 +177,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 9,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
@@ -187,15 +196,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 10,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
@@ -205,15 +215,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 11,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
@@ -223,15 +234,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 12,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
@@ -241,15 +253,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 13,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
@@ -259,15 +272,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 14,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
@@ -277,15 +291,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 15,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
@@ -295,15 +310,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 16,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
@@ -313,15 +329,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 17,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
@@ -331,15 +348,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 18,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
@@ -349,15 +367,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 19,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
@@ -367,15 +386,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 20,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
@@ -385,15 +405,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 21,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
@@ -403,15 +424,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 22,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
@@ -421,15 +443,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 23,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
@@ -439,15 +462,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 24,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
@@ -457,15 +481,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 25,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
@@ -475,15 +500,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 26,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
@@ -493,15 +519,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 27,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
@@ -511,15 +538,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 28,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
@@ -529,15 +557,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 29,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
@@ -547,15 +576,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 30,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
@@ -565,15 +595,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 31,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
@@ -583,15 +614,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 32,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
@@ -601,15 +633,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 33,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
@@ -619,15 +652,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 34,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
@@ -637,15 +671,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 35,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
@@ -655,15 +690,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 36,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
@@ -673,15 +709,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 37,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
@@ -691,15 +728,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 38,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
@@ -709,15 +747,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 39,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
@@ -727,15 +766,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 40,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
@@ -745,15 +785,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 41,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
@@ -763,15 +804,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 42,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
@@ -781,15 +823,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 43,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
@@ -799,15 +842,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 44,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
@@ -817,15 +861,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 45,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
@@ -835,15 +880,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 46,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
@@ -853,15 +899,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 47,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
@@ -871,15 +918,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 48,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
@@ -889,15 +937,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 49,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
@@ -907,15 +956,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 50,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
@@ -925,15 +975,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 51,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
@@ -943,15 +994,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 52,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
@@ -961,15 +1013,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 53,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
@@ -979,15 +1032,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 54,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
@@ -997,15 +1051,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 55,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
@@ -1015,15 +1070,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 56,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
@@ -1033,15 +1089,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 57,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
@@ -1051,15 +1108,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 58,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
@@ -1069,15 +1127,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 59,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
@@ -1087,15 +1146,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 60,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
@@ -1105,15 +1165,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 61,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
@@ -1123,15 +1184,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 62,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
@@ -1141,15 +1203,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 63,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
@@ -1159,15 +1222,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 64,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
@@ -1177,15 +1241,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 65,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
@@ -1195,15 +1260,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 66,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
@@ -1213,15 +1279,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 67,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
@@ -1231,15 +1298,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 68,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
@@ -1249,15 +1317,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 69,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
@@ -1267,15 +1336,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 70,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
@@ -1285,15 +1355,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 71,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
@@ -1303,15 +1374,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 72,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
@@ -1321,15 +1393,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 73,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
@@ -1339,15 +1412,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 74,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
@@ -1357,15 +1431,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 75,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
@@ -1375,15 +1450,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 76,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
@@ -1393,15 +1469,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 77,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
@@ -1411,15 +1488,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 78,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
@@ -1429,15 +1507,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 79,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
@@ -1447,15 +1526,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 80,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
@@ -1465,15 +1545,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 81,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2167,
@@ -1483,15 +1564,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 82,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.21344950000000001,
@@ -1501,15 +1583,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 83,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2102477575,
@@ -1519,15 +1602,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 84,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2070940411375,
@@ -1537,15 +1621,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 85,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.20398763052043747,
@@ -1555,15 +1640,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 86,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.2009278160626309,
@@ -1573,15 +1659,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 87,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19791389882169144,
@@ -1591,15 +1678,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 88,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19494519033936608,
@@ -1609,15 +1697,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 89,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.19202101248427558,
@@ -1627,15 +1716,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 90,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18914069729701147,
@@ -1645,15 +1735,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 91,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18630358683755627,
@@ -1663,15 +1754,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 92,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18350903303499294,
@@ -1681,15 +1773,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 93,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.18075639753946804,
@@ -1699,15 +1792,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 94,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.178045051576376,
@@ -1717,15 +1811,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 95,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17537437580273038,
@@ -1735,15 +1830,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 96,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1727437601656894,
@@ -1753,15 +1849,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 97,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.17015260376320407,
@@ -1771,15 +1868,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 98,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16760031470675602,
@@ -1789,15 +1887,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 99,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16508630998615467,
@@ -1807,15 +1906,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 100,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.16261001533636235,
@@ -1825,15 +1925,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 101,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1601708651063169,
@@ -1843,15 +1944,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 102,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15776830212972215,
@@ -1861,15 +1963,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 103,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15540177759777632,
@@ -1879,15 +1982,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 104,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.15307075093380967,
@@ -1897,15 +2001,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 105,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1507746896698025,
@@ -1915,15 +2020,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 106,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1485130693247555,
@@ -1933,15 +2039,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 107,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14628537328488414,
@@ -1951,15 +2058,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 108,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.14409109268561088,
@@ -1969,15 +2077,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 109,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1419297262953267,
@@ -1987,15 +2096,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 110,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1398007804008968,
@@ -2005,15 +2115,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 111,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.13770376869488335,
@@ -2023,15 +2134,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 112,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1356382121644601,
@@ -2041,15 +2153,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 113,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1336036389819932,
@@ -2059,15 +2172,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 114,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1315995843972633,
@@ -2077,15 +2191,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 115,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12962559063130435,
@@ -2095,15 +2210,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 116,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12768120677183478,
@@ -2113,15 +2229,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 117,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12576598867025726,
@@ -2131,15 +2248,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 118,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.1238794988402034,
@@ -2149,15 +2267,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 119,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.12202130635760035,
@@ -2167,15 +2286,16 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   },
   {
    "gen": 120,
-   "best_dev_fitness": 0.7100718433356621,
-   "best_dev_score": 0.7250718433356621,
-   "best_dev_split_score": 0.7164198640977941,
-   "n_genes": 5,
+   "best_dev_fitness": 0.7297509319630016,
+   "best_dev_score": 0.7477509319630016,
+   "best_dev_split_score": 0.7424344282986809,
+   "n_genes": 6,
    "accepted": 0,
    "tried": 28,
    "sigma": 0.22,
@@ -2185,7 +2305,8 @@
     "gk_atp_max x atp_katp_ki",
     "gk_atp_max x g_step",
     "g_kca_max x ca_pump",
-    "K_ATP open fraction at stim glucose"
+    "K_ATP open fraction at stim glucose",
+    "non-responder floor: hinge[fold response < 1.5] proxy (k_open > 0.5)"
    ]
   }
  ],

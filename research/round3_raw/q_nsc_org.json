@@ -1,0 +1,152 @@
+{
+ "query": "cortical organoid cell fate gene regulatory network",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4302010984",
+   "doi": "https://doi.org/10.1038/s41586-022-05279-8",
+   "title": "Inferring and perturbing cell fate regulomes in human brain organoids",
+   "year": 2022,
+   "cites": 375,
+   "journal": "Nature",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 83,
+   "is_retracted": false,
+   "authors": [
+    "Jonas Simon Fleck",
+    "Sophie Martina Johanna Jansen",
+    "Damian Wollny",
+    "Fides Lea Zenk"
+   ],
+   "abstract": "Self-organizing neural organoids grown from pluripotent stem cells1-3 combined with single-cell genomic technologies provide opportunities to examine gene regulatory networks underlying human brain development. Here we acquire single-cell transcriptome and accessible chromatin data over a dense time course in human organoids covering neuroepithelial formation, patterning, brain regionalization and neurogenesis, and identify temporally dynamic and brain-region-specific regulatory regions. We developed Pando-a flexible framework that incorporates multi-omic data and predictions of transcription-factor-binding sites to infer a global gene regulatory network describing organoid development. We use pooled genetic perturbation with single-cell transcriptome readout to assess transcription factor requirement for cell fate and state regulation in organoids. We find that certain factors regulate the abundance of cell fates, whereas other factors affect neuronal cell states after differentiation. We show that the transcription factor GLI3 is required for cortical fate establishment in humans, recapitulating previous research performed in mammalian model systems. We measure transcriptome and chromatin accessibility in normal or GLI3-perturbed cells and identify two distinct GLI3 regulomes that are central to telencephalic fate decisions: one regulating dorsoventral patterning with HES4/5 as direct GLI3 targets, and one controlling ganglionic eminence diversification later in development. Together, we provide a framework for how human model systems and single-cell technologies can be l",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W2988591024",
+   "doi": "https://doi.org/10.1089/ten.tea.2019.0202",
+   "title": "Wnt-Notch Signaling Interactions During Neural and Astroglial Patterning of Human Stem Cells",
+   "year": 2020,
+   "cites": 37,
+   "journal": "Tissue Engineering Part A",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 61,
+   "is_retracted": false,
+   "authors": [
+    "Julie Bejoy",
+    "Brent M. Bijonowski",
+    "Mark Marzano",
+    "Richard Jeske"
+   ],
+   "abstract": "The human brain formation involves complicated processing, which is regulated by a gene regulatory network influenced by different signaling pathways. The cross-regulatory interactions between elements of different pathways affect the process of cell fate assignment during neural and astroglial tissue patterning. In this study, the interactions between Wnt and Notch pathways, the two major pathways that influence neural and astroglial differentiation of human induced pluripotent stem cells (hiPSCs) individually, were investigated. In particular, the synergistic effects of Wnt-Notch pathway on the neural patterning processes along the anterior-posterior or dorsal-ventral axis of hiPSC-derived cortical spheroids were explored. The human cortical spheroids derived from hiPSCs were treated with Wnt activator CHIR99021 (CHIR), Wnt inhibitor IWP4, and Notch inhibitor (N-[N-(3,5-difluorophenacetyl)-l-alanyl]-S-phenylglycine t-butyl ester [DAPT]) individually, or in combinations (CHIR + DAPT, IWP4 + DAPT). The results suggest that CHIR + DAPT can promote Notch signaling, similar or higher than CHIR alone, whereas IWP4 + DAPT reduces Notch activity compared to IWP4 alone. Also, CHIR + DAPT promoted hindbrain marker HOXB4 expression more consistently than CHIR alone, while IWP4 + DAPT promoted Olig2 expression, indicating the synergistic effects distinctly different from that of the individual small molecule. In addition, IWP4 simultaneously promoted dorsal and ventral identity. The patterned neural spheroids can be switched for astroglial differentiation using bone morphogenetic pro",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4413899899",
+   "doi": "https://doi.org/10.1101/2025.08.27.672586",
+   "title": "Species-specific Rates of Fatty Acid Metabolism Set the Scale of Temporal Patterning of Corticogenesis through Protein Acetylation Dynamics",
+   "year": 2025,
+   "cites": 11,
+   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 72,
+   "is_retracted": false,
+   "authors": [
+    "Ryohei Iwata",
+    "Isabel M. Gallego López",
+    "Emir Erkol",
+    "Ridha Limame"
+   ],
+   "abstract": "Developmental processes display temporal differences across species, leading to divergence in organ size and composition. In the cerebral cortex, neurons of diverse identities are generated sequentially through a temporal patterning mechanism conserved throughout mammals. This corticogenesis process is considerably prolonged in the human species, leading to increased brain size and complexity, but the underlying molecular mechanisms remain largely unknown. Here we found that human cortical progenitors displayed lower levels of fatty acid oxidation than their mouse counterparts, in line with their protracted pattern. Treatments that enhance mitochondrial fatty acid oxidation (FAO) accelerated the development of human cortical organoids, including faster progression of neural progenitor cell fate and precocious generation of late-born neurons and glia. FAO accelerated temporal patterning through increased Acetyl-CoA-dependent protein acetylation, including on specific histone transcriptional marks. Thus, species-specific metabolic rates regulate the turnover of post-translation modifications to set the scale of temporal gene regulatory networks of corticogenesis.",
+   "quality": "preprint",
+   "quality_reasons": [
+    "preprint",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4415327244",
+   "doi": "https://doi.org/10.1016/j.biopsych.2025.10.014",
+   "title": "KIAA0319 Plays a Critical Role in Cortical Neuronal Maturation and Synaptic Development Through a Dyslexia-Associated Gene Network",
+   "year": 2025,
+   "cites": 1,
+   "journal": "Biological Psychiatry",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 96,
+   "is_retracted": false,
+   "authors": [
+    "Michael Scandura",
+    "Mu Seog Choe",
+    "Ferdi Rıdvan Kiral",
+    "Cynthia Lo"
+   ],
+   "abstract": "",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7127054717",
+   "doi": "https://doi.org/10.4103/nrr.nrr-d-25-01200",
+   "title": "Cerebral organoids as a platform to model prenatal exposure to drugs of abuse",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Neural Regeneration Research",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 15,
+   "is_retracted": false,
+   "authors": [
+    "Louise Keegan",
+    "Kate Montwill",
+    "Ciarán Kennedy",
+    "Ciara L. McMahon"
+   ],
+   "abstract": "PerspectiveCerebral organoids as a platform to model prenatal exposure to drugs of abuse Substance abuse is a global public health concern that, over the past decade, has increased by 23% worldwide (UNODC, 2023). The number of people who suffer from drug use disorders in 2023 was estimated to be 39.5 million, a 45% increase over the 10 years since 2013 (UNODC, 2023). Related to this increase, approximately 5% of pregnant women now report using one or more addictive substances during pregnancy, highlighting prenatal exposure to drugs like opioids, alcohol, and cocaine as a significant global health concern with serious consequences for fetal neurodevelopment and longterm mental health (NIDA, 2020). In utero exposure to drugs of abuse can alter brain development trajectories, leading to lifelong cognitive, behavioral, and psychiatric issues. Such in utero exposure is thought to disrupt early processes such as neurogenesis, gliogenesis, and cortical organization, ultimately resulting in structural and functional deficits. Until recently, progress in this research area has relied on either very limited human studies, typically involving correlative observation, or animal models. These studies are constrained by ethical considerations and interspecies differences, particularly relating to brain complexity and developmental timing. Recent advances in stem cell biology have facilitated the creation of three-dimensional (3D) human cerebral organoids (COs), which mimic key features of early brain development. Unlike traditional in vitro systems, organoids provide a cytoarchitectural",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4390666216",
+   "doi": "https://doi.org/10.3389/fimmu.2023.1358957",
+   "title": "Editorial: Thymic function at single cell resolution",
+   "year": 2024,
+   "cites": 2,
+   "journal": "Frontiers in Immunology",
+   "source_type": "journal",
+   "type": "editorial",
+   "refs": 9,
+   "is_retracted": false,
+   "authors": [
+    "Martti Laan",
+    "Matthieu Giraud",
+    "Magali Irla"
+   ],
+   "abstract": "The thymus is responsible for the generation of a self-tolerant T-cell repertoire capable of recognizing pathogens or cancer cells. The different steps of T-cell development and selection from early T-cell progenitors are controlled by instructive cues provided by the complex network of thymic epithelial cells (TECs) and dendritic cells (1). Recent advances in molecular biology based on single-cell RNA-seq (scRNA-seq) and ATAC-seq have recently revealed a previously unsuspected high degree of heterogeneity in medullary TECs (mTECs) (2). However, much remains to be elucidated to improve our understanding of thymic function. Using transcriptomic approaches, this research topic contributes to unraveling several important aspects such as the development of TECs in the embryo or the effects of irradiationinduced stress on TECs. It also provides new findings on the identification of TEC populations and the metabolism of developing T cells in the human thymus. The review of Matsumoto et al. discusses how single-cell transcriptional profiling of TECs have revealed an unanticipated level of heterogeneity with the discovery of \"mimetic\" mTEC populations (2). They correspond to later stages of mTEC differentiation and mirror extrathymic cell types. It is becoming clear that the full load of tissue-restricted self-antigens (TRAs) expressed and presented by mTECs to developing thymocytes comprise Aire-induced TRAs and the high diversity of \"mimetic\" TRAs. In addition to its direct role on TRA expression, Aire has been shown to drive the maturation of some \"mimetic\" mTEC populations, hig",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 2.5 y"
+   ]
+  }
+ ]
+}

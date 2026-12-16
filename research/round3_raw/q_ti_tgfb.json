@@ -1,0 +1,100 @@
+{
+ "query": "TGF-beta T cell exclusion tumour microenvironment",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3025236167",
+   "doi": "https://doi.org/10.1136/lba2019.10",
+   "title": "P856 AVID200, first-in-class TGF-beta1 and beta3 selective inhibitor: results of a phase 1 monotherapy dose escalation study in solid tumors and evidence of target engagement in patients",
+   "year": 2020,
+   "cites": 11,
+   "journal": "Poster presentations",
+   "source_type": "conference",
+   "type": "conference-paper",
+   "refs": 4,
+   "is_retracted": false,
+   "authors": [
+    "Timothy Anthony Yap",
+    "Daniel Vilarim Araújo",
+    "Debra L. Wood",
+    "Jean-François Denis"
+   ],
+   "abstract": "Background AVID200 is a rationally designed first-in-class receptor ectodomain trap that inhibits transforming growth factor-beta (TGF-beta) isoforms -beta1 and -beta3 with pM potency. TGF-beta signaling is highly immunosuppressive in the tumor microenvironment and has been associated with immune checkpoint inhibitor resistance.1-4 TGF-beta1 and -beta3 are most closely associated with cancer progression whereas TGF-beta2 is required for normal cardiac function and hematopoiesis. Accordingly, selective targeting of TGF-beta1 and -beta3 by AVID200 may improve the efficacy of immunotherapy while avoiding toxicities associated with earlier generations of non-selective TGF-beta inhibitors. Methods This open-label, multicenter Phase 1 study (NCT03834662) evaluated safety, tolerability and dose-limiting toxicities (DLTs) of sequential escalating doses of AVID200 (Q3W IV) to establish the recommended Phase 2 dose. Patients with documented, locally advanced or metastatic solid tumors without other treatment options were eligible. The primary objective was safety and tolerability; secondary objectives included preliminary anti-tumor activity, pharmacokinetics (PK), and assessment of pharmacodynamic biomarkers indicative of target modulation. PK was assessed by enzyme immunoassay. Ability of AVID200 to selectively sequester and neutralize its target was assessed by TGF-beta quantification per ELISA, as well as cell-based IL-11 release functional evaluation of TGF-beta signal inhibition. In addition, phosphorylation of SMAD2, a downstream target of TGF-beta, was assessed by immunohisto",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7221810120",
+   "doi": "https://doi.org/10.3389/fimmu.2026.1901272",
+   "title": "VISTA as a tumour-microenvironment checkpoint: spatial, metabolic and cellular control of antitumour immunity",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Frontiers in Immunology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 108,
+   "is_retracted": false,
+   "authors": [
+    "Kexun Li",
+    "Zilong Qian",
+    "Jianzhe Zhang",
+    "Jie Mao"
+   ],
+   "abstract": "V-domain immunoglobulin suppressor of T-cell activation (VISTA; also termed VSIR, PD-1H or B7-H5) is increasingly recognised as an immune checkpoint whose biological and clinical significance depends less on total expression than on the tumour microenvironment (TME) in which it operates. Rather than acting as a linear T-cell exhaustion receptor, VISTA integrates tumour chemistry, stromal architecture, innate and adaptive immune states, and therapy-induced feedback inhibition. It is expressed by tumour cells and multiple immune populations, including macrophages, myeloid-derived suppressor cells, dendritic cells, neutrophils, regulatory T cells and activated or quiescent T cells. VISTA can also function through pH-dependent and pH-independent ligand-receptor interactions. This review reframes VISTA as a TME-gated regulatory system. Low pH, hypoxia, transforming growth factor beta (TGF-β), histamine, aldehyde metabolism, Yes-associated protein (YAP)/TEA domain (TEAD) signalling, macrophage polarity, antigen-presenting-cell fitness and spatial immune exclusion can jointly determine whether VISTA marks immune resistance, immune activation under feedback restraint or tumour-cell-intrinsic evasion. This context helps explain the divergent prognostic associations of VISTA across pancreatic, gastric, colorectal, lung, breast, bladder, gynaecological, skin, brain, mesothelial and haematological malignancies. Therapeutically, VISTA should therefore not be treated as another universal immune-checkpoint target. More plausible strategies include pH-selective antibodies, ligand-axis disr",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4388839368",
+   "doi": "https://doi.org/10.1016/j.jtho.2023.09.1439",
+   "title": "Moving Toward Rationale Phase 3 Designs for Advanced NSCLC",
+   "year": 2023,
+   "cites": 0,
+   "journal": "Journal of Thoracic Oncology",
+   "source_type": "journal",
+   "type": "editorial",
+   "refs": 15,
+   "is_retracted": false,
+   "authors": [
+    "Marion Ferreira",
+    "Mary Weber Redman",
+    "Karen L. Reckamp"
+   ],
+   "abstract": "",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 3.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3174356233",
+   "doi": null,
+   "title": "Targeting the TGF-beta pathway of cancer-associated fibroblasts in colorectal cancer metastasis",
+   "year": 2020,
+   "cites": 0,
+   "journal": "Dipòsit Digital de la Universitat de Barcelona (Universitat de Barcelona)",
+   "source_type": "repository",
+   "type": "dissertation",
+   "refs": 292,
+   "is_retracted": false,
+   "authors": [
+    "Jordi Badia-Ramentol"
+   ],
+   "abstract": "Colorectal cancer (CRC) is the second-highest cause for cancer-related mortality worldwide. Patients suffering from CRC generally don’t die from primary tumours but rather from metastasis, for which there are no effective therapies to date. CRC progression has been correlated with the accumulation of mutations in four key signalling pathways: Wnt, MAPK, p53 and TGF-β. However, there are no relevant driver mutations described for CRC metastasis, which is produced primarily in the liver. Instead, main features of the tumour microenvironment (TME), such as T cell infiltration and overall levels of TGF-β, have acquired a prognostic value in CRC patients and can predict metastatic potential. Over the years, a better understanding on the TME has led to designing novel therapies for patients with overt metastatic disease. In the past decade, immunotherapies have represented a revolution in clinical oncology. Of note, antibodies targeting the PD-1/PD-L1 inhibitory pathway have yielded promising results in solid tumours such as melanoma, non-small-cell lung cancer and bladder cancer. Nevertheless, these therapies have failed for the majority of CRC patients, who have immunologically “cold” tumours devoid of cytotoxic T cells. In the first chapter of the present thesis, we have used a novel mouse model for metastatic CRC to describe that T cell exclusion in CRC is driven by TGF-β. By blocking the TGF-β pathway using Galunisertib, an inhibitor of the TGF-β receptor 1, activated T cells were able to infiltrate liver metastasis. Consequently, by combining treatment with Galunisertib and",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 6.5 y",
+    "repository record"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "query": "cardiac electrophysiology digital twin patient-specific simulation",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4394762712",
+   "doi": "https://doi.org/10.1007/s00399-024-01014-0",
+   "title": "Digital twins for cardiac electrophysiology: state of the art and future challenges",
+   "year": 2024,
+   "cites": 62,
+   "journal": "Herzschrittmachertherapie + Elektrophysiologie",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 30,
+   "is_retracted": false,
+   "authors": [
+    "Matthijs J M Cluitmans",
+    "Gernot Plank",
+    "Jordi Heijman"
+   ],
+   "abstract": "Cardiac arrhythmias remain a major cause of death and disability. Current antiarrhythmic therapies are effective to only a limited extent, likely in large part due to their mechanism-independent approach. Precision cardiology aims to deliver targeted therapy for an individual patient to maximize efficacy and minimize adverse effects. In-silico digital twins have emerged as a promising strategy to realize the vision of precision cardiology. While there is no uniform definition of a digital twin, it typically employs digital tools, including simulations of mechanistic computer models, based on patient-specific clinical data to understand arrhythmia mechanisms and/or make clinically relevant predictions. Digital twins have become part of routine clinical practice in the setting of interventional cardiology, where commercially available services use digital twins to non-invasively determine the severity of stenosis (computed tomography-based fractional flow reserve). Although routine clinical application has not been achieved for cardiac arrhythmia management, significant progress towards digital twins for cardiac electrophysiology has been made in recent years. At the same time, significant technical and clinical challenges remain. This article provides a short overview of the history of digital twins for cardiac electrophysiology, including recent applications for the prediction of sudden cardiac death risk and the tailoring of rhythm control in atrial fibrillation. The authors highlight the current challenges for routine clinical application and discuss how overcoming these ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4399356957",
+   "doi": "https://doi.org/10.1098/rsif.2023.0729",
+   "title": "Digital twinning of cardiac electrophysiology for congenital heart disease",
+   "year": 2024,
+   "cites": 43,
+   "journal": "Journal of The Royal Society Interface",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 88,
+   "is_retracted": false,
+   "authors": [
+    "Matteo Salvador",
+    "Fanwei Kong",
+    "Mathias Peirlinck",
+    "David W. Parker"
+   ],
+   "abstract": "In recent years, blending mechanistic knowledge with machine learning has had a major impact in digital healthcare. In this work, we introduce a computational pipeline to build certified digital replicas of cardiac electrophysiology in paediatric patients with congenital heart disease. We construct the patient-specific geometry by means of semi-automatic segmentation and meshing tools. We generate a dataset of electrophysiology simulations covering cell-to-organ level model parameters and using rigorous mathematical models based on differential equations. We previously proposed Branched Latent Neural Maps (BLNMs) as an accurate and efficient means to recapitulate complex physical processes in a neural network. Here, we employ BLNMs to encode the parametrized temporal dynamics of in silico 12-lead electrocardiograms (ECGs). BLNMs act as a geometry-specific surrogate model of cardiac function for fast and robust parameter estimation to match clinical ECGs in paediatric patients. Identifiability and trustworthiness of calibrated model parameters are assessed by sensitivity analysis and uncertainty quantification.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4412571687",
+   "doi": "https://doi.org/10.3390/eng6080168",
+   "title": "Cardiac Mechano-Electrical-Fluid Interaction: A Brief Review of Recent Advances",
+   "year": 2025,
+   "cites": 11,
+   "journal": "Eng—Advances in Engineering",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 81,
+   "is_retracted": false,
+   "authors": [
+    "Jun Xu",
+    "Fei Wang"
+   ],
+   "abstract": "This review investigates recent developments in cardiac mechano-electrical-fluid interaction (MEFI) modeling, with a focus on multiphysics simulation platforms and digital twin frameworks developed between 2015 and 2025. The purpose of the study is to assess how computational modeling methods—particularly finite element and immersed boundary techniques, monolithic and partitioned coupling schemes, and artificial intelligence (AI)-enhanced surrogate modeling—capture the integrated dynamics of cardiac electrophysiology, tissue mechanics, and hemodynamics. The goal is to evaluate the translational potential of MEFI models in clinical applications such as cardiac resynchronization therapy (CRT), arrhythmia classification, atrial fibrillation ablation, and surgical planning. Quantitative results from the literature demonstrate <5% error in pressure–volume loop predictions, >0.90 F1 scores in machine-learning-based arrhythmia detection, and <10% deviation in myocardial strain relative to MRI-based ground truth. These findings highlight both the promise and limitations of current MEFI approaches. While recent advances improve physiological fidelity and predictive accuracy, key challenges remain in achieving multiscale integration, model validation across diverse populations, and real-time clinical applicability. The review concludes by identifying future milestones for clinical translation, including regulatory model certification, standardization of validation protocols, and integration of patient-specific digital twins into electronic health record (EHR) systems.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4399981197",
+   "doi": "https://doi.org/10.1016/j.cmpb.2024.108299",
+   "title": "pyCEPS: A cross-platform electroanatomic mapping data to computational model conversion platform for the calibration of digital twin models of cardiac electrophysiology",
+   "year": 2024,
+   "cites": 10,
+   "journal": "Computer Methods and Programs in Biomedicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 23,
+   "is_retracted": false,
+   "authors": [
+    "Robert Arnold",
+    "Anton J. Prassl",
+    "Aurel Neic",
+    "Franz Thaler"
+   ],
+   "abstract": "BACKGROUND AND OBJECTIVE: Data from electro-anatomical mapping (EAM) systems are playing an increasingly important role in computational modeling studies for the patient-specific calibration of digital twin models. However, data exported from commercial EAM systems are challenging to access and parse. Converting to data formats that are easily amenable to be viewed and analyzed with commonly used cardiac simulation software tools such as openCARP remains challenging. We therefore developed an open-source platform, pyCEPS, for parsing and converting clinical EAM data conveniently to standard formats widely adopted within the cardiac modeling community. METHODS AND RESULTS: pyCEPS is an open-source Python-based platform providing the following functions: (i) access and interrogate the EAM data exported from clinical mapping systems; (ii) efficient browsing of EAM data to preview mapping procedures, electrograms (EGMs), and electro-cardiograms (ECGs); (iii) conversion to modeling formats according to the openCARP standard, to be amenable to analysis with standard tools and advanced workflows as used for in silico EAM data. Documentation and training material to facilitate access to this complementary research tool for new users is provided. We describe the technological underpinnings and demonstrate the capabilities of pyCEPS first, and showcase its use in an exemplary modeling application where we use clinical imaging data to build a patient-specific anatomical model. CONCLUSION: With pyCEPS we offer an open-source framework for accessing EAM data, and converting these to car",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4404342340",
+   "doi": "https://doi.org/10.1113/jp287281",
+   "title": "An eikonal model with re‐excitability for fast simulations in cardiac electrophysiology",
+   "year": 2026,
+   "cites": 6,
+   "journal": "The Journal of Physiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 72,
+   "is_retracted": false,
+   "authors": [
+    "Lia Gander",
+    "Rolf Krause",
+    "Francisco Sahli Costabal",
+    "Simone Pezzuto"
+   ],
+   "abstract": "Precision cardiology based on cardiac digital twins relies on accurate yet computationally efficient simulations of cardiac electrophysiology and arrhythmias. Detailed biophysical models, such as the monodomain equation, are computationally demanding and therefore have limited applicability in clinical settings. It is thus desirable to develop reduced models that preserve the main physiological features of arrhythmic propagation while enabling faster computation. The standard eikonal model, an approximation of the monodomain model, effectively predicts the arrival times of the electrical wavefronts, but cannot reproduce the complex re-entrant dynamics characteristic of many cardiac arrhythmias. In this work, we extend the eikonal model to include tissue re-excitability, allowing it to capture re-entries occurring during cardiac arrhythmias. Re-excitability properties are inferred from the cable equation. The proposed formulation also incorporates tissue anisotropy and structural heterogeneities, such as scar and border zones. This structure separates the anatomical substrate for propagation from local restitution properties, which determine tissue recovery after excitation. When compared to the monodomain equation, our model reproduces anisotropic conduction and action potential duration with qualitative accuracy in cases involving macro re-entries. Its computational efficiency and limited preprocessing requirements make it suitable for potential real-time applications and integration within clinical digital twin frameworks. KEY POINTS: Re-entry is a key mechanism sustainin",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4405359303",
+   "doi": "https://doi.org/10.1016/j.compbiomed.2024.109529",
+   "title": "A Matlab Toolbox for cardiac electrophysiology simulations on patient-specific geometries",
+   "year": 2024,
+   "cites": 8,
+   "journal": "Computers in Biology and Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 80,
+   "is_retracted": false,
+   "authors": [
+    "Niccolò Biasi",
+    "Paolo Seghetti",
+    "Matteo Parollo",
+    "Giulio Zucchelli"
+   ],
+   "abstract": "In this paper, we present CardioMat, a Matlab toolbox for cardiac electrophysiology simulation based on patient-specific anatomies. The strength of CardioMat is the easy and fast construction of electrophysiology cardiac digital twins from segmented anatomical images in a general-purpose software such as Matlab. CardioMat implements a quasi-automatic pipeline that guides the user toward the construction of anatomically detailed cardiac electrophysiology models. Importantly, the CardioMat framework includes the generation of physiologically plausible fiber orientation and Purkinje networks. The main novelty of our framework is its ability to handle voxel-based geometries as produced by segmentation procedures directly, without the need for an unstructured mesh. Indeed, the CardioMat monodomain solver uses a smoothed boundary approach and runs completely on GPU for fast simulations. We employed CardioMat in different application scenarios to show its potentialities and provide preliminary assessment of the feasibility, diagnostic performance, and accuracy of the toolbox. In particular, we showed that CardioMat simulations derived from post-infarction patients hold high sensitivity, specificity, predictive value, and accuracy for localization of deceleration zones in sinus rhythm.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4410064432",
+   "doi": "https://doi.org/10.1016/j.compbiomed.2025.110230",
+   "title": "Integrating anatomy and electrophysiology in the healthy human heart: Insights from biventricular statistical shape analysis using universal coordinates",
+   "year": 2025,
+   "cites": 4,
+   "journal": "Computers in Biology and Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 74,
+   "is_retracted": false,
+   "authors": [
+    "L. van Santvliet",
+    "Elena Zappon",
+    "Matthias A. F. Gsell",
+    "Franz Thaler"
+   ],
+   "abstract": "",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4390446917",
+   "doi": "https://doi.org/10.22489/cinc.2023.094",
+   "title": "Towards the Development of Virtual Heart Technology for Creating Digital Twins of Cardiac Electrophysiology",
+   "year": 2023,
+   "cites": 3,
+   "journal": "Computing in cardiology",
+   "source_type": "conference",
+   "type": "conference-paper",
+   "refs": 12,
+   "is_retracted": false,
+   "authors": [
+    "Matthias A. F. Gsell",
+    "Luca Azzolin",
+    "Karli K. Gillette",
+    "Aurel Neic"
+   ],
+   "abstract": "Introduction: Virtual heart technologies (VHTs) promise to offer an detailed view on cardiac electrophysiology (EP). However, only very few VHTs simulating EP of four-chamber hearts have been reported so far and widespread use is limited due to labor intense workflows and the difficulty of ascertaining a close match between simulations and observations. This motivates the development of efficient workflows for both critical stages of creating a digital twin of cardiac EP: i) the generation of patient-specific anatomical models, and ii) the calibration of EP models to match clinical observations. Methods: A workflow for the generation of anatomically accurate models of the heart, with emphasis on the atria, from imaging data was developed. This includes, automated creation of multi-label segmentations using a convolutional neural network (CNN), a meshing step, annotation of tissue regions, and assignment of fibers. To speed up functional twinning, a prototype to run close to real-time EP simulations that can be used to find a good initial guess for model calibration methods that fit physiologically more accurate mono-or bidomain EP models to clinical data has been designed. Results: A semi-automated workflow to create atrial models at scale was developed, implemented and applied to a first clinical data set.A GUI based tool to plan and run whole heart EP simulations was prototyped.",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

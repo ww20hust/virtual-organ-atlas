@@ -1,0 +1,191 @@
+{
+ "query": "mathematical model insulin secretion glucose",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3048475313",
+   "doi": "https://doi.org/10.1152/ajpendo.00247.2020",
+   "title": "Endothelial dysfunction due to selective insulin resistance in vascular endothelium: insights from mechanistic modeling",
+   "year": 2020,
+   "cites": 322,
+   "journal": "American Journal of Physiology-Endocrinology and Metabolism",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 97,
+   "is_retracted": false,
+   "authors": [
+    "Ranganath Muniyappa",
+    "Hui Chen",
+    "Monica Montagnani",
+    "Arthur Sherman"
+   ],
+   "abstract": "Previously, we have used mathematical modeling to gain mechanistic insights into insulin-stimulated glucose uptake. Phosphatidylinositol 3-kinase (PI3K)-dependent insulin signaling required for metabolic actions of insulin also regulates endothelium-dependent production of the vasodilator nitric oxide (NO). Vasodilation increases blood flow that augments direct metabolic actions of insulin in skeletal muscle. This is counterbalanced by mitogen-activated protein kinase (MAPK)-dependent insulin signaling in endothelium that promotes secretion of the vasoconstrictor endothelin-1 (ET-1). In the present study, we extended our model of metabolic insulin signaling into a dynamic model of insulin signaling in vascular endothelium that explicitly represents opposing PI3K/NO and MAPK/ET-1 pathways. Novel NO and ET-1 subsystems were developed using published and new experimental data to generate model structures/parameters. The signal-response relationships of our model with respect to insulin-stimulated NO production, ET-1 secretion, and resultant vascular tone, agree with published experimental data, independent of those used for model development. Simulations of pathological stimuli directly impairing only insulin-stimulated PI3K/Akt activity predict altered dynamics of NO and ET-1 consistent with endothelial dysfunction in insulin-resistant states. Indeed, modeling pathway-selective impairment of PI3K/Akt pathways consistent with insulin resistance caused by glucotoxicity, lipotoxicity, or inflammation predict diminished NO production and increased ET-1 secretion characteristic of",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3157385145",
+   "doi": "https://doi.org/10.4239/wjd.v12.i5.616",
+   "title": "Role of insulin and insulin resistance in androgen excess disorders",
+   "year": 2021,
+   "cites": 235,
+   "journal": "World Journal of Diabetes",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 71,
+   "is_retracted": false,
+   "authors": [
+    "Kürşad Ünlühızarcı",
+    "Züleyha Karaca",
+    "Fahrettin Keleştimur"
+   ],
+   "abstract": "Insulin has complex effects on cell growth, metabolism and differentiation, and these effects are mediated by a cell-surface bound receptor and eventually a cascade of intracellular signaling events. Among the several metabolic and growth-promoting effects of insulin, insulin resistance is defined as an attenuated effect of insulin on glucose metabolism, primarily the limited export of blood glucose into skeletal muscle and adipose tissue. On the other hand, not all the signaling pathways and insulin-responsive tissues are equally affected, and some effects other than the metabolic actions of insulin are overexpressed. Ovaries and the adrenal glands are two examples of tissues remaining sensitive to insulin actions where insulin may contribute to increased androgen secretion. Polycystic ovary syndrome (PCOS) is the most common form of androgen excess disorder (AED), and its pathogenesis is closely associated with insulin resistance. Patients with idiopathic hirsutism also exhibit insulin resistance, albeit lower than patients with PCOS. Although it is not as evident as in PCOS, patients with congenital adrenal hyperplasia may have insulin resistance, which may be further exacerbated with glucocorticoid overtreatment and obesity. Among patients with severe insulin resistance syndromes, irrespective of the type of disease, hyperinsulinemia promotes ovarian androgen synthesis independently of gonadotropins. It is highly debated in whom and how insulin resistance should be diagnosed and treated among patients with AEDs, including PCOS. It is not suitable to administer an insuli",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3006646219",
+   "doi": "https://doi.org/10.1210/clinem/dgaa070",
+   "title": "Reduced Insulin Clearance and Insulin-Degrading Enzyme Activity Contribute to Hyperinsulinemia in African Americans",
+   "year": 2020,
+   "cites": 225,
+   "journal": "The Journal of Clinical Endocrinology & Metabolism",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 55,
+   "is_retracted": false,
+   "authors": [
+    "Andin E. Fosam",
+    "Shanaz Sikder",
+    "Brent S. Abel",
+    "Sri Harsha Tella"
+   ],
+   "abstract": "BACKGROUND: African Americans (AAs) are at a higher risk for developing type 2 diabetes compared with non-Hispanic whites (NHWs). The causal role of β-cell glucose sensitivity (β-GS) and insulin clearance in hyperinsulinemia in AA adults is unclear. OBJECTIVE: Using a cross-sectional study design, we compared β-cell function and insulin clearance in nondiabetic AAs (n = 36) and NHWs (n = 47) after a mixed meal test (MMT). METHODS: Insulin secretion rate, glucose sensitivity, rate sensitivity, and insulin sensitivity during MMT were derived from a mathematical model. Levels of insulin-degrading enzyme (IDE) and carcinoembryonic antigen-related cell adhesion molecule-1 (CEACAM1), key players in insulin clearance, were measured (by enzyme-linked immunosorbent assay) in hepatic cytosolic fractions from age-, sex-, and body mass index-matched AA and NHW cadaveric donors (n = 10). RESULTS: Fasting and mean postprandial plasma glucose levels were similar in both ethnic groups. AAs had significantly higher fasting and mean postprandial plasma insulin levels. However, fasting ISR, total insulin output, and insulin sensitivity during MMT were not different between the groups. β-GS and rate sensitivity were higher in AAs. Fasting and meal plasma insulin clearance were lower in AAs. Hepatic levels of IDE and CEACAM-1 were similar in AAs and NHWs. Hepatic IDE activity was significantly lower in AAs. CONCLUSIONS: In this study, lower insulin clearance contributes to higher plasma insulin levels in AAs. Reduced insulin clearance may be explained by lower IDE activity levels in AAs. Furthe",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3081196030",
+   "doi": "https://doi.org/10.1136/bmjdrc-2020-001549",
+   "title": "Chronic complications in patients with newly diagnosed type 2 diabetes: prevalence and related metabolic and clinical features: the Verona Newly Diagnosed Type 2 Diabetes Study (VNDS) 9",
+   "year": 2020,
+   "cites": 111,
+   "journal": "BMJ Open Diabetes Research & Care",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 33,
+   "is_retracted": false,
+   "authors": [
+    "Enzo Bonora",
+    "Maddalena Trombetta",
+    "Marco Dauriz",
+    "Daniela Travia"
+   ],
+   "abstract": "INTRODUCTION: We explored the presence of chronic complications in subjects with newly diagnosed type 2 diabetes referred to the Verona Diabetes Clinic. Metabolic (insulin secretion and sensitivity) and clinical features associated with complications were also investigated. RESEARCH DESIGN AND METHODS: The comprehensive assessment of microvascular and macrovascular complications included detailed medical history, resting ECG, ultrasonography of carotid and lower limb arteries, quantitative neurological evaluation, cardiovascular autonomic tests, ophthalmoscopy, kidney function tests. Insulin sensitivity and beta-cell function were assessed by state-of-the-art techniques (insulin clamp and mathematical modeling of glucose/C-peptide curves during oral glucose tolerance test). RESULTS: We examined 806 patients (median age years, two-thirds males), of whom prior clinical cardiovascular disease (CVD) was revealed in 11.2% and preclinical CVD in 7.7%. Somatic neuropathy was found in 21.2% and cardiovascular autonomic neuropathy in 18.6%. Retinopathy was observed in 4.9% (background 4.2%, proliferative 0.7%). Chronic kidney disease (estimated glomerular filtration rate <60 mL/min/1.73 m2) was found in 8.8% and excessive albuminuria in 13.2% (microalbuminuria 11.9%, macroalbuminuria 1.3%). Isolated microvascular disease occurred in 30.8%, isolated macrovascular disease in 9.3%, a combination of both in 9.1%, any complication in 49.2% and no complications in 50.8%. Gender, age, body mass index, smoking, hemoglobin A1c and/or hypertension were independently associated with one or mor",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3131160493",
+   "doi": "https://doi.org/10.3389/fendo.2020.583016",
+   "title": "Origins and History of the Minimal Model of Glucose Regulation",
+   "year": 2021,
+   "cites": 100,
+   "journal": "Frontiers in Endocrinology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 47,
+   "is_retracted": false,
+   "authors": [
+    "Richard N. Bergman"
+   ],
+   "abstract": "It has long been hoped that our understanding of the pathogenesis of diabetes would be helped by the use of mathematical modeling. In 1979 Richard Bergman and Claudio Cobelli worked together to find a \"minimal model\" based upon experimental data from Bergman's laboratory. Model was chosen as the simplest representation based upon physiology known at the time. The model itself is two quasi-linear differential equations; one representing insulin kinetics in plasma, and a second representing the effects of insulin and glucose itself on restoration of the glucose after perturbation by intravenous injection. Model would only be sufficient if it included a delay in insulin action; that is, insulin had to enter a remote compartment, which was interstitial fluid (ISF). Insulin suppressed endogenous glucose output (by liver) slowly. Delay proved to be due to initial suppression of lipolysis; resultant lowering of free fatty acids reduced liver glucose output. Modeling also demanded that normalization of glucose after injection included an effect of glucose itself on glucose disposal and endogenous glucose production - these effects were termed \"glucose effectiveness.\" Insulin sensitivity was calculated from fitting the model to intravenous glucose tolerance test data; the resulting insulin sensitivity index, SI, was validated with the glucose clamp method in human subjects. Model allowed us to examine the relationship between insulin sensitivity and insulin secretion. Relationship was described by a rectangular hyperbola, such that Insulin Secretion x Insulin Sensitivity = Dispositi",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3106610573",
+   "doi": "https://doi.org/10.3389/fphys.2020.575789",
+   "title": "Mathematical Modeling for the Physiological and Clinical Investigation of Glucose Homeostasis and Diabetes",
+   "year": 2020,
+   "cites": 80,
+   "journal": "Frontiers in Physiology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 126,
+   "is_retracted": false,
+   "authors": [
+    "Andrea Mari",
+    "Andrea Tura",
+    "Eleonora Grespan",
+    "Roberto Bizzotto"
+   ],
+   "abstract": "Mathematical modeling in the field of glucose metabolism has a longstanding tradition. The use of models is motivated by several reasons. Models have been used for calculating parameters of physiological interest from experimental data indirectly, to provide an unambiguous quantitative representation of pathophysiological mechanisms, to determine indices of clinical usefulness from simple experimental tests. With the growing societal impact of type 2 diabetes, which involves the disturbance of the glucose homeostasis system, development and use of models in this area have increased. Following the approaches of physiological and clinical investigation, the focus of the models has spanned from representations of whole body processes to those of cells, i.e., from in vivo to in vitro research. Model-based approaches for linking in vivo to in vitro research have been proposed, as well as multiscale models merging the two areas. The success and impact of models has been variable. Two kinds of models have received remarkable interest: those widely used in clinical applications, e.g., for the assessment of insulin sensitivity and β-cell function and some models representing specific aspects of the glucose homeostasis system, which have become iconic for their efficacy in describing clearly and compactly key physiological processes, such as insulin secretion from the pancreatic β cells. Models are inevitably simplified and approximate representations of a physiological system. Key to their success is an appropriate balance between adherence to reality, comprehensibility, interpretat",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3006700840",
+   "doi": "https://doi.org/10.3389/fphys.2020.00069",
+   "title": "Glycemia Regulation: From Feedback Loops to Organizational Closure",
+   "year": 2020,
+   "cites": 78,
+   "journal": "Frontiers in Physiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 54,
+   "is_retracted": false,
+   "authors": [
+    "Leonardo Bich",
+    "Matteo Mossio",
+    "Ana M. Soto"
+   ],
+   "abstract": "Endocrinologists apply the idea of feedback control to explain how hormones regulate certain bodily functions such as glucose metabolism. More precisely, these feedback loops center on the maintenance of the plasma concentrations of glucose within a narrow range. In this paper we put forward a different interpretation of endocrine regulation considering an organicist theoretical perspective, which relies on the pivotal concept of closure of constraints. From this perspective, biological systems are understood as organized ones, which in turn means that they are constituted by a set of mutually dependent functional structures working as constraints, whose maintenance depends on their reciprocal interactions. Closure refers specifically to the mutual dependence among functional constraints in an organism. The goal of this paper is to apply this theoretical framework to the control of glycaemia. The organizational approach requires the identification of the relevant processes and the first-order constraints acting upon them. Then, the dependencies between the constraints are represented to obtain a closed graph, in which at least a subset of constraints are maintained by processes under the control of other constraints, so that the entire network can be said to realize collective self-maintenance. To understand how this set of primary constraints is modulated in response to external perturbations or changes in the internal state of the system, second-order dynamically decoupled constraints need to be identified (such as the hormones insulin and glucagon). Additionally, organs ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3042971946",
+   "doi": "https://doi.org/10.1152/ajpendo.00512.2019",
+   "title": "Type 2 diabetes: one disease, many pathways",
+   "year": 2020,
+   "cites": 67,
+   "journal": "American Journal of Physiology-Endocrinology and Metabolism",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 81,
+   "is_retracted": false,
+   "authors": [
+    "Joon Ha",
+    "Arthur Sherman"
+   ],
+   "abstract": "Diabetes is a chronic, progressive disease that calls for longitudinal data and analysis. We introduce a longitudinal mathematical model that is capable of representing the metabolic state of an individual at any point in time during their progression from normal glucose tolerance to type 2 diabetes (T2D) over a period of years. As an application of the model, we account for the diversity of pathways typically followed, focusing on two extreme alternatives, one that goes through impaired fasting glucose (IFG) first and one that goes through impaired glucose tolerance (IGT) first. These two pathways are widely recognized to stem from distinct metabolic abnormalities in hepatic glucose production and peripheral glucose uptake, respectively. We confirm this but go beyond to show that IFG and IGT lie on a continuum ranging from high hepatic insulin resistance and low peripheral insulin resistance to low hepatic resistance and high peripheral resistance. We show that IFG generally incurs IGT and IGT generally incurs IFG on the way to T2D, highlighting the difference between innate and acquired defects and the need to assess patients early to determine their underlying primary impairment and appropriately target therapy. We also consider other mechanisms, showing that IFG can result from impaired insulin secretion, that non-insulin-dependent glucose uptake can also mediate or interact with these pathways, and that impaired incretin signaling can accelerate T2D progression. We consider whether hyperinsulinemia can cause insulin resistance in addition to being a response to it and ",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

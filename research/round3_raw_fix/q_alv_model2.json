@@ -1,0 +1,194 @@
+{
+ "query": "mathematical model pulmonary fibrosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3165428930",
+   "doi": "https://doi.org/10.1016/j.ccc.2021.05.005",
+   "title": "Pathophysiology of the Acute Respiratory Distress Syndrome: Insights from Clinical Studies",
+   "year": 2021,
+   "cites": 58,
+   "journal": "Critical Care Clinics",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 117,
+   "is_retracted": false,
+   "authors": [
+    "Pratik Sinha",
+    "Lieuwe D. J. Bos"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3025115700",
+   "doi": "https://doi.org/10.1016/j.matbio.2020.04.003",
+   "title": "Multi-scale models of lung fibrosis",
+   "year": 2020,
+   "cites": 42,
+   "journal": "Matrix Biology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 116,
+   "is_retracted": false,
+   "authors": [
+    "Julie Leonard‐Duke",
+    "Stephanie Evans",
+    "Riley T. Hannan",
+    "Thomas Harrison Barker"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4285732011",
+   "doi": "https://doi.org/10.3390/jcm11144149",
+   "title": "Impact of CFTR Modulators on Beta-Cell Function in Children and Young Adults with Cystic Fibrosis",
+   "year": 2022,
+   "cites": 31,
+   "journal": "Journal of Clinical Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 40,
+   "is_retracted": false,
+   "authors": [
+    "Claudia Anita Piona",
+    "Enza Mozzillo",
+    "Antonella Tosco",
+    "Sonia Volpi"
+   ],
+   "abstract": "BACKGROUND: To date, no consistent data are available on the possible impact of CFTR modulators on glucose metabolism. The aim of this study was to test the hypothesis that treatment with CFTR modulators is associated with an improvement in the key direct determinants of glucose regulation in children and young adults affected by Cystic Fibrosis (CF). METHODS: In this study, 21 CF patients aged 10-25 underwent oral glucose tolerance test (OGTT) before and after 12-18 months of treatment with Lumacaftor/Ivacaftor or Elexacaftor-Ivacaftor-Tezacaftor. β-cell function (i.e., first and second phase of insulin secretion measured as derivative and proportional control, respectively) and insulin clearance were estimated by OGTT mathematical modelling. Insulin sensitivity was estimated by the Oral Glucose Sensitivity Index (OGIS). The dynamic interplay between β-cell function, insulin clearance and insulin sensitivity was analysed by vector plots of glucose-stimulated insulin bioavailability vs. insulin sensitivity. RESULTS: No changes in glucose tolerance occurred after either treatment, whereas a significant improvement in pulmonary function and chronic bacterial infection was observed. Beta cell function and insulin clearance did not change in both treatment groups. Insulin sensitivity worsened in the Lumacaftor/Ivacaftor group. The analysis of vector plots confirmed that glucose regulation was stable in both groups. CONCLUSIONS: Treatment of CF patients with CFTR modulators does not significantly ameliorate glucose homeostasis and/or any of its direct determinants.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3195131187",
+   "doi": "https://doi.org/10.1152/ajpheart.00046.2021",
+   "title": "Distinct time courses and mechanics of right ventricular hypertrophy and diastolic stiffening in a male rat model of pulmonary arterial hypertension",
+   "year": 2021,
+   "cites": 28,
+   "journal": "American Journal of Physiology-Heart and Circulatory Physiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 62,
+   "is_retracted": false,
+   "authors": [
+    "Ethan D. Kwan",
+    "Daniela Vélez‐Rendón",
+    "Xiaoyan Zhang",
+    "Hao Mu"
+   ],
+   "abstract": "Although pulmonary arterial hypertension (PAH) leads to right ventricle (RV) hypertrophy and structural remodeling, the relative contributions of changes in myocardial geometric and mechanical properties to systolic and diastolic chamber dysfunction and their time courses remain unknown. Using measurements of RV hemodynamic and morphological changes over 10 wk in a male rat model of PAH and a mathematical model of RV mechanics, we discriminated the contributions of RV geometric remodeling and alterations of myocardial material properties to changes in systolic and diastolic chamber function. Significant and rapid RV hypertrophic wall thickening was sufficient to stabilize ejection fraction in response to increased pulmonary arterial pressure by week 4 without significant changes in systolic myofilament activation. After week 4, RV end-diastolic pressure increased significantly with no corresponding changes in end-diastolic volume. Significant RV diastolic chamber stiffening by week 5 was not explained by RV hypertrophy. Instead, model analysis showed that the increases in RV end-diastolic chamber stiffness were entirely attributable to increased resting myocardial material stiffness that was not associated with significant myocardial fibrosis or changes in myocardial collagen content or type. These findings suggest that whereas systolic volume in this model of RV pressure overload is stabilized by early RV hypertrophy, diastolic dilation is prevented by subsequent resting myocardial stiffening.NEW & NOTEWORTHY Using a novel combination of hemodynamic and morphological measu",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4407088299",
+   "doi": "https://doi.org/10.1038/s41598-024-76561-0",
+   "title": "Reducing M2 macrophage in lung fibrosis by controlling anti-M1 agent",
+   "year": 2025,
+   "cites": 19,
+   "journal": "Scientific Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 65,
+   "is_retracted": false,
+   "authors": [
+    "Fatemeh Bahram Yazdroudi",
+    "Alaeddin Malek"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a chronic lung disease characterized by excessive scarring and fibrosis due to the abnormal accumulation of extracellular matrix components, primarily collagen. This study aims to design and solve an optimal control problem to regulate M2 macrophage activity in IPF, thereby preventing fibrosis formation by controlling the anti-M1 agent. The research models the diffusion of M2 macrophages in inflamed tissue using a novel dynamical system with partial differential equation (PDE) constraints. The control problem is formulated to minimize fibrosis by regulating an anti-M1 agent. The study employs a two-step process of discretization followed by optimization, utilizing the Galerkin spectral method to transform the M2 diffusion PDE into an algebraic system of ordinary differential equations (ODEs). The optimal control problem is then solved using Pontryagin/s minimum principle, canonical Hamiltonian equations, and extended Riccati differential equations. The numerical simulations indicate that without control, M2 macrophage levels increase and stabilize, contributing to fibrosis. In contrast, the optimal control strategy effectively reduces M2 macrophages, preventing fibrosis formation within 120 days. The results highlight the potential of the proposed optimal control approach in modulating tissue repair processes and mitigating the progression of IPF. This study underscores the significance of targeting M2 macrophages and employing mathematical methods to develop innovative therapies for lung fibrosis.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4210405799",
+   "doi": "https://doi.org/10.1016/j.jinorgbio.2022.111751",
+   "title": "Biocompatible antimicrobial colistin loaded calcium phosphate nanoparticles for the counteraction of biofilm formation in cystic fibrosis related infections",
+   "year": 2022,
+   "cites": 17,
+   "journal": "Journal of Inorganic Biochemistry",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 57,
+   "is_retracted": false,
+   "authors": [
+    "Michele Iafisco",
+    "Francesca Carella",
+    "Lorenzo Degli Esposti",
+    "Alessio Adamiano"
+   ],
+   "abstract": "",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3045889104",
+   "doi": "https://doi.org/10.3892/etm.2020.9068",
+   "title": "Detection of microRNA expression levels based on microarray analysis for classification of idiopathic pulmonary fibrosis",
+   "year": 2020,
+   "cites": 15,
+   "journal": "Experimental and Therapeutic Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 43,
+   "is_retracted": false,
+   "authors": [
+    "Qilong Li",
+    "Mohan Li",
+    "Kexin Zheng",
+    "Hong Li"
+   ],
+   "abstract": "The etiology and pathophysiological mechanisms of idiopathic pulmonary fibrosis (IPF) are yet to be fully elucidated; however, mining of disease-related microRNAs (miRNAs/miRs) has improved the understanding of the progression of IPF. The aim of the current study was to screen miRNAs associated with IPF using three mathematical algorithms: One-way ANOVA, least absolute shrinkage and selector operation (LASSO) and support vector machine-recursive feature elimination (SVM-RFE). Using ANOVA, three miRNAs and two miRNAs were selected with opposite expression patterns in moderate and severe IPF, respectively. In total, two algorithms, LASSO and SVM-RFE, were used to perform feature selection of miRNAs. miRNAs from patients were also extracted from formalin-fixed paraffin-embedded tissues and detected using reverse transcription-quantitative PCR (RT-qPCR). The intersection of the three algorithms (ANOVA, LASSO and SVM-RFE) was taken as the final result of the miRNA candidates. Three miRNA candidates, including miR-124, hsa-miR-524-5p and hsa-miR-194 were therefore used as biomarkers. The receiver operating characteristic model demonstrated favorable discrimination between IPF and control groups, with an area under the curve of 78.5%. Moreover, RT-qPCR results indicated that miR-124, hsa-miR-524-5p, hsa-miR-194 and hsa-miR-133a were differentially expressed between patients with IPF and age-matched men without fibrotic lung disease. The target genes of these miRNAs were further predicted and Kyoto Encyclopedia of Genes and Genomes enrichment analysis was performed. Collectively, t",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3110709360",
+   "doi": "https://doi.org/10.3389/fphys.2020.570015",
+   "title": "Modeling of the Transport and Exchange of a Gas Species in Lungs With an Asymmetric Branching Pattern. Application to Nitric Oxide",
+   "year": 2020,
+   "cites": 12,
+   "journal": "Frontiers in Physiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 64,
+   "is_retracted": false,
+   "authors": [
+    "Alexandra Buess",
+    "Alain Van Muylem",
+    "Antoine Nonclercq",
+    "Benoît Haut"
+   ],
+   "abstract": "Over the years, various studies have been dedicated to the mathematical modeling of gas transport and exchange in the lungs. Indeed, the access to the distal region of the lungs with direct measurements is limited and, therefore, models are valuable tools to interpret clinical data and to give more insights into the phenomena taking place in the deepest part of the lungs. In this work, a new computational model of the transport and exchange of a gas species in the human lungs is proposed. It includes (i) a method to generate a lung geometry characterized by an asymmetric branching pattern, based on the values of several parameters that have to be given by the model user, and a method to possibly alter this geometry to mimic lung diseases, (ii) the calculation of the gas flow distribution in this geometry during inspiration or expiration (taking into account the increased resistance to the flow in airways where the flow is non-established), (iii) the evaluation of the exchange fluxes of the gaseous species of interest between the tissues composing the lungs and the lumen, and (iv) the computation of the concentration profile of the exchanged species in the lumen of the tracheobronchial tree. Even if the model is developed in a general framework, a particular attention is given to nitric oxide, as it is not only a gas species of clinical interest, but also a gas species that is both produced in the walls of the airways and consumed within the alveolar region of the lungs. First, the model is presented. Then, several features of the model, applied to lung geometry, gas flow an",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

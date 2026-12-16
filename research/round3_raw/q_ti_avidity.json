@@ -1,0 +1,199 @@
+{
+ "query": "T cell avidity antigen density killing",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4392884850",
+   "doi": "https://doi.org/10.1186/s12943-024-01952-w",
+   "title": "Affinity fine-tuning anti-CAIX CAR-T cells mitigate on-target off-tumor side effects",
+   "year": 2024,
+   "cites": 75,
+   "journal": "Molecular Cancer",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 75,
+   "is_retracted": false,
+   "authors": [
+    "Yufei Wang",
+    "Alicia Buck",
+    "Brandon P. Piel",
+    "Luann Zerefa"
+   ],
+   "abstract": "One of the major hurdles that has hindered the success of chimeric antigen receptor (CAR) T cell therapies against solid tumors is on-target off-tumor (OTOT) toxicity due to sharing of the same epitopes on normal tissues. To elevate the safety profile of CAR-T cells, an affinity/avidity fine-tuned CAR was designed enabling CAR-T cell activation only in the presence of a highly expressed tumor associated antigen (TAA) but not when recognizing the same antigen at a physiological level on healthy cells. Using direct stochastic optical reconstruction microscopy (dSTORM) which provides single-molecule resolution, and flow cytometry, we identified high carbonic anhydrase IX (CAIX) density on clear cell renal cell carcinoma (ccRCC) patient samples and low-density expression on healthy bile duct tissues. A Tet-On doxycycline-inducible CAIX expressing cell line was established to mimic various CAIX densities, providing coverage from CAIX-high skrc-59 tumor cells to CAIX-low MMNK-1 cholangiocytes. Assessing the killing of CAR-T cells, we demonstrated that low-affinity/high-avidity fine-tuned G9 CAR-T has a wider therapeutic window compared to high-affinity/high-avidity G250 that was used in the first anti-CAIX CAR-T clinical trial but displayed serious OTOT effects. To assess the therapeutic effect of G9 on patient samples, we generated ccRCC patient derived organotypic tumor spheroid (PDOTS) ex vivo cultures and demonstrated that G9 CAR-T cells exhibited superior efficacy, migration and cytokine release in these miniature tumors. Moreover, in an RCC orthotopic mouse model, G9 CAR-T ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4414508564",
+   "doi": "https://doi.org/10.1016/j.cell.2025.09.001",
+   "title": "Safe immunosuppression-resistant pan-cancer immunotherapeutics by velcro-like density-dependent targeting of tumor-associated carbohydrate antigens",
+   "year": 2025,
+   "cites": 32,
+   "journal": "Cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 76,
+   "is_retracted": false,
+   "authors": [
+    "Raymond W. Zhou",
+    "Paresh Kumar Purohit",
+    "Jai Hyun Kim",
+    "Sung-Uk Lee"
+   ],
+   "abstract": "Bispecific antibodies and chimeric antigen receptor T cells are some of the most potent cancer immunotherapeutics in clinical use, yet most cancers remain poorly targetable. High-affinity antibodies required to maximize killing detect low antigen expression in normal tissue, risking \"on-target, off-cancer\" toxicity. This compels identification of cancer-restricted cell-surface protein antigens, which are rare. Tumor-associated carbohydrate antigens (TACAs) are the most abundant and widespread cancer antigens known but are poorly targetable by antibodies. Here, we describe glycan-dependent T cell recruiter (GlyTR) pan-cancer immunotherapeutics that utilize high-avidity \"velcro-like\" lectin binding to kill cells with high but not low TACA expression. GlyTR1 and GlyTR2 bind immunosuppressive β1,6GlcNAc-branched N-glycans or multiple TACAs (Tn, sialyl-Tn, LacDiNAc, and GD2), respectively, overcome immunosuppressive mechanisms in the tumor microenvironment and trigger target-density-dependent T cell-mediated pan-cancer killing, yet they lack toxicity in mice with human-like TACA expression. Density-dependent lectin binding to TACAs provides highly potent and safe pan-cancer immunotherapeutics.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4414103679",
+   "doi": "https://doi.org/10.1136/jitc-2025-012822",
+   "title": "Tandem CAR-T cells targeting mesothelin and MUC16 overcome tumor heterogeneity by targeting one antigen at a time",
+   "year": 2025,
+   "cites": 29,
+   "journal": "Journal for ImmunoTherapy of Cancer",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 52,
+   "is_retracted": false,
+   "authors": [
+    "Diego Salas‐Benito",
+    "Filippo Birocchi",
+    "Sangwoo Park",
+    "Cassidy E Ho"
+   ],
+   "abstract": "BACKGROUND: Tumor heterogeneity and antigen escape are mechanisms of resistance to chimeric antigen receptor (CAR)-T cell therapy, especially in solid tumors. Targeting multiple antigens with a unique CAR construct could be a strategy for a better tumor control than monospecific CAR-T cells on heterogeneous models. To overcome tumor heterogeneity, we targeted mesothelin (meso) and Mucin 16 (MUC16), two antigens commonly expressed in solid tumors, using a tandem CAR design. METHODS: We designed a series of tandem CAR constructs based on various anti-meso (SS1) and anti-MUC16 ectodomain (MUC16ecto) (4H11) single-chain variable fragment (scFv) arrangements and G4S linker lengths. Then we determined the best tandem CAR design based on binding of soluble antigens, steric hindrance, avidity and functionality against cell lines expressing one or both antigens in vitro. Finally, we compared the tandem CAR to monospecific CAR-T cells in mixed tumor models in vitro (two-dimensional and three-dimensional models) and in vivo. RESULTS: We show that the scFv arrangement and linker length impacted antigen binding and CAR expression in T cells. Tandem CAR configuration (TanCAR1) (with SS1 scFv located distally and one G4S repeat as the linker between scFvs) had the best binding and activation profile in vitro and outperformed SS1 and 4H11 monospecific CAR-T cells in mixed tumor models in vitro and in vivo, showing an antigen-driven killing of tumor cells based on antigen density. Moreover, acoustic force microscopy, using tumor cells with different levels of antigen expression, revealed th",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4320857477",
+   "doi": "https://doi.org/10.1007/s10928-023-09846-y",
+   "title": "A next generation mathematical model for the in vitro to clinical translation of T-cell engagers",
+   "year": 2023,
+   "cites": 21,
+   "journal": "Journal of Pharmacokinetics and Pharmacodynamics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 31,
+   "is_retracted": false,
+   "authors": [
+    "David A. Flowers",
+    "David M. Bassen",
+    "G Kapitanov",
+    "Diana H. Marcantonio"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7117969972",
+   "doi": "https://doi.org/10.1021/jacs.5c13642",
+   "title": "Disulfide-Directed Multicyclic Peptides for Chimeric Antigen Receptors Targeting Solid Tumors",
+   "year": 2026,
+   "cites": 4,
+   "journal": "Journal of the American Chemical Society",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 55,
+   "is_retracted": false,
+   "authors": [
+    "Xiaoting Meng",
+    "Keke Fu",
+    "Yawei Liu",
+    "Yuan Liu"
+   ],
+   "abstract": "The clinical application of chimeric antigen receptor (CAR) T cell therapy in solid tumors remains limited due to significant safety concerns, particularly \"on-target, off-tumor\" toxicity and cytokine release syndrome (CRS). Here, we describe a class of CARs that employ disulfide-directed multicyclic peptides (DDMPs) as compact antigen-recognition domains targeting the tumor-associated antigens HER2 and TROP2. DDMP-based CAR T cells exhibited antigen density-dependent cytotoxicity in vitro and in vivo, efficiently eliminating cells with high antigen expression while sparing cells with low antigen levels, thereby mitigating on-target, off-tumor toxicity. In addition, DDMP-based CAR T cells secreted markedly lower levels of pro-inflammatory cytokines upon targeted killing, reducing CRS risk. Mechanistic analyses revealed that this favorable combination of restrained cytokine release and density-gated killing is associated with distinct T cell signaling pathway engagement and reduced cell avidity relative to conventional single-chain variable fragment (scFv)-based CAR T cells. Collectively, these findings establish DDMP-based CARs as a promising framework for engineering safer, yet efficacious, CAR T therapies for solid tumors.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4200573864",
+   "doi": "https://doi.org/10.1182/blood-2021-149263",
+   "title": "\"IF-Better\" Gating: Combinatorial Targeting and Synergistic Signaling for Enhanced CAR T Cell Efficacy",
+   "year": 2021,
+   "cites": 13,
+   "journal": "Blood",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Sascha Haubner",
+    "Jorge Mansilla‐Soto",
+    "Sarah E. Nataraj",
+    "Xingyue He"
+   ],
+   "abstract": "",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4388632022",
+   "doi": "https://doi.org/10.3389/fimmu.2023.1275304",
+   "title": "Conformation-selective rather than avidity-based binding to tumor associated antigen derived peptide-MHC enables targeting of WT1-pMHC low expressing cancer cells by anti-WT1-pMHC/CD3 T cell engagers",
+   "year": 2023,
+   "cites": 10,
+   "journal": "Frontiers in Immunology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 67,
+   "is_retracted": false,
+   "authors": [
+    "Even Walseng",
+    "Bo Wang",
+    "Chunning Yang",
+    "Pooja Patel"
+   ],
+   "abstract": "T cell engagers, a category of T cell-retargeting immunotherapy, are rapidly transforming clinical cancer care. However, the lack of tumor-specific targets poses a significant roadblock for broad adaptation of this therapeutic modality in many indications, often resulting in systemic on-target off-tumor toxicity. Though various tumor-derived intracellular mutations provide a massive pool of potential tumor-specific antigens, targeting them is extremely challenging, partly due to the low copy number of tumor associated antigen (TAA)-derived pMHC on tumor cell surface. Further, the interplay of binding geometry and format valency in relation to the capacity of a T cell engager to efficiently target low density cell-surface pMHC is not well understood. Using the Wilms' tumor 1 (WT1) oncoprotein as a proof-of-principle TAA, combined with an array of IgG-like T cell engager modalities that differ in their anti-TAA valency and binding geometry, we show that the ability to induce an immunological synapse formation, resulting in potent killing of WT1 positive cancer cell lines is primarily dependent on the distinct geometrical conformations between the Fab arms of anti-WT1-HLA-A*02:01 and anti-CD3. The augmented avidity conferred by the binding of two anti-WT1-HLA-A*02:01 Fab arms has only minimal influence on cell killing potency. These findings demonstrate the need for careful examination of key design parameters for the development of next-generation T cell engagers targeting low density TAA-pMHCs on tumor cells.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4310103286",
+   "doi": "https://doi.org/10.1182/blood-2022-165937",
+   "title": "IMA402, an Off-the-Shelf, Next-Generation TCR Bispecific (TCER®) for Efficiently Targeting an HLA-Presented Peptide from the Pan-Cancer Antigen PRAME",
+   "year": 2022,
+   "cites": 4,
+   "journal": "Blood",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Sebastian Bunk",
+    "Martin Hofmann",
+    "Gabriele Pszolla",
+    "Meike Hutt"
+   ],
+   "abstract": "",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  }
+ ]
+}

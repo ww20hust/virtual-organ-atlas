@@ -1,0 +1,198 @@
+{
+ "query": "intestinal organoid barrier function TNF",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3199039851",
+   "doi": "https://doi.org/10.1038/s41419-021-04151-3",
+   "title": "TNF-α synergises with IFN-γ to induce caspase-8-JAK1/2-STAT1-dependent death of intestinal epithelial cells",
+   "year": 2021,
+   "cites": 233,
+   "journal": "Cell Death and Disease",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 90,
+   "is_retracted": false,
+   "authors": [
+    "Jerzy A. Woznicki",
+    "Nisha Saini",
+    "Peter F. Flood",
+    "Subhasree Rajaram"
+   ],
+   "abstract": "Rewiring of host cytokine networks is a key feature of inflammatory bowel diseases (IBD) such as Crohn's disease (CD). Th1-type cytokines-IFN-γ and TNF-α-occupy critical nodes within these networks and both are associated with disruption of gut epithelial barrier function. This may be due to their ability to synergistically trigger the death of intestinal epithelial cells (IECs) via largely unknown mechanisms. In this study, through unbiased kinome RNAi and drug repurposing screens we identified JAK1/2 kinases as the principal and nonredundant drivers of the synergistic killing of human IECs by IFN-γ/TNF-α. Sensitivity to IFN-γ/TNF-α-mediated synergistic IEC death was retained in primary patient-derived intestinal organoids. Dependence on JAK1/2 was confirmed using genetic loss-of-function studies and JAK inhibitors (JAKinibs). Despite the presence of biochemical features consistent with canonical TNFR1-mediated apoptosis and necroptosis, IFN-γ/TNF-α-induced IEC death was independent of RIPK1/3, ZBP1, MLKL or caspase activity. Instead, it involved sustained activation of JAK1/2-STAT1 signalling, which required a nonenzymatic scaffold function of caspase-8 (CASP8). Further modelling in gut mucosal biopsies revealed an intercorrelated induction of the lethal CASP8-JAK1/2-STAT1 module during ex vivo stimulation of T cells. Functional studies in CD-derived organoids using inhibitors of apoptosis, necroptosis and JAKinibs confirmed the causative role of JAK1/2-STAT1 in cytokine-induced death of primary IECs. Collectively, we demonstrate that TNF-α synergises with IFN-γ to kill I",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4313396972",
+   "doi": "https://doi.org/10.1038/s41598-022-27300-w",
+   "title": "Live probiotic bacteria administered in a pathomimetic Leaky Gut Chip ameliorate impaired epithelial barrier and mucosal inflammation",
+   "year": 2022,
+   "cites": 64,
+   "journal": "Scientific Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 69,
+   "is_retracted": false,
+   "authors": [
+    "So‐Youn Min",
+    "Nam Than",
+    "Yong Cheol Shin",
+    "Grace Hu"
+   ],
+   "abstract": "Here, we report a pathomimetic Leaky Gut Chip that recapitulates increased epithelial permeability and intestinal inflammation to assess probiotic intervention as live biotherapeutics. We leveraged a mechanodynamic human gut-on-a-chip (Gut Chip) that recreates three-dimensional epithelial layers in a controlled oxygen gradient and biomechanical cues, where the addition of a cocktail of pro-inflammatory cytokines, TNF-α and IL-1β, reproducibly induced impaired epithelial barrier followed by intestinal inflammation. This inflamed leaky epithelium was not recovered for up to 3 days, although the cytokine treatment ceased. However, when probiotic bacteria, either Lactobacillus rhamnosus GG or a multi-species mixture (VSL#3), were respectively administered on the leaky epithelium, bacterial cells colonized mucosal surface and significantly improved barrier function, enhanced the localization of tight junction proteins such as ZO-1 and occludin, and elevated mucus production. In addition, inflammatory markers, including p65, pSTAT3, and MYD88, that were highly expressed in the germ-free control were significantly reduced when probiotic bacteria were co-cultured in a Leaky Gut Chip. Probiotic treatment also significantly reduced the production of secretory pro-inflammatory cytokines. Hence, our pathomimetic Leaky Gut Chip may offer a translational strategy to dissect the therapeutic mechanism of live biotherapeutic products and validate their clinical potential by incorporating patient-derived organoids.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3127992942",
+   "doi": "https://doi.org/10.1007/s00109-021-02045-7",
+   "title": "Corticosteroid enhances epithelial barrier function in intestinal organoids derived from patients with Crohn’s disease",
+   "year": 2021,
+   "cites": 63,
+   "journal": "Journal of Molecular Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 62,
+   "is_retracted": false,
+   "authors": [
+    "Pan Xu",
+    "Montserrat Elizalde",
+    "Ad Masclee",
+    "Marieke J. Pierik"
+   ],
+   "abstract": "Corticosteroids (CS), first-line therapeutics for Crohn's disease (CD) with moderate or severe disease activity, were found to restore intestinal permeability in CD patients, whereas the underlying molecular events are still largely unknown. This study aimed to investigate the effect and mechanisms of CS prednisolone on epithelial barrier using CD patient-derived intestinal organoids. 3D intestinal organoids were generated from colon biopsies of inactive CD patients. To mimic the inflammatory microenvironment, a mixture of cytokines containing TNF-α, IFN-γ, and IL-1β were added to the organoid culture with or without pre-incubation of prednisolone or mifepristone. Epithelial permeability of the organoids was assessed by FITC-D4 flux from the basal to luminal compartment using confocal microscopy. Expression of junctional components were analyzed by qRT-PCR, immunofluorescence staining, and western blot. Activity of signaling pathways were analyzed using western blot. Exposure of the cytokines significantly disrupted epithelial barrier of the intestinal organoids, which was partially restored by prednisolone. On the molecular level, the cytokine mixture resulted in a significant reduction in E-cadherin and ILDR-1, an increase in CLDN-2, MLCK, and STAT1 phosphorylation, whereas prednisolone ameliorated the abovementioned effects induced by the cytokine mixture. This study demonstrates that prednisolone confers a direct effect in tightening the epithelial barrier, identifies novel junctional targets regulated by prednisolone, and underscores intestinal barrier restoration as a",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4387185826",
+   "doi": "https://doi.org/10.1038/s41598-023-43656-z",
+   "title": "Establishment of a 96-well transwell system using primary human gut organoids to capture multiple quantitative pathway readouts",
+   "year": 2023,
+   "cites": 35,
+   "journal": "Scientific Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 42,
+   "is_retracted": false,
+   "authors": [
+    "Charles W. Wright",
+    "Naomi Li",
+    "Lynsey Shaffer",
+    "Armetta D. Hill"
+   ],
+   "abstract": "Disruptions in the gut epithelial barrier can lead to the development of chronic indications such as inflammatory bowel disease (IBD). Historically, barrier function has been assessed in cancer cell lines, which do not contain all human intestinal cell types, leading to poor translatability. To bridge this gap, we adapted human primary gut organoids grown as monolayers to quantify transcription factor phosphorylation, gene expression, cytokine production, and barrier function. In this work we describe and characterize a novel 96-well human gut organoid-derived monolayer system that enables quantitative assessment of candidate therapeutics. Normal human intestine differentiation patterns and barrier function were characterized and confirmed to recapitulate key aspects of in vivo biology. Next, cellular response to TNF-α (a central driver of IBD) was determined using a diverse cadre of quantitative readouts. We showed that TNF-α pathway antagonists rescued damage caused by TNF-α in a dose-dependent manner, indicating that this system is suitable for quantitative assessment of barrier modulating factors. Taken together, we have established a robust primary cell-based 96-well system capable of interrogating questions around mucosal response. This system is well suited to provide pivotal functional data to support translational target and drug discovery efforts.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4385575293",
+   "doi": "https://doi.org/10.1186/s12916-023-02989-2",
+   "title": "Decreased TMIGD1 aggravates colitis and intestinal barrier dysfunction via the BANF1-NF-κB pathway in Crohn’s disease",
+   "year": 2023,
+   "cites": 34,
+   "journal": "BMC Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 36,
+   "is_retracted": false,
+   "authors": [
+    "Longyuan Zhou",
+    "Liguo Zhu",
+    "Xiaomin Wu",
+    "Shixian Hu"
+   ],
+   "abstract": "BACKGROUND: Disrupted intestinal epithelial barrier is one of the major causes of Crohn's disease (CD). Novel molecular targets for intestinal epithelial barrier are essential to treatment of CD. Transmembrane and immunoglobulin domain-containing protein 1 (TMIGD1) is an adhesion molecule that regulates cell adhesion, migration, and enterocyte differentiation. However, the function and mechanism of TMIGD1 in CD and intestinal epithelial barrier has rarely been studied. Furthermore, the association between TMIGD1 and the clinical features of CD remains unclear. METHODS: Transcriptome analysis on colonic mucosa from CD patients and healthy individuals were performed to identify dysregulated genes. Multi-omics integration of the 1000IBD cohort including genomics, transcriptomics of intestinal biopsies, and serum proteomics identified the association between genes and characteristics of CD. Inflammation was assessed by cytokine production in cell lines, organoids and intestinal-specific Tmigd1 knockout (Tmigd1INT-KO) mice. Epithelial barrier integrity was evaluated by trans-epithelium electrical resistance (TEER), paracellular permeability, and apical junction complex (AJC) expression. Co-immunoprecipitation, GST pull-down assays, mass spectrometry, proteomics, and transcriptome analysis were used to explore downstream mechanisms. RESULTS: Multi-omics integration suggested that TMIGD1 was negatively associated with inflammatory characteristics of CD. TMIGD1 was downregulated in inflamed intestinal mucosa of patients with CD and mice colitis models. Tmigd1INT-KO mice were more s",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4411990265",
+   "doi": "https://doi.org/10.1016/j.phymed.2025.157054",
+   "title": "Coptisine activates aryl hydrocarbon receptor to regulate colonic epithelial homeostasis in DSS induced ulcerative colitis and TNF-α challenged intestinal organoids",
+   "year": 2025,
+   "cites": 31,
+   "journal": "Phytomedicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 62,
+   "is_retracted": false,
+   "authors": [
+    "Bingyan Tan",
+    "Jingyan Zhang",
+    "Kang An",
+    "Li Zhang"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4309003565",
+   "doi": "https://doi.org/10.3390/nu14224789",
+   "title": "Promoting Effect of L-Fucose on the Regeneration of Intestinal Stem Cells through AHR/IL-22 Pathway of Intestinal Lamina Propria Monocytes",
+   "year": 2022,
+   "cites": 26,
+   "journal": "Nutrients",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 41,
+   "is_retracted": false,
+   "authors": [
+    "Chen Tan",
+    "Gaichao Hong",
+    "Zhe Wang",
+    "Caihan Duan"
+   ],
+   "abstract": "The recovery of the intestinal epithelial barrier is the goal for curing various intestinal injurious diseases, especially IBD. However, there are limited therapeutics for restoring intestinal epithelial barrier function in IBD. The stemness of intestinal stem cells (ISCs) can differentiate into various mature intestinal epithelial cells, thus playing a key role in the rapid regeneration of the intestinal epithelium. IL-22 secreted by CD4+ T cells and ILC3 cells was reported to maintain the stemness of ISCs. Our previous study found that L-fucose significantly ameliorated DSS-induced colonic inflammation and intestinal epithelial injury. In this study, we discovered enhanced ISC regeneration and increased intestinal IL-22 secretion and its related transcription factor AHR in colitis mice after L-fucose treatment. Further studies showed that L-fucose promoted IL-22 release from CD4+ T cells and intestinal lamina propria monocytes (LPMCs) via activation of nuclear AHR. The coculture system of LPMCs and intestinal organoids demonstrated that L-fucose stimulated the proliferation of ISCs through an indirect manner of IL-22 from LPMCs via the IL-22R-p-STAT3 pathway, and restored TNF-α-induced organoid damage via IL-22-IL-22R signaling. These results revealed that L-fucose helped to heal the epithelial barrier by accelerating ISC proliferation, probably through the AHR/IL-22 pathway of LPMCs, which provides a novel therapy for IBD in the clinic.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3131662588",
+   "doi": "https://doi.org/10.1152/ajpgi.00064.2020",
+   "title": "Interleukin-28A induces epithelial barrier dysfunction in CD patient-derived intestinal organoids",
+   "year": 2021,
+   "cites": 26,
+   "journal": "American Journal of Physiology-Gastrointestinal and Liver Physiology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 39,
+   "is_retracted": false,
+   "authors": [
+    "Pan Xu",
+    "Heike E. F. Becker",
+    "Montserrat Elizalde",
+    "Marieke J. Pierik"
+   ],
+   "abstract": "Intestinal barrier dysfunction is a pathogenic hallmark in Crohn's disease (CD). Identifying key players that regulate intestinal barrier may provide novel leads for therapeutic intervention. Interleukin-28A (IL-28A) is a newly identified IL-10/interferon cytokine family member, with its most implicated function being antiviral and anti-proliferative properties. However, the role and underlying mechanisms of IL-28A in the regulation of epithelial barrier in CD remain so far unexplored. IL-28A levels were measured in the plasma and biopsies of CD patients and healthy subjects. CD patient-derived intestinal organoids were characterized by differentiation gene markers and then exposed to TNF-α, IFN-γ, IL-1β or LPS, or IL-28A with or without GLPG0634 (filgotinib). Epithelial permeability was assessed by FITC-D4 flux. Expression of junctional components was analyzed by qRT-PCR, immunofluorescence staining, or Western blotting. JAK-STAT activity was analyzed by Western blotting. IL-28A levels were significantly increased in the plasma and biopsies from active patients with CD as compared with healthy subjects. IL-28A and its receptor complex IL-28AR/IL-10R2 were detected in CD patient-derived intestinal organoids and showed a selective response to IFN-γ exposure. IL-28A triggered epithelial barrier disruption and accompanied by reduced ZO-1 and E-cadherin expression. This effect was mediated by JAK-STAT1 pathway. Pre-incubation with the JAK1 inhibitor filgotinib ameliorated the barrier dysfunction induced by IL-28A. These results identified IL-28A as a novel regulator of epitheli",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

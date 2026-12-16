@@ -9,20 +9,20 @@
   "n_test": 900
  },
  "evolved": {
-  "score": 0.7535999277433878,
-  "r2": 0.7535999277433878,
-  "rmse": 0.5837106396821155,
-  "mae": 0.4377924825520635,
+  "score": 0.7671607503557435,
+  "r2": 0.7671607503557435,
+  "rmse": 0.5674208495523861,
+  "mae": 0.4273038059654284,
   "n_genes": 8,
-  "origin": "gen7:verifier_sweep:pdl1_base x frac_agdown"
+  "origin": "gen95:refit+swap_gene"
  },
  "gate": {
-  "delta_mean": 0.16055455879359234,
-  "delta_median": 0.04038892559462752,
-  "ci_low": 0.12820568066919777,
-  "ci_high": 0.1961817656206947,
+  "delta_mean": 0.179306249164945,
+  "delta_median": 0.04106412822327889,
+  "ci_low": 0.14362496952988682,
+  "ci_high": 0.21719157250878604,
   "p_one_sided": 0.0,
-  "frac_improved": 0.6077777777777778,
+  "frac_improved": 0.5966666666666667,
   "significant": true,
   "n": 900
  },
@@ -30,20 +30,20 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.6149894437347587,
+  "leakage_delta": -0.5430949696375139,
   "leakage_flag": false
  },
  "active_interactions": [
   "t_cell_n x pdl1_base",
   "t_cell_n x frac_agdown",
-  "avidity x exhaustion_rate",
-  "pd1_block x pdl1_base",
+  "pd1_block x exhaustion_rate",
   "pd1_block x frac_agdown",
-  "pdl1_base x frac_agdown",
+  "checkpoint brake (pdl1_base x (1 - pd1_block))",
   "brake : recognition ratio",
-  "peak killing hinge: T x avidity x ag x mhc"
+  "peak killing hinge: T x avidity x ag x mhc",
+  "PD-1 blockade diminishing returns (block x T / (T + 20))"
  ],
- "niche_spearman": 0.9511599511599511,
+ "niche_spearman": 0.9529914529914529,
  "training": {
   "train": 1650,
   "dev": 450,

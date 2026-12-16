@@ -1,0 +1,185 @@
+{
+ "query": "short QT syndrome Brugada repolarization ion channel mutation",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3027661520",
+   "doi": "https://doi.org/10.1093/cvr/cvaa150",
+   "title": "Inherited conditions of arrhythmia: translating disease mechanisms to patient management",
+   "year": 2020,
+   "cites": 11,
+   "journal": "Cardiovascular Research",
+   "source_type": "journal",
+   "type": "editorial",
+   "refs": 10,
+   "is_retracted": false,
+   "authors": [
+    "Silvia Giuliana Priori",
+    "Carol Ann Remme"
+   ],
+   "abstract": "Inherited arrhythmias may be caused by mutations in genes encoding cardiac ion channels and associated proteins (primary electrical disorders), and may occur in the setting of hereditary cardiomyopathies secondary to mutations in cardiac structural proteins.1 Together, they may contribute to up to 15–20% of all sudden cardiac deaths (SCDs).2 Progress in genetic, molecular, and (electro)physiological aspects of inherited arrhythmia disorders has enabled the identification of diagnostic and therapeutic strategies. However, insight into disease mechanisms and arrhythmia triggers is still limited, precluding the development of mechanism-driven therapies. In addition, inherited arrhythmia syndromes are often associated with reduced penetrance and variability in disease expressivity and severity.1 Hence, predicting who is most at risk for SCD remains difficult. In this Spotlight Issue, a series of reviews highlight the current state of the art for the various inherited arrhythmia disorders, review novel targets for risk stratification and therapy, and describe the remaining challenges and future perspectives. In line with their role in action potential formation, mutations in ion channel genes are well-established causes of inherited arrhythmia syndromes associated with altered depolarization and/or repolarization.3 A wide range of molecularly diverse potassium channels are present in the myocardium, which together maintain the resting membrane potential and mediate action potential repolarization. Mutations in genes encoding these channels can impair their assembly, trafficking,",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4288073380",
+   "doi": "https://doi.org/10.14503/thij-20-7482",
+   "title": "Inherited Arrhythmia Syndromes",
+   "year": 2021,
+   "cites": 16,
+   "journal": "Texas Heart Institute Journal",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 31,
+   "is_retracted": false,
+   "authors": [
+    "Jitae A. Kim",
+    "Mihail Gabriel Chelu"
+   ],
+   "abstract": "Inherited arrhythmias constitute a wide spectrum of disorders whose clinical manifestations range from no symptoms to sudden cardiac death (SCD). These disorders increase the risk of ventricular arrhythmias in the absence of structural heart disease and are a recognized cause of SCD in young, otherwise healthy individuals. The target of intense research for 3 decades, they are now known to be caused by underlying mutations to myocardial ion channels and handling proteins.1,2 We review the recognized inherited arrhythmias: long QT syndrome (LQTS), short QT syndrome (SQTS), Brugada syndrome (BrS), catecholaminergic polymorphic ventricular tachycardia (CPVT), early repolarization syndrome (ERS), and idiopathic ventricular fibrillation (IVF). Long QT syndrome is one of the most common inherited arrhythmias, affecting approximately 1 in 2,000 individuals.3 Mean age at symptom onset is approximately 14 years, and SCD is the initial presentation in up to 13% of cases.4 Because there is no absolute cutoff value for a prolonged QTc, LQTS is often diagnosed by using the Schwartz scoring system, which combines clinical history and other electrocardiographic (ECG) findings.5 Seventeen genetically unique subtypes of LQTS have been identified; three of them (LQT1, LQT2, and LQT3) account for >90% of cases.6 Identification of the underlying genetic mutation in LQTS patients is clinically important because each subtype is associated with different triggering events, treatment responses, and survival rates. The estimated 10-year mortality rate for untreated symptomatic LQTS is high, at near",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3183050911",
+   "doi": "https://doi.org/10.1007/164_2021_513",
+   "title": "Cardiac K+ Channels and Channelopathies",
+   "year": 2021,
+   "cites": 14,
+   "journal": "Handbook of experimental pharmacology",
+   "source_type": "book series",
+   "type": "book-chapter",
+   "refs": 167,
+   "is_retracted": false,
+   "authors": [
+    "Julian Alexander Schreiber",
+    "Guiscard Seebohm"
+   ],
+   "abstract": "",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7167374650",
+   "doi": "https://doi.org/10.70626/cardiouz-2026-3-00076",
+   "title": "Molecular Genetic Aspects of Sudden Death in Young Individuals",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Cardiology of Uzbekistan",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 30,
+   "is_retracted": false,
+   "authors": [
+    "Ravshanbek D. Kurbanov",
+    "Nigora Zaynutdinovna Srojidinova",
+    "Ergashali Tursunov"
+   ],
+   "abstract": "Sudden cardiac death (SCD) in young individuals is a significant medical and social problem, a substantial proportion of which is caused by inherited disorders of myocardial electrical activity. The aim of this review was to summarize current concepts of the molecular genetic mechanisms of sudden cardiac death in young patients. An analytical review was conducted of current national and international scientific publications, clinical guidelines, and molecular genetic research data devoted to inherited channelopathies. It was shown that the main causes of SCD in children and young adults are inherited channelopathies, including long and short QT syndromes, Brugada syndrome, catecholaminergic polymorphic ventricular tachycardia, and early ventricular repolarization syndrome. The role of mutations in ion channel genes and regulatory proteins in the formation of the arrhythmogenic substrate is described. Genetic heterogeneity and the overlapping involvement of individual genes in the pathogenesis of various forms of channelopathies are noted. Timely identification of molecular genetic markers of SCD and comprehensive clinical genetic risk assessment make it possible to improve the prevention of life-threatening arrhythmias and optimize the management of patients and their relatives.",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4323050508",
+   "doi": "https://doi.org/10.1093/cvr/cvad033",
+   "title": "A unifying mechanism for the initiation of torsade de pointes: blurring the distinction between trigger and substrate",
+   "year": 2023,
+   "cites": 2,
+   "journal": "Cardiovascular Research",
+   "source_type": "journal",
+   "type": "editorial",
+   "refs": 10,
+   "is_retracted": false,
+   "authors": [
+    "Margaret McKay",
+    "Fadi G. Akar"
+   ],
+   "abstract": "This editorial refers to ‘Initiation of ventricular arrhythmia in the acquired long QT syndrome’, by C. Alexander et al., https://doi.org/10.1093/cvr/cvac103. The long QT syndrome (LQTS) is a primary electrical disorder of impaired ventricular repolarization. It was recognized as a genetic disorder with autosomal recessive and dominant transmission patterns by Jervell and Lange-Nielsen in 1957 and Romano-Ward in 1963.1 Insights into the molecular basis of this inherited arrhythmia syndrome came with the seminal identification of both loss and gain of function mutations that altered the activities of the delayed rectifier K-channels or the fast inward Na-channels, respectively. In either case, those mutations impaired cellular repolarization, and in doing so, prolonged the QT-interval. Carriers of these mutations are prone to syncope and sudden cardiac death (SCD), most often heralded by a distinct polymorphic ventricular tachycardia known as torsade de pointes (TdP). The French nomenclature is in reference to the peculiar undulating TdP morphology that is hallmarked by the twisting of QRS complexes around the isoelectric axis. While TdP is often self-terminating, it has the strong potential to degenerate into ventricular fibrillation culminating in SCD, often in young healthy individuals with structurally normal hearts. Hence, early identification of LQTS patients is of utmost importance especially considering that the first manifestation of the disease is often in the form of a cardiac arrest. Since the pioneering works of Keating and colleagues,2 the list of LQTS-causing ",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 3.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4285098248",
+   "doi": "https://doi.org/10.1016/j.mpmed.2022.05.005",
+   "title": "Cardiac channelopathies",
+   "year": 2022,
+   "cites": 2,
+   "journal": "Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 4,
+   "is_retracted": false,
+   "authors": [
+    "Simon Claridge",
+    "Arthur M. Yue"
+   ],
+   "abstract": "",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 4.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4313380124",
+   "doi": "https://doi.org/10.1093/eurheartj/ehac753",
+   "title": "The year in cardiovascular medicine 2022: the top 10 papers in arrhythmias",
+   "year": 2023,
+   "cites": 1,
+   "journal": "European Heart Journal",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 10,
+   "is_retracted": false,
+   "authors": [
+    "Pier David Lambiase",
+    "Prashantan Sanders",
+    "Harry J.G.M. Crijns"
+   ],
+   "abstract": "(A) Comprehensive clinical, electrocardiographic, and genetic overview of the various diseases associated with VA or SCD as reported in the 2022 ESC Guidelines for VA and SCD.1 The VA/SCD Guidelines provide many updated recommendations for the management of patients with congenital heart disease, idiopathic VF, acquired Long QT, Brugada and early repolarization syndrome, as well as catecholaminergic polymorphic VT, and short QT syndrome. (B) From the same Guidelines, an algorithm for the management of sustained monomorphic ventricular tachycardia in patients with chronic coronary artery disease.1 The algorithm also holds—in part—for non-ischaemic pathologies. Note, the new VA/SCD Guidelines promote VT ablation significantly. It may e.g. be performed to ameliorate or avoid ICD therapy, or to enhance resynchronization therapy by ablation of frequent monomorphic PVCs (extrasystolopathy). The trials PARTITA, PAUSE-SCD, and SURVIVE-VT, discussed in the present paper, all strengthen the recommendations for application of catheter ablation.5–7 (C) Exercise causes downregulation of genes coding intercalated disk proteins, as well as scaffolding and ion channel proteins, both in normal mice and PKP2 conditional knockouts. Consistent with PKP2-dependent muscle mass deficit, cardiac dimensions in human athletes carrying PKP2 mutations were reduced (data not shown), compared with matched controls. Exercise challenges a cardiomyocyte ‘desmosomal reserve’ which, if impaired genetically (e.g. Plakophilin2 loss), can cause accelerated progression of the cardiomyopathy.3 Reprinted with perm",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 3.5 y"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4403873274",
+   "doi": "https://doi.org/10.34689/sh.2022.24.3.015",
+   "title": "МУТАЦИИ В ГЕНАХ КАЛИЕВЫХ КАНАЛОВ У БОЛЬНЫХ СЕРДЕЧНОЙ АРИТМИЕЙ",
+   "year": 2022,
+   "cites": 0,
+   "journal": "Ġylym men densaulyķ saķtau",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Ayaulym E. Chamoieva",
+    "Ainur R. Akilzhanova"
+   ],
+   "abstract": "Введение. Аритмии сердца являются одними из самых распространённых в группе сердечно-сосудистых заболеваний (ССЗ) состояний, и могут приводить к внезапной сердечной смерти (ВСС). Более 2 миллионов случаев ВСС возникают вследствие аритмии. Ионные каналы имеют важное значение для передачи электрических сигналов в кардиомиоцитах. Калиевые (К+) каналы играют важную роль в реполяризации потенциала действия (ПД). Сердечные каналопатии поражают не менее 1:1000 человек, клинически проявляясь различными нарушениями ритма сердца, судорогами, обмороками, ВСС и др. Идентификация мутации в генах калиевых каналов у больных аритмией и выявления генетических причин аритмических болезней сердца являются актуальными в кардиологии. Цель. Рассмотреть мутации в генах калиевых каналов у пациентов сердечной аритмией по данным обзора литературы. Стратегия поиска. Поиск источников проводили в следующих базах: PubMed, Scopus, Web of Science и Google Академия. Определены критерии включения публикаций в обзор литературы – это публикации с полным текстом, на русском и английском языках. Глубина поиска составила 10 лет: с 2012 по 2022 годы. Выбраны 21 статей в качестве аналитического материала, которые прошли критический процесс оценки. Результаты. Обзор литературы показал, что за последние десятилетия мы продвинулись в понимании генетических причин аритмических болезней сердца. Мутации в генах калиевых каналов лежат в основе наследственных каналопатий, как сидром удлиненного интервала QT (LQTS), синдром укороченного интервала QT (SQTS), синдром Бругада, синдром Андерсена-Тавила, и включая фибрилляцию п",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 4.5 y"
+   ]
+  }
+ ]
+}

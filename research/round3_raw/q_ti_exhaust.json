@@ -1,0 +1,101 @@
+{
+ "query": "CD8 T cell exhaustion PD-1 checkpoint mathematical model",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4413101464",
+   "doi": "https://doi.org/10.1007/s11538-025-01507-0",
+   "title": "Modeling Combination Therapies and T Cell Exhaustion Dynamics in the Tumor Under Immune Checkpoint Blockade",
+   "year": 2025,
+   "cites": 9,
+   "journal": "Bulletin of Mathematical Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 39,
+   "is_retracted": false,
+   "authors": [
+    "Xiulan Lai",
+    "Teng Yu"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7204274872",
+   "doi": "https://doi.org/10.1371/journal.pcbi.1014690",
+   "title": "Multiscale modeling of T cell exhaustion: A mathematical framework integrating continuous dynamics with spatial heterogeneity",
+   "year": 2026,
+   "cites": 1,
+   "journal": "PLoS Computational Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 50,
+   "is_retracted": false,
+   "authors": [
+    "Chenghang Li",
+    "Yuhong Zhang",
+    "Xue Liu",
+    "Yipu Qu"
+   ],
+   "abstract": "Continuous antigen exposure drives T cells into a progressive state of dysfunction known as exhaustion, enabling tumors to evade immune surveillance and promoting disease progression. Despite its importance, predictive modeling of T cell exhaustion remains a major challenge due to the complexity of its regulatory dynamics. To address this challenge, we developed a mathematical framework that characterizes the dynamic regulation of T cell exhaustion and its impact on tumor-immune interactions. Here, we integrate multi-source data, population dynamics modeling, and agent-based modeling to track the progressive stages of CD8+ T cell exhaustion. Our model demonstrates that immune checkpoint blockade significantly delays exhaustion and promotes the expansion of tumor-reactive T cells compared to untreated conditions. From a pseudo-potential energy perspective, we show that the core mechanism of immunotherapy lies in expanding the tumor-reactive T cell pool, which consequently reduces the overall state of exhaustion within the system. We find that T cell activation and exhaustion signals jointly govern tumor-immune dynamics. Enhancing activation alone without restricting exhaustion can inadvertently accelerate the loss of T cell function. In contrast, combining enhanced activation (via anti-CTLA-4) with suppressed exhaustion (via anti-PD-1) is essential for achieving a sustained antitumor response. Furthermore, spatial simulations confirm that a high-activation and low-exhaustion state effectively restricts tumor spread, maintaining substantially lower tumor densities compared to",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4417008329",
+   "doi": "https://doi.org/10.1182/blood-2025-7451",
+   "title": "Immune population dynamics predict multiple myeloma progression while on daratumumab maintenance therapy following autologous stem cell transplant",
+   "year": 2025,
+   "cites": 0,
+   "journal": "Blood",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Ryan T. Woodall",
+    "Alexander E. Pozhitkov",
+    "Azra Borogovac",
+    "Theophilus Tandoh"
+   ],
+   "abstract": "",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4200007217",
+   "doi": "https://doi.org/10.1016/j.matpr.2021.11.481",
+   "title": "Mathematical modelling of tumour-immune interactions in presence of checkpoint inhibitor-based therapies for the treatment of cancer",
+   "year": 2021,
+   "cites": 2,
+   "journal": "Materials Today Proceedings",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 23,
+   "is_retracted": false,
+   "authors": [
+    "Vaibhav Arora",
+    "Sk. Meheraj Ali",
+    "Arka Das Karmakar",
+    "Pramita Sen"
+   ],
+   "abstract": "",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "2 citations after 5.5 y"
+   ]
+  }
+ ]
+}

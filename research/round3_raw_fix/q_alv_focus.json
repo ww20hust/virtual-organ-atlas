@@ -1,0 +1,197 @@
+{
+ "query": "fibroblast foci pulmonary fibrosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3041062936",
+   "doi": "https://doi.org/10.1126/sciadv.aba1983",
+   "title": "Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis",
+   "year": 2020,
+   "cites": 1547,
+   "journal": "Science Advances",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 60,
+   "is_retracted": false,
+   "authors": [
+    "Taylor Sterling Adams",
+    "Jonas C. Schupp",
+    "Sergio Poli",
+    "Ehab A. Ayaub"
+   ],
+   "abstract": "We provide a single-cell atlas of idiopathic pulmonary fibrosis (IPF), a fatal interstitial lung disease, by profiling 312,928 cells from 32 IPF, 28 smoker and nonsmoker controls, and 18 chronic obstructive pulmonary disease (COPD) lungs. Among epithelial cells enriched in IPF, we identify a previously unidentified population of aberrant basaloid cells that coexpress basal epithelial, mesenchymal, senescence, and developmental markers and are located at the edge of myofibroblast foci in the IPF lung. Among vascular endothelial cells, we identify an ectopically expanded cell population transcriptomically identical to bronchial restricted vascular endothelial cells in IPF. We confirm the presence of both populations by immunohistochemistry and independent datasets. Among stromal cells, we identify IPF myofibroblasts and invasive fibroblasts with partially overlapping cells in control and COPD lungs. Last, we confirm previous findings of profibrotic macrophage populations in the IPF lung. Our comprehensive catalog reveals the complexity and diversity of aberrant cellular populations in IPF.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3016965350",
+   "doi": "https://doi.org/10.1038/s41467-020-15647-5",
+   "title": "Collagen-producing lung cell atlas identifies multiple subsets with distinct localization and relevance to fibrosis",
+   "year": 2020,
+   "cites": 833,
+   "journal": "Nature Communications",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 46,
+   "is_retracted": false,
+   "authors": [
+    "Tatsuya Tsukui",
+    "Kai-Hui Sun",
+    "Joseph B. Wetter",
+    "John R. Wilson‐Kanamori"
+   ],
+   "abstract": "Collagen-producing cells maintain the complex architecture of the lung and drive pathologic scarring in pulmonary fibrosis. Here we perform single-cell RNA-sequencing to identify all collagen-producing cells in normal and fibrotic lungs. We characterize multiple collagen-producing subpopulations with distinct anatomical localizations in different compartments of murine lungs. One subpopulation, characterized by expression of Cthrc1 (collagen triple helix repeat containing 1), emerges in fibrotic lungs and expresses the highest levels of collagens. Single-cell RNA-sequencing of human lungs, including those from idiopathic pulmonary fibrosis and scleroderma patients, demonstrate similar heterogeneity and CTHRC1-expressing fibroblasts present uniquely in fibrotic lungs. Immunostaining and in situ hybridization show that these cells are concentrated within fibroblastic foci. We purify collagen-producing subpopulations and find disease-relevant phenotypes of Cthrc1-expressing fibroblasts in in vitro and adoptive transfer experiments. Our atlas of collagen-producing cells provides a roadmap for studying the roles of these unique populations in homeostasis and pathologic fibrosis.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4390753642",
+   "doi": "https://doi.org/10.1183/13993003.01326-2023",
+   "title": "Sfrp1 inhibits lung fibroblast invasion during transition to injury-induced myofibroblasts",
+   "year": 2024,
+   "cites": 141,
+   "journal": "European Respiratory Journal",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 49,
+   "is_retracted": false,
+   "authors": [
+    "Christoph H. Mayr",
+    "Arunima Sengupta",
+    "Sara Asgharpour",
+    "Meshal Ansari"
+   ],
+   "abstract": "BACKGROUND: Fibroblast-to-myofibroblast conversion is a major driver of tissue remodelling in organ fibrosis. Distinct lineages of fibroblasts support homeostatic tissue niche functions, yet their specific activation states and phenotypic trajectories during injury and repair have remained unclear. METHODS: We combined spatial transcriptomics, multiplexed immunostainings, longitudinal single-cell RNA-sequencing and genetic lineage tracing to study fibroblast fates during mouse lung regeneration. Our findings were validated in idiopathic pulmonary fibrosis patient tissues in situ as well as in cell differentiation and invasion assays using patient lung fibroblasts. Cell differentiation and invasion assays established a function of SFRP1 in regulating human lung fibroblast invasion in response to transforming growth factor (TGF)β1. MEASUREMENTS AND MAIN RESULTS: We discovered a transitional fibroblast state characterised by high Sfrp1 expression, derived from both Tcf21-Cre lineage positive and negative cells. Sfrp1 + cells appeared early after injury in peribronchiolar, adventitial and alveolar locations and preceded the emergence of myofibroblasts. We identified lineage-specific paracrine signals and inferred converging transcriptional trajectories towards Sfrp1 + transitional fibroblasts and Cthrc1 + myofibroblasts. TGFβ1 downregulated SFRP1 in noninvasive transitional cells and induced their switch to an invasive CTHRC1+ myofibroblast identity. Finally, using loss-of-function studies we showed that SFRP1 modulates TGFβ1-induced fibroblast invasion and RHOA pathway activit",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3012006264",
+   "doi": "https://doi.org/10.3390/ijms21062064",
+   "title": "Sphingosine Kinase 1/S1P Signaling Contributes to Pulmonary Fibrosis by Activating Hippo/YAP Pathway and Mitochondrial Reactive Oxygen Species in Lung Fibroblasts",
+   "year": 2020,
+   "cites": 126,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 86,
+   "is_retracted": false,
+   "authors": [
+    "Long Shuang Huang",
+    "Tara Sudhadevi",
+    "Panfeng Fu",
+    "Prasanth Kumar Punathil Kannan"
+   ],
+   "abstract": "The sphingosine kinase 1 (SPHK1)/sphingosine-1-phosphate (S1P) signaling axis is emerging as a key player in the development of idiopathic pulmonary fibrosis (IPF) and bleomycin (BLM)-induced lung fibrosis in mice. Recent evidence implicates the involvement of the Hippo/Yes-associated protein (YAP) 1 pathway in lung diseases, including IPF, but its plausible link to the SPHK1/S1P signaling pathway is unclear. Herein, we demonstrate the increased co-localization of YAP1 with the fibroblast marker FSP1 in the lung fibroblasts of BLM-challenged mice, and the genetic deletion of Sphk1 in mouse lung fibroblasts (MLFs) reduced YAP1 localization in fibrotic foci. The PF543 inhibition of SPHK1 activity in mice attenuated YAP1 co-localization with FSP1 in lung fibroblasts. In vitro, TGF-β stimulated YAP1 translocation to the nucleus in primary MLFs, and the deletion of Sphk1 or inhibition with PF543 attenuated TGF-β-mediated YAP1 nuclear localization. Moreover, the PF543 inhibition of SPHK1, or the verteporfin inhibition of YAP1, decreased the TGF-β- or BLM-induced mitochondrial reactive oxygen species (mtROS) in human lung fibroblasts (HLFs) and the expression of fibronectin (FN) and alpha-smooth muscle actin (α-SMA). Furthermore, scavenging mtROS with MitoTEMPO attenuated the TGF-β-induced expression of FN and α-SMA. The addition of the S1P antibody to HLFs reduced TGF-β- or S1P-mediated YAP1 activation, mtROS, and the expression of FN and α-SMA. These results suggest a role for SPHK1/S1P signaling in TGF-β-induced YAP1 activation and mtROS generation, resulting in fibroblast acti",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3048209526",
+   "doi": "https://doi.org/10.1183/13993003.01949-2019",
+   "title": "NADPH oxidase DUOX1 sustains TGF-β1 signalling and promotes lung fibrosis",
+   "year": 2020,
+   "cites": 69,
+   "journal": "European Respiratory Journal",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 39,
+   "is_retracted": false,
+   "authors": [
+    "Ruy A. N. Louzada",
+    "Raphaël Corre",
+    "Rabii Ameziane El Hassani",
+    "Lydia Meziani"
+   ],
+   "abstract": "Interstitial lung fibroblast activation coupled with extracellular matrix production is a pathological signature of pulmonary fibrosis, and is governed by transforming growth factor (TGF)-β1/Smad signalling. TGF-β1 and oxidative stress cooperate to drive fibrosis. Cells can produce reactive oxygen species through activation and/or induction of NADPH oxidases, such as dual oxidase (DUOX1/2). Since DUOX enzymes, as extracellular hydrogen peroxide (H2O2--)-generating systems, are involved in extracellular matrix formation and in wound healing in different experimental models, we hypothesised that DUOX-based NADPH oxidase plays a role in the pathophysiology of pulmonary fibrosis. Our in vivo data (idiopathic pulmonary fibrosis patients and mouse models of lung fibrosis) showed that the NADPH oxidase DUOX1 is induced in response to lung injury. DUOX1-deficient mice (DUOX1+/- and DUOX1-/-) had an attenuated fibrotic phenotype. In addition to being highly expressed at the epithelial surface of airways, DUOX1 appears to be well expressed in the fibroblastic foci of remodelled lungs. By using primary human and mouse lung fibroblasts, we showed that TGF-β1 upregulates DUOX1 and its maturation factor DUOXA1 and that DUOX1-derived H2O2 promoted the duration of TGF-β1-activated Smad3 phosphorylation by preventing phospho-Smad3 degradation. Analysis of the mechanism revealed that DUOX1 inhibited the interaction between phospho-Smad3 and the ubiquitin ligase NEDD4L, preventing NEDD4L-mediated ubiquitination of phospho-Smad3 and its targeting for degradation. These findings highlight a rol",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4313907232",
+   "doi": "https://doi.org/10.1183/20734735.0147-2022",
+   "title": "Idiopathic pulmonary fibrosis and lung cancer: future directions and challenges",
+   "year": 2022,
+   "cites": 67,
+   "journal": "Breathe",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 81,
+   "is_retracted": false,
+   "authors": [
+    "Ahmad Abu Qubo",
+    "Jamil Numan",
+    "Juan Snijder",
+    "María L. Padilla"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a progressive disease of pulmonary scarring. New treatments slow disease progression and allow pulmonary fibrosis patients to live longer. Persistent pulmonary fibrosis increases a patient's risk of developing lung cancer. Lung cancer in patients with IPF differs from cancers that develop in the non-fibrotic lung. Peripherally located adenocarcinoma is the most frequent cell type in smokers who develop lung cancer, while squamous cell carcinoma is the most frequent in pulmonary fibrosis. Increased fibroblast foci in IPF are associated with more aggressive cancer behaviour and shorter doubling times. Treatment of lung cancer in fibrosis is challenging because of the risk of inducing an exacerbation of fibrosis. In order to improve patient outcomes, modifications of current lung cancer screening guidelines in patients with pulmonary fibrosis will be necessary to avoid delays in treatment. 2-fluoro-2-deoxy-d-glucose (FDG) positron emission tomography (PET) computed tomography (CT) imaging can help identify cancer earlier and more reliably than CT alone. Increased use of wedge resections, proton therapy and immunotherapy may increase survival by decreasing the risk of exacerbation, but further research will be necessary.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3208758687",
+   "doi": "https://doi.org/10.1091/mbc.e20-08-0536",
+   "title": "Fibroblast to myofibroblast transition is enhanced by increased cell density",
+   "year": 2021,
+   "cites": 62,
+   "journal": "Molecular Biology of the Cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 28,
+   "is_retracted": false,
+   "authors": [
+    "Mary T. Doolin",
+    "Ian M. Smith",
+    "Kimberly M. Stroka"
+   ],
+   "abstract": "Idiopathic pulmonary fibrosis (IPF) is a chronic disease of the lung caused by a rampant inflammatory response that results in the deposition of excessive extracellular matrix (ECM). IPF patient lungs also develop fibroblastic foci that consist of activated fibroblasts and myofibroblasts. In concert with ECM deposition, the increased cell density within fibroblastic foci imposes confining forces on lung fibroblasts. In this work, we observed that increased cell density increases the incidence of the fibroblast-to-myofibroblast transition (FMT), but mechanical confinement imposed by micropillars has no effect on FMT incidence. We found that human lung fibroblasts (HLFs) express more α-SMA and deposit more collagen matrix, which are both characteristics of myofibroblasts, in response to TGF-β1 when cells are seeded at a high density compared with a medium or a low density. These results support the hypothesis that HLFs undergo FMT more readily in response to TGF-β1 when cells are densely packed, and this effect could be dependent on increased OB-cadherin expression. This work demonstrates that cell density is an important factor to consider when modelling IPF in vitro, and it may suggest decreasing cell density within fibroblastic foci as a strategy to reduce IPF burden.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3095219378",
+   "doi": "https://doi.org/10.1016/j.humpath.2020.10.008",
+   "title": "Artificial intelligence identifies inflammation and confirms fibroblast foci as prognostic tissue biomarkers in idiopathic pulmonary fibrosis",
+   "year": 2020,
+   "cites": 57,
+   "journal": "Human Pathology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 50,
+   "is_retracted": false,
+   "authors": [
+    "Kati Mäkelä",
+    "Mikko Ilari Mäyränpää",
+    "Hanna-Kaisa Sihvo",
+    "Paula Bergman"
+   ],
+   "abstract": "A large number of fibroblast foci (FF) predict mortality in idiopathic pulmonary fibrosis (IPF). Other prognostic histological markers have not been identified. Artificial intelligence (AI) offers a possibility to quantitate possible prognostic histological features in IPF. We aimed to test the use of AI in IPF lung tissue samples by quantitating FF, interstitial mononuclear inflammation, and intra-alveolar macrophages with a deep convolutional neural network (CNN). Lung tissue samples of 71 patients with IPF from the FinnishIPF registry were analyzed by an AI model developed in the Aiforia® platform. The model was trained to detect tissue, air spaces, FF, interstitial mononuclear inflammation, and intra-alveolar macrophages with 20 samples. For survival analysis, cut-point values for high and low values of histological parameters were determined with maximally selected rank statistics. Survival was analyzed using the Kaplan-Meier method. A large area of FF predicted poor prognosis in IPF (p = 0.01). High numbers of interstitial mononuclear inflammatory cells and intra-alveolar macrophages were associated with prolonged survival (p = 0.01 and p = 0.01, respectively). Of lung function values, low diffusing capacity for carbon monoxide was connected to a high density of FF (p = 0.03) and a high forced vital capacity of predicted was associated with a high intra-alveolar macrophage density (p = 0.03). The deep CNN detected histological features that are difficult to quantitate manually. Interstitial mononuclear inflammation and intra-alveolar macrophages were novel prognostic ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

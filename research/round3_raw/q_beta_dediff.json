@@ -1,0 +1,194 @@
+{
+ "query": "beta cell dedifferentiation type 2 diabetes",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3035682390",
+   "doi": "https://doi.org/10.1080/00325481.2020.1771047",
+   "title": "Beta-cell failure in type 2 diabetes: mechanisms, markers, and clinical implications",
+   "year": 2020,
+   "cites": 250,
+   "journal": "Postgraduate Medicine",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 97,
+   "is_retracted": false,
+   "authors": [
+    "Carol Hatch Wysham",
+    "Jay H. Shubrook"
+   ],
+   "abstract": "It is well known that type 2 diabetes mellitus (T2D) is a globally increasing health burden. Despite recent therapeutic advances and the availability of many different classes of antihyperglycemic therapy, a large proportion of people do not achieve glycemic control. A decline in pancreatic beta-cell function has been defined as a key contributing factor to progression of T2D. In fact, a significant proportion of beta-cell secretory capacity is thought to be lost well before the diagnosis of T2D is made. Several models have been proposed to explain the reduction in beta-cell function, including reduced beta-cell number, beta-cell exhaustion, and dedifferentiation or transdifferentiation into other cell types. However, there have been reports that suggest remission of T2D is possible, and it is believed that beta-cell dysfunction may be, in part, reversible. As such, the question of whether beta cells are committed to failure in people with T2D is complex. It is now widely accepted that early restoration of normoglycemia may protect beta-cell function. Key to the successful implementation of this approach in clinical practice is the appropriate assessment of individuals at risk of beta-cell failure, and the early implementation of appropriate treatment options. In this review, we discuss the progression of T2D in the context of beta-cell failure and describe how C-peptide testing can be used to assess beta-cell function in primary care practice. In conclusion, significant beta-cell dysfunction is likely in individuals with certain clinical characteristics of T2D, such as lon",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4214586565",
+   "doi": "https://doi.org/10.3390/biom12030373",
+   "title": "Role of TGF-Beta Signaling in Beta Cell Proliferation and Function in Diabetes",
+   "year": 2022,
+   "cites": 76,
+   "journal": "Biomolecules",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 118,
+   "is_retracted": false,
+   "authors": [
+    "Honglian Wang",
+    "Li Wang",
+    "Chang-Ying Zhao",
+    "Hui Y. Lan"
+   ],
+   "abstract": "Beta (β) cell dysfunction or loss is the common pathological feature in all types of diabetes mellitus (diabetes). Resolving the underlying mechanism may facilitate the treatment of diabetes by preserving the β cell population and function. It is known that TGF-β signaling plays diverse roles in β cell development, function, proliferation, apoptosis, and dedifferentiation. Inhibition of TGF-β signaling expands β cell lineage in the development. However, deletion of Tgfbr1 has no influence on insulin demand-induced but abolishes inflammation-induced β cell proliferation. Among canonical TGF-β signaling, Smad3 but not Smad2 is the predominant repressor of β cell proliferation in response to systemic insulin demand. Deletion of Smad3 simultaneously improves β cell function, apoptosis, and systemic insulin resistance with the consequence of eliminated overt diabetes in diabetic mouse models, revealing Smad3 as a key mediator and ideal therapeutic target for type-2 diabetes. However, Smad7 shows controversial effects on β cell proliferation and glucose homeostasis in animal studies. On the other hand, overexpression of Tgfb1 prevents β cells from autoimmune destruction without influence on β cell function. All these findings reveal the diverse regulatory roles of TGF-β signaling in β cell biology.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4220863972",
+   "doi": "https://doi.org/10.1007/s00125-022-05669-7",
+   "title": "XBP1 maintains beta cell identity, represses beta-to-alpha cell transdifferentiation and protects against diabetic beta cell failure during metabolic stress in mice",
+   "year": 2022,
+   "cites": 72,
+   "journal": "Diabetologia",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 61,
+   "is_retracted": false,
+   "authors": [
+    "Kailun Lee",
+    "Jeng Yie Chan",
+    "Cassandra Liang",
+    "Chi Kin Ip"
+   ],
+   "abstract": "AIMS/HYPOTHESIS: Pancreatic beta cell dedifferentiation, transdifferentiation into other islet cells and apoptosis have been implicated in beta cell failure in type 2 diabetes, although the mechanisms are poorly defined. The endoplasmic reticulum stress response factor X-box binding protein 1 (XBP1) is a major regulator of the unfolded protein response. XBP1 expression is reduced in islets of people with type 2 diabetes, but its role in adult differentiated beta cells is unclear. Here, we assessed the effects of Xbp1 deletion in adult beta cells and tested whether XBP1-mediated unfolded protein response makes a necessary contribution to beta cell compensation in insulin resistance states. METHODS: Mice with inducible beta cell-specific Xbp1 deletion were studied under normal (chow diet) or metabolic stress (high-fat diet or obesity) conditions. Glucose tolerance, insulin secretion, islet gene expression, alpha cell mass, beta cell mass and apoptosis were assessed. Lineage tracing was used to determine beta cell fate. RESULTS: Deletion of Xbp1 in adult mouse beta cells led to beta cell dedifferentiation, beta-to-alpha cell transdifferentiation and increased alpha cell mass. Cell lineage-specific analyses revealed that Xbp1 deletion deactivated beta cell identity genes (insulin, Pdx1, Nkx6.1, Beta2, Foxo1) and derepressed beta cell dedifferentiation (Aldh1a3) and alpha cell (glucagon, Arx, Irx2) genes. Xbp1 deletion in beta cells of obese ob/ob or high-fat diet-fed mice triggered diabetes and worsened glucose intolerance by disrupting insulin secretory capacity. Furthermore, ",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3010670730",
+   "doi": "https://doi.org/10.1038/s41419-020-2365-8",
+   "title": "Protection from β-cell apoptosis by inhibition of TGF-β/Smad3 signaling",
+   "year": 2020,
+   "cites": 68,
+   "journal": "Cell Death and Disease",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 68,
+   "is_retracted": false,
+   "authors": [
+    "Ji-Hyeon Lee",
+    "José Manuel Mellado‐Gil",
+    "Young Jae Bahn",
+    "Sushrut M. Pathy"
+   ],
+   "abstract": "Prevailing insulin resistance and the resultant hyperglycemia elicits a compensatory response from pancreatic islet beta cells (β-cells) that involves increases in β-cell function and β-cell mass. However, the sustained metabolic stress eventually leads to β-cell failure characterized by severe β-cell dysfunction and progressive loss of β-cell mass. Whereas, β-cell dysfunction is relatively well understood at the mechanistic level, the avenues leading to loss of β-cell mass are less clear with reduced proliferation, dedifferentiation, and apoptosis all potential mechanisms. Butler and colleagues documented increased β-cell apoptosis in pancreas from lean and obese human Type 2 diabetes (T2D) subjects, with no changes in rates of β-cell replication or neogenesis, strongly suggesting a role for apoptosis in β-cell failure. Here, we describe a permissive role for TGF-β/Smad3 in β-cell apoptosis. Human islets undergoing β-cell apoptosis release increased levels of TGF-β1 ligand and phosphorylation levels of TGF-β's chief transcription factor, Smad3, are increased in human T2D islets suggestive of an autocrine role for TGF-β/Smad3 signaling in β-cell apoptosis. Smad3 phosphorylation is similarly increased in diabetic mouse islets undergoing β-cell apoptosis. In mice, β-cell-specific activation of Smad3 promotes apoptosis and loss of β-cell mass in association with β-cell dysfunction, glucose intolerance, and diabetes. In contrast, inactive Smad3 protects from apoptosis and preserves β-cell mass while improving β-cell function and glucose tolerance. At the molecular level, Smad3 ",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4307229478",
+   "doi": "https://doi.org/10.1007/s00125-022-05814-2",
+   "title": "Intra-islet insulin synthesis defects are associated with endoplasmic reticulum stress and loss of beta cell identity in human diabetes",
+   "year": 2022,
+   "cites": 58,
+   "journal": "Diabetologia",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 40,
+   "is_retracted": false,
+   "authors": [
+    "Noemi Brusco",
+    "Guido Sebastiani",
+    "Gianfranco Di Giuseppe",
+    "Giada Licata"
+   ],
+   "abstract": "AIMS/HYPOTHESIS: Endoplasmic reticulum (ER) stress and beta cell dedifferentiation both play leading roles in impaired insulin secretion in overt type 2 diabetes. Whether and how these factors are related in the natural history of the disease remains, however, unclear. METHODS: In this study, we analysed pancreas biopsies from a cohort of metabolically characterised living donors to identify defects in in situ insulin synthesis and intra-islet expression of ER stress and beta cell phenotype markers. RESULTS: We provide evidence that in situ altered insulin processing is closely connected to in vivo worsening of beta cell function. Further, activation of ER stress genes reflects the alteration of insulin processing in situ. Using a combination of 17 different markers, we characterised individual pancreatic islets from normal glucose tolerant, impaired glucose tolerant and type 2 diabetic participants and reconstructed disease progression. CONCLUSIONS/INTERPRETATION: Our study suggests that increased beta cell workload is accompanied by a progressive increase in ER stress with defects in insulin synthesis and loss of beta cell identity.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4200413234",
+   "doi": "https://doi.org/10.3390/ijms23010324",
+   "title": "Lipid-Induced Adaptations of the Pancreatic Beta-Cell to Glucotoxic Conditions Sustain Insulin Secretion",
+   "year": 2021,
+   "cites": 46,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 134,
+   "is_retracted": false,
+   "authors": [
+    "Lucie Oberhauser",
+    "Pierre Maechler"
+   ],
+   "abstract": "Over the last decades, lipotoxicity and glucotoxicity emerged as established mechanisms participating in the pathophysiology of obesity-related type 2 diabetes in general, and in the loss of β-cell function in particular. However, these terms hold various potential biological processes, and it is not clear what precisely they refer to and to what extent they might be clinically relevant. In this review, we discuss the basis and the last advances of research regarding the role of free fatty acids, their metabolic intracellular pathways, and receptor-mediated signaling related to glucose-stimulated insulin secretion, as well as lipid-induced β-cell dysfunction. We also describe the role of chronically elevated glucose, namely, glucotoxicity, which promotes failure and dedifferentiation of the β cell. Glucolipotoxicity combines deleterious effects of exposures to both high glucose and free fatty acids, supposedly provoking synergistic defects on the β cell. Nevertheless, recent studies have highlighted the glycerolipid/free fatty acid cycle as a protective pathway mediating active storage and recruitment of lipids. Finally, we discuss the putative correspondence of the loss of functional β cells in type 2 diabetes with a natural, although accelerated, aging process.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4408084221",
+   "doi": "https://doi.org/10.1038/s41467-025-57241-7",
+   "title": "Molecular glues of the regulatory ChREBP/14-3-3 complex protect beta cells from glucolipotoxicity",
+   "year": 2025,
+   "cites": 39,
+   "journal": "Nature Communications",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 86,
+   "is_retracted": false,
+   "authors": [
+    "Liora S. Katz",
+    "Emira J. Visser",
+    "Kathrin Plitzko",
+    "Marloes A. M. Pennings"
+   ],
+   "abstract": "The Carbohydrate Response Element Binding Protein (ChREBP) is a glucose-responsive transcription factor (TF) with two major splice isoforms (α and β). In chronic hyperglycemia and glucolipotoxicity, ChREBPα-mediated ChREBPβ expression surges, leading to insulin-secreting β-cell dedifferentiation and death. 14-3-3 binding to ChREBPα results in cytoplasmic retention and suppression of transcriptional activity. Thus, small molecule-mediated stabilization of this protein-protein interaction (PPI) may be of therapeutic value. Here, we show that structure-based optimizations of a 'molecular glue' compound led to potent ChREBPα/14-3-3 PPI stabilizers with cellular activity. In primary human β-cells, the most active compound retained ChREBPα in the cytoplasm, and efficiently protected β-cells from glucolipotoxicity while maintaining β-cell identity. This study may thus not only provide the basis for the development of a unique class of compounds for the treatment of Type 2 Diabetes but also showcases an alternative 'molecular glue' approach for achieving small molecule control of notoriously difficult to target TFs.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3197595987",
+   "doi": "https://doi.org/10.3390/ijms22179504",
+   "title": "The Role of the α Cell in the Pathogenesis of Diabetes: A World beyond the Mirror",
+   "year": 2021,
+   "cites": 39,
+   "journal": "International Journal of Molecular Sciences",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 139,
+   "is_retracted": false,
+   "authors": [
+    "María Sofía Martínez",
+    "Alexander Manzano",
+    "Luis Carlos Olivar",
+    "Manuel Nava"
+   ],
+   "abstract": "Type 2 Diabetes Mellitus (T2DM) is one of the most prevalent chronic metabolic disorders, and insulin has been placed at the epicentre of its pathophysiological basis. However, the involvement of impaired alpha (α) cell function has been recognized as playing an essential role in several diseases, since hyperglucagonemia has been evidenced in both Type 1 and T2DM. This phenomenon has been attributed to intra-islet defects, like modifications in pancreatic α cell mass or dysfunction in glucagon's secretion. Emerging evidence has shown that chronic hyperglycaemia provokes changes in the Langerhans' islets cytoarchitecture, including α cell hyperplasia, pancreatic beta (β) cell dedifferentiation into glucagon-positive producing cells, and loss of paracrine and endocrine regulation due to β cell mass loss. Other abnormalities like α cell insulin resistance, sensor machinery dysfunction, or paradoxical ATP-sensitive potassium channels (KATP) opening have also been linked to glucagon hypersecretion. Recent clinical trials in phases 1 or 2 have shown new molecules with glucagon-antagonist properties with considerable effectiveness and acceptable safety profiles. Glucagon-like peptide-1 (GLP-1) agonists and Dipeptidyl Peptidase-4 inhibitors (DPP-4 inhibitors) have been shown to decrease glucagon secretion in T2DM, and their possible therapeutic role in T1DM means they are attractive as an insulin-adjuvant therapy.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

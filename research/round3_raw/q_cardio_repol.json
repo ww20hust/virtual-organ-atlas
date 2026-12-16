@@ -1,0 +1,121 @@
+{
+ "query": "repolarization reserve hERG IKs drug-induced long QT",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4383556496",
+   "doi": "https://doi.org/10.1016/j.bjae.2023.05.004",
+   "title": "Cardiac muscle physiology",
+   "year": 2023,
+   "cites": 15,
+   "journal": "BJA Education",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 32,
+   "is_retracted": false,
+   "authors": [
+    "Peter Szedlak",
+    "Derek S. Steele",
+    "Philip Morgan Hopkins"
+   ],
+   "abstract": "Learning objectivesBy reading this article, you should be able to:•Recall the principal ion channels and currents involved in the cardiac action potential.•Describe the mechanisms underlying excitation-contraction coupling.•Relate the structure of myofilaments to their function in health and disease.•Discuss the metabolic pathways that provide energy for cardiac muscle contraction. Key points•Resting membrane potential arises from ionic concentration gradients across the cell membrane coupled with varying membrane permeability to each ion. Potassium concentration has dominant influence because of its high membrane permeability.•The characteristic shape of the cardiac action potential is a result of distinct sodium, calcium and potassium channels. Genetic variants affecting these channels have been linked to numerous congenital arrhythmia syndromes.•Type 2 ryanodine receptor plays a central role in calcium-induced calcium release and the activation of excitation-contraction coupling.•Abnormalities in cellular calcium handling and myofilament structure have been identified as important underlying mechanisms in cardiomyopathies and heart failure.•An understanding of metabolic remodelling and cellular energetics in heart failure may provide future therapeutic options. By reading this article, you should be able to:•Recall the principal ion channels and currents involved in the cardiac action potential.•Describe the mechanisms underlying excitation-contraction coupling.•Relate the structure of myofilaments to their function in health and disease.•Discuss the metabolic pathways t",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4394869023",
+   "doi": "https://doi.org/10.1093/cvr/cvae074",
+   "title": "Interactions between KCNQ1 and KCNH2 may modulate the long QT type 1 phenotype",
+   "year": 2024,
+   "cites": 3,
+   "journal": "Cardiovascular Research",
+   "source_type": "journal",
+   "type": "editorial",
+   "refs": 10,
+   "is_retracted": false,
+   "authors": [
+    "Katja E. Odening"
+   ],
+   "abstract": "This editorial refers to ‘The electrophysiologic effects of KCNQ1 extend beyond expression of IKs: evidence from genetic and pharmacologic block’, by Y. Wada et al., https://doi.org/10.1093/cvr/cvae042. Long QT syndrome (LQTS) types 1 and 2 are the two major forms of the inherited channelopathy LQTS. Loss-of-function mutations in KCNQ1 (LQT1) or KCNH2 (LQT2) cause a reduction in one of the main cardiac repolarizing currents, IKs (LQT1) or IKr (LQT2), respectively. This prolongs cardiac action potential duration (APD) and consecutively the QT interval in surface ECG, thus predisposing the heart to an increased risk for polymorphic ventricular tachycardia and sudden cardiac death. In LQTS, this ‘genetic’ reduction of one of these major repolarizing currents leads additionally to a reduction in the so called ‘repolarization reserve’—a concept defined as the ability of cardiomyocytes to maintain sufficient/normal repolarization despite K+ channel-blocking effects of drugs by compensation via the non-affected redundant ‘reserve’ outward K+ currents.1,2 While in physiological conditions, this repolarization reserve is sufficient to prevent a major APD prolongation if healthy hearts are exposed to IKr-, IKs-, or IK1-blocking drugs or compounds, this is not the case in LQT1 or LQT2 hearts, in which the aforementioned channel-blocking drugs will cause a major APD/QT prolongation with a high proarrhythmic risk due to the genetically caused reduction of one repolarization K+ current.3–6 To prevent this further increase in the arrhythmogenic risk of LQTS patients, they are recommended ",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4226213665",
+   "doi": "https://doi.org/10.1016/j.ijcha.2022.101001",
+   "title": "Oxytocin exerts harmful cardiac repolarization prolonging effects in drug-induced LQTS",
+   "year": 2022,
+   "cites": 5,
+   "journal": "IJC Heart & Vasculature",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 40,
+   "is_retracted": false,
+   "authors": [
+    "Paul Kreifels",
+    "Ilona Bódi",
+    "Tibor Hornyik",
+    "Gerlind Franke"
+   ],
+   "abstract": "Background: Oxytocin is used therapeutically in psychiatric patients. Many of these also receive anti-depressant or anti-psychotic drugs causing acquired long-QT-syndrome (LQTS) by blocking HERG/IKr. We previously identified an oxytocin-induced QT-prolongation in LQT2 rabbits, indicating potential harmful effects of combined therapy. We thus aimed to analyze the effects of dual therapy with oxytocin and fluoxetine/risperidone on cardiac repolarization. Methods: Effects of risperidone, fluoxetine and oxytocin on QT/QTc, short-term variability (STV) of QT, and APD were assessed in rabbits using in vivo ECG and ex vivo monophasic AP recordings in Langendorff-perfused hearts. Underlying mechanisms were assessed using patch clamp in isolated cardiomyocytes. Results: Oxytocin, fluoxetine and risperidone prolonged QTc and APD in whole hearts. The combination of fluoxetine + oxytocin resulted in further QTc- and APD-prolongation, risperidone + oxytocin tended to increase QTc and APD compared to monotherapy. Temporal QT instability, STVQTc was increased by oxytocin, fluoxetine / fluoxetine + oxytocin and risperidone / risperidone + oxytocin. Similar APD-prolonging effects were confirmed in isolated cardiomyocytes due to differential effects of the compounds on repolarizing ion currents: Oxytocin reduced IKs, fluoxetine and risperidone reduced IKr, resulting in additive effects on IKtotal-tail. In addition, oxytocin reduced IK1, further reducing the repolarization reserve. Conclusion: Oxytocin, risperidone and fluoxetine prolong QTc / APD. Combined treatment further prolongs QTc/APD ",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7250368310",
+   "doi": "https://doi.org/10.1182/blood-2026-5183",
+   "title": "Effect of rapid heart rate acceleration on corrected QT interval prolongation in healthy participants treated with quizartinib",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Blood",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Ritu Joshi",
+    "Kyoin Koo",
+    "Alan Hand",
+    "Emi Kamiyama"
+   ],
+   "abstract": "",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4244980704",
+   "doi": "https://doi.org/10.14232/phd.10811",
+   "title": "Drug-induced and transgenic LQTS rabbit models with reduced repolarization reserve to study proarrhythmic drug effects",
+   "year": 2021,
+   "cites": 0,
+   "journal": "SZTE Repository of Dissertations (University of Szeged)",
+   "source_type": "repository",
+   "type": "dissertation",
+   "refs": 107,
+   "is_retracted": false,
+   "authors": [
+    "Tibor Hornyik"
+   ],
+   "abstract": "Proarrhythmia - the triggering of arrhythmias following drug therapy - is a rare, but potentially lethal side-effect of various drugs, and therefore, a major safety concern during drug development. Most often proarrhythmia is caused by the drugs’ potential to interact with various K+-channels in the heart, leading to a prolongation of cardiac repolarization that is usually observed on the ECG as prolonged QT interval (drug-induced acquired long QT syndrome; aLQTS). Although drug-induced long-QT-related proarrhythmia is most frequently found in patients with impaired cardiac repolarization due to disease-induced structural and/or electrophysiological remodelling of the heart; most cellular, tissue and whole animal model systems used for drug safety screening are based on normal, healthy models. This approach has serious limitations; therefore, novel animal models that mimic the pathophysiological conditions under which drugs display the highest proarrhythmic risk - such as models with impaired cardiac repolarization - would be desirable for proarrhythmia safety testing. The aims of the present study: Drug-induced (HMR-1556 to block IKs) acquired LQTS, and various transgenic (congenital) LQTS rabbit models with impaired cardiac repolarization due to cardio-selective overexpression of loss-of-function mutations of human KCNH2 (HERG-G628S, α-subunit of IKr, loss of IKr, LQT2), KCNE1 (KCNE1-G52R, β-subunit of IKs, decreased IKs, LQT5)[1] or both KCNQ1 and KCNE1 transgenes (LQT2-5) were used to investigate: - the proarrhythmic potential of SZV-270, a novel antiarrhythmic drug can",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 5.5 y",
+    "repository record"
+   ]
+  }
+ ]
+}

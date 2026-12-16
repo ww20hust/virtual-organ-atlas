@@ -1,0 +1,194 @@
+{
+ "query": "cancer stem cells immune evasion",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3034923646",
+   "doi": "https://doi.org/10.1016/j.ccell.2020.04.017",
+   "title": "Targeting FTO Suppresses Cancer Stem Cell Maintenance and Immune Evasion",
+   "year": 2020,
+   "cites": 774,
+   "journal": "Cancer Cell",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 89,
+   "is_retracted": false,
+   "authors": [
+    "Rui Jun Su",
+    "Lei Dong",
+    "Yangchan Li",
+    "Min Gao"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4282015487",
+   "doi": "https://doi.org/10.1172/jci159839",
+   "title": "Hypoxia-inducible factors: cancer progression and clinical translation",
+   "year": 2022,
+   "cites": 687,
+   "journal": "Journal of Clinical Investigation",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 175,
+   "is_retracted": false,
+   "authors": [
+    "Elizabeth E. Wicks",
+    "Gregg L. Semenza"
+   ],
+   "abstract": "Hypoxia-inducible factors (HIFs) are master regulators of oxygen homeostasis that match O2 supply and demand for each of the 50 trillion cells in the adult human body. Cancer cells co-opt this homeostatic system to drive cancer progression. HIFs activate the transcription of thousands of genes that mediate angiogenesis, cancer stem cell specification, cell motility, epithelial-mesenchymal transition, extracellular matrix remodeling, glucose and lipid metabolism, immune evasion, invasion, and metastasis. In this Review, the mechanisms and consequences of HIF activation in cancer cells are presented. The current status and future prospects of small-molecule HIF inhibitors for use as cancer therapeutics are discussed.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3172039897",
+   "doi": "https://doi.org/10.1038/s41568-021-00366-w",
+   "title": "Cancer stem cell–immune cell crosstalk in tumour progression",
+   "year": 2021,
+   "cites": 576,
+   "journal": "Nature reviews. Cancer",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 159,
+   "is_retracted": false,
+   "authors": [
+    "Defne Bayık",
+    "Justin Durla Lathia"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4281707807",
+   "doi": "https://doi.org/10.1186/s13045-022-01292-6",
+   "title": "Hypoxia-inducible factors: master regulators of hypoxic tumor immune escape",
+   "year": 2022,
+   "cites": 557,
+   "journal": "Journal of Hematology & Oncology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 178,
+   "is_retracted": false,
+   "authors": [
+    "Qinghua Wu",
+    "You Li",
+    "Eugenie Nepovimová",
+    "Zbyněk Heger"
+   ],
+   "abstract": "Hypoxia, a common feature of the tumor microenvironment in various types of cancers, weakens cytotoxic T cell function and causes recruitment of regulatory T cells, thereby reducing tumoral immunogenicity. Studies have demonstrated that hypoxia and hypoxia-inducible factors (HIFs) 1 and 2 alpha (HIF1A and HIF2A) are involved in tumor immune escape. Under hypoxia, activation of HIF1A induces a series of signaling events, including through programmed death receptor-1/programmed death ligand-1. Moreover, hypoxia triggers shedding of complex class I chain-associated molecules through nitric oxide signaling impairment to disrupt immune surveillance by natural killer cells. The HIF-1-galactose-3-O-sulfotransferase 1-sulfatide axis enhances tumor immune escape via increased tumor cell-platelet binding. HIF2A upregulates stem cell factor expression to recruit tumor-infiltrating mast cells and increase levels of cytokines interleukin-10 and transforming growth factor-β, resulting in an immunosuppressive tumor microenvironment. Additionally, HIF1A upregulates expression of tumor-associated long noncoding RNAs and suppresses immune cell function, enabling tumor immune escape. Overall, elucidating the underlying mechanisms by which HIFs promote evasion of tumor immune surveillance will allow for targeting HIF in tumor treatment. This review discusses the current knowledge of how hypoxia and HIFs facilitate tumor immune escape, with evidence to date implicating HIF1A as a molecular target in such immune escape. This review provides further insight into the mechanism of tumor immune esca",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4386415224",
+   "doi": "https://doi.org/10.1038/s41419-023-06110-6",
+   "title": "Stromal cells in the tumor microenvironment: accomplices of tumor progression?",
+   "year": 2023,
+   "cites": 543,
+   "journal": "Cell Death and Disease",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 307,
+   "is_retracted": false,
+   "authors": [
+    "Yan Fei Zhao",
+    "Meili Shen",
+    "Liangqiang Wu",
+    "Haiqin Yang"
+   ],
+   "abstract": "The tumor microenvironment (TME) is made up of cells and extracellular matrix (non-cellular component), and cellular components include cancer cells and non-malignant cells such as immune cells and stromal cells. These three types of cells establish complex signals in the body and further influence tumor genesis, development, metastasis and participate in resistance to anti-tumor therapy. It has attracted scholars to study immune cells in TME due to the significant efficacy of immune checkpoint inhibitors (ICI) and chimeric antigen receptor T (CAR-T) in solid tumors and hematologic tumors. After more than 10 years of efforts, the role of immune cells in TME and the strategy of treating tumors based on immune cells have developed rapidly. Moreover, ICI have been recommended by guidelines as first- or second-line treatment strategies in a variety of tumors. At the same time, stromal cells is another major class of cellular components in TME, which also play a very important role in tumor metabolism, growth, metastasis, immune evasion and treatment resistance. Stromal cells can be recruited from neighboring non-cancerous host stromal cells and can also be formed by transdifferentiation from stromal cells to stromal cells or from tumor cells to stromal cells. Moreover, they participate in tumor genesis, development and drug resistance by secreting various factors and exosomes, participating in tumor angiogenesis and tumor metabolism, regulating the immune response in TME and extracellular matrix. However, with the deepening understanding of stromal cells, people found that stro",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3045467613",
+   "doi": "https://doi.org/10.7150/thno.41648",
+   "title": "Stem cell programs in cancer initiation, progression, and therapy resistance",
+   "year": 2020,
+   "cites": 527,
+   "journal": "Theranostics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 346,
+   "is_retracted": false,
+   "authors": [
+    "Tianzhi Huang",
+    "Xiao Song",
+    "Dandan Xu",
+    "Deanna Marie Tiek"
+   ],
+   "abstract": "Over the past few decades, substantial evidence has convincingly revealed the existence of cancer stem cells (CSCs) as a minor subpopulation in cancers, contributing to an aberrantly high degree of cellular heterogeneity within the tumor. CSCs are functionally defined by their abilities of self-renewal and differentiation, often in response to cues from their microenvironment. Biological phenotypes of CSCs are regulated by the integrated transcriptional, post-transcriptional, metabolic, and epigenetic regulatory networks. CSCs contribute to tumor progression, therapeutic resistance, and disease recurrence through their sustained proliferation, invasion into normal tissue, promotion of angiogenesis, evasion of the immune system, and resistance to conventional anticancer therapies. Therefore, elucidation of the molecular mechanisms that drive cancer stem cell maintenance, plasticity, and therapeutic resistance will enhance our ability to improve the effectiveness of targeted therapies for CSCs. In this review, we highlight the key features and mechanisms that regulate CSC function in tumor initiation, progression, and therapy resistance. We discuss factors for CSC therapeutic resistance, such as quiescence, induction of epithelial-to-mesenchymal transition (EMT), and resistance to DNA damage-induced cell death. We evaluate therapeutic approaches for eliminating therapy-resistant CSC subpopulations, including anticancer drugs that target key CSC signaling pathways and cell surface markers, viral therapies, the awakening of quiescent CSCs, and immunotherapy. We also assess the ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4377820759",
+   "doi": "https://doi.org/10.1038/s41571-023-00774-x",
+   "title": "The roles and implications of RNA m6A modification in cancer",
+   "year": 2023,
+   "cites": 419,
+   "journal": "Nature Reviews Clinical Oncology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 265,
+   "is_retracted": false,
+   "authors": [
+    "Xiaolan Deng",
+    "Ying Qing",
+    "David A. Horne",
+    "Huilin Huang"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4311437317",
+   "doi": "https://doi.org/10.1038/s41586-022-05496-1",
+   "title": "Ovarian cancer mutational processes drive site-specific immune evasion",
+   "year": 2022,
+   "cites": 381,
+   "journal": "Nature",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 79,
+   "is_retracted": false,
+   "authors": [
+    "Ignacio Vázquez-Garćıa",
+    "Florian Uhlitz",
+    "Nicholas Ceglia",
+    "Jamie L. Lim"
+   ],
+   "abstract": "High-grade serous ovarian cancer (HGSOC) is an archetypal cancer of genomic instability1-4 patterned by distinct mutational processes5,6, tumour heterogeneity7-9 and intraperitoneal spread7,8,10. Immunotherapies have had limited efficacy in HGSOC11-13, highlighting an unmet need to assess how mutational processes and the anatomical sites of tumour foci determine the immunological states of the tumour microenvironment. Here we carried out an integrative analysis of whole-genome sequencing, single-cell RNA sequencing, digital histopathology and multiplexed immunofluorescence of 160 tumour sites from 42 treatment-naive patients with HGSOC. Homologous recombination-deficient HRD-Dup (BRCA1 mutant-like) and HRD-Del (BRCA2 mutant-like) tumours harboured inflammatory signalling and ongoing immunoediting, reflected in loss of HLA diversity and tumour infiltration with highly differentiated dysfunctional CD8+ T cells. By contrast, foldback-inversion-bearing tumours exhibited elevated immunosuppressive TGFβ signalling and immune exclusion, with predominantly naive/stem-like and memory T cells. Phenotypic state associations were specific to anatomical sites, highlighting compositional, topological and functional differences between adnexal tumours and distal peritoneal foci. Our findings implicate anatomical sites and mutational processes as determinants of evolutionary phenotypic divergence and immune resistance mechanisms in HGSOC. Our study provides a multi-omic cellular phenotype data substrate from which to develop and interpret future personalized immunotherapeutic approaches an",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

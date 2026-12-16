@@ -1,0 +1,199 @@
+{
+ "query": "symbolic regression scientific discovery equation",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4396570446",
+   "doi": "https://doi.org/10.48550/arxiv.2404.18400",
+   "title": "LLM-SR: Scientific Equation Discovery via Programming with Large Language Models",
+   "year": 2025,
+   "cites": 365,
+   "journal": "International Conference on Learning Representations",
+   "source_type": "conference",
+   "type": "conference-paper",
+   "refs": 47,
+   "is_retracted": false,
+   "authors": [
+    "Parshin Shojaee",
+    "Kazem Meidani",
+    "Shashank Gupta",
+    "Amir Barati Farimani"
+   ],
+   "abstract": "Mathematical equations have been unreasonably effective in describing complex natural phenomena across various scientific disciplines. However, discovering such insightful equations from data presents significant challenges due to the necessity of navigating extremely large combinatorial hypothesis spaces. Current methods of equation discovery, commonly known as symbolic regression techniques, largely focus on extracting equations from data alone, often neglecting the domain-specific prior knowledge that scientists typically depend on. They also employ limited representations such as expression trees, constraining the search space and expressiveness of equations. To bridge this gap, we introduce LLM-SR, a novel approach that leverages the extensive scientific knowledge and robust code generation capabilities of Large Language Models (LLMs) to discover scientific equations from data. Specifically, LLM-SR treats equations as programs with mathematical operators and combines LLMs' scientific priors with evolutionary search over equation programs. The LLM iteratively proposes new equation skeleton hypotheses, drawing from its domain knowledge, which are then optimized against data to estimate parameters. We evaluate LLM-SR on four benchmark problems across diverse scientific domains (e.g., physics, biology), which we carefully designed to simulate the discovery process and prevent LLM recitation. Our results demonstrate that LLM-SR discovers physically accurate equations that significantly outperform state-of-the-art symbolic regression baselines, particularly in out-of-domain ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W2996029397",
+   "doi": "https://doi.org/10.1109/tnnls.2020.3017010",
+   "title": "Integration of Neural Network-Based Symbolic Regression in Deep Learning for Scientific Discovery",
+   "year": 2020,
+   "cites": 327,
+   "journal": "IEEE Transactions on Neural Networks and Learning Systems",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 26,
+   "is_retracted": false,
+   "authors": [
+    "Samuel Kim",
+    "Peter Y. Lu",
+    "Srijon Mukherjee",
+    "Michael Gilbert"
+   ],
+   "abstract": "Symbolic regression is a powerful technique to discover analytic equations that describe data, which can lead to explainable models and the ability to predict unseen data. In contrast, neural networks have achieved amazing levels of accuracy on image recognition and natural language processing tasks, but they are often seen as black-box models that are difficult to interpret and typically extrapolate poorly. In this article, we use a neural network-based architecture for symbolic regression called the equation learner (EQL) network and integrate it with other deep learning architectures such that the whole system can be trained end-to-end through backpropagation. To demonstrate the power of such systems, we study their performance on several substantially different tasks. First, we show that the neural network can perform symbolic regression and learn the form of several functions. Next, we present an MNIST arithmetic task where a convolutional network extracts the digits. Finally, we demonstrate the prediction of dynamical systems where an unknown parameter is extracted through an encoder. We find that the EQL-based architecture can extrapolate quite well outside of the training data set compared with a standard neural network-based architecture, paving the way for deep learning to be applied in scientific exploration and discovery.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4392620300",
+   "doi": "https://doi.org/10.1016/j.jcp.2024.112918",
+   "title": "Correcting model misspecification in physics-informed neural networks (PINNs)",
+   "year": 2024,
+   "cites": 123,
+   "journal": "Journal of Computational Physics",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 50,
+   "is_retracted": false,
+   "authors": [
+    "Zongren Zou",
+    "Xuhui Meng",
+    "George Em Karniadakis"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4392716565",
+   "doi": "https://doi.org/10.1371/journal.pcbi.1011916",
+   "title": "AI-Aristotle: A physics-informed framework for systems biology gray-box identification",
+   "year": 2024,
+   "cites": 105,
+   "journal": "PLoS Computational Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 67,
+   "is_retracted": false,
+   "authors": [
+    "Nazanin Ahmadi Daryakenari",
+    "Mario De Florio",
+    "Khemraj Shukla",
+    "George Em Karniadakis"
+   ],
+   "abstract": "Discovering mathematical equations that govern physical and biological systems from observed data is a fundamental challenge in scientific research. We present a new physics-informed framework for parameter estimation and missing physics identification (gray-box) in the field of Systems Biology. The proposed framework-named AI-Aristotle-combines the eXtreme Theory of Functional Connections (X-TFC) domain-decomposition and Physics-Informed Neural Networks (PINNs) with symbolic regression (SR) techniques for parameter discovery and gray-box identification. We test the accuracy, speed, flexibility, and robustness of AI-Aristotle based on two benchmark problems in Systems Biology: a pharmacokinetics drug absorption model and an ultradian endocrine model for glucose-insulin interactions. We compare the two machine learning methods (X-TFC and PINNs), and moreover, we employ two different symbolic regression techniques to cross-verify our results. To test the performance of AI-Aristotle, we use sparse synthetic data perturbed by uniformly distributed noise. More broadly, our work provides insights into the accuracy, cost, scalability, and robustness of integrating neural networks with symbolic regressors, offering a comprehensive guide for researchers tackling gray-box identification challenges in complex dynamical systems in biomedicine and beyond.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3157497780",
+   "doi": "https://doi.org/10.1016/j.knosys.2021.107077",
+   "title": "Probabilistic grammars for equation discovery",
+   "year": 2021,
+   "cites": 81,
+   "journal": "Knowledge-Based Systems",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 30,
+   "is_retracted": false,
+   "authors": [
+    "Jure Brence",
+    "Ljupčo Todorovski",
+    "Sašo Džeroski"
+   ],
+   "abstract": "Equation discovery, also known as symbolic regression, is a type of automated modeling that discovers scientific laws, expressed in the form of equations, from observed data and expert knowledge. Deterministic grammars, such as context-free grammars, have been used to limit the search spaces in equation discovery by providing hard constraints that specify which equations to consider and which not. In this paper, we propose the use of probabilistic context-free grammars in equation discovery. Such grammars encode soft constraints, specifying a prior probability distribution on the space of possible equations. We show that probabilistic grammars can be used to elegantly and flexibly formulate the parsimony principle, that favors simpler equations, through probabilities attached to the rules in the grammars. We demonstrate that the use of probabilistic, rather than deterministic grammars, in the context of a Monte-Carlo algorithm for grammar-based equation discovery, leads to more efficient equation discovery. Finally, by specifying prior probability distributions over equation spaces, the foundations are laid for Bayesian approaches to equation discovery.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3166835815",
+   "doi": "https://doi.org/10.48550/arxiv.2106.06427",
+   "title": "Neural Symbolic Regression that Scales",
+   "year": 2021,
+   "cites": 376,
+   "journal": "arXiv",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 27,
+   "is_retracted": false,
+   "authors": [
+    "Luca Biggio",
+    "Tommaso Bendinelli",
+    "Alexander Neitz",
+    "Aurélien Lucchi"
+   ],
+   "abstract": "Symbolic equations are at the core of scientific discovery. The task of discovering the underlying equation from a set of input-output pairs is called symbolic regression. Traditionally, symbolic regression methods use hand-designed strategies that do not improve with experience. In this paper, we introduce the first symbolic regression method that leverages large scale pre-training. We procedurally generate an unbounded set of equations, and simultaneously pre-train a Transformer to predict the symbolic equation from a corresponding set of input-output-pairs. At test time, we query the model on a new set of points and use its output to guide the search for the equation. We show empirically that this approach can re-discover a set of well-known physical equations, and that it improves over time with more data and compute.",
+   "quality": "preprint-established",
+   "quality_reasons": [
+    "preprint",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3155332845",
+   "doi": "https://doi.org/10.48550/arxiv.2104.05417",
+   "title": "An Approach to Symbolic Regression Using Feyn",
+   "year": 2021,
+   "cites": 95,
+   "journal": "arXiv",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 13,
+   "is_retracted": false,
+   "authors": [
+    "Kevin René Broløs",
+    "Meera Vieira Machado",
+    "Chris Cave",
+    "Jaan Kasak"
+   ],
+   "abstract": "In this article we introduce the supervised machine learning tool called Feyn. The simulation engine that powers this tool is called the QLattice. The QLattice is a supervised machine learning tool inspired by Richard Feynman's path integral formulation, that explores many potential models that solves a given problem. It formulates these models as graphs that can be interpreted as mathematical equations, allowing the user to completely decide on the trade-off between interpretability, complexity and model performance. We touch briefly upon the inner workings of the QLattice, and show how to apply the python package, Feyn, to scientific problems. We show how it differs from traditional machine learning approaches, what it has in common with them, as well as some of its commonalities with symbolic regression. We describe the benefits of this approach as opposed to black box models. To illustrate this, we go through an investigative workflow using a basic data set and show how the QLattice can help you reason about the relationships between your features and do data discovery.",
+   "quality": "preprint-established",
+   "quality_reasons": [
+    "preprint",
+    "repository record"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4283323903",
+   "doi": "https://doi.org/10.48550/arxiv.2206.10540",
+   "title": "Rethinking Symbolic Regression Datasets and Benchmarks for Scientific Discovery",
+   "year": 2022,
+   "cites": 83,
+   "journal": "arXiv",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 43,
+   "is_retracted": false,
+   "authors": [
+    "Yoshitomo Matsubara",
+    "Naoya Chiba",
+    "Ryo Igarashi",
+    "Yoshitaka Ushiku"
+   ],
+   "abstract": "This paper revisits datasets and evaluation criteria for Symbolic Regression (SR), specifically focused on its potential for scientific discovery. Focused on a set of formulas used in the existing datasets based on Feynman Lectures on Physics, we recreate 120 datasets to discuss the performance of symbolic regression for scientific discovery (SRSD). For each of the 120 SRSD datasets, we carefully review the properties of the formula and its variables to design reasonably realistic sampling ranges of values so that our new SRSD datasets can be used for evaluating the potential of SRSD such as whether or not an SR method can (re)discover physical laws from such datasets. We also create another 120 datasets that contain dummy variables to examine whether SR methods can choose necessary variables only. Besides, we propose to use normalized edit distances (NED) between a predicted equation and the true equation trees for addressing a critical issue that existing SR metrics are either binary or errors between the target values and an SR model's predicted values for a given input. We conduct benchmark experiments on our new SRSD datasets using various representative SR methods. The experimental results show that we provide a more realistic performance evaluation, and our user study shows that the NED correlates with human judges significantly more than an existing SR metric. We publish repositories of our code and 240 SRSD datasets.",
+   "quality": "preprint-established",
+   "quality_reasons": [
+    "preprint",
+    "repository record"
+   ]
+  }
+ ]
+}

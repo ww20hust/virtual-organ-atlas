@@ -1,0 +1,54 @@
+{
+ "query": "neural stem cell Notch Hes1 astrogliogenesis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4319728483",
+   "doi": "https://doi.org/10.1016/j.stemcr.2023.01.005",
+   "title": "Excitotoxic glutamate levels drive spinal cord ependymal stem cell proliferation and fate specification through CP-AMPAR signaling",
+   "year": 2023,
+   "cites": 28,
+   "journal": "Stem Cell Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 57,
+   "is_retracted": false,
+   "authors": [
+    "Laureen D. Hachem",
+    "James Hong",
+    "Alexander A. Velumian",
+    "Andrea J. Mothe"
+   ],
+   "abstract": "The adult spinal cord contains a population of ependymal-derived neural stem/progenitor cells (epNSPCs) that are normally quiescent, but are activated to proliferate, differentiate, and migrate after spinal cord injury. The mechanisms that regulate their response to injury cues, however, remain unknown. Here, we demonstrate that excitotoxic levels of glutamate promote the proliferation and astrocytic fate specification of adult spinal cord epNSPCs. We show that glutamate-mediated calcium influx through calcium-permeable alpha-amino-3-hydroxy-5-methyl-4-isoxazole propionic acid (AMPA) receptors (CP-AMPARs) in concert with Notch signaling increases the proliferation of epNSPCs via pCREB, and induces astrocytic differentiation through Hes1 upregulation. Furthermore, the in vivo targeting of this pathway via positive modulation of AMPARs after spinal cord injury enhances epNSPC proliferation, astrogliogenesis, neurotrophic factor production and increases neuronal survival. Our study uncovers an important mechanism by which CP-AMPARs regulate the growth and phenotype of epNSPCs, which can be targeted therapeutically to harness the regenerative potential of these cells after injury.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4386041918",
+   "doi": "https://doi.org/10.1016/j.spinee.2023.06.144",
+   "title": "Harnessing the endogenous regenerative potential of the injured spinal cord",
+   "year": 2023,
+   "cites": 0,
+   "journal": "The Spine Journal",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Laureen D. Hachem",
+    "James Hong",
+    "Alexander A. Velumian",
+    "Andrea J. Mothe"
+   ],
+   "abstract": "",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "0 citations after 3.5 y"
+   ]
+  }
+ ]
+}

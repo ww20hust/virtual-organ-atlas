@@ -9,20 +9,20 @@
   "n_test": 360
  },
  "evolved": {
-  "score": 0.8493699309552459,
-  "r2": 0.8493699309552459,
-  "rmse": 0.5802275765430774,
-  "mae": 0.434367995440119,
-  "n_genes": 7,
-  "origin": "gen41:verifier_sweep:meal_window x vldl_max"
+  "score": 0.874706715010294,
+  "r2": 0.874706715010294,
+  "rmse": 0.5291836604873856,
+  "mae": 0.3642056010709484,
+  "n_genes": 10,
+  "origin": "gen9:verifier_sweep:ffa_base x vldl_max"
  },
  "gate": {
-  "delta_mean": 0.08255643949304356,
-  "delta_median": 0.02132623477420198,
-  "ci_low": 0.04496341172586674,
-  "ci_high": 0.12351626680295845,
+  "delta_mean": 0.13918513354726783,
+  "delta_median": 0.0619456155155174,
+  "ci_low": 0.08470572521830225,
+  "ci_high": 0.19147814264971347,
   "p_one_sided": 0.0,
-  "frac_improved": 0.5972222222222222,
+  "frac_improved": 0.6472222222222223,
   "significant": true,
   "n": 360
  },
@@ -30,17 +30,20 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.894941924672833,
+  "leakage_delta": -0.8738304618483461,
   "leakage_flag": false
  },
  "active_interactions": [
   "n_meals x meal_size",
+  "n_meals x meal_window",
   "n_meals x cpt1_max",
-  "meal_window x vldl_max",
+  "ffa_base x vldl_max",
   "HFHS triple load (meals x load x FFA)",
-  "hyperinsulinaemic SREBP-1c drive (insulin x sens x SREBP)",
+  "unrestrained lipolysis in insulin resistance",
   "square[ffa_base]",
-  "square[meal_size]"
+  "square[meal_size]",
+  "square[n_meals] (meal-frequency curvature)",
+  "meal frequency x lipolysis (n_meals x ATGL)"
  ],
  "training": {
   "train": 660,

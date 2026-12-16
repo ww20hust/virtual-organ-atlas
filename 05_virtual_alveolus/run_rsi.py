@@ -176,6 +176,25 @@ def twin_spec():
         "k_tgf_myo x ecm_deposit",
         "injury_dur x ecm_deposit",
         "k_epi_regen x tgf_clear (resolution synergy)",
+        # --- round 3 (literature: AT2 senescence / regenerative failure, TGF-beta -> myofibroblast
+        # mechanotransduction, MMP/TIMP cross-linked ECM, multi-scale fibrosis models) ---
+        # Residual diagnosis on the calibration pool: the twin misses the SHARP bistable switch
+        # (the low-collagen attractor is over-predicted, the fibrotic attractor under-predicted) and
+        # error correlates with ECP deposit x MMP inhibition and injury-duration x clearance.
+        "bistable switch: tanh[log(loop gain / damping) - 0.5]",
+        "bistable switch, upper threshold: tanh[log(loop gain / damping) - 1.2]",
+        "injury-dose x loop gain (dose x autocrine x TGF->Myo)",
+        "TGF production : (clearance x apoptosis) ratio",
+        "ECM deposit x MMP inhibition (cross-linked collagen)",
+        "injury duration x TGF clearance failure (dur x (1 - clr))",
+        "myo apoptosis failure x autocrine activation",
+        "senescence x regeneration failure (sen x (1 - regen))",
+        "myofibroblast persistence (k_tgf_myo x (1 - apop))",
+        "stiffness loop gain x MMP inhibition",
+        "TGF drive x MMP inhibition",
+        "square[injury] (injury nonlinearity)",
+        "injury x square[dose]",
+        "early vs late injury duration hinge[dur > 1 d] x autocrine",
     ]
 
     def base_fn(X):
@@ -231,6 +250,24 @@ def twin_spec():
             dur * dep,
             regen * clr,
         ]
+        # ---- round-3 candidates ----
+        lg = np.log(loop / damping + 1e-9)
+        cols += [
+            np.tanh(lg - 0.5),
+            np.tanh(lg - 1.2),
+            dose * lat * k_myo,
+            prod / (clr * apop + 1e-9),
+            dep * mmp,
+            dur * (1.0 - clr),
+            np.maximum(0.0, 0.3 - apop) * lat,
+            sen * (1.0 - regen),
+            k_myo * (1.0 - apop),
+            np.log(stiff_loop * mmp + 1e-9),
+            np.log((epi_drive + sen_drive) * mmp + 1e-9),
+            inj ** 2,
+            inj * dose ** 2,
+            np.maximum(0.0, dur - 1.0) * lat,
+        ]
         return np.stack(cols, axis=1)
 
     return TwinSpec(
@@ -239,7 +276,7 @@ def twin_spec():
         base_sign=sign, task="regression", prior_w=sign, prior_b=0.0, max_active_genes=8,
         raw_feature_names=DIM,
         notes="Bistable 4-variable ODE circuit (injured epithelium, TGF-β, myofibroblasts, collagen) with stiffness and autocrine feedback. "
-              "Hypothesis space v2 adds loop-gain, damping and cumulative-dose terms.",
+              "Hypothesis space v3 adds loop-gain, damping, cumulative-dose and bistable-switch terms.",
     )
 
 def main(quick=False):
@@ -270,8 +307,8 @@ def main(quick=False):
     cfg = RSIConfig(generations=120, candidates_per_gen=28, bootstrap_ensemble=40, permutation_probe=120,
                     seed=20261219, verbose=True, init_genome=(th0, genes0), complexity_penalty=0.003,
                     reheat_every=40, residual_scan_prob=0.35, crossover_prob=0.06, swap_prob=0.06,
-                    milestone_gain=0.01, cv_folds=5, beam_width=3,
-                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1)
+                    milestone_gain=0.01, cv_folds=5, cv_repeats=2, beam_width=3,
+                    ridge_grid=(1e-3, 1e-2, 1e-1, 1.0), verify_scan_every=1, conformal_level=0.90)
     res, best, (th0, g0), th_boot = evolve(twin, data, cfg, out_dir=out_dir)
     print("\n== Alveolar niche RSI ==")
     print("tier:", res["tier"], "| baseline R2:", round(res["baseline"]["r2"], 4), "-> evolved R2:", round(res["evolved"]["r2"], 4),

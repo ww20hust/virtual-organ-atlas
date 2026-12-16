@@ -1,0 +1,195 @@
+{
+ "query": "Wnt signaling neural progenitor proliferation neurogenesis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3006053188",
+   "doi": "https://doi.org/10.1111/acel.13101",
+   "title": "Parkinson's disease, aging and adult neurogenesis: Wnt/β‐catenin signalling as the key to unlock the mystery of endogenous brain repair",
+   "year": 2020,
+   "cites": 197,
+   "journal": "Aging Cell",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 359,
+   "is_retracted": false,
+   "authors": [
+    "Bianca Marchetti",
+    "Cataldo Tirolo",
+    "Francesca L’Episcopo",
+    "Salvatore Caniglia"
+   ],
+   "abstract": "A common hallmark of age-dependent neurodegenerative diseases is an impairment of adult neurogenesis. Wingless-type mouse mammary tumor virus integration site (Wnt)/β-catenin (WβC) signalling is a vital pathway for dopaminergic (DAergic) neurogenesis and an essential signalling system during embryonic development and aging, the most critical risk factor for Parkinson's disease (PD). To date, there is no known cause or cure for PD. Here we focus on the potential to reawaken the impaired neurogenic niches to rejuvenate and repair the aged PD brain. Specifically, we highlight WβC-signalling in the plasticity of the subventricular zone (SVZ), the largest germinal region in the mature brain innervated by nigrostriatal DAergic terminals, and the mesencephalic aqueduct-periventricular region (Aq-PVR) Wnt-sensitive niche, which is in proximity to the SNpc and harbors neural stem progenitor cells (NSCs) with DAergic potential. The hallmark of the WβC pathway is the cytosolic accumulation of β-catenin, which enters the nucleus and associates with T cell factor/lymphoid enhancer binding factor (TCF/LEF) transcription factors, leading to the transcription of Wnt target genes. Here, we underscore the dynamic interplay between DAergic innervation and astroglial-derived factors regulating WβC-dependent transcription of key genes orchestrating NSC proliferation, survival, migration and differentiation. Aging, inflammation and oxidative stress synergize with neurotoxin exposure in \"turning off\" the WβC neurogenic switch via down-regulation of the nuclear factor erythroid-2-related factor 2/",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3193626713",
+   "doi": "https://doi.org/10.1038/s41380-021-01243-6",
+   "title": "Cortical organoids model early brain development disrupted by 16p11.2 copy number variants in autism",
+   "year": 2021,
+   "cites": 141,
+   "journal": "Molecular Psychiatry",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 126,
+   "is_retracted": false,
+   "authors": [
+    "Jorge Urresti",
+    "Pan Zhang",
+    "Patricia Morán Losada",
+    "Nam‐Kyung Yu"
+   ],
+   "abstract": "Reciprocal deletion and duplication of the 16p11.2 region is the most common copy number variation (CNV) associated with autism spectrum disorders. We generated cortical organoids from skin fibroblasts of patients with 16p11.2 CNV to investigate impacted neurodevelopmental processes. We show that organoid size recapitulates macrocephaly and microcephaly phenotypes observed in the patients with 16p11.2 deletions and duplications. The CNV dosage affects neuronal maturation, proliferation, and synapse number, in addition to its effect on organoid size. We demonstrate that 16p11.2 CNV alters the ratio of neurons to neural progenitors in organoids during early neurogenesis, with a significant excess of neurons and depletion of neural progenitors observed in deletions. Transcriptomic and proteomic profiling revealed multiple pathways dysregulated by the 16p11.2 CNV, including neuron migration, actin cytoskeleton, ion channel activity, synaptic-related functions, and Wnt signaling. The level of the active form of small GTPase RhoA was increased in both, deletions and duplications. Inhibition of RhoA activity rescued migration deficits, but not neurite outgrowth. This study provides insights into potential neurobiological mechanisms behind the 16p11.2 CNV during neocortical development.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4214871076",
+   "doi": "https://doi.org/10.1016/j.jare.2022.02.015",
+   "title": "A natural carotenoid crocin exerts antidepressant action by promoting adult hippocampal neurogenesis through Wnt/β-catenin signaling",
+   "year": 2022,
+   "cites": 92,
+   "journal": "Journal of Advanced Research",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 54,
+   "is_retracted": false,
+   "authors": [
+    "Weiwei Tao",
+    "Jie Ruan",
+    "Ruyan Wu",
+    "Min Zhao"
+   ],
+   "abstract": "INTRODUCTION: Adult hippocampal neurogenesis (AHN) is acknowledged to play a critical role in depression. Emerging evidence suggests that the Wnt/β-catenin pathway can modulate hippocampal neurogenesis. Crocin, a natural carotenoid, possesses antidepressant property. Yet, how it affects neurogenesis and exerts antidepressant response remains unknown. OBJECTIVE: To explore the role of AHN and Wnt/β-catenin in the antidepressant action of crocin. METHODS: Depressive-related behaviors, including sucrose preference test (SPT), tail suspension test (TST), forced swimming test (FST), and sexual behaviors were performed following crocin treatment. Neurogenesis was characterized via immunohistochemistry, immunofluorescence, Golgi staining and electrophysiology approach. Wnt/β-catenin signaling was examined with western blot analysis. The role of AHN Wnt/β-catenin cascade in crocin's antidepressant response was assessed by conditional removal of glial fibrillary acidic protein (GFAP)-expressing newborn neural cells, temozolomide administration, microinfusion of Dkk1 or viral-mediated shRNA of Wnt3a. RESULTS: Crocin decreased the immobility duration in TST and FST without impairing the performance in sexual behaviors. Crocin boosted the proliferation and differentiation of progenitors, and promoted dendritic maturation and functional integration of hippocampal newborn neurons. Conditional removal of GFAP-expressing neural cells or temozolomide administration impaired the antidepressant response of crocin. Additionally, Wnt/β-catenin signaling was promoted following crocin treatment. ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3164128728",
+   "doi": "https://doi.org/10.1126/sciadv.abg3777",
+   "title": "Control of neurogenic competence in mammalian hypothalamic tanycytes",
+   "year": 2021,
+   "cites": 66,
+   "journal": "Science Advances",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 91,
+   "is_retracted": false,
+   "authors": [
+    "Sooyeon Yoo",
+    "Juhyun Kim",
+    "Pin Lyu",
+    "Thanh V. Hoang"
+   ],
+   "abstract": "Hypothalamic tanycytes, radial glial cells that share many features with neuronal progenitors, can generate small numbers of neurons in the postnatal hypothalamus, but the identity of these neurons and the molecular mechanisms that control tanycyte-derived neurogenesis are unknown. In this study, we show that tanycyte-specific disruption of the NFI family of transcription factors (Nfia/b/x) robustly stimulates tanycyte proliferation and tanycyte-derived neurogenesis. Single-cell RNA sequencing (scRNA-seq) and single-cell assay for transposase-accessible chromatin sequencing (scATAC-seq) analysis reveals that NFI (nuclear factor I) factors repress Sonic hedgehog (Shh) and Wnt signaling in tanycytes and modulation of these pathways blocks proliferation and tanycyte-derived neurogenesis in Nfia/b/x-deficient mice. Nfia/b/x-deficient tanycytes give rise to multiple mediobasal hypothalamic neuronal subtypes that can mature, fire action potentials, receive synaptic inputs, and selectively respond to changes in internal states. These findings identify molecular mechanisms that control tanycyte-derived neurogenesis, which can potentially be targeted to selectively remodel the hypothalamic neural circuitry that controls homeostatic physiological processes.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3036565587",
+   "doi": "https://doi.org/10.1016/j.celrep.2020.107805",
+   "title": "Single-Cell Profiling and SCOPE-Seq Reveal Lineage Dynamics of Adult Ventricular-Subventricular Zone Neurogenesis and NOTUM as a Key Regulator",
+   "year": 2020,
+   "cites": 64,
+   "journal": "Cell Reports",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 76,
+   "is_retracted": false,
+   "authors": [
+    "Doğukan Mizrak",
+    "Nermin Sumru Bayin",
+    "Jinzhou Yuan",
+    "Zhouzerui Liu"
+   ],
+   "abstract": "In the adult ventricular-subventricular zone (V-SVZ), neural stem cells (NSCs) generate new olfactory bulb (OB) neurons and glia throughout life. To map adult neuronal lineage progression, we profiled >56,000 V-SVZ and OB cells by single-cell RNA sequencing (scRNA-seq). Our analyses reveal the molecular diversity of OB neurons, including fate-mapped neurons, lineage progression dynamics, and an NSC intermediate enriched for Notum, which encodes a secreted WNT antagonist. SCOPE-seq technology, which links live-cell imaging with scRNA-seq, uncovers cell-size transitions during NSC differentiation and preferential NOTUM binding to proliferating neuronal precursors. Consistently, application of NOTUM protein in slice cultures and pharmacological inhibition of NOTUM in slice cultures and in vivo demonstrated that NOTUM negatively regulates V-SVZ proliferation. Timely, context-dependent neurogenesis demands adaptive signaling among neighboring progenitors. Our findings highlight a critical regulatory state during NSC activation marked by NOTUM, which attenuates WNT-stimulated proliferation in NSC progeny.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3045497066",
+   "doi": "https://doi.org/10.1073/pnas.1918883117",
+   "title": "Single-cell RNA-seq analysis revealed long-lasting adverse effects of tamoxifen on neurogenesis in prenatal and adult brains",
+   "year": 2020,
+   "cites": 54,
+   "journal": "Proceedings of the National Academy of Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 78,
+   "is_retracted": false,
+   "authors": [
+    "Chia-Ming Jimmy Lee",
+    "Liqiang Zhou",
+    "Jiping Liu",
+    "Jiayu Shi"
+   ],
+   "abstract": "The CreER/LoxP system is widely accepted to track neural lineages and study gene functions upon tamoxifen (TAM) administration. We have observed that prenatal TAM treatment caused high rates of delayed delivery and fetal mortality. This substance could produce undesired results, leading to data misinterpretation. Here, we report that administration of TAM during early stages of cortical neurogenesis promoted precocious neural differentiation, while it inhibited neural progenitor cell (NPC) proliferation. The TAM-induced inhibition of NPC proliferation led to deficits in cortical neurogenesis, dendritic morphogenesis, synaptic formation, and cortical patterning in neonatal and postnatal offspring. Mechanistically, by employing single-cell RNA-sequencing (scRNA-seq) analysis combined with in vivo and in vitro assays, we show TAM could exert these drastic effects mainly through dysregulating the Wnt-Dmrta2 signaling pathway. In adult mice, administration of TAM significantly attenuated NPC proliferation in both the subventricular zone and the dentate gyrus. This study revealed the cellular and molecular mechanisms for the adverse effects of TAM on corticogenesis, suggesting that care must be taken when using the TAM-induced CreER/LoxP system for neural lineage tracing and genetic manipulation studies in both embryonic and adult brains.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3046614749",
+   "doi": "https://doi.org/10.1016/j.redox.2020.101664",
+   "title": "Nrf2/Wnt resilience orchestrates rejuvenation of glia-neuron dialogue in Parkinson's disease",
+   "year": 2020,
+   "cites": 52,
+   "journal": "Redox Biology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 368,
+   "is_retracted": false,
+   "authors": [
+    "Bianca Marchetti"
+   ],
+   "abstract": "Oxidative stress and inflammation have long been recognized to contribute to Parkinson's disease (PD), a common movement disorder characterized by the selective loss of midbrain dopaminergic neurons (mDAn) of the substantia nigra pars compacta (SNpc). The causes and mechanisms still remain elusive, but a complex interplay between several genes and a number of interconnected environmental factors, are chiefly involved in mDAn demise, as they intersect the key cellular functions affected in PD, such as the inflammatory response, mitochondrial, lysosomal, proteosomal and autophagic functions. Nuclear factor erythroid 2 -like 2 (NFE2L2/Nrf2), the master regulator of cellular defense against oxidative stress and inflammation, and Wingless (Wnt)/β-catenin signaling cascade, a vital pathway for mDAn neurogenesis and neuroprotection, emerge as critical intertwinned actors in mDAn physiopathology, as a decline of an Nrf2/Wnt/β-catenin prosurvival axis with age underlying PD mutations and a variety of noxious environmental exposures drive PD neurodegeneration. Unexpectedly, astrocytes, the so-called \"star-shaped\" cells, harbouring an arsenal of \"beneficial\" and \"harmful\" molecules represent the turning point in the physiopathological and therapeutical scenario of PD. Fascinatingly, \"astrocyte's fil rouge\" brings back to Nrf2/Wnt resilience, as boosting the Nrf2/Wnt resilience program rejuvenates astrocytes, in turn (i) mitigating nigrostriatal degeneration of aged mice, (ii) reactivating neural stem progenitor cell proliferation and neuron differentiation in the brain and (iii) promo",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3133187912",
+   "doi": "https://doi.org/10.3389/fnins.2021.628983",
+   "title": "Wnt/β-Catenin Signaling Promotes Differentiation of Ischemia-Activated Adult Neural Stem/Progenitor Cells to Neuronal Precursors",
+   "year": 2021,
+   "cites": 48,
+   "journal": "Frontiers in Neuroscience",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 87,
+   "is_retracted": false,
+   "authors": [
+    "Ján Kriška",
+    "Lucie Janečková",
+    "Denisa Kirdajová",
+    "Pavel Honsa"
+   ],
+   "abstract": "Modulating endogenous regenerative processes may represent a suitable treatment for central nervous system (CNS) injuries, such as stroke or trauma. Neural stem/progenitor cells (NS/PCs), which naturally reside in the subventricular zone (SVZ) of the adult brain, proliferate and differentiate to other cell types, and therefore may compensate the negative consequences of ischemic injury. The fate of NS/PCs in the developing brain is largely influenced by Wingless/Integrated (Wnt) signaling; however, its role in the differentiation of adult NS/PCs under ischemic conditions is still enigmatic. In our previous study, we identified the Wnt/β-catenin signaling pathway as a factor promoting neurogenesis at the expense of gliogenesis in neonatal mice. In this study, we used adult transgenic mice in order to assess the impact of the canonical Wnt pathway modulation (inhibition or hyper-activation) on NS/PCs derived from the SVZ, and combined it with the middle cerebral artery occlusion (MCAO) to disclose the effect of focal cerebral ischemia (FCI). Based on the electrophysiological properties of cultured cells, we first identified three cell types that represented in vitro differentiated NS/PCs - astrocytes, neuron-like cells, and precursor cells. Following FCI, we detected fewer neuron-like cells after Wnt signaling inhibition. Furthermore, the immunohistochemical analysis revealed an overall higher expression of cell-type-specific proteins after FCI, indicating increased proliferation and differentiation rates of NS/PCs in the SVZ. Remarkably, Wnt signaling hyper-activation increa",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  }
+ ]
+}

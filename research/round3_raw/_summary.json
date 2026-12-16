@@ -1,0 +1,350 @@
+{
+ "cardio_camkii": {
+  "query": "CaMKII late sodium current arrhythmia",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "cardio_repol": {
+  "query": "repolarization reserve hERG IKs drug-induced long QT",
+  "n": 5,
+  "kept": 3,
+  "error": ""
+ },
+ "cardio_mcell": {
+  "query": "M-cell transmural dispersion repolarization ventricular arrhythmia",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "cardio_ryr": {
+  "query": "RyR2 calcium leak SERCA catecholaminergic polymorphic ventricular tachycardia",
+  "n": 3,
+  "kept": 1,
+  "error": ""
+ },
+ "cardio_dtwin": {
+  "query": "cardiac electrophysiology digital twin patient-specific simulation",
+  "n": 8,
+  "kept": 7,
+  "error": ""
+ },
+ "cardio_ead": {
+  "query": "early afterdepolarization bifurcation action potential model",
+  "n": 8,
+  "kept": 7,
+  "error": ""
+ },
+ "cardio_sqt": {
+  "query": "short QT syndrome Brugada repolarization ion channel mutation",
+  "n": 8,
+  "kept": 3,
+  "error": ""
+ },
+ "hep_pnpla3": {
+  "query": "PNPLA3 de novo lipogenesis hepatic steatosis",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "hep_betaox": {
+  "query": "mitochondrial beta oxidation malonyl-CoA CPT1 liver insulin resistance",
+  "n": 2,
+  "kept": 1,
+  "error": ""
+ },
+ "hep_circ": {
+  "query": "circadian clock liver metabolism feeding rhythm steatosis",
+  "n": 5,
+  "kept": 2,
+  "error": ""
+ },
+ "hep_vldl": {
+  "query": "VLDL secretion MTP hepatic triglyceride export",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "hep_lipotox": {
+  "query": "hepatocyte lipotoxicity ER stress reactive oxygen species",
+  "n": 8,
+  "kept": 6,
+  "error": ""
+ },
+ "hep_qsp": {
+  "query": "MASLD quantitative systems pharmacology digital twin",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "hep_trf": {
+  "query": "time-restricted feeding liver lipid metabolism",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "ti_exhaust": {
+  "query": "CD8 T cell exhaustion PD-1 checkpoint mathematical model",
+  "n": 4,
+  "kept": 2,
+  "error": ""
+ },
+ "ti_tgfb": {
+  "query": "TGF-beta T cell exclusion tumour microenvironment",
+  "n": 4,
+  "kept": 1,
+  "error": ""
+ },
+ "ti_mhc": {
+  "query": "MHC class I loss antigen presentation immune escape",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "ti_ifn": {
+  "query": "IFN-gamma adaptive PD-L1 resistance",
+  "n": 8,
+  "kept": 3,
+  "error": ""
+ },
+ "ti_abm": {
+  "query": "agent-based model tumour immune interactions",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "ti_avidity": {
+  "query": "T cell avidity antigen density killing",
+  "n": 8,
+  "kept": 7,
+  "error": ""
+ },
+ "ti_stem": {
+  "query": "mesenchymal stem-like tumour states immune evasion",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "gut_mlck": {
+  "query": "MLCK myosin light chain kinase tight junction permeability",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "gut_cldn2": {
+  "query": "claudin-2 pore pathway intestinal barrier",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "gut_ros": {
+  "query": "reactive oxygen species epithelial tight junction barrier",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "gut_org": {
+  "query": "intestinal organoid barrier function TNF",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "gut_zo": {
+  "query": "tight junction protein expression intestinal permeability model",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "gut_sepsis": {
+  "query": "gut barrier dysfunction bacterial translocation",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "alv_sen": {
+  "query": "alveolar epithelial type II senescence pulmonary fibrosis",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "alv_tgfb": {
+  "query": "TGF-beta myofibroblast differentiation mechanotransduction stiffness",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "alv_ecm": {
+  "query": "ECM turnover MMP TIMP lung fibrosis",
+  "n": 2,
+  "kept": 1,
+  "error": ""
+ },
+ "alv_focus": {
+  "query": "fibroblast focus amplification pulmonary fibrosis mathematical model",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "alv_repair": {
+  "query": "alveolar epithelial injury repair regeneration fibrosis",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "alv_bleo": {
+  "query": "bleomycin pulmonary fibrosis model",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "beta_katp": {
+  "query": "KATP channel glucokinase glucose sensing beta cell model",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "beta_burst": {
+  "query": "beta cell electrical activity bursting calcium insulin secretion",
+  "n": 1,
+  "kept": 0,
+  "error": ""
+ },
+ "beta_metab": {
+  "query": "ATP ADP KATP channel metabolism secretion coupling",
+  "n": 8,
+  "kept": 3,
+  "error": ""
+ },
+ "beta_dediff": {
+  "query": "beta cell dedifferentiation type 2 diabetes",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "beta_rrp": {
+  "query": "insulin secretion granule pool readily releasable",
+  "n": 8,
+  "kept": 1,
+  "error": ""
+ },
+ "beta_kca": {
+  "query": "KCa BK channel beta cell action potential",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "beta_cav": {
+  "query": "CaV1.2 calcium channel beta cell insulin secretion",
+  "n": 7,
+  "kept": 4,
+  "error": ""
+ },
+ "oocyte_ec": {
+  "query": "oocyte meiotic spindle error correction Aurora kinase",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "oocyte_cohesin": {
+  "query": "cohesin loss oocyte aging aneuploidy",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "oocyte_ros": {
+  "query": "reactive oxygen species spindle microtubule oocyte",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "oocyte_eg5": {
+  "query": "kinesin Eg5 dynein spindle bipolarity oocyte",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "oocyte_sac": {
+  "query": "spindle assembly checkpoint oocyte meiosis",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "oocyte_mero": {
+  "query": "merotelic kinetochore attachment aneuploidy oocyte",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "oocyte_age": {
+  "query": "oocyte mitochondrial dysfunction aging meiosis",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "nsc_notch": {
+  "query": "neural stem cell Notch Hes1 astrogliogenesis",
+  "n": 2,
+  "kept": 1,
+  "error": ""
+ },
+ "nsc_bmp": {
+  "query": "BMP Smad astrocyte differentiation neural stem cell",
+  "n": 6,
+  "kept": 4,
+  "error": ""
+ },
+ "nsc_shh": {
+  "query": "SHH oligodendrocyte specification neural progenitor",
+  "n": 8,
+  "kept": 5,
+  "error": ""
+ },
+ "nsc_wnt": {
+  "query": "Wnt beta-catenin neurogenesis cortical progenitors",
+  "n": 0,
+  "kept": 0,
+  "error": ""
+ },
+ "nsc_org": {
+  "query": "cortical organoid cell fate gene regulatory network",
+  "n": 6,
+  "kept": 2,
+  "error": ""
+ },
+ "nsc_tf": {
+  "query": "transcription factor cascade neurogenesis",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "mth_sr": {
+  "query": "symbolic regression scientific discovery equation",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "mth_rsi": {
+  "query": "self-improving agent verifier scientific discovery",
+  "n": 8,
+  "kept": 5,
+  "error": ""
+ },
+ "mth_piml": {
+  "query": "physics-informed machine learning model discovery",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "mth_cv": {
+  "query": "cross-validation feature selection stability",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ },
+ "mth_uq": {
+  "query": "conformal prediction uncertainty quantification regression",
+  "n": 8,
+  "kept": 8,
+  "error": ""
+ }
+}

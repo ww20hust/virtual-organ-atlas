@@ -1,0 +1,196 @@
+{
+ "query": "PNPLA3 de novo lipogenesis hepatic steatosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4318923555",
+   "doi": "https://doi.org/10.1097/hep.0000000000000323",
+   "title": "AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease",
+   "year": 2023,
+   "cites": 3434,
+   "journal": "Hepatology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 494,
+   "is_retracted": false,
+   "authors": [
+    "Mary Eugenia Rinella",
+    "Brent A. Neuschwander‐Tetri",
+    "Mohammad Shadab Siddiqui",
+    "Manal F. Abdelmalek"
+   ],
+   "abstract": "PREAMBLE The study of NAFLD has intensified significantly, with more than 1400 publications since 2018, when the last American Association for the Study of Liver Diseases (AASLD) Guidance document was published.1 This new AASLD Guidance document reflects many advances in the field pertinent to any practitioner caring for patients with NAFLD and emphasizes advances in noninvasive risk stratification and therapeutics. A separate guideline focused on the management of patients with NAFLD in the context of diabetes has been written jointly by the American Association of Clinical Endocrinology and AASLD.2 Given the significant growth in pediatric NAFLD, it will not be covered here to allow for a more robust discussion of the diagnosis and management of pediatric NAFLD in the upcoming AASLD Pediatric NAFLD Guidance. A “Guidance” differs from a “Guideline” in that it is not bound by the Grading of Recommendations, Assessment Development and Evaluation system. Thus, actionable statements rather than formal recommendations are provided herein. The highest available level of evidence was used to develop these statements, and, where high-level evidence was not available, expert opinion was used to develop guidance statements to inform clinical practice. Key points highlight important concepts relevant to understanding the disease and its management. The most profound advances in NAFLD relevant to clinical practice are in biomarkers and therapeutics. Biomarkers and noninvasive tests (NITs) can be used clinically to either exclude advanced diseases or identify those with a high probabil",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3145371283",
+   "doi": "https://doi.org/10.1080/15548627.2021.1895658",
+   "title": "The ménage à trois of autophagy, lipid droplets and liver disease",
+   "year": 2021,
+   "cites": 406,
+   "journal": "Autophagy",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 254,
+   "is_retracted": false,
+   "authors": [
+    "Yasmina Filali-Mouncef",
+    "Catherine Hunter",
+    "Federica Roccio",
+    "Stavroula Zagkou"
+   ],
+   "abstract": "Autophagic pathways cross with lipid homeostasis and thus provide energy and essential building blocks that are indispensable for liver functions. Energy deficiencies are compensated by breaking down lipid droplets (LDs), intracellular organelles that store neutral lipids, in part by a selective type of autophagy, referred to as lipophagy. The process of lipophagy does not appear to be properly regulated in fatty liver diseases (FLDs), an important risk factor for the development of hepatocellular carcinomas (HCC). Here we provide an overview on our current knowledge of the biogenesis and functions of LDs, and the mechanisms underlying their lysosomal turnover by autophagic processes. This review also focuses on nonalcoholic steatohepatitis (NASH), a specific type of FLD characterized by steatosis, chronic inflammation and cell death. Particular attention is paid to the role of macroautophagy and macrolipophagy in relation to the parenchymal and non-parenchymal cells of the liver in NASH, as this disease has been associated with inappropriate lipophagy in various cell types of the liver. Abbreviations: ACAT: acetyl-CoA acetyltransferase; ACAC/ACC: acetyl-CoA carboxylase; AKT: AKT serine/threonine kinase; ATG: autophagy related; AUP1: AUP1 lipid droplet regulating VLDL assembly factor; BECN1/Vps30/Atg6: beclin 1; BSCL2/seipin: BSCL2 lipid droplet biogenesis associated, seipin; CMA: chaperone-mediated autophagy; CREB1/CREB: cAMP responsive element binding protein 1; CXCR3: C-X-C motif chemokine receptor 3; DAGs: diacylglycerols; DAMPs: danger/damage-associated molecular patte",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4321611246",
+   "doi": "https://doi.org/10.1038/s41587-023-01680-4",
+   "title": "Engineered human hepatocyte organoids enable CRISPR-based target discovery and drug screening for steatosis",
+   "year": 2023,
+   "cites": 286,
+   "journal": "Nature Biotechnology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 69,
+   "is_retracted": false,
+   "authors": [
+    "Delilah F. G. Hendriks",
+    "Jos F.H.M. Brouwers",
+    "Karien M. Hamer",
+    "Maarten H. Geurts"
+   ],
+   "abstract": "The lack of registered drugs for nonalcoholic fatty liver disease (NAFLD) is partly due to the paucity of human-relevant models for target discovery and compound screening. Here we use human fetal hepatocyte organoids to model the first stage of NAFLD, steatosis, representing three different triggers: free fatty acid loading, interindividual genetic variability (PNPLA3 I148M) and monogenic lipid disorders (APOB and MTTP mutations). Screening of drug candidates revealed compounds effective at resolving steatosis. Mechanistic evaluation of effective drugs uncovered repression of de novo lipogenesis as the convergent molecular pathway. We present FatTracer, a CRISPR screening platform to identify steatosis modulators and putative targets using APOB-/- and MTTP-/- organoids. From a screen targeting 35 genes implicated in lipid metabolism and/or NAFLD risk, FADS2 (fatty acid desaturase 2) emerged as an important determinant of hepatic steatosis. Enhancement of FADS2 expression increases polyunsaturated fatty acid abundancy which, in turn, reduces de novo lipogenesis. These organoid models facilitate study of steatosis etiology and drug targets.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3023564878",
+   "doi": "https://doi.org/10.1111/apt.15738",
+   "title": "Review article: the emerging role of genetics in precision medicine for patients with non‐alcoholic steatohepatitis",
+   "year": 2020,
+   "cites": 181,
+   "journal": "Alimentary Pharmacology & Therapeutics",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 156,
+   "is_retracted": false,
+   "authors": [
+    "Björn Carlsson",
+    "Daniel Lindén",
+    "Gabriella Brolén",
+    "Mathias Liljeblad"
+   ],
+   "abstract": "BACKGROUND: Non-alcoholic steatohepatitis (NASH) is a severe form of non-alcoholic fatty liver disease (NAFLD) characterised by liver fat accumulation, inflammation and progressive fibrosis. Emerging data indicate that genetic susceptibility increases risks of NAFLD, NASH and NASH-related cirrhosis. AIMS: To review NASH genetics and discuss the potential for precision medicine approaches to treatment. METHOD: PubMed search and inclusion of relevant literature. RESULTS: Single-nucleotide polymorphisms in PNPLA3, TM6SF2, GCKR, MBOAT7 and HSD17B13 are clearly associated with NASH development or progression. These genetic variants are common and have moderate-to-large effect sizes for development of NAFLD, NASH and hepatocellular carcinoma (HCC). The genes play roles in lipid remodelling in lipid droplets, hepatic very low-density lipoprotein (VLDL) secretion and de novo lipogenesis. The PNPLA3 I148M variant (rs738409) has large effects, with approximately twofold increased odds of NAFLD and threefold increased odds of NASH and HCC per allele. Obesity interacts with PNPLA3 I148M to elevate liver fat content and increase rates of NASH. Although the isoleucine-to-methionine substitution at amino acid position 148 of the PNPLA3 enzyme inactivates its lipid remodelling activity, the effect of PNPLA3 I148M results from trans-repression of another lipase (ATGL/PNPLA2) by sequestration of a shared cofactor (CGI-58/ABHD5), leading to decreased hepatic lipolysis and VLDL secretion. In homozygous Pnpla3 I148M knock-in rodent models of NAFLD, targeted PNPLA3 mRNA knockdown reduces hepatic",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4283650687",
+   "doi": "https://doi.org/10.3390/biomedicines10071517",
+   "title": "KHK, PNPLA3 and PPAR as Novel Targets for the Anti-Steatotic Action of Bempedoic Acid",
+   "year": 2022,
+   "cites": 22,
+   "journal": "Biomedicines",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 46,
+   "is_retracted": false,
+   "authors": [
+    "Ana Magdalena Velázquez",
+    "Roger Bentanachs",
+    "Aleix Sala‐Vila",
+    "Iolanda Lázaro"
+   ],
+   "abstract": "Bempedoic acid (BemA) is an ATP-citrate lyase (ACLY) inhibitor used to treat hypercholesterolemia. We studied the anti-steatotic effect of BemA, and the mechanisms involved, in a model of fatty liver in female rats obtained through the administration of a high-fat diet supplemented with liquid fructose (HFHFr) for three months. In the third month, a group of rats was treated with BemA (30 mg/kg/day) by gavage. Plasma analytes, liver histology, adiposity, and the expression of key genes controlling fatty acid metabolism were determined, and PPAR agonism was explored by using luciferase reporter assays. Our results showed that, compared to HFHFr, BemA-treated rats exhibited lower body weight, higher liver/body weight, and reduced hepatic steatosis. In addition to ACLY inhibition, we found three novel mechanisms that could account for the anti-steatotic effect: (1) reduction of liver ketohexokinase, leading to lower fructose intake and reduced de novo lipogenesis; (2) increased expression of patatin-like phospholipase domain-containing protein 3, a protein related to the export of liver triglycerides to blood; and (3) PPARα agonist activity, leading to increased hepatic fatty acid β-oxidation. In conclusion, BemA may represent a novel approach to treat hepatic steatosis, and therefore to avoid progression to advanced stages of non-alcoholic fatty liver disease.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4360993355",
+   "doi": "https://doi.org/10.1097/hc9.0000000000000112",
+   "title": "Clustering NAFLD: phenotypes of nonalcoholic fatty liver disease and their differing trajectories",
+   "year": 2023,
+   "cites": 19,
+   "journal": "Hepatology Communications",
+   "source_type": "journal",
+   "type": "editorial",
+   "refs": 10,
+   "is_retracted": false,
+   "authors": [
+    "Konstantinos Kantartzis",
+    "Norbert Stefan"
+   ],
+   "abstract": "Globally, in the general adult population, the prevalence of NAFLD is estimated at 25%.1 The prevalence of NAFLD is higher (∼40%–60%) in overweight and obese subjects, particularly in the presence of impaired metabolic health,2 and the highest global prevalence of NAFLD (∼55%–70%) is found in patients with diabetes.3 NAFLD is the main cause of chronic liver disease and HCC.4 Furthermore, the strong epidemiological relationships of NAFLD with type 2 diabetes and cardiovascular diseases indicate very close pathophysiological relationships between NAFLD and obesity-associated cardiometabolic diseases.5 However, there is large heterogeneity among patients with NAFLD with respect to their risk of cardiometabolic diseases.3 This may result from the fact that different major pathways are involved in the pathogenesis of NAFLD. Among them is NAFLD associated with a stronger hepatic genetic component. For example, genetic variants in PNPLA3 (148Met allele) and TM6SF2 (167Lys allele) strongly associate with steatosis and progression to NASH, cirrhosis, and HCC, but also with the absence of insulin resistance, low blood triglycerides, low LDL cholesterol concentration, and protection from coronary artery disease. Furthermore, NAFLD predominantly driven by de novo lipogenesis and NAFLD predominantly driven by adipose tissue dysfunction exist, which are both associated with insulin resistance but are also thought to differ in their risk of cardiometabolic diseases.3 Yi et al6 set out to identify clinically important groups among patients with NAFLD and assess the long-term outcomes betwe",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4322769950",
+   "doi": "https://doi.org/10.3389/fnut.2023.1101341",
+   "title": "The I148M PNPLA3 variant mitigates niacin beneficial effects: How the genetic screening in non-alcoholic fatty liver disease patients gains value",
+   "year": 2023,
+   "cites": 15,
+   "journal": "Frontiers in Nutrition",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 40,
+   "is_retracted": false,
+   "authors": [
+    "Erika Paolini",
+    "Miriam Longo",
+    "Marica Meroni",
+    "Giada Tria"
+   ],
+   "abstract": "Background: The PNPLA3 p.I148M impact on fat accumulation can be modulated by nutrients. Niacin (Vitamin B3) reduced triglycerides synthesis in in vitro and in vivo NAFLD models. Objectives: In this study, we aimed to investigate the niacin-I148M polymorphism crosstalk in NAFLD patients and examine niacin's beneficial effect in reducing fat by exploiting hepatoma cells with different PNPLA3 genotype. Design: We enrolled 172 (Discovery cohort) and 358 (Validation cohort) patients with non-invasive and histological diagnosis of NAFLD, respectively. Dietary niacin was collected from food diary, while its serum levels were quantified by ELISA. Hepatic expression of genes related to NAD metabolism was evaluated by RNAseq in bariatric NAFLD patients (n = 183; Transcriptomic cohort). Hep3B (148I/I) and HepG2 (148M/M) cells were silenced (siHep3B) or overexpressed (HepG2I148+ ) for PNPLA3, respectively. Results: In the Discovery cohort, dietary niacin was significantly reduced in patients with steatosis ≥ 2 and in I148M carriers. Serum niacin was lower in subjects carrying the G at risk allele and negatively correlated with obesity. The latter result was confirmed in the Validation cohort. At multivariate analysis, the I148M polymorphism was independently associated with serum niacin, supporting that it may be directly involved in the modulation of its availability. siHep3B cells showed an impaired NAD biosynthesis comparable to HepG2 cells which led to lower niacin efficacy in clearing fat, supporting a required functional protein to guarantee its effectiveness. Conversely, the re",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4404496606",
+   "doi": "https://doi.org/10.1111/joim.20032",
+   "title": "Statin‐associated regulation of hepatic PNPLA3 in patients without known liver disease",
+   "year": 2024,
+   "cites": 7,
+   "journal": "Journal of Internal Medicine",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 40,
+   "is_retracted": false,
+   "authors": [
+    "Ahmed Osman",
+    "Vladimir S. Shavva",
+    "Laura Tarnawski",
+    "Wanmin Dai"
+   ],
+   "abstract": "BACKGROUND AND OBJECTIVES: Statins are used for metabolic dysfunction-associated steatotic liver disease (MASLD) (NAFLD) treatment, but their role in this context is unclear. Genetic variants of patatin-like phospholipase domain containing 3 (PNPLA3) are associated with MASLD susceptibility and statin treatment efficacy. Access to liver biopsies before established MASLD is limited, and statins and PNPLA3 in early liver steatosis are thus difficult to study. METHODS: Liver biopsies were collected from 261 patients without known liver disease at surgery and stratified based on statin use and criteria for the metabolic syndrome (MS). Genotypes and transcript levels were measured using Illumina and Affymetrix arrays, and metabolic and lipoprotein profiles by clinical assays. Statin effects on PNPLA3, de novo lipogenesis (DNL), and lipid accumulation were further studied in vitro. RESULTS: The PNPLA3I148M genetic variant was associated with significantly lower hepatic levels of cholesterol synthesis-associated transcripts. Patients with MS had significantly higher hepatic levels of MASLD and lipogenesis-associated transcripts than non-MS patients. Patients with MS on statin therapy had significantly higher hepatic levels of PNPLA3, acetyl-CoA carboxylase alpha, and ATP citrate lyase, and statin use was associated with higher plasma fasting glucose, insulin, and HbA1c. Exposure of hepatocyte-like HepG2 cells to atorvastatin promoted intracellular accumulation of triglycerides and lipogenesis-associated transcripts. Atorvastatin-exposure of HepG2, sterol O-acyltransferase (SOAT) 2",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

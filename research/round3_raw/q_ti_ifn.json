@@ -1,0 +1,195 @@
+{
+ "query": "IFN-gamma adaptive PD-L1 resistance",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4307826963",
+   "doi": "https://doi.org/10.1098/rsos.220186",
+   "title": "Bidirectional crosstalk between epithelial–mesenchymal plasticity and IFN γ -induced PD-L1 expression promotes tumour progression",
+   "year": 2022,
+   "cites": 14,
+   "journal": "Royal Society Open Science",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 86,
+   "is_retracted": false,
+   "authors": [
+    "Gerhard A. Burger",
+    "Daphne Nesenberend",
+    "Carlijn M. Lems",
+    "Sander C. Hille"
+   ],
+   "abstract": "Epithelial-mesenchymal transition (EMT) and immunoevasion through upregulation of programmed death-ligand 1 (PD-L1) are important drivers of cancer progression. While EMT has been proposed to facilitate PD-L1-mediated immunosuppression, molecular mechanisms of their interaction remain obscure. Here, we provide insight into these mechanisms by proposing a mathematical model that describes the crosstalk between EMT and interferon gamma (IFNγ)-induced PD-L1 expression. Our model shows that via interaction with microRNA-200 (miR-200), the multi-stability of the EMT regulatory circuit is mirrored in PD-L1 levels, which are further amplified by IFNγ stimulation. This IFNγ-mediated effect is most prominent for cells in a fully mesenchymal state and less strong for those in an epithelial or partially mesenchymal state. In addition, bidirectional crosstalk between miR-200 and PD-L1 implies that IFNγ stimulation allows cells to undergo EMT for lower amounts of inducing signal, and the presence of IFNγ accelerates EMT and decelerates mesenchymal-epithelial transition (MET). Overall, our model agrees with published findings and provides insight into possible mechanisms behind EMT-mediated immune evasion, and primary, adaptive, or acquired resistance to immunotherapy. Our model can be used as a starting point to explore additional crosstalk mechanisms, as an improved understanding of these mechanisms is indispensable for developing better diagnostic and therapeutic options for cancer patients.",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4401592594",
+   "doi": "https://doi.org/10.3389/fimmu.2024.1416458",
+   "title": "Tumor-produced immune regulatory factors as a therapeutic target in cancer treatment",
+   "year": 2024,
+   "cites": 10,
+   "journal": "Frontiers in Immunology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 119,
+   "is_retracted": false,
+   "authors": [
+    "Vladimir Rogovskii"
+   ],
+   "abstract": "For hundreds of years, mankind has attempted to fight cancer by directly destroying tumor cells utilizing various cytotoxic substances. However, such strategies have generally failed to produce lasting success, especially when it comes to metastatic tumors. More specific approaches, such as targeted therapies and immunotherapy, hold more promise (1)(2)(3)(4). Here we will discuss another approach to cancer therapy -targeting the production of factors released by tumor cells. Although it may be impossible to directly kill all tumor cells in an effective and durable manner while maintaining an acceptable safety profile, it is at least might be possible to reduce the production of factors by tumor cells that cause immunosuppression (5)(6)(7)(8). Nowadays, studies mainly are not focused on suppression of tumor-produced cytokines and other factors, despite the notion that they play important role in cancer-induced immune suppression (9)(10)(11). The continuous production of various cytokines may be not less important for the spread of cancer than the proliferation of cancer cells. This cytokine production generates a kind of immunosuppressive cocktail that causes local immune unresponsiveness to cancer antigens and serves as a source of autocrine growth factors for cancer cells (9,12,13). For instance, conditioned media from human tumor-derived cells isolated from cancer tissue of treatment-naive patients with melanoma or ovarian cancer prominently induced dendritic cell dysfunction (11). Conditioned media from pancreatic cancer cells and pancreatic stellate cells induced differ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7203755348",
+   "doi": "https://doi.org/10.1016/j.mtbio.2026.103580",
+   "title": "Targeted PD-L1 degradation with an injectable hydrogel reverses chemotherapy-induced compensatory immunosuppression and enhances antitumor immunity",
+   "year": 2026,
+   "cites": 2,
+   "journal": "Materials Today Bio",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 31,
+   "is_retracted": false,
+   "authors": [
+    "Chen Chen",
+    "Jiancong Xie",
+    "Yunsheng Zheng",
+    "Guanxiu Chen"
+   ],
+   "abstract": "Chemotherapy frequently induces compensatory PD-L1 upregulation in tumor cells. This adaptive response limits the durability of immune checkpoint blockade and contributes to therapeutic resistance. To overcome this barrier, we engineered an injectable hydrogel system (G-DMNP/Met) for sustained, localized PD-L1 degradation. The hydrogel continuously releases PEGylated doxorubicin-Mn2+ chelate nanoparticles (DMNP) and metformin (Met) within the tumor microenvironment. This design enforces persistent depletion of PD-L1 and sensitizes tumors to chemo-immunotherapy. Unlike antibody-based PD-1/PD-L1 blockade, which transiently interrupts receptor-ligand engagement, our strategy directly reduces total PD-L1 protein levels. Continuous degradation prevents chemotherapy-induced PD-L1 rebound and reverses compensatory immune tolerance at its source. Local released DMNP induces immunogenic cell death and activates the cGAS-STING pathway via Mn2+-mediated signaling. This process enhances interferon-gamma (IFN-γ) production and restores cytotoxic T lymphocyte priming and effector function. Concurrently, sustained Met release further accelerates PD-L1 degradation, alleviates post-chemotherapy immunosuppression, and promotes effector T-cell infiltration. In vivo, this triple-synergistic approach, PD-L1 degradation, immunogenic cell death induction, and cGAS-STING activation, robustly amplifies antitumor immunity and effectively suppresses immune-cold colorectal tumors under chemotherapeutic conditions. This work presented a protein degradation-driven chemo-immunotherapy paradigm that overc",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4236383479",
+   "doi": "https://doi.org/10.1182/blood-2020-143354",
+   "title": "Phase 1 Results of Anti-PD-Ligand 1 (Durvalumab) & Lenalidomide in Patients with Cutaneous T Cell Lymphoma and Correlation with Programmed Death Ligand 1 Expression and Gene Expression Profile",
+   "year": 2020,
+   "cites": 6,
+   "journal": "Blood",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Christiane Querfeld",
+    "Ni‐Chun Tsai",
+    "Joycelynne Michelle Palmer",
+    "Xochiquetzal U. Martinez"
+   ],
+   "abstract": "",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3212881880",
+   "doi": "https://doi.org/10.1136/jitc-2021-sitc2021.621",
+   "title": "NKG2A and HLA-E define a novel mechanism of resistance to immunotherapy with M. bovis BCG in non-muscle-invasive bladder cancer patients",
+   "year": 2021,
+   "cites": 3,
+   "journal": "Journal for ImmunoTherapy of Cancer",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 10,
+   "is_retracted": false,
+   "authors": [
+    "Amir Horowitz",
+    "Jorge Daza",
+    "Y Alice Wang",
+    "Daniel L Ranti"
+   ],
+   "abstract": "Background 75% of diagnosed bladder tumors are non-muscle-invasive (NMIBC)[1, 2]. Most require intravesical instillation of M.bovis Bacillus Calmette-Guérin (BCG). Recurrence after immunotherapy occurs in ~50% patients. Development of treatments for BCG-resistant disease has lagged partly because few studies have attempted to understand the relationship between timing of tumor recurrence, reasoning for the recurrence, and the state of immune system at the time of recurrence. Immune exhaustion is observed following microbial infections, cancers and chronic inflammation [3–5]. Natural Killer (NK) cells are among the earliest responders[6–8] and undergo a similar program of exhaustion as T cells[9]. HLA-E strongly inhibits NKG2A-expressing NK and CD8+T cells and is commonly upregulated on tumors[10]. We evaluated the potential restorative capacity of NKG2A and PD-L1-blockade for reinvigorating NK and CD8+T cell antitumor functions in in BCG-resistant bladder cancer. Methods mRNA analysis of 2,892 genes was performed on tumor tissue of NMIBC patients before and after BCG therapy (n=35). Immunostaining (serial-IHC,immunofluorescence,imaging-mass cytometry) was performed on consecutive tissue sections. Single-cell-RNA-sequencing (scRNAseq) was performed on fresh bladder tumors (NMIBC,n=4; MIBC,n=9). OLink Proteomics (”Inflammation” panel) was performed longitudinally on plasma/urine from a prospective cohort of NMIBC patients. Patient tumors (n=3) were expanded as organoids and co-cultured with autologous tumor-derived NK and CD8+T cells in presence/absence of anti-PD-L1/NKG2A an",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7225166871",
+   "doi": "https://doi.org/10.1136/jitc-2026-sitc2026.0421",
+   "title": "Chronic interferon-gamma signaling in the tumor-associated myeloid compartment is associated with immune checkpoint inhibitor resistance in melanoma",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Journal for ImmunoTherapy of Cancer",
+   "source_type": "journal",
+   "type": "conference-paper",
+   "refs": 5,
+   "is_retracted": false,
+   "authors": [
+    "Aquiles E De Leon Javier",
+    "Gerardo Capo"
+   ],
+   "abstract": "Background Interferon-gamma (IFN-γ) is essential for anti-tumor immunity, yet chronic IFN-γ signaling can paradoxically promote immune evasion. Sustained IFN-γ exposure induces adaptive resistance in tumor cells through persistent interferon-stimulated gene expression, 1 but whether this mechanism extends to the tumor-associated myeloid compartment, where it could promote immune checkpoint inhibitor (ICI) resistance through checkpoint ligand upregulation, has not been specifically examined in melanoma. Methods Pseudobulk differential expression analysis of the myeloid compartment was performed using the Sade-Feldman et al. single-cell RNA-seq dataset 2 (GSE120575, Smart-Seq2; 48 biopsies from 32 patients, pre- and on-treatment). Myeloid cells (n = 1,076) were isolated by marker-based gating, yielding 45 pseudobulk profiles (30 non-responder, 15 responder) after quality control. Differential expression was performed using limma-trend with patient-level blocking via duplicateCorrelation to account for paired pre- and on-treatment biopsies. Gene set enrichment analysis (fgseaMultilevel, nPermSimple = 10,000, MSigDB Hallmark, Reactome, KEGG, and GO:BP collections) and module scoring3 were used to assess pathway-level differences between responders and non-responders. Sensitivity analyses stratified results by treatment time point. Correlations between module scores and concordance with a published interferon-resistance signature (Benci ISG.RS) were evaluated at the pseudobulk level with adjustment for cells per sample. Results GSEA identified IFN-γ response as the most signific",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7225186944",
+   "doi": "https://doi.org/10.1136/jitc-2026-sitc2026.1144",
+   "title": "Spatially organized cytokine responses in malignant cells predict immunotherapy response",
+   "year": 2026,
+   "cites": 0,
+   "journal": "Journal for ImmunoTherapy of Cancer",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Daniel Million",
+    "Maxwell Y Lee",
+    "Mehri Monavarian",
+    "Keene Lee"
+   ],
+   "abstract": "Background As malignant cells encounter cytokine-producing immune and stromal cells, they generate adaptive responses to evade immune detection that are partially mediated by expression of cytokine receptors; however, the spatial scale of these receptor-mediated responses and their translational relevance remain poorly defined. We hypothesize that cytokine responses within malignant cells are spatially constrained and associated with immunotherapy resistance in squamous cell carcinomas (SCC). Methods We performed CosMx 1000-plex spatial transcriptomics on a head and neck SCC (HNSCC) dataset containing seven oral and larynx tumors (70,736 malignant cells). Malignant, immune, and stromal cells were annotated using reference datasets. Cytokine source cells were annotated by expression of interferon gamma (IFNG) and TGF-beta (TGFB). Cytokine signaling scores within malignant cells were annotated using gene sets. Malignant cytokine scores were calculated as distance from a source cell and an exponential decay curve was generated. We then validated these cytokine decay curves using a publicly available CosMx dataset of 19 cutaneous SCC (cuSCC) tumors with annotated immunotherapy responses. Results The spatial decay of malignant cytokine programs from their source cells was calculated for ISG + macrophages (λ = 37 µm), T effector cells (λ = 51 µm), and TGFB+ fibroblasts (λ = 36 µm) in HNSCC. Pathway analysis of immune-adjacent malignant cells found they were not transcriptionally different compared to other malignant cells except for their cytokine-driven programs. A tumor-aware n",
+   "quality": "unverified",
+   "quality_reasons": [
+    "low citation velocity",
+    "non-top venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3016513760",
+   "doi": "https://doi.org/10.1096/fasebj.2020.34.s1.06921",
+   "title": "Small‐Molecule Sigma1 Modulator Suppresses PD‐L1‐Mediated Cancer Cell Adaptive Immune Resistance in Response to Interferon‐Gamma",
+   "year": 2020,
+   "cites": 1,
+   "journal": "The FASEB Journal",
+   "source_type": "journal",
+   "type": "conference-abstract",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Derick A. Haas",
+    "Felix J. Kim"
+   ],
+   "abstract": "Background Sigma1 (also known as sigma‐1 receptor) is a unique ligand‐regulated integral membrane protein enriched in the endoplasmic reticulum (ER) of cancer cells. Sigma1 acts as a multi‐functional scaffolding or chaperone protein to maintain protein and lipid homeostasis in the secretory pathway of these cells. Programmed Death‐Ligand 1 (PD‐L1) is a type I integral membrane glycoprotein that is processed through the secretory pathway. Upon reaching the cell surface, PD‐L1 acts as an inhibitory immune checkpoint molecule by binding to its cognate receptor, programmed death‐1 (PD‐1), on activated T cells, resulting in T cell inactivation, thus suppressing the anti‐tumor immune response. PD‐L1 protein expression and transport to the cell surface can be upregulated by interferon‐gamma (IFN‐γ). This mechanism is known as adaptive immune resistance, whereby cancer cells change their phenotype in response to a proinflammatory immune response. PD‐L1 is also incorporated onto cancer cell‐derived extracellular vesicles called exosomes, which can inactivate T cells within the tumor microenvironment and at distant sites. We previously reported that Sigma1 associates with PD‐ L1 and that small molecule Sigma1 inhibitors (Sigma1i) can trigger lysosomal degradation of PD‐L1. Objective The purpose of our present study is to examine the role of Sigma1 in the PD‐L1 life cycle, including interferon gamma (IFN‐γ) signal transduction, upregulation of PD‐L1 mRNA, post‐translational modification of PD‐L1, transport to the cell surface, and incorporation onto exosomes. Methods Six cancer cell l",
+   "quality": "low-trust",
+   "quality_reasons": [
+    "1 citations after 6.5 y"
+   ]
+  }
+ ]
+}

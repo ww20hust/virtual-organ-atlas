@@ -1,0 +1,196 @@
+{
+ "query": "CaMKII late sodium current arrhythmia",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3121743297",
+   "doi": "https://doi.org/10.1038/s41366-021-00742-4",
+   "title": "Phospho-ablation of cardiac sodium channel Nav1.5 mitigates susceptibility to atrial fibrillation and improves glucose homeostasis under conditions of diet-induced obesity",
+   "year": 2021,
+   "cites": 25,
+   "journal": "International Journal of Obesity",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 56,
+   "is_retracted": false,
+   "authors": [
+    "Revati S. Dewal",
+    "Amara Greer-Short",
+    "Cemantha Lane",
+    "Shinsuke Nirengi"
+   ],
+   "abstract": "BACKGROUND: Atrial fibrillation (AF) is the most common sustained arrhythmia, with growing evidence identifying obesity as an important risk factor for the development of AF. Although defective atrial myocyte excitability due to stress-induced remodeling of ion channels is commonly observed in the setting of AF, little is known about the mechanistic link between obesity and AF. Recent studies have identified increased cardiac late sodium current (INa,L) downstream of calmodulin-dependent kinase II (CaMKII) activation as an important driver of AF susceptibility. METHODS: Here, we investigated a possible role for CaMKII-dependent INa,L in obesity-induced AF using wild-type (WT) and whole-body knock-in mice that ablates phosphorylation of the Nav1.5 sodium channel and prevents augmentation of the late sodium current (S571A; SA mice). RESULTS: A high-fat diet (HFD) increased susceptibility to arrhythmias in WT mice, while SA mice were protected from this effect. Unexpectedly, SA mice had improved glucose homeostasis and decreased body weight compared to WT mice. However, SA mice also had reduced food consumption compared to WT mice. Controlling for food consumption through pair feeding of WT and SA mice abrogated differences in weight gain and AF inducibility, but not atrial fibrosis, premature atrial contractions or metabolic capacity. CONCLUSIONS: These data demonstrate a novel role for CaMKII-dependent regulation of Nav1.5 in mediating susceptibility to arrhythmias and whole-body metabolism under conditions of diet-induced obesity.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4367551398",
+   "doi": "https://doi.org/10.1098/rstb.2022.0163",
+   "title": "Late sodium current in synergism with Ca 2+ /calmodulin-dependent protein kinase II contributes to β-adrenergic activation-induced atrial fibrillation",
+   "year": 2023,
+   "cites": 21,
+   "journal": "Philosophical Transactions of the Royal Society B Biological Sciences",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 35,
+   "is_retracted": false,
+   "authors": [
+    "Xiaoyan Liu",
+    "Lu Ren",
+    "Shandong Yu",
+    "Gang Li"
+   ],
+   "abstract": "Atrial fibrillation (AF) is frequently associated with β-adrenergic stimulation, especially in patients with structural heart diseases. The objective of this study was to determine the synergism of late sodium current (late INa) and Ca2+/calmodulin-dependent protein kinase (CaMKII)-mediated arrhythmogenic activities in β-adrenergic overactivation-associated AF. Monophasic action potential, conduction properties, protein phosphorylation, ion currents and cellular trigger activities were measured from rabbit-isolated hearts, atrial tissue and atrial myocytes, respectively. Isoproterenol (ISO, 1-15 nM) increased atrial conduction inhomogeneity index, phospho-Nav1.5 and phospho-CaMKII protein levels and late INa by 108%, 65%, 135% and 87%, respectively, and induced triggered activities and episodes of AF in all hearts studied (p < 0.05). Sea anemone toxin II (ATX-II, 2 nM) was insufficient to induce any atrial arrhythmias, whereas the propensities of AF were greater in hearts treated with a combination of ATX-II and ISO. Ranolazine, eleclazine and KN-93 abolished ISO-induced AF, attenuated the phosphorylation of Nav1.5 and CaMKII, and reversed the increase of late INa (p < 0.05) in a synergistic mode. Overall, late INa in association with the activation of CaMKII potentiates β-adrenergic stimulation-induced AF and the inhibition of both late INa and CaMKII exerted synergistic anti-arrhythmic effects to suppress atrial arrhythmic activities associated with catecholaminergic activation. This article is part of the theme issue 'The heartbeat: its molecular basis and physiological ",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3027661520",
+   "doi": "https://doi.org/10.1093/cvr/cvaa150",
+   "title": "Inherited conditions of arrhythmia: translating disease mechanisms to patient management",
+   "year": 2020,
+   "cites": 11,
+   "journal": "Cardiovascular Research",
+   "source_type": "journal",
+   "type": "editorial",
+   "refs": 10,
+   "is_retracted": false,
+   "authors": [
+    "Silvia Giuliana Priori",
+    "Carol Ann Remme"
+   ],
+   "abstract": "Inherited arrhythmias may be caused by mutations in genes encoding cardiac ion channels and associated proteins (primary electrical disorders), and may occur in the setting of hereditary cardiomyopathies secondary to mutations in cardiac structural proteins.1 Together, they may contribute to up to 15–20% of all sudden cardiac deaths (SCDs).2 Progress in genetic, molecular, and (electro)physiological aspects of inherited arrhythmia disorders has enabled the identification of diagnostic and therapeutic strategies. However, insight into disease mechanisms and arrhythmia triggers is still limited, precluding the development of mechanism-driven therapies. In addition, inherited arrhythmia syndromes are often associated with reduced penetrance and variability in disease expressivity and severity.1 Hence, predicting who is most at risk for SCD remains difficult. In this Spotlight Issue, a series of reviews highlight the current state of the art for the various inherited arrhythmia disorders, review novel targets for risk stratification and therapy, and describe the remaining challenges and future perspectives. In line with their role in action potential formation, mutations in ion channel genes are well-established causes of inherited arrhythmia syndromes associated with altered depolarization and/or repolarization.3 A wide range of molecularly diverse potassium channels are present in the myocardium, which together maintain the resting membrane potential and mediate action potential repolarization. Mutations in genes encoding these channels can impair their assembly, trafficking,",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7162405404",
+   "doi": "https://doi.org/10.1161/circresaha.126.328204",
+   "title": "Targeting Arrhythmogenic Late Sodium Current by FHF1 A -Derivative FixR in Heart Failure Cardiomyocytes",
+   "year": 2026,
+   "cites": 8,
+   "journal": "Circulation Research",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 53,
+   "is_retracted": false,
+   "authors": [
+    "Bence Hegyi",
+    "Paweorn Angsutararux",
+    "Nourdine Chakouri",
+    "Ryan W. Mahling"
+   ],
+   "abstract": "BACKGROUND: Enhanced late Na+ current (INa,L) in heart failure (HF) contributes to cardiomyocyte proarrhythmia. In addition to CaMKII (Ca2+/calmodulin-dependent protein kinase II), FGF (fibroblast growth factor) homologous factors 1-4 (FHF1-4) also modulate INa,L, and targeting these pathways may provide benefits in HF. METHODS: Reverse-transcriptase quantitative polymerase chain reaction analysis of cardiac Na+ channel and FHF splice isoforms was performed in human arrhythmogenic HF with reduced ejection fraction (HFrEF) and in translational animal models of HFrEF and HF with preserved ejection fraction (HFpEF). We tested the effects of an engineered peptide, FixR (FHF inhibiting x region), on cardiomyocyte INa,L and electrophysiology in rabbit HFrEF and murine models of HFrEF and HFpEF. We also tested the in vivo electrophysiological effects of FixR via adenoviral delivery in transgenic mice with cardiomyocyte-specific overexpression of CaMKIIδC. RESULTS: Expression of key FHF long isoforms (FHF1A in humans, FHF2S in rabbits, and FHF2VY in mice) that have inhibitory effects on INa,L was reduced in human, rabbit, and murine failing hearts. INa,L was markedly enhanced in both HFrEF and HFpEF, and the FixR cell-penetrating peptide significantly reduced pathological INa,L in both forms of HF. FixR had no effect on transient peak Na+ current, L-type Ca2+ current, or major K+ currents in rabbit ventricular myocytes. FixR markedly attenuated proarrhythmogenic action potential changes (increased action potential duration, short-term variability, and alternans susceptibility) and ",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7131365180",
+   "doi": "https://doi.org/10.1016/bs.ctm.2026.02.001",
+   "title": "Chemically induced cardiotoxicity: Role of voltage dependent ion channels",
+   "year": 2026,
+   "cites": 3,
+   "journal": "Current topics in membranes",
+   "source_type": "book series",
+   "type": "book-chapter",
+   "refs": 155,
+   "is_retracted": false,
+   "authors": [
+    "Diego J. B. Orts",
+    "Aimée Obolari Durço",
+    "Michael Ramon de Lima Conceição",
+    "Jorge Lucas Teixeira‐Fonseca"
+   ],
+   "abstract": "",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4285047441",
+   "doi": "https://doi.org/10.21037/jtd-22-534",
+   "title": "Moricizine prevents atrial fibrillation by late sodium current inhibition in atrial myocytes",
+   "year": 2022,
+   "cites": 14,
+   "journal": "Journal of Thoracic Disease",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 35,
+   "is_retracted": false,
+   "authors": [
+    "Tian Zou",
+    "Qingxing Chen",
+    "Chao-Feng Chen",
+    "Guijian Liu"
+   ],
+   "abstract": "Background: Enhanced late sodium current (INaL) is reportedly related to an increased risk of atrial fibrillation (AF). Moricizine, as a widely used anti-arrhythmia drug for suppressing ventricular tachycardia, has also been shown to prevent paroxysmal AF. However, the mechanism of its therapeutic effect remains poorly understood. Methods: Angiotensin II (Ang II) was induced in C57Bl/6 mice (male wild-type) for 4 weeks to increase the susceptibility of AF, and acetylcholine-calcium chloride was used to induce AF. The whole-cell patch-clamp technique was used to detect INaL from isolated atrial myocytes. The expression of proteins in atrial of mice and HL-1 cells were examined by Western-blot. Results: The results showed that moricizine significantly inhibited Ang II-mediated atrial enlargement and reduced AF vulnerability. We found that the densities of INaL were enhanced in Ang II-treated left and right atrial cardiomyocytes. Simultaneously, the Ang II-induced increase in INaL currents density was alleviated by the administration of moricizine, and no alteration in Nav1.5 expression was observed. In normal isolated atrial myocytes, moricizine significantly reduced Sea anemone toxin II (ATX II)-enhanced INaL density with a reduction of peak sodium currents. In addition, moricizine reduced the Ang II-induced upregulation of phosphorylated calcium/calmodulin-dependent protein kinase-II (p-CaMKII) in both the left and right atria. In HL-1 cells, moricizine also reduced the upregulation of p-CaMKII with Ang II and ATX II intervention, respectively. Conclusions: Our results indi",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4388440486",
+   "doi": "https://doi.org/10.1016/j.ejphar.2023.176167",
+   "title": "Glucose fluctuations aggravated the late sodium current induced ventricular arrhythmias via the activation of ROS/CaMKII pathway",
+   "year": 2023,
+   "cites": 10,
+   "journal": "European Journal of Pharmacology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 43,
+   "is_retracted": false,
+   "authors": [
+    "Feng Li",
+    "Lingling Qian",
+    "Li‐Da Wu",
+    "Zhen‐Ye Zhang"
+   ],
+   "abstract": "BACKGROUND: Recent evidence revealed that glucose fluctuation might be more likely to cause arrhythmia than persistent hyperglycemia, whereas its mechanisms were elusive. We aimed to investigate the effect of glucose fluctuation on the occurrence of ventricular arrhythmia and its mechanism. METHODS: Streptozotocin (STZ) induced diabetic rats were randomized to five groups: the controlled blood glucose (C-STZ) group, uncontrolled blood glucose (U-STZ) group, fluctuated blood glucose (GF-STZ) group, and GF-STZ rats with 100 mg/kg Tempol (GF-STZ + Tempol) group or with 5 mg/kg KN93 (GF-STZ + KN93) group. Six weeks later, the susceptibility of ventricular arrhythmias and the electrophysiological dysfunctions of ventricular myocytes were evaluated using electrocardiogram and patch-clamp technique, respectively. The levels of reactive oxygen species (ROS) and oxidized CaMKII (ox-CaMKII) were determined by fluorescence assay and Western blot, respectively. Neonatal rat cardiomyocytes and H9C2 cells in vitro were used to explore the underlying mechanisms. RESULTS: The induction rate of ventricular arrhythmias was 10%, 55%, and 90% in C-STZ group, U-STZ group, and GF-STZ group, respectively (P < 0.05). The electrophysiological dysfunctions of ventricular myocytes, including action potential duration at repolarization of 90% (APD90), APD90 short-term variability (APD90-STV), late sodium current (INa-L), early after depolarization (EAD) and delayed after depolarizations (DAD), as well as the levels of ROS and ox-CaMKII, were significantly increased in GF-STZ group. In vivo and ex vivo",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3213940876",
+   "doi": "https://doi.org/10.3390/ph14111142",
+   "title": "Late Na+ Current Is [Ca2+]i-Dependent in Canine Ventricular Myocytes",
+   "year": 2021,
+   "cites": 9,
+   "journal": "Pharmaceuticals",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 50,
+   "is_retracted": false,
+   "authors": [
+    "Dénes Zsolt Kiss",
+    "Balázs Horváth",
+    "Tamás Hézső",
+    "Csaba Dienes"
+   ],
+   "abstract": "Enhancement of the late sodium current (INaL) increases arrhythmia propensity in the heart, whereas suppression of the current is antiarrhythmic. In the present study, we investigated INaL in canine ventricular cardiomyocytes under action potential voltage-clamp conditions using the selective Na+ channel inhibitors GS967 and tetrodotoxin. Both 1 µM GS967 and 10 µM tetrodotoxin dissected largely similar inward currents. The amplitude and integral of the GS967-sensitive current was significantly smaller after the reduction of intracellular Ca2+ concentration ([Ca2+]i) either by superfusion of the cells with 1 µM nisoldipine or by intracellular application of 10 mM BAPTA. Inhibiting calcium/calmodulin-dependent protein kinase II (CaMKII) by KN-93 or the autocamtide-2-related inhibitor peptide similarly reduced the amplitude and integral of INaL. Action potential duration was shortened in a reverse rate-dependent manner and the plateau potential was depressed by GS967. This GS967-induced depression of plateau was reduced by pretreatment of the cells with BAPTA-AM. We conclude that (1) INaL depends on the magnitude of [Ca2+]i in canine ventricular cells, (2) this [Ca2+]i-dependence of INaL is mediated by the Ca2+-dependent activation of CaMKII, and (3) INaL is augmented by the baseline CaMKII activity.",
+   "quality": "credible",
+   "quality_reasons": [
+    "moderate citation velocity"
+   ]
+  }
+ ]
+}

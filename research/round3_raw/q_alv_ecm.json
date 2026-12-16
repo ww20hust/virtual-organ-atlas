@@ -1,0 +1,51 @@
+{
+ "query": "ECM turnover MMP TIMP lung fibrosis",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3198032529",
+   "doi": "https://doi.org/10.3389/fphys.2021.727451",
+   "title": "Distinct Metalloproteinase Expression and Functions in Systemic Sclerosis and Fibrosis: What We Know and the Potential for Intervention",
+   "year": 2021,
+   "cites": 36,
+   "journal": "Frontiers in Physiology",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 123,
+   "is_retracted": false,
+   "authors": [
+    "Edwin K. Leong",
+    "Michael Bezuhly",
+    "Jean Sylvia Marshall"
+   ],
+   "abstract": "Systemic sclerosis (SSc) is a chronic debilitating idiopathic disorder, characterized by deposition of excessive extracellular matrix (ECM) proteins such as collagen which leads to fibrosis of the skin and other internal organs. During normal tissue repair and remodeling, the accumulation and turnover of ECM proteins are tightly regulated by the interaction of matrix metalloproteinases (MMPs) and endogenous tissue inhibitors of metalloproteinases (TIMPs). SSc is associated with dysregulation of the activity of these proteolytic and inhibitory proteins within the tissue microenvironment, tipping the balance toward fibrosis. The resultant ECM accumulation further perpetuates tissue stiffness and decreased function, contributing to poor clinical outcomes. Understanding the expression and function of these endogenous enzymes and inhibitors within specific tissues is therefore critical to the development of therapies for SSc. This brief review describes recent advances in our understanding of the functions and mechanisms of ECM remodeling by metalloproteinases and their inhibitors in the skin and lungs affected in SSc. It highlights recent progress on potential candidates for intervention and therapeutic approaches for treating SSc fibrosis.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W7167626423",
+   "doi": "https://doi.org/10.5281/zenodo.21248003",
+   "title": "Formation, not degradation: the matrix-deposition axis of fibrotic lung is molecularly decoupled from forced vital capacity",
+   "year": 2026,
+   "cites": 0,
+   "journal": "OSF Preprints (OSF Preprints)",
+   "source_type": "repository",
+   "type": "preprint",
+   "refs": 0,
+   "is_retracted": false,
+   "authors": [
+    "Delfin Reyes"
+   ],
+   "abstract": "The problem. Every approved and late-phase therapy for idiopathic pulmonary fibrosis (IPF) — pirfenidone, nintedanib, nerandomilast — is approved on the forced vital capacity (FVC) slope, a rate of functional loss. A therapy that regresses scar and one that merely slows new scarring can trace the same slope, so the endpoint can in principle be blind to the remodeling a reversal therapy would act on. We asked, pre-registered, which molecular axes of matrix remodeling the FVC level actually reflects. Approach. In the public Lung Genomics Research Consortium cohort (GEO GSE47460; two Agilent platforms; 157 UIP/IPF lungs), we scored a-priori ECM signatures with gene lists fixed before analysis: matrix formation (collagens, cross-linkers, chaperones), degradation machinery (MMPs, TIMPs, cathepsins), and their balance (formation minus degradation, the transcriptomic analogue of the serum PRO-C3-versus-C3M neoepitope balance). We tested, within fibrotic disease, how each relates to %-predicted FVC — with the full pre-registered robustness battery, a genome-wide positive control, and a cell-composition adjustment — then validated the arm structure in two independent RNA-seq cohorts (GSE150910, n = 288; GSE213001, n = 139) and resolved the signatures across 312,929 single cells (GSE136831). The finding. Within UIP/IPF, the two arms diverge. Active matrix formation is decoupled from FVC (Spearman ρ = −0.15, 95% CI −0.30 to +0.01), whereas matrix degradation/turnover tracks it (ρ = −0.39, −0.52 to −0.25; arm difference +0.24, +0.07 to +0.42). The composite balance score is correspondi",
+   "quality": "preprint",
+   "quality_reasons": [
+    "preprint",
+    "repository record"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "query": "digital twin cardiac electrophysiology",
+ "error": "",
+ "results": [
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3158586821",
+   "doi": "https://doi.org/10.1016/j.media.2021.102080",
+   "title": "A Framework for the generation of digital twins of cardiac electrophysiology from clinical 12-leads ECGs",
+   "year": 2021,
+   "cites": 240,
+   "journal": "Medical Image Analysis",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 98,
+   "is_retracted": false,
+   "authors": [
+    "Karli K. Gillette",
+    "Matthias A. F. Gsell",
+    "Anton J. Prassl",
+    "Elias Karabelas"
+   ],
+   "abstract": "Cardiac digital twins (Cardiac Digital Twin (CDT)s) of human electrophysiology (Electrophysiology (EP)) are digital replicas of patient hearts derived from clinical data that match like-for-like all available clinical observations. Due to their inherent predictive potential, CDTs show high promise as a complementary modality aiding in clinical decision making and also in the cost-effective, safe and ethical testing of novel EP device therapies. However, current workflows for both the anatomical and functional twinning phases within CDT generation, referring to the inference of model anatomy and parameters from clinical data, are not sufficiently efficient, robust and accurate for advanced clinical and industrial applications. Our study addresses three primary limitations impeding the routine generation of high-fidelity CDTs by introducing; a comprehensive parameter vector encapsulating all factors relating to the ventricular EP; an abstract reference frame within the model allowing the unattended manipulation of model parameter fields; a novel fast-forward electrocardiogram (Electrocardiogram (ECG)) model for efficient and bio-physically-detailed simulation required for parameter inference. A novel workflow for the generation of CDTs is then introduced as an initial proof of concept. Anatomical twinning was performed within a reasonable time compatible with clinical workflows (<4h) for 12 subjects from clinically-attained magnetic resonance images. After assessment of the underlying fast forward ECG model against a gold standard bidomain ECG model, functional twinning of op",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4387880578",
+   "doi": "https://doi.org/10.3390/jpm13101522",
+   "title": "Digital Twins in Healthcare: Methodological Challenges and Opportunities",
+   "year": 2023,
+   "cites": 204,
+   "journal": "Journal of Personalized Medicine",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 34,
+   "is_retracted": false,
+   "authors": [
+    "Charles Meijer",
+    "Hae‐Won Uh",
+    "Said el Bouhaddani"
+   ],
+   "abstract": "One of the most promising advancements in healthcare is the application of digital twin technology, offering valuable applications in monitoring, diagnosis, and development of treatment strategies tailored to individual patients. Furthermore, digital twins could also be helpful in finding novel treatment targets and predicting the effects of drugs and other chemical substances in development. In this review article, we consider digital twins as virtual counterparts of real human patients. The primary aim of this narrative review is to give an in-depth look into the various data sources and methodologies that contribute to the construction of digital twins across several healthcare domains. Each data source, including blood glucose levels, heart MRI and CT scans, cardiac electrophysiology, written reports, and multi-omics data, comes with different challenges regarding standardization, integration, and interpretation. We showcase how various datasets and methods are used to overcome these obstacles and generate a digital twin. While digital twin technology has seen significant progress, there are still hurdles in the way to achieving a fully comprehensive patient digital twin. Developments in non-invasive and high-throughput data collection, as well as advancements in modeling and computational power will be crucial to improve digital twin systems. We discuss a few critical developments in light of the current state of digital twin technology. Despite challenges, digital twin research holds great promise for personalized patient care and has the potential to shape the future",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4405510066",
+   "doi": "https://doi.org/10.1093/europace/euae295",
+   "title": "From bits to bedside: entering the age of digital twins in cardiac electrophysiology",
+   "year": 2024,
+   "cites": 84,
+   "journal": "EP Europace",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 95,
+   "is_retracted": false,
+   "authors": [
+    "Pranav Bhagirath",
+    "Marina Strocchi",
+    "Martin J. Bishop",
+    "Patrick M. Boyle"
+   ],
+   "abstract": "This State of the Future Review describes and discusses the potential transformative power of digital twins in cardiac electrophysiology. In this 'big picture' approach, we explore the evolution of mechanistic modelling based digital twins, their current and immediate clinical applications, and envision a future where continuous updates, advanced calibration, and seamless data integration redefine clinical practice of cardiac electrophysiology. Our aim is to inspire researchers and clinicians to embrace the extraordinary possibilities that digital twins offer in the pursuit of precision medicine.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W3196127649",
+   "doi": "https://doi.org/10.1007/s10439-021-02825-9",
+   "title": "Automated Framework for the Inclusion of a His–Purkinje System in Cardiac Digital Twins of Ventricular Electrophysiology",
+   "year": 2021,
+   "cites": 79,
+   "journal": "Annals of Biomedical Engineering",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 34,
+   "is_retracted": false,
+   "authors": [
+    "Karli K. Gillette",
+    "Matthias A. F. Gsell",
+    "Julien Bouyssier",
+    "Anton J. Prassl"
+   ],
+   "abstract": "Personalized models of cardiac electrophysiology (EP) that match clinical observation with high fidelity, referred to as cardiac digital twins (CDTs), show promise as a tool for tailoring cardiac precision therapies. Building CDTs of cardiac EP relies on the ability of models to replicate the ventricular activation sequence under a broad range of conditions. Of pivotal importance is the His-Purkinje system (HPS) within the ventricles. Workflows for the generation and incorporation of HPS models are needed for use in cardiac digital twinning pipelines that aim to minimize the misfit between model predictions and clinical data such as the 12 lead electrocardiogram (ECG). We thus develop an automated two stage approach for HPS personalization. A fascicular-based model is first introduced that modulates the endocardial Purkinje network. Only emergent features of sites of earliest activation within the ventricular myocardium and a fast-conducting sub-endocardial layer are accounted for. It is then replaced by a topologically realistic Purkinje-based representation of the HPS. Feasibility of the approach is demonstrated. Equivalence between both HPS model representations is investigated by comparing activation patterns and 12 lead ECGs under both sinus rhythm and right-ventricular apical pacing. Predominant ECG morphology is preserved by both HPS models under sinus conditions, but elucidates differences during pacing.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4382139232",
+   "doi": "https://doi.org/10.1371/journal.pcbi.1011257",
+   "title": "Cell to whole organ global sensitivity analysis on a four-chamber heart electromechanics model using Gaussian processes emulators",
+   "year": 2023,
+   "cites": 67,
+   "journal": "PLoS Computational Biology",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 87,
+   "is_retracted": false,
+   "authors": [
+    "Marina Strocchi",
+    "Stefano Longobardi",
+    "Christoph M. Augustin",
+    "Matthias A. F. Gsell"
+   ],
+   "abstract": "Cardiac pump function arises from a series of highly orchestrated events across multiple scales. Computational electromechanics can encode these events in physics-constrained models. However, the large number of parameters in these models has made the systematic study of the link between cellular, tissue, and organ scale parameters to whole heart physiology challenging. A patient-specific anatomical heart model, or digital twin, was created. Cellular ionic dynamics and contraction were simulated with the Courtemanche-Land and the ToR-ORd-Land models for the atria and the ventricles, respectively. Whole heart contraction was coupled with the circulatory system, simulated with CircAdapt, while accounting for the effect of the pericardium on cardiac motion. The four-chamber electromechanics framework resulted in 117 parameters of interest. The model was broken into five hierarchical sub-models: tissue electrophysiology, ToR-ORd-Land model, Courtemanche-Land model, passive mechanics and CircAdapt. For each sub-model, we trained Gaussian processes emulators (GPEs) that were then used to perform a global sensitivity analysis (GSA) to retain parameters explaining 90% of the total sensitivity for subsequent analysis. We identified 45 out of 117 parameters that were important for whole heart function. We performed a GSA over these 45 parameters and identified the systemic and pulmonary peripheral resistance as being critical parameters for a wide range of volumetric and hemodynamic cardiac indexes across all four chambers. We have shown that GPEs provide a robust method for mapping ",
+   "quality": "established",
+   "quality_reasons": [
+    "recognised venue"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4394762712",
+   "doi": "https://doi.org/10.1007/s00399-024-01014-0",
+   "title": "Digital twins for cardiac electrophysiology: state of the art and future challenges",
+   "year": 2024,
+   "cites": 62,
+   "journal": "Herzschrittmachertherapie + Elektrophysiologie",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 30,
+   "is_retracted": false,
+   "authors": [
+    "Matthijs J M Cluitmans",
+    "Gernot Plank",
+    "Jordi Heijman"
+   ],
+   "abstract": "Cardiac arrhythmias remain a major cause of death and disability. Current antiarrhythmic therapies are effective to only a limited extent, likely in large part due to their mechanism-independent approach. Precision cardiology aims to deliver targeted therapy for an individual patient to maximize efficacy and minimize adverse effects. In-silico digital twins have emerged as a promising strategy to realize the vision of precision cardiology. While there is no uniform definition of a digital twin, it typically employs digital tools, including simulations of mechanistic computer models, based on patient-specific clinical data to understand arrhythmia mechanisms and/or make clinically relevant predictions. Digital twins have become part of routine clinical practice in the setting of interventional cardiology, where commercially available services use digital twins to non-invasively determine the severity of stenosis (computed tomography-based fractional flow reserve). Although routine clinical application has not been achieved for cardiac arrhythmia management, significant progress towards digital twins for cardiac electrophysiology has been made in recent years. At the same time, significant technical and clinical challenges remain. This article provides a short overview of the history of digital twins for cardiac electrophysiology, including recent applications for the prediction of sudden cardiac death risk and the tailoring of rhythm control in atrial fibrillation. The authors highlight the current challenges for routine clinical application and discuss how overcoming these ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4403759131",
+   "doi": "https://doi.org/10.1109/rbme.2024.3486439",
+   "title": "Solving the Inverse Problem of Electrocardiography for Cardiac Digital Twins: A Survey",
+   "year": 2024,
+   "cites": 56,
+   "journal": "IEEE Reviews in Biomedical Engineering",
+   "source_type": "journal",
+   "type": "review",
+   "refs": 261,
+   "is_retracted": false,
+   "authors": [
+    "Lei Li",
+    "Julià Camps",
+    "Blanca Rodríguez",
+    "Vicente Grau"
+   ],
+   "abstract": "Cardiac digital twins (CDTs) are personalized virtual representations used to understand complex cardiac mechanisms. A critical component of CDT development is solving the ECG inverse problem, which enables the reconstruction of cardiac sources and the estimation of patient-specific electrophysiology (EP) parameters from surface ECG data. Despite challenges from complex cardiac anatomy, noisy ECG data, and the ill-posed nature of the inverse problem, recent advances in computational methods have greatly improved the accuracy and efficiency of ECG inverse inference, strengthening the fidelity of CDTs. This paper aims to provide a comprehensive review of the methods for solving ECG inverse problems, their validation strategies, their clinical applications, and their future perspectives. For the methodologies, we broadly classify state-of-the-art approaches into two categories: deterministic and probabilistic methods, including both conventional and deep learning-based techniques. Integrating physics laws with deep learning models holds promise, but challenges such as capturing dynamic electrophysiology accurately, accessing accurate domain knowledge, and quantifying prediction uncertainty persist. Integrating models into clinical workflows while ensuring interpretability and usability for healthcare professionals is essential. Overcoming these challenges will drive further research in CDTs.",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  },
+  {
+   "source": "openalex",
+   "id": "https://openalex.org/W4403532250",
+   "doi": "https://doi.org/10.1016/j.media.2024.103361",
+   "title": "Harnessing 12-lead ECG and MRI data to personalise repolarisation profiles in cardiac digital twin models for enhanced virtual drug testing",
+   "year": 2024,
+   "cites": 51,
+   "journal": "Medical Image Analysis",
+   "source_type": "journal",
+   "type": "article",
+   "refs": 93,
+   "is_retracted": false,
+   "authors": [
+    "Julià Camps",
+    "Zhinuo Jenny Wang",
+    "Rubén Doste",
+    "Lucas Arantes Berg"
+   ],
+   "abstract": "Cardiac digital twins are computational tools capturing key functional and anatomical characteristics of patient hearts for investigating disease phenotypes and predicting responses to therapy. When paired with large-scale computational resources and large clinical datasets, digital twin technology can enable virtual clinical trials on virtual cohorts to fast-track therapy development. Here, we present an open-source automated pipeline for personalising ventricular electrophysiological function based on routinely acquired magnetic resonance imaging (MRI) data and the standard 12-lead electrocardiogram (ECG). Using MRI-based anatomical models, a sequential Monte-Carlo approximate Bayesian computational inference method is extended to infer electrical activation and repolarisation characteristics from the ECG. Fast simulations are conducted with a reaction-Eikonal model, including the Purkinje network and biophysically-detailed subcellular ionic current dynamics for repolarisation. For each patient, parameter uncertainty is represented by inferring an envelope of plausible ventricular models rather than a single one, which means that parameter uncertainty can be propagated to therapy evaluation. Furthermore, we have developed techniques for translating from reaction-Eikonal to monodomain simulations, which allows more realistic simulations of cardiac electrophysiology. The pipeline is demonstrated in three healthy subjects, where our inferred pseudo-diffusion reaction-Eikonal models reproduced the patient's ECG with a median Pearson's correlation coefficient of 0.9, and then ",
+   "quality": "established",
+   "quality_reasons": [
+    "well cited"
+   ]
+  }
+ ]
+}

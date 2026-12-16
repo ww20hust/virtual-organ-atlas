@@ -7,26 +7,26 @@
 <meta name="description" content="Eight mechanistic virtual organs and tissues — cardiomyocyte, hepatocyte, tumour–immune co-culture, intestinal epithelium, alveolar niche, pancreatic β-cell, oocyte spindle, neural stem cell — each a simulation-grounded structured model improved by recursive self-improvement under a statistical gate.">
 <style>
 :root{
-  --font-display:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif;
-  --font-body:system-ui,-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;
+  --font-display:'Google Sans Flex','Google Sans','Product Sans',Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --font-body:'Google Sans Flex','Google Sans',Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
   --font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --page:#f9f9f9; --surface:#ffffff; --surface-2:#f3f5f8; --ink:#191919; --ink-2:#5f6672; --ink-3:#8a919c;
-  --rule:#e4e7ec; --rule-2:#d3d8e0; --accent:#1f4fd8; --accent-ink:#173fb0; --accent-wash:#eaf0ff;
-  --good:#0a7f2e; --good-wash:#e7f5ec; --warn:#8a5a00; --warn-wash:#fdf1d7; --bad:#b42318; --bad-wash:#fde8e6;
-  --s1:#257de0; --s2:#f47230; --s3:#00a888; --s4:#c98a00; --s5:#d9538a; --s6:#008a17; --s7:#6a4ce2; --s8:#ec4647;
-  --grid:#e9ecf1; --axis:#9aa1ac;
-  --radius:14px; --radius-sm:8px; --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px -12px rgba(16,24,40,.12);
-  --maxw:1180px;
-  --organ:#1f4fd8; --organ-wash:#eaf0ff;
+  --page:#ffffff; --surface:#ffffff; --surface-2:#f8f9fa; --ink:#121317; --ink-2:#5f6368; --ink-3:#80868b;
+  --rule:#e3e3e3; --rule-2:#c4c7c5; --accent:#1a73e8; --accent-ink:#1a73e8; --accent-wash:#e8f0fe;
+  --good:#137333; --good-wash:#e6f4ea; --warn:#b06000; --warn-wash:#fef7e0; --bad:#c5221f; --bad-wash:#fce8e6;
+  --s1:#1a73e8; --s2:#e8710a; --s3:#12a594; --s4:#c58a00; --s5:#d9307a; --s6:#188038; --s7:#7b5be0; --s8:#d93025;
+  --grid:#eceff1; --axis:#9aa0a6;
+  --radius:24px; --radius-sm:14px; --shadow:0 1px 2px rgba(0,0,0,.04),0 10px 28px -14px rgba(0,0,0,.14);
+  --maxw:1200px;
+  --organ:#1a73e8; --organ-wash:#e8f0fe;
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --page:#0d0f13; --surface:#15181e; --surface-2:#1b1f27; --ink:#eef0f4; --ink-2:#a3aab6; --ink-3:#757d8a;
-    --rule:#262b34; --rule-2:#323844; --accent:#6b97ff; --accent-ink:#9db9ff; --accent-wash:#18233c;
-    --good:#5fd07f; --good-wash:#122a1c; --warn:#f0b63a; --warn-wash:#2e2410; --bad:#ff7b70; --bad-wash:#331917;
-    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#0aac23; --s7:#9887ef; --s8:#eb6263;
-    --grid:#222731; --axis:#5b6470;
-    --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px -14px rgba(0,0,0,.6);
+    --page:#131314; --surface:#1e1f20; --surface-2:#282a2c; --ink:#e3e3e3; --ink-2:#9aa0a6; --ink-3:#80868b;
+    --rule:#3c4043; --rule-2:#5f6368; --accent:#8ab4f8; --accent-ink:#8ab4f8; --accent-wash:#1b2a41;
+    --good:#81c995; --good-wash:#12261a; --warn:#fdd663; --warn-wash:#2c2410; --bad:#f28b82; --bad-wash:#3a1a18;
+    --s1:#8ab4f8; --s2:#fcad70; --s3:#78d9c9; --s4:#fdd663; --s5:#f28bc0; --s6:#81c995; --s7:#b8a6f7; --s8:#f28b82;
+    --grid:#2c2e30; --axis:#5f6368;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px -16px rgba(0,0,0,.7);
   }
 }
 *{box-sizing:border-box}
@@ -282,31 +282,147 @@ details.tableview td,details.tableview th{padding:7px 8px}
 .fp-detail .lab{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);margin:10px 0 3px}
 
 /* ---------- trajectory: from organ to mind ---------- */
-.traj-spine{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
-.traj-spine .step{position:relative;border-top:3px solid var(--accent)}
-.traj-spine .step .k{font-weight:700}
-.traj-spine .step p{margin:4px 0 0}
+.traj-top{padding-top:34px}
+.traj-spine{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:8px}
+.pillar{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:28px 26px 22px;color:inherit;position:relative;overflow:hidden;transition:border-color .15s,box-shadow .15s,transform .15s}
+.pillar::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--accent)}
+.pillar:hover{border-color:var(--rule-2);box-shadow:var(--shadow);transform:translateY(-2px);text-decoration:none}
+.pillar .pn{font-family:var(--font-display);font-size:clamp(40px,4vw,56px);line-height:1;font-weight:500;color:var(--accent-ink);letter-spacing:-.02em;margin-bottom:14px}
+.pillar .pt{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.pillar h3{font-family:var(--font-display);font-size:clamp(26px,2.5vw,34px);font-weight:600;margin:0;line-height:1.1;letter-spacing:-.015em}
+.pillar .pk{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.pillar p{margin:0 0 16px;font-size:15.5px;line-height:1.55;color:var(--ink-2)}
+.pillar .go{margin-top:auto;font-size:13.5px;font-weight:600;color:var(--accent-ink)}
 .traj-rungs{display:grid;gap:0;border-top:1px solid var(--rule)}
 .traj-rung{display:grid;grid-template-columns:86px 1fr auto;gap:20px;align-items:start;padding:20px 16px 20px 14px;border-bottom:1px solid var(--rule);position:relative}
-.traj-rung.now{background:linear-gradient(90deg,var(--accent-wash),transparent 72%);border-radius:0 var(--radius) var(--radius) 0}
 .traj-rung .rn{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;color:var(--ink-3);padding-top:2px}
 .traj-rung .rn b{display:block;font-family:var(--font-display);font-size:30px;font-weight:500;line-height:1.05;color:var(--ink);letter-spacing:0;margin-bottom:4px}
-.traj-rung.now .rn b{color:var(--accent-ink)}
 .traj-rung h3{font-family:var(--font-display);font-size:clamp(19px,2vw,23px);font-weight:600;margin:0 0 5px;line-height:1.2}
 .traj-rung p{margin:0 0 9px;font-size:13.8px;color:var(--ink-2);max-width:820px}
-.traj-rung.now p{color:var(--ink)}
 .traj-rung .rc{display:flex;flex-wrap:wrap;gap:0}
 .traj-rung .rc .chip{margin:0 5px 4px 0;font-size:11.5px;color:var(--ink-2);background:var(--surface-2)}
-.traj-rung.now .rc .chip{color:var(--ink);background:var(--surface);border-color:var(--rule-2)}
 .traj-rung > .tag{margin-top:3px;white-space:nowrap}
 .traj-caveat{font-size:12.5px;color:var(--ink-2);border-left:3px solid var(--warn);padding:10px 14px;background:var(--surface);border-radius:0 8px 8px 0;margin:18px 0 0}
-@media (max-width:900px){.traj-spine{grid-template-columns:1fr}.traj-rung{grid-template-columns:56px 1fr}.traj-rung > .tag{grid-column:2;justify-self:start;margin-top:6px}.traj-rung .rn b{font-size:24px}}
+.live-facts{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.live-facts .chip{margin:0;font-size:12px;color:var(--ink-2);background:var(--surface-2)}
+.live-facts .chip b{color:var(--ink)}
+@media (max-width:900px){.traj-spine{grid-template-columns:1fr}.traj-rung{grid-template-columns:56px 1fr}.traj-rung > .tag{grid-column:2;justify-self:start;margin-top:6px}.traj-rung .rn b{font-size:24px}.live-facts{flex-direction:row;flex-wrap:wrap;align-items:flex-start}}
 footer{border-top:1px solid var(--rule);margin-top:50px;padding:30px 0 50px;font-size:13px;color:var(--ink-2)}
 footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:28px}
 footer h5{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:0 0 10px}
 footer a{color:var(--ink-2)}
 .hidden{display:none!important}
 
+
+/* ================= DeepMind Research style layer ================= */
+body{font-size:16px;line-height:1.6;letter-spacing:-.003em}
+h1,h2,h3{font-weight:500;letter-spacing:-.022em}
+.wrap{padding:0 32px}
+section{padding:56px 0}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.topbar{background:rgba(255,255,255,.92);border-bottom:1px solid transparent;backdrop-filter:saturate(1.4) blur(14px)}
+@media (prefers-color-scheme: dark){.topbar{background:rgba(19,19,20,.92)}}
+.topbar .wrap{min-height:64px;gap:8px}
+.brand{font-size:17px;font-weight:500;letter-spacing:-.01em;gap:9px}
+.brand svg{width:24px;height:24px}
+.nav{gap:4px}
+.nav a{font-size:14px;font-weight:500;color:var(--ink-2);padding:8px 14px;border-radius:999px}
+.nav a:hover{background:var(--surface-2);color:var(--ink);text-decoration:none}
+.nav a.active{background:var(--surface-2);color:var(--ink);font-weight:600}
+.nav a[data-r^='0']{font-family:var(--font-body);font-size:13px;min-width:0;padding:8px 9px}
+.hero{padding:64px 0 28px}
+.hero .wrap{text-align:center}
+.eyebrow{font-size:14px;font-weight:500;letter-spacing:.01em;text-transform:none;color:var(--ink-2);margin-bottom:16px}
+.hero h1{font-size:clamp(34px,4.6vw,58px);max-width:900px;margin:0 auto;line-height:1.08}
+.hero h1 em{font-style:normal;color:var(--ink)}
+.hero p.lede{font-size:clamp(16px,1.5vw,19px);max-width:760px;margin:20px auto 0;color:var(--ink-2);line-height:1.55}
+.hero p{text-align:center}
+.sec-head{align-items:flex-end;gap:24px}
+.sec-head h2{font-size:clamp(26px,3vw,38px);font-weight:500;letter-spacing:-.025em}
+.sec-head .sub{font-size:15px;line-height:1.55;max-width:620px}
+.sec-head .sub.wide{max-width:780px}
+.chip{border:1px solid var(--rule);background:var(--surface);border-radius:999px;padding:5px 12px;font-size:12.5px;color:var(--ink-2)}
+.tag{border-radius:999px;padding:4px 11px;font-size:11px;letter-spacing:.02em;text-transform:none;font-weight:600}
+.pillar{border:1px solid var(--rule);border-radius:28px;padding:30px 28px 24px;transition:box-shadow .2s,transform .2s,border-color .2s}
+.pillar::before{display:none}
+.pillar:hover{border-color:var(--rule-2);box-shadow:var(--shadow);transform:translateY(-3px)}
+.pillar .pn{font-family:var(--font-body);font-size:15px;font-weight:600;letter-spacing:0;color:var(--ink-3);margin-bottom:34px}
+.pillar h3{font-size:clamp(27px,2.6vw,36px);font-weight:500;letter-spacing:-.025em}
+.pillar .pk{font-family:var(--font-body);font-size:12px;letter-spacing:.02em;text-transform:none;color:var(--ink-3);font-weight:500}
+.pillar p{font-size:15.5px;line-height:1.6;color:var(--ink-2)}
+.pillar .go{font-size:14px;font-weight:500;color:var(--accent-ink)}
+.pillar:hover .go{text-decoration:underline;text-underline-offset:3px}
+.traj-rung{padding:28px 8px 28px 4px;border-bottom:1px solid var(--rule);gap:24px}
+.traj-rung .rn{font-family:var(--font-body);font-size:12px;letter-spacing:.04em;font-weight:500}
+.traj-rung .rn b{font-family:var(--font-body);font-size:16px;font-weight:600;letter-spacing:0;color:var(--ink-3);margin-bottom:6px}
+.traj-rung h3{font-size:clamp(21px,2.1vw,26px);font-weight:500;letter-spacing:-.02em}
+.traj-rung p{font-size:15px;line-height:1.6;max-width:860px}
+.traj-rung .rc .chip{background:var(--surface-2);border-color:transparent;font-size:12px}
+.traj-caveat{border-left:none;border-radius:16px;background:var(--surface-2);padding:14px 18px;font-size:13.5px;color:var(--ink-2)}
+.live{padding:40px 0 24px}
+.live .sec-head h2{font-size:clamp(28px,3.2vw,40px)}
+.live-facts .chip{background:var(--surface-2);border-color:transparent}
+.live-bar{margin-bottom:16px}
+.live-title{font-family:var(--font-body);font-size:15px;font-weight:500;letter-spacing:0}
+.live-ctl{border-radius:999px;padding:5px 12px;gap:8px;border:1px solid var(--rule)}
+.live-ctl button{border-radius:999px;padding:3px 10px;font-weight:500}
+.live-grid{gap:16px}
+.lcell{border:1px solid var(--rule);border-radius:24px;padding:18px 18px 14px;transition:box-shadow .2s,transform .2s,border-color .2s}
+.lcell:hover{border-color:var(--rule-2);box-shadow:var(--shadow);transform:translateY(-2px)}
+.lcell.running{border-color:var(--rule);box-shadow:var(--shadow)}
+.lcell.running::before{display:none}
+.lcell-name{font-size:14.5px;font-weight:500}
+.lcell-badge{font-weight:600;letter-spacing:.01em;padding:3px 9px}
+.lcell-r2 .v{font-family:var(--font-body);font-weight:500;letter-spacing:-.02em;font-size:30px}
+.lcell-r2 .l{letter-spacing:.02em;text-transform:none;font-size:11px}
+.card{border:1px solid var(--rule);border-radius:28px;padding:26px 26px 22px}
+.card:hover{border-color:var(--rule-2);box-shadow:var(--shadow);transform:translateY(-2px)}
+.card::before{display:none}
+.card h3{font-weight:500;font-size:24px;letter-spacing:-.022em}
+.card .metric .v{font-family:var(--font-body);font-weight:500;font-size:24px;letter-spacing:-.02em}
+.card .metric .l{text-transform:none;letter-spacing:.02em;font-size:12px;color:var(--ink-3)}
+.spark{height:44px;margin-top:18px}
+.fp-card{border:1px solid var(--rule);border-radius:24px;padding:18px 18px 15px}
+.fp-card::before{display:none}
+.fp-card h4{font-weight:500;font-size:18px;letter-spacing:-.02em}
+.fp-grid{gap:16px}
+.step,.pipeline .step{background:var(--surface-2);border:1px solid transparent;border-radius:24px;padding:22px 22px 20px}
+.step .k{font-family:var(--font-body);font-size:12px;letter-spacing:.02em;color:var(--ink-3);font-weight:600}
+.step h4{font-weight:500;font-size:20px;letter-spacing:-.02em}
+.step p{font-size:14.5px;line-height:1.55}
+.ms-board{gap:16px}
+.ms-card{border-radius:24px;padding:18px 20px 15px}
+.chart-card,.verdict,.fp-detail,.fig,.table-wrap,details.tableview{border-radius:24px;border-color:var(--rule)}
+.chart-card{padding:20px 22px 16px}
+.chart-card h4{font-weight:500;letter-spacing:-.02em;font-size:19px}
+.fp-detail{padding:24px 26px}
+.fp-detail h4{font-weight:500;letter-spacing:-.02em;font-size:20px}
+.fp-detail .law,.fp-card .law{font-family:var(--font-body);font-style:normal;font-size:16px;line-height:1.5;color:var(--ink)}
+.verdict{padding:22px 22px 18px}
+.tier-badge{font-family:var(--font-body);font-weight:500;border-radius:14px}
+.gate-cell{border-radius:16px;padding:12px 14px}
+.gate-cell .v{font-family:var(--font-body);font-weight:500;letter-spacing:-.02em}
+.gate-cell .l{text-transform:none;letter-spacing:.02em;font-size:11.5px}
+.mech li{border-radius:16px}
+.vision{background:var(--surface-2);border-color:transparent;border-radius:28px;padding:30px 32px}
+.vision .caveat{border-radius:16px;border-left:none;background:var(--page)}
+.d-head h1{font-weight:500;letter-spacing:-.025em}
+.d-head .headline{font-family:var(--font-body);font-style:normal;color:var(--ink-2);font-size:clamp(17px,1.8vw,21px)}
+.d-head .glyph{max-width:220px}
+.d-body h3{font-weight:500;letter-spacing:-.02em}
+.d-body p.lead{font-size:17px;line-height:1.55}
+table{font-size:14px}
+th{text-transform:none;letter-spacing:.02em;font-weight:500;font-size:12.5px;color:var(--ink-3);padding:14px 16px}
+td{padding:14px 16px}
+.namelink{font-weight:500}
+footer{border-top:1px solid var(--rule);margin-top:64px;padding:40px 0 56px}
+footer h5{text-transform:none;letter-spacing:.02em;font-weight:600;font-size:12.5px;color:var(--ink-3)}
+@media (max-width:900px){
+  .wrap{padding:0 20px}
+  .hero{padding:44px 0 18px}
+  .pillar{padding:24px 22px 20px}
+  .pillar .pn{margin-bottom:22px}
+}
 @media (max-width:900px){
   .grid,.charts,.weights,.d-body,.d-head,.hero-stats,.pipeline,footer .cols{grid-template-columns:1fr}
   .hero-stats{grid-template-columns:1fr 1fr}
@@ -449,19 +565,18 @@ function renderHome(app){
   app.innerHTML = '';
   app.style.removeProperty('--c');
 
-  // compact intro
-  app.append(el('section',{class:'hero', style:'padding:40px 0 8px'},
+  // ---------- hero (static: the thesis, one screen) ----------
+  app.append(el('section',{class:'hero', style:'padding:40px 0 10px'},
     el('div',{class:'wrap'},
-      el('div',{class:'eyebrow'}, 'First-principles RSI · virtual life from organ to brain · live'),
-      el('h1',{style:'font-size:clamp(30px,4vw,48px);max-width:900px', html:'Biology, simulated until it <em>learns its own rules</em>.'}),
-      el('p',{class:'lede', style:'margin-top:14px;max-width:820px'}, 'Each organ is built from first principles — membrane charge balance, metabolic mass balance, receptor–ligand kill flux, paracellular conductance, feedback loop gain, stimulus–secretion coupling, spindle mechanics, gene-regulatory priming — and its phenotype library trains a compact structured twin. Below, all eight RSI loops replay 120 recorded generations in lockstep: propose a mutation, score it by 5-fold cross-validation on the calibration pool (train + dev), keep it only if it improves. ★ marks every major improvement (≥ +0.01 CV R²), and at the end every organ faces the held-out test split — never used during the loop — through the paired-bootstrap gate and two falsification probes.'),
-      el('p',{style:'margin-top:14px;font-size:14.5px;max-width:860px;color:var(--ink);line-height:1.6'}, 'The arc: ', el('b',null,'first principles'), ' → ', el('b',null,'verifier-gated RSI'), ' → ', el('b',null,'virtual organ'), ' → coupled physiology → virtual patient → ', el('b',null,'virtual human brain'), ' → ', el('b',null,'consciousness preserved'), '. Only the first step is built; every step after it is labelled for what it is. ', el('a',{href:'#trajectory', onclick:(e)=>{ e.preventDefault(); const t=document.getElementById('trajectory'); if(t) t.scrollIntoView({behavior: reduceMotion?'auto':'smooth', block:'start'}); }}, 'Jump to the ladder ↓')),
-      el('p',{style:'margin-top:10px;font-size:13.5px;color:var(--ink-2)'}, el('a',{href:'#/first-principles'}, 'How first principles work here →'), ' · ', el('a',{href:'#/horizon'}, 'Where this is going: a virtual personalised human brain →'))
+      el('div',{class:'eyebrow'}, 'First-principles RSI · virtual life from organ to brain'),
+      el('h1',{style:'font-size:clamp(32px,4.4vw,56px);max-width:960px', html:'Biology, simulated until it <em>learns its own rules</em>.'}),
+      el('p',{class:'lede', style:'margin-top:16px;max-width:860px'}, 'Eight organs and tissues, each built from first principles — membrane charge balance, metabolic mass balance, receptor–ligand kill flux, paracellular conductance, feedback loop gain, stimulus–secretion coupling, spindle mechanics, gene-regulatory priming — and each evolved by 120 generations of verifier-gated recursive self-improvement.'),
+      el('p',{style:'margin:16px auto 0;font-size:15px;max-width:860px;color:var(--ink);line-height:1.6;text-align:center'}, 'The arc: ', el('b',null,'first principles'), ' → ', el('b',null,'verifier-gated RSI'), ' → ', el('b',null,'virtual organ'), ' → coupled physiology → virtual patient → ', el('b',null,'virtual human brain'), ' → ', el('b',null,'consciousness preserved'), '. Only the first step is built; every step after it is labelled for what it is.')
     )
   ));
 
-  // ---------- live console ----------
-  const consoleEl = el('section',{class:'live'}, el('div',{class:'wrap'}));
+  // ---------- live console: the eight organs in motion, right under the ladder ----------
+  const consoleEl = el('section',{class:'live', id:'live'}, el('div',{class:'wrap'}));
   const bar = el('div',{class:'live-bar'});
   const liveDot = el('span',{class:'live-dot'});
   const liveStatus = el('span',{class:'live-title'}, 'Live RSI console');
@@ -471,10 +586,22 @@ function renderHome(app){
   const btnReplay = el('button',{type:'button', title:'Replay from generation 0'}, '↻ replay');
   const ctlWrap = el('div',{class:'live-ctl'}, el('span',null,'replay'), btnPlay, btnSpeed, btnReplay);
   bar.append(liveDot, liveStatus, el('span',{class:'live-sub'}, liveCount, ctlWrap));
-  consoleEl.firstChild.append(bar);
+  consoleEl.firstChild.append(
+    el('div',{class:'sec-head', style:'margin-bottom:14px'},
+      el('div',null,
+        el('div',{class:'eyebrow', style:'margin-bottom:8px'}, 'Rung 01 · built — this site'),
+        el('h2',null,'The eight organs, evolving live'),
+        el('div',{class:'sub wide', style:'max-width:720px;margin-top:6px'}, 'All eight RSI loops replay their recorded 120-generation history in lockstep: propose a mutation, score it by 5-fold cross-validation on the calibration pool (train + dev), keep it only if it improves. ★ marks every major improvement (≥ +0.01 CV R²); at the end each organ faces the held-out test split it never saw.')
+      ),
+      el('div',{class:'live-facts'},
+        el('span',{class:'chip'}, el('b',null, organs.length+' organs · '+tierA+' Tier A')),
+        el('span',{class:'chip'}, el('b',null, organs.reduce((a,o)=>a+((o.milestones||[]).filter(m=>m.gen>0).length),0)+' ★ milestones')),
+        el('span',{class:'chip'}, el('b',null, totTried.toLocaleString()+' candidates tried'))
+      )
+    ),
+    bar);
   const grid = el('div',{class:'live-grid'});
   consoleEl.firstChild.append(grid);
-  app.append(consoleEl);
 
   // per-organ state + DOM
   const SPARK_W=300, SPARK_H=40, PAD=3;
@@ -739,15 +866,10 @@ function renderHome(app){
     LIVE.raf = requestAnimationFrame(frame);
   }
 
-  // ---------- compact summary strip (final evidence, always visible below the console) ----------
-  app.append(el('section',{style:'padding:18px 0 8px'}, el('div',{class:'wrap'},
-    el('div',{class:'hero-stats', style:'margin-top:0'},
-      el('div',null, el('div',{class:'v'}, String(organs.length)), el('div',{class:'l'}, 'mechanistic virtual organs')),
-      el('div',null, el('div',{class:'v'}, totScen.toLocaleString()), el('div',{class:'l'}, 'simulated virtual perturbations')),
-      el('div',null, el('div',{class:'v'}, totGenes), el('div',{class:'l'}, 'interaction genes kept by the gate')),
-      el('div',null, el('div',{class:'v'}, (avg('evolved_r2')-avg('baseline_r2')).toFixed(3)), el('div',{class:'l'}, 'mean held-out R² gain over prior')),
-    )
-  )));
+  // ---------- from organ to mind: pillars → live eight-organ RSI → the road beyond ----------
+  app.append(trajectorySection());
+  app.append(consoleEl);
+  app.append(trajectoryRoadmap());
 
   // ---------- organ grid (static cards linking to detail pages) ----------
   const grid2 = el('div',{class:'grid'});
@@ -846,8 +968,6 @@ function renderHome(app){
   }
 
   // ---------- horizon / ultimate goal ----------
-  app.append(trajectorySection());
-
   // leaderboard
   const rows = organs.map((o,i)=>{
     const hm=hmOf(o);
@@ -875,26 +995,36 @@ function renderHome(app){
 
 /* ---------- HORIZON: the long-horizon north star ---------- */
 function trajectorySection(){
-  const organs = DATA.organs;
-  const ms = organs.reduce((a,o)=>a+((o.milestones||[]).filter(m=>m.gen>0).length),0);
-  const tried = organs.reduce((a,o)=>a+(((o.rsi_ops||{}).candidates_tried)||0),0);
-  const tierA = organs.filter(o=>o.tier==='A').length;
-  const sec = el('section',{id:'trajectory'}, el('div',{class:'wrap'}));
+  const sec = el('section',{id:'trajectory', class:'traj-top'}, el('div',{class:'wrap'}));
+  const pillars = [
+    ['I','First principles', 'basis',
+     'Every organ starts from a physical law — not a black box. Membrane charge balance, metabolic mass balance, receptor–ligand kill flux, paracellular conductance, loop gain / damping, stimulus–secretion coupling, spindle mechanics, gene-regulatory priming. RSI may only hypothesise interaction terms the law allows: ratios, reciprocals, flux products, threshold hinges.',
+     'Read the derivations →', '#/first-principles'],
+    ['II','Verifier-gated RSI', 'engine',
+     'A compact structured twin evolves which interaction genes to keep. 5-fold cross-validation on the train + dev pool decides what improves; the untouched test split, a paired-bootstrap gate and two falsification probes decide what is true. 120 generations, 28 candidates each, 18 ★ milestones, every organ Tier A.',
+     'Read the method →', '#/method'],
+    ['III','Virtual mind', 'horizon',
+     'Virtual life is what we are building now — starting from eight organ and tissue cases, each a verified executable component that maps perturbation to phenotype. The horizon it points at is a virtual mind: a personalised, whole-brain model faithful enough to carry a person’s cognition and self — with consciousness preserved stated plainly as a long-term direction, not a claim.',
+     'See the full horizon →', '#/horizon'],
+  ];
   sec.firstChild.append(
     el('div',{class:'sec-head'},
       el('h2',null,'From organ to mind: first-principles virtual life'),
-      el('div',{class:'sub wide'}, 'One method at every scale — derive the law, let a verifier-gated loop search only what the law allows, gate every claim on data the loop has never seen. The rungs below are where that method is built today, and where it is headed.')
+      el('div',{class:'sub wide'}, 'One method at every scale — derive the law, let a verifier-gated loop search only what the law allows, gate every claim on data the loop has never seen.')
     ),
-    el('div',{class:'traj-spine'}, [
-      ['I · First principles', 'No organ is a black box: each starts from one physical law — charge balance, mass balance, kill flux, paracellular conductance, loop gain / damping, stimulus–secretion coupling, spindle mechanics, GRN priming — and RSI may only hypothesise terms the law allows.', '#/first-principles', 'Read the derivations →'],
-      ['II · Verifier-gated RSI', 'A compact structured twin evolves which interaction genes to keep. 5-fold cross-validation on the train+dev pool decides what improves; the untouched test split, a paired-bootstrap gate and two falsification probes decide what is true.', '#/method', 'Read the method →'],
-      ['III · Virtual life', 'Each verified twin is an executable organ-level component — a map from perturbation to phenotype that can be personalised, coupled to the other organs and, at the top of the ladder, composed into a brain.', '#/horizon', 'See the full horizon →'],
-    ].map(s=>el('div',{class:'step'}, el('div',{class:'k'}, s[0]), el('p',null,s[1]), el('a',{href:s[2], style:'display:inline-block;margin-top:8px;font-size:12.5px;font-weight:600'}, s[3]))))
+    el('div',{class:'traj-spine'}, pillars.map(p=>el('a',{class:'pillar', href:p[5]},
+      el('div',{class:'pn'}, p[0]),
+      el('div',{class:'pt'}, el('h3',null,p[1]), el('div',{class:'pk'}, p[2])),
+      el('p',null,p[3]),
+      el('span',{class:'go'}, p[4])
+    )))
   );
+  return sec;
+}
+
+/* the road beyond rung 01: shown after the live console */
+function trajectoryRoadmap(){
   const rungs = [
-    ['01','Eight virtual organs','built','Built — this site',
-      'Eight cell- and tissue-scale virtual organs, each built from first principles, each improved by 120 verifier-gated RSI generations, each judged on untouched held-out scenarios with falsification probes.',
-      [organs.length+' organs · '+tierA+' Tier A', ms+' ★ milestones', tried.toLocaleString()+' candidates tried']],
     ['02','Coupled multi-organ physiology','next','Not built — next',
       'The organs of this atlas share no blood, no nerves and no clock. The next rung couples them: hepatocyte lipid export to cardiomyocyte lipotoxicity, gut barrier failure to systemic inflammation to tumour immunity, β-cell pulsatility to hepatic insulin sensitivity, alveolar injury to circulating TGF-β. A coupled simulation is a virtual organism — where emergent multi-organ phenotypes such as sepsis, metabolic syndrome and cachexia would live.',
       ['organ twins as components', 'shared blood · nerves · clock']],
@@ -911,14 +1041,20 @@ function trajectorySection(){
   const list = el('div',{class:'traj-rungs'});
   rungs.forEach(r=>{
     const no=r[0], title=r[1], kind=r[2], label=r[3], body=r[4], chips=r[5]||[];
-    list.append(el('div',{class:'traj-rung '+(kind==='built'?'now':'')},
-      el('div',{class:'rn'}, el('b',null,no), kind==='built'?'LIVE':'ROAD'),
+    list.append(el('div',{class:'traj-rung'},
+      el('div',{class:'rn'}, el('b',null,no), 'ROAD'),
       el('div',null, el('h3',null,title), el('p',null,body), el('div',{class:'rc'}, chips.map(c=>el('span',{class:'chip'}, c)))),
-      el('span',{class:'tag '+(kind==='built'?'good':kind==='next'?'':'warn'), style: kind==='far'?'color:var(--ink-2);background:var(--surface-2)':''}, label)
+      el('span',{class:'tag '+(kind==='next'?'':'warn'), style:'color:var(--ink-2);background:var(--surface-2)'}, label)
     ));
   });
-  sec.firstChild.append(list,
-    el('p',{class:'traj-caveat'}, 'Rungs 02–05 are not built. They are the research programme this atlas is a first rung of. The gate is the point: if personalised models at higher rungs cannot beat simpler surrogates on data they have never seen, the direction fails — the same paired-bootstrap test this site applies to its organs, applied at every rung. ', el('a',{href:'#/horizon'}, 'Read the full horizon →')));
+  const sec = el('section',{id:'roadmap', style:'padding-top:20px'}, el('div',{class:'wrap'},
+    el('div',{class:'sec-head'},
+      el('h2',null,'The road beyond: from organs to a brain'),
+      el('div',{class:'sub wide'}, 'Rungs 02–05 are not built. They are the research programme this atlas is a first rung of.')
+    ),
+    list,
+    el('p',{class:'traj-caveat'}, 'The gate is the point: if personalised models at higher rungs cannot beat simpler surrogates on data they have never seen, the direction fails — the same paired-bootstrap test this site applies to its organs, applied at every rung. ', el('a',{href:'#/horizon'}, 'Read the full horizon →'))
+  ));
   return sec;
 }
 

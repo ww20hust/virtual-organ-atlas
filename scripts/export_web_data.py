@@ -184,6 +184,31 @@ for d in ORGANS:
         "extras": {k: v for k, v in payload.items() if k in ("traces", "top_list", "breakpoints", "niche_top", "screen",
                                                               "decline", "baseline_composition", "niche_grid", "curves")},
     }
+    # ---- closed-loop protocol replay (organ 31): the mechanistic model replayed under
+    # named stimuli, exported as thinned traces + stage first-passage times so the site can
+    # show the life-cycle reversal without shipping a JS copy of every constant.
+    Mmod = getattr(mod, "M", None)
+    if Mmod is not None and hasattr(Mmod, "PROTOCOLS") and hasattr(Mmod, "replay"):
+        protos = {}
+        for pname in Mmod.PROTOCOLS:
+            rr = Mmod.replay(pname, dt=0.25)
+            tr = rr["trace"]
+            sl = slice(None, None, 7)   # ~1.75 h plotted sampling; full trace is 0.25 h
+            protos[pname] = {
+                "times": rr["times"], "rejuvenated": rr["rejuvenated"], "G_end": rr["G_end"], "C_end": rr["C_end"],
+                "u_max": rr["u_max"], "row": {k: round(float(v), 4) for k, v in rr["row"].items()},
+                "t": [round(float(x), 1) for x in rr["t"][sl]],
+                "u": [round(float(x), 3) for x in tr["u"][sl]],
+                "M": [round(float(x), 3) for x in tr["M"][sl]],
+                "P": [round(float(x), 3) for x in tr["P"][sl]],
+                "C": [round(float(x), 3) for x in tr["C"][sl]],
+                "G": [round(float(x), 3) for x in tr["G"][sl]],
+                "R": [round(float(x), 3) for x in tr["R"][sl]],
+            }
+        entry["protocols"] = protos
+        entry["model_params"] = dict(getattr(Mmod, "P0", {}))
+        entry["model_axes"] = list(getattr(Mmod, "DIM", []))
+        entry["model_ctrl"] = dict(getattr(Mmod, "CTRL", {}))
     # compute baseline dev score for history plot
     try:
         base_dev = None

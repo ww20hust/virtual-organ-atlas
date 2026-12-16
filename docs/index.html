@@ -574,6 +574,23 @@ footer h5{text-transform:none;letter-spacing:.02em;font-weight:600;font-size:14p
   .nav{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- organ 31 closed-loop replay ---------- */
+.jf-card .jf-ctl{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 8px}
+.jf-card .jf-lab{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.jf-card .jf-sel{font:inherit;font-size:13px;color:var(--ink);background:var(--page);border:1px solid var(--rule-2);border-radius:10px;padding:6px 10px;min-width:260px}
+.jf-card .jf-btn{font:inherit;font-size:12.5px;font-weight:600;color:var(--ink);background:var(--page);border:1px solid var(--rule-2);border-radius:999px;padding:5px 12px;cursor:pointer}
+.jf-card .jf-btn:hover{background:var(--surface-2)}
+.jf-card .jf-sliders{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 18px;margin:4px 0 8px}
+@media (max-width:900px){.jf-card .jf-sliders{grid-template-columns:1fr 1fr}}
+.jf-card .jf-sl{display:grid;grid-template-columns:1fr 90px 46px;align-items:center;gap:8px;font-size:12px;color:var(--ink-2)}
+.jf-card .jf-sl input[type=range]{width:100%;accent-color:var(--c)}
+.jf-card .jf-val{text-align:right;color:var(--ink)}
+.jf-card .jf-facts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.jf-card .jf-fact{display:inline-flex;align-items:center;gap:8px;font-size:12px;background:var(--page);border:1px solid var(--rule);border-radius:999px;padding:3px 10px;color:var(--ink-2)}
+.jf-card .jf-fact.ok{border-color:var(--good);color:var(--ink)}
+.jf-card .jf-fact .jf-fv{color:var(--ink);font-weight:600}
+.jf-card .jf-leg{margin-top:6px}
 </style>
 </head>
 <body>
@@ -1368,7 +1385,7 @@ function renderMethod(app){
           return el('div',{class:'probe'}, el('span',null, o.title.replace(/^Virtual /,'')), el('span',{class:'mono', style:'text-align:right'}, items.join('; ')));
         }))),
       el('div',{class:'step'}, el('h4',null,'Exact-duplicate candidates collapsed'), el('p',null,'A growing hypothesis library accumulates synonyms: '+dupAll+' of '+namedAll+' named candidate terms are numerically identical on the calibration pool to an earlier term — 63 of 968 among the first eight organs, '+DATA.organs.slice(8).reduce((a,o)=>a+((o.dedupe||{}).n_duplicates||0),0)+' of '+DATA.organs.slice(8).reduce((a,o)=>a+((o.dedupe||{}).n_named||0),0)+' among the 23 compact organs added after the first eight, where log-flux terms and pairwise products often coincide. The engine masks the later copy from every search operator, so the verifier no longer pays for the same hypothesis twice; the first occurrence is kept and the rest stay listed.')),
-      el('div',{class:'step'}, el('h4',null,'Resume, and what the verifier kept and dropped'), el('p',null,'Each pass resumes from the architecture the previous pass kept (weights refitted on train; only the verifier decides whether it survives). Four of the first eight organs gained or swapped terms in the literature pass on that cohort (across all 31 organs, 9 changed structure in the second pass: these four plus erythrocyte, skeletal muscle, photoreceptor, thyroid and the Turritopsis jellyfish, where pass 2 restored the auto-activation gain at its first sweep). Hepatocyte: the released signs let the verifier prune n_meals × meal_window, ffa_base × vldl_max and unrestrained lipolysis in insulin resistance, and add lipogenic drive × FFA (dnl × ffa_base) — held-out R² 0.875. Tumour–immune: a gene swap replaced pd1_block × exhaustion_rate with T × antigen-down × antigen-presentation pressure and pruned t_cell_n × frac_agdown; held-out R² 0.767 → 0.756 on the untouched split although calibration CV preferred the simpler 7-gene twin. β-cell: added K_ATP × KDr (residual repolarisation left by Kv2.1 under K_ATP gain) — 0.772 → 0.774. Neural stem cell: a swap replaced the tanh fate switch with Notch² × neurogenic TF and added SHH × oligo TF × (1 − Notch) — 0.632 → 0.643. Cardiomyocyte, gut, alveolus and oocyte kept their architectures: none of their new candidates improved repeated CV. All '+DATA.organs.length+' organs are Tier A, the permutation rate is 0.0 everywhere and leakage is clear.'))
+      el('div',{class:'step'}, el('h4',null,'Resume, and what the verifier kept and dropped'), el('p',null,'Each pass resumes from the architecture the previous pass kept (weights refitted on train; only the verifier decides whether it survives). Four of the first eight organs gained or swapped terms in the literature pass on that cohort (across all 31 organs, 9 changed structure in the second pass: these four plus erythrocyte, skeletal muscle, photoreceptor, thyroid, and the Turritopsis jellyfish, whose filtered architecture changed in the closed-loop re-fit pass described below). Hepatocyte: the released signs let the verifier prune n_meals × meal_window, ffa_base × vldl_max and unrestrained lipolysis in insulin resistance, and add lipogenic drive × FFA (dnl × ffa_base) — held-out R² 0.875. Tumour–immune: a gene swap replaced pd1_block × exhaustion_rate with T × antigen-down × antigen-presentation pressure and pruned t_cell_n × frac_agdown; held-out R² 0.767 → 0.756 on the untouched split although calibration CV preferred the simpler 7-gene twin. β-cell: added K_ATP × KDr (residual repolarisation left by Kv2.1 under K_ATP gain) — 0.772 → 0.774. Neural stem cell: a swap replaced the tanh fate switch with Notch² × neurogenic TF and added SHH × oligo TF × (1 − Notch) — 0.632 → 0.643. Cardiomyocyte, gut, alveolus and oocyte kept their architectures: none of their new candidates improved repeated CV. All '+DATA.organs.length+' organs are Tier A, the permutation rate is 0.0 everywhere and leakage is clear.'))
     )));
   const newOps = DATA.organs.slice(8);
   const newTried = newOps.reduce((a,o)=>a+o.rsi_ops.candidates_tried,0);
@@ -1391,9 +1408,11 @@ function renderMethod(app){
         el('div',{class:'step'}, el('h4',null,'Execution and the washout rule'),
           el('p',null,'Committed state c drives transdifferentiation of medusa somatic cells (muscle K7 → K1a, epidermis K12 → K1a) and i-cell (K2) proliferation into a plastic progenitor pool P; apoptosis/autophagy clears the old medusa tissue (M); P condenses into a cyst (C). Stolon and polyp outgrowth G — the rejuvenated organism — needs the trigger removed: the drug tail gates growth and a withdrawal-arrest state R builds only under persistent exposure (the paper: every RD activator must be washed out at 15–28 h, otherwise development arrests at the cyst). The readout is log(G + 0.01) at 144 h.')),
         el('div',{class:'step'}, el('h4',null,'What RSI was allowed to hypothesise'),
-          el('p',null,'109 candidates: 55 pairwise products of the 11 perturbation axes and 54 first-principles terms — the FoxO release ratio K_F/(K_F + A), the FoxO nuclear drive F, NFI drive, chromatin openness, the activation parameter Ω and log(1 + Ω), the auto-activation gain 1 + β u^1.5, the commitment c and its hinge, transdifferentiation, clearance and cyst-formation fluxes, cyst retention, the arrest state R, the washout gate and the growth drive. A leakage audit before the run removed nothing: the strongest single term reached held-out R² 0.906, below the 0.94 threshold, and the readout G is never a candidate. 102 terms are unique on the calibration pool after exact-duplicate masking (7 masked).')),
+          el('p',null,'109 candidates: 55 pairwise products of the 11 perturbation axes and 54 first-principles terms — the FoxO release ratio K_F/(K_F + A), the FoxO nuclear drive F, NFI drive, chromatin openness, the activation parameter Ω and log(1 + Ω), the auto-activation gain 1 + β u^1.5, the commitment c and its hinge, transdifferentiation, clearance and cyst-formation fluxes, cyst retention, the arrest state R, the washout gate and the growth drive. A leakage audit before the run removed nothing: the strongest single term reached held-out R² 0.871, below the 0.94 threshold, and the readout G is never a candidate. 103 terms are unique on the calibration pool after exact-duplicate masking (6 masked).')),
         el('div',{class:'step'}, el('h4',null,'What the verifier kept'),
-          el('p',null,'Held-out R² '+fmt(jm.baseline_r2)+' → '+fmt(jm.evolved_r2)+' (Tier '+jf.tier+'); gate Δ +'+fmt(jm.delta,2)+' ['+fmt(jm.ci[0],2)+', '+fmt(jm.ci[1],2)+']. The gate kept three terms: the auto-activation gain (standardised weight +0.86), log(1 + cysts formed) (+0.91) and the cyst intermediate C (−0.35) — the switch that decides whether reversal ignites, the cumulative cyst yield, and the cyst reservoir that is drawn down to build the polyp. Pass 1 found them in its first three verifier sweeps (CV R² 0.454 → 0.932 → 0.965 → 0.990); a refit+swap at gen 36 exchanged the auto-activation gain for medusa tissue M (correlated 0.9997), and pass 2 restored the auto-activation gain at its first sweep. All 12 prior directions were confirmed, the permutation rate is 0.0, leakage is clear (Δ −0.40), the 90 % cross-conformal interval covers '+fmt(jm.conformal_coverage,2)+' of held-out scenarios (q̂ 0.18), and the twin ranks raw polyp tissue with Spearman ρ '+fmt(jm.spearman_raw,3)+'. The linear prior falls to '+fmt(jm.baseline_r2)+' because the readout is the product of a nearly all-or-none switch and two sequential mass pools.'))
+          el('p',null,'Held-out R² '+fmt(jm.baseline_r2)+' → '+fmt(jm.evolved_r2)+' (Tier '+jf.tier+'); gate Δ +'+fmt(jm.delta,2)+' ['+fmt(jm.ci[0],2)+', '+fmt(jm.ci[1],2)+']. After the closed-loop re-fit the gate kept three terms: the medusa tissue remaining M (standardised weight −0.83), log(1 + cysts formed) (+1.16) and the cyst intermediate C (−0.60) — the two mass pools that have to be spent and the cumulative cyst yield, i.e. the sequential medusa → cyst → polyp stoichiometry. The switch term (auto-activation gain 1 + β u_peak^1.5) is 0.999-correlated with M and is masked as a near-duplicate, so the verifier keeps one representative of the ignition variable. Pass 1 found the three terms in its first three verifier sweeps (CV R² 0.50 → 0.91 → 0.94 → 0.985); pass 2 resumed from the kept architecture and accepted no further move. The sign audit released HDACi (prior +; −0.032 SD in 10 of 10 folds), because at the library\'s SAHA range the chromatin-opening term sits on the ignition fold and no longer moves the mean readout — the SAHA protocol itself is still simulated by the closed-loop replay on the organ page. The permutation rate is 0.0, leakage is clear (Δ −0.50), the 90 % cross-conformal interval covers '+fmt(jm.conformal_coverage,2)+' of held-out scenarios (q̂ 0.25), and the twin ranks raw polyp tissue with Spearman ρ '+fmt(jm.spearman_raw,3)+'. The linear prior falls to '+fmt(jm.baseline_r2)+' because the readout is the product of a nearly all-or-none switch and two sequential mass pools.')),
+        el('div',{class:'step'}, el('h4',null,'Closed-loop replay: a stimulus drives the body back through its life cycle'),
+          el('p',null,'Following the brain–body–environment closed-loop principle of BAAIWorm (Zhao et al., Nature Computational Science 4 (2024)), the same simulator is integrated for 7 days under 13 named stimuli and read out as morphological stage first-passages. A shared exposure window (the drug or heat shock, then exponential washout with τ_c = 2.5 h) acts on the switch; the switch commits the medusa, the tissue pools M → P → C → G follow their own rate laws and feed back on the readout. The closed-loop timer reproduces the published ordering: ADT-007 commits in under 1 h, reaches the cyst at ~23 h and the first juvenile polyp at ~76 h (paper: first polyp on day 3–4); SAHA is slowed by critical slowing down just above the ignition fold, committing at ~21 h (the paper places SAHA\'s 20–24 h samples at the 4-leaf stage), forming the cyst at ~48 h and the first polyp at ~93 h (paper: day 4–5); LY294002, BAY-293, ipatasertib and a 4-minute 35 °C heat shock all reverse; persistent exposure without washout arrests at the cyst (C = 0.86, G = 0.04); zileuton-like growth-signal block delays stolon growth and CAIP-like NFI block stops cyst formation. The interactive replay on the organ page lets the reader choose a protocol or move the dose sliders and watch u, M, P, C and G evolve against the commitment threshold.'))
       )));
   }
   app.append(sec('Calibrated uncertainty','Interval coverage is measured on the held-out split, not assumed.',
@@ -1609,6 +1628,218 @@ function legendFor(container, series, chartHost){
   container.append(lg);
 }
 
+
+/* ---------- organ 31: closed-loop protocol replay (stimulus -> switch -> body -> stage) ---------- */
+function jellyfishProtocolCard(charts, o, c, P){
+  const protos = o.protocols;
+  const names = Object.keys(protos);
+  const card = el('div',{class:'chart-card wide jf-card'});
+  charts.append(card);
+  card.append(el('h4',null,'Closed-loop replay: a stimulus triggers life-cycle reversal in the virtual jellyfish'));
+  card.append(el('p',{class:'cap'}, 'The mechanistic simulator (jellyfish_model.py) is integrated for 7 days under a named stimulus. The trigger acts on the RAS/PI3K/AKT–FoxO–NFI–chromatin–Wnt11 switch (u), which commits the medusa (tissue M, blue) to transdifferentiate into a plastic pool P (amber) that condenses into a cyst C (violet); after washout the cyst grows a stolon and juvenile polyp G (green). Background tint marks the exposure window; a horizontal rule marks the commitment threshold u = 0.35. Choose a protocol, or edit the dose sliders and press Replay.'));
+  const ctl = el('div',{class:'jf-ctl'});
+  const sel = el('select',{class:'jf-sel', 'aria-label':'stimulus protocol'});
+  names.forEach(nm=>{ const op=el('option',{value:nm}, nm); sel.append(op); });
+  sel.value = names.find(n=>n.startsWith('ADT-007 (pan-RAS) 18')) || names[1];
+  ctl.append(el('label',{class:'jf-lab'}, 'Stimulus'), sel);
+  const playBtn = el('button',{type:'button', class:'jf-btn', 'aria-label':'Replay protocol'}, '▶ Replay');
+  const resetBtn = el('button',{type:'button', class:'jf-btn'}, 'Reset to protocol');
+  ctl.append(playBtn, resetBtn);
+  card.append(ctl);
+  // sliders for custom stimulus
+  const sliders = {};
+  const sliderDefs = [
+    ['ras_pi3k','RAS/PI3K/AKT activity', 0.05, 1.3, 0.01],
+    ['hdac','HDAC inhibitor (SAHA)', 0.0, 1.5, 0.05],
+    ['stress','heat-shock / ageing stress', 0.05, 1.5, 0.05],
+    ['exposure','exposure before washout (h)', 0.0, 168.0, 0.25],
+    ['growth_sig','stolon growth signalling', 0.2, 1.8, 0.05],
+    ['nfi','NFI (master TF)', 0.3, 1.8, 0.05],
+  ];
+  const slWrap = el('div',{class:'jf-sliders'});
+  sliderDefs.forEach(([key,lab,lo,hi,step])=>{
+    const inp = el('input',{type:'range', min:lo, max:hi, step:step, value:0.5, 'aria-label':lab});
+    const val = el('span',{class:'mono jf-val'});
+    const row = el('label',{class:'jf-sl'}, el('span',{class:'jf-slname'}, lab), inp, val);
+    slWrap.append(row);
+    sliders[key] = {inp, val};
+  });
+  card.append(slWrap);
+  const host = el('div'); card.append(host);
+  const facts = el('div',{class:'jf-facts'}); card.append(facts);
+
+  // --- local replay integrator (mirrors jellyfish_model.replay exactly) ---
+  const DIM = o.model_axes || ['stress','hdac','ras_pi3k','foxo','nfi','wnt11','chromatin','apop','prolif','plasticity','growth_sig','exposure'];
+  const P0 = o.model_params || {};
+  const CTRL = o.model_ctrl || {};
+  const hill = (x,k,n)=>{ x=Math.max(x,0); const xn=Math.pow(x,n); return xn/(Math.pow(k,n)+xn+1e-12); };
+  function integrate(row, dt, T){
+    const p = P0; const n = Math.round(T/dt)+1;
+    const tr = {t:new Array(n), u:new Array(n), M:new Array(n), P:new Array(n), C:new Array(n), G:new Array(n), R:new Array(n), E:new Array(n)};
+    let u=0, M=1, Pp=0, C=0, G=0, R=0;
+    const rs = row.ras_pi3k, hd = row.hdac, st = row.stress, ex = row.exposure;
+    for(let k=0;k<n;k++){
+      const t = k*dt;
+      const E = t <= ex ? 1 : Math.exp(-(t-ex)/p.tau_c);
+      const S = st*E;
+      const A = 1 + (rs-1)*E;
+      const F = row.foxo*(p.K_F/(p.K_F+A))*(1+0.45*S);
+      const Nf = row.nfi*(0.35+0.65*hill(F,0.6,2))*(1+0.6*S);
+      const O = row.chromatin*(1+p.g_h*hd*E+0.5*S);
+      const Om = p.c_R*F*Nf*O*row.wnt11/(1+0.8*A);
+      const ueq = hill(Om*(1+p.beta*Math.pow(u,1.5)), p.K_u, p.n_u);
+      u = Math.min(Math.max(u + dt*(ueq-u)/p.tau_u, 0), 1);
+      const cc = Math.min(Math.max((u-p.u_th)/(1-p.u_th), 0), 1);
+      const jconv = p.k_conv*row.plasticity*cc*M;
+      const ji = p.k_i*row.plasticity*cc*(0.5+0.5*hill(row.prolif,0.6,1.5));
+      const jdeath = p.k_death*row.apop*M*hill(Pp+C,0.25,2);
+      const japopP = p.k_apopP*row.apop*Pp*hill(M,0.3,2);
+      const jcyst = p.k_cyst*cc*Pp*(0.08+0.92*hill(row.apop,0.55,1.8))*(1+0.35*C);
+      const trig = Math.max(hd*E, (1-rs)*E, 0.7*st*E);
+      R = Math.min(Math.max(R + dt*p.k_arr*cc*Math.max(trig-p.arr_th,0)*(1-R), 0), 1);
+      const block = hill(R, p.arr_K, 2);
+      const drug = Math.max(hd*E, (1-rs)*E);
+      const wash = 1-0.95*Math.min(Math.max(drug,0),1);
+      const grow = hill(row.prolif*row.growth_sig, p.K_g, 2)*wash*(1-block);
+      const jgrow = p.k_grow*C*grow;
+      M = Math.max(M + dt*(-jconv-jdeath), 0);
+      Pp = Math.max(Pp + dt*(p.f_P*jconv + ji - japopP - jcyst), 0);
+      C = Math.max(C + dt*(jcyst-jgrow), 0);
+      G = Math.max(G + dt*jgrow, 0);
+      tr.t[k]=t; tr.u[k]=u; tr.M[k]=M; tr.P[k]=Pp; tr.C[k]=C; tr.G[k]=G; tr.R[k]=R; tr.E[k]=E;
+    }
+    return tr;
+  }
+  function firstAfter(tr, cond, fromK){
+    for(let k=fromK||0;k<tr.t.length;k++) if(cond(tr,k)) return tr.t[k];
+    return null;
+  }
+  function stageTimes(tr){
+    const k4 = firstAfter(tr,(t,k)=>t.u[k]>(P0.u_th||0.35),0);
+    const kb = k4==null?null:firstAfter(tr,(t,k)=>t.M[k]<0.5,Math.round(k4/0.25));
+    const kc = kb==null?null:firstAfter(tr,(t,k)=>t.C[k]>0.15,Math.round(kb/0.25));
+    const ks = kc==null?null:firstAfter(tr,(t,k)=>t.G[k]>0.03,Math.round(kc/0.25));
+    const kp = ks==null?null:firstAfter(tr,(t,k)=>t.G[k]>0.35,Math.round(ks/0.25));
+    return {commit_4leaf:k4, bubble:kb, cyst:kc, stolon:ks, juvenile_polyp:kp};
+  }
+  const fh = h => h==null ? '—' : (h<10 ? h.toFixed(1) : h.toFixed(0))+' h';
+  let tr = null, row = null, times = null, raf = null, cursor = 0, playing = false;
+
+  function setFacts(){
+    const f = (lab,val,ok)=>el('div',{class:'jf-fact'+(ok?' ok':'')}, el('span',{class:'jf-fl'}, lab), el('span',{class:'jf-fv mono'}, val));
+    facts.innerHTML='';
+    const order = [['commit_4leaf','4-leaf (commit)'],['bubble','bubble'],['cyst','cyst'],['stolon','stolon'],['juvenile_polyp','juvenile polyp']];
+    order.forEach(([k,lab])=>{ facts.append(f(lab, fh(times[k]), times[k]!=null)); });
+    facts.append(f('polyp tissue at 7 d', (tr.G[tr.G.length-1]).toFixed(2), tr.G[tr.G.length-1]>0.35));
+    facts.append(f('cyst remaining at 7 d', (tr.C[tr.C.length-1]).toFixed(2), false));
+  }
+
+  function draw(){
+    host.innerHTML='';
+    const W=760, H=330, m={l:56,r:18,t:14,b:38};
+    const pw=W-m.l-m.r, ph=H-m.t-m.b;
+    const s = svg('svg',{viewBox:`0 0 ${W} ${H}`, role:'img', 'aria-label':'Closed-loop life-cycle reversal replay'});
+    const T = tr.t[tr.t.length-1];
+    const X = v => m.l + pw*(v/T);
+    const Y = v => m.t + ph*(1-v);
+    // exposure window tint
+    const ex = row.exposure;
+    if(ex>0 && ex<T){
+      s.append(svg('rect',{x:X(0), y:m.t, width:Math.max(0, X(Math.min(ex,T))-X(0)), height:ph, fill:'var(--surface-2)', opacity:0.85}));
+      s.append(svg('line',{x1:X(ex), x2:X(ex), y1:m.t, y2:m.t+ph, stroke:'var(--ink-3)', 'stroke-width':1, 'stroke-dasharray':'3 4'}));
+      const expLab = ex<1 ? 'stimulus → washout' : 'exposure → washout';
+      const expLeft = X(ex) > m.l + pw*0.55;
+      s.append(svg('text',{x: expLeft ? X(ex)-6 : X(ex)+6, y:m.t+ph-6, 'text-anchor': expLeft ? 'end' : 'start', 'font-size':10.5, fill:'var(--ink-3)'}, expLab));
+    }
+    // grid + axes
+    for(let v=0; v<=1.0001; v+=0.25){
+      s.append(svg('line',{x1:m.l,x2:m.l+pw,y1:Y(v),y2:Y(v),stroke:'var(--grid)','stroke-width':1}));
+      s.append(svg('text',{x:m.l-8,y:Y(v)+4,'text-anchor':'end','font-size':11,fill:'var(--ink-3)'}, v.toFixed(2)));
+    }
+    for(let h=0; h<=168; h+=24){
+      s.append(svg('text',{x:X(h),y:m.t+ph+18,'text-anchor':'middle','font-size':11,fill:'var(--ink-3)'}, h+' h'));
+    }
+    s.append(svg('line',{x1:m.l,x2:m.l+pw,y1:m.t+ph,y2:m.t+ph,stroke:'var(--axis)','stroke-width':1}));
+    s.append(svg('text',{x:m.l+pw/2,y:H-4,'text-anchor':'middle','font-size':11,fill:'var(--ink-2)'}, 'Time since induction (hours) — 0 to 7 days'));
+    s.append(svg('text',{x:12,y:m.t+ph/2,'text-anchor':'middle','font-size':11,fill:'var(--ink-2)',transform:`rotate(-90 12 ${m.t+ph/2})`}, 'Relative amount'));
+    // commitment threshold
+    const uth = P0.u_th||0.35;
+    s.append(svg('line',{x1:m.l,x2:m.l+pw,y1:Y(uth),y2:Y(uth),stroke:'var(--ink-3)','stroke-width':1,'stroke-dasharray':'2 4',opacity:0.8}));
+    s.append(svg('text',{x:m.l+pw-4,y:Y(uth)-4,'text-anchor':'end','font-size':10.5,fill:'var(--ink-3)'}, 'commitment threshold u = '+uth));
+    // series: cut at cursor
+    const series = [
+      {key:'u', name:'reprogramming switch u', col:c, dash:null, w:2.0},
+      {key:'M', name:'medusa tissue M', col: (isDark()?'#338ced':'#257de0'), dash:null, w:2.0},
+      {key:'P', name:'plastic progenitors P', col:'#c98a00', dash:null, w:1.8},
+      {key:'C', name:'cyst C', col:'#8f5bd8', dash:null, w:2.0},
+      {key:'G', name:'rejuvenated polyp tissue G', col:'#0a9a3c', dash:null, w:2.6},
+    ];
+    series.forEach(sr=>{
+      let d='', pen=false;
+      for(let k=0;k<tr.t.length;k++){
+        if(tr.t[k] > cursor){ break; }
+        d += (pen?'L':'M')+X(tr.t[k]).toFixed(1)+' '+Y(tr[sr.key][k]).toFixed(1)+' '; pen=true;
+      }
+      s.append(svg('path',{d, fill:'none', stroke:sr.col, 'stroke-width':sr.w, 'stroke-linejoin':'round','stroke-linecap':'round', 'stroke-dasharray':sr.dash||null}));
+    });
+    // cursor line
+    s.append(svg('line',{x1:X(cursor),x2:X(cursor),y1:m.t,y2:m.t+ph,stroke:'var(--ink)', 'stroke-width':1, opacity:0.55}));
+    s.append(svg('text',{x:Math.min(X(cursor)+6, m.l+pw-110), y:m.t+12, 'font-size':11, fill:'var(--ink-2)'}, (cursor<=ex?'exposed · ':'washed out · ')+(Math.round(cursor*10)/10)+' h'));
+    host.append(s);
+    // legend below
+    const lg = el('div',{class:'legend jf-leg'});
+    series.forEach(sr=> lg.append(el('span',null, el('span',{class:'key', style:`background:${sr.col}`}), sr.name)));
+    host.append(lg);
+  }
+  function stopAnim(){ if(raf){ cancelAnimationFrame(raf); raf=null; } playing=false; playBtn.textContent='▶ Replay'; }
+  function animate(){
+    stopAnim(); playing=true; playBtn.textContent='⏸ Pause';
+    const t0 = performance.now(); const dur = 6000; const start = 0;
+    const step = (now)=>{
+      if(!playing) return;
+      const f = Math.min(1, (now-t0)/dur);
+      cursor = tr.t[Math.round(f*(tr.t.length-1))];
+      draw();
+      if(f<1){ raf = requestAnimationFrame(step); } else { playing=false; playBtn.textContent='▶ Replay'; cursor = tr.t[tr.t.length-1]; draw(); }
+    };
+    raf = requestAnimationFrame(step);
+  }
+  function loadRow(){
+    const r = Object.assign({}, CTRL);
+    r.ras_pi3k = +sliders.ras_pi3k.inp.value; r.hdac = +sliders.hdac.inp.value; r.stress = +sliders.stress.inp.value;
+    r.exposure = +sliders.exposure.inp.value; r.growth_sig = +sliders.growth_sig.inp.value; r.nfi = +sliders.nfi.inp.value;
+    return r;
+  }
+  function syncSliders(r){
+    Object.keys(sliders).forEach(k=>{ if(r[k]!=null){ sliders[k].inp.value = r[k]; sliders[k].val.textContent = (+r[k]).toFixed(k==='exposure'?1:2); } });
+  }
+  function applyRow(r, animateIt){
+    stopAnim();
+    row = Object.assign({}, r);
+    tr = integrate(row, 0.25, 168);
+    times = stageTimes(tr);
+    setFacts();
+    cursor = tr.t[tr.t.length-1];
+    draw();
+    if(animateIt) animate();
+  }
+  sel.addEventListener('change', ()=>{ const pr = protos[sel.value]; syncSliders(pr.row); applyRow(pr.row, true); });
+  Object.keys(sliders).forEach(k=>{ sliders[k].inp.addEventListener('input', ()=>{ sliders[k].val.textContent = (+sliders[k].inp.value).toFixed(k==='exposure'?1:2); }); sliders[k].inp.addEventListener('change', ()=>{ stopAnim(); applyRow(loadRow(), false); cursor = 0; draw(); animate(); }); });
+  playBtn.addEventListener('click', ()=>{ if(playing){ stopAnim(); } else { stopAnim(); cursor = 0; draw(); playing=true; playBtn.textContent='⏸ Pause'; const t0=performance.now(); const dur=6000; const step=(now)=>{ if(!playing) return; const f=Math.min(1,(now-t0)/dur); cursor = tr.t[Math.round(f*(tr.t.length-1))]; draw(); if(f<1) raf=requestAnimationFrame(step); else { playing=false; playBtn.textContent='▶ Replay'; cursor=tr.t[tr.t.length-1]; draw(); } }; raf=requestAnimationFrame(step); } });
+  resetBtn.addEventListener('click', ()=>{ const pr = protos[sel.value]; syncSliders(pr.row); applyRow(pr.row, true); });
+  // initial: protocol trace precomputed in Python (exact), animation replays it live
+  const pr = protos[sel.value];
+  syncSliders(pr.row);
+  (function initFromPython(){
+    row = Object.assign({}, pr.row);
+    // rebuild dense trace in JS for the animation (same equations, 0.5 h step)
+    tr = integrate(row, 0.25, 168);
+    times = pr.times;
+    setFacts(); cursor = tr.t[tr.t.length-1]; draw();
+    setTimeout(()=>{ if(document.body.contains(card)) { cursor = 0; animate(); } }, 400);
+  })();
+}
+
 function chartsSection(o, c){
   const sec = el('section',{style:'padding-top:6px'}, el('div',{class:'wrap'}));
   const charts = el('div',{class:'charts'});
@@ -1806,6 +2037,18 @@ function chartsSection(o, c){
     }
   }
 
+  // ---- organ 31: closed-loop stimulus -> switch -> body -> stage replay ----
+  else if(slug==='jellyfish_reversal' && o.protocols){
+    jellyfishProtocolCard(charts, o, c, P);
+    const names = Object.keys(cv);
+    if(names.length){
+      const axKey = names[0].split('=')[0].trim();
+      addLine(o.title.replace(/^Virtual /,'') + ': response profile', 'Ground-truth simulator swept along its primary axis at three settings of a modifier (legend). x = sampled perturbation axis; y = log-scale modelling target. Generated by the organ’s run_rsi.py.', {
+        series: names.map((nm,i)=>({name:nm, color:P[i], x:cv[nm].x, y:cv[nm].y})),
+        xLabel: axKey, yLabel:'log-scale response', xFmt:v=>(Math.abs(v)>=10? v.toFixed(0): v.toFixed(2)), yFmt:v=>v.toFixed(2), yTickFmt:v=>v.toFixed(1), height:300
+      });
+    }
+  }
   // ---- response profiles for the compact organs (09-31) ----
   else {
     const names = Object.keys(cv);

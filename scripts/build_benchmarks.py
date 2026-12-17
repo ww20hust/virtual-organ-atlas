@@ -449,7 +449,7 @@ def build_compact(folder, idx):
     for (nm, kind, description, ov) in COMPACT_REGIMES.get(M.SLUG, []):
         add(nm, kind, description, _sample_compact(M, 180, rng, overrides=ov))
     # ---- organ 31: the named closed-loop protocols are NOT scored on the twin's log-scale
-    # target. They are scored separately as a 13-row protocol-replay read-out (polyp tissue order
+    # target. They are scored separately as a protocol-replay read-out (polyp tissue order
     # and the arrested-cyst flag), exactly as in the organ's closed-loop replay.
     proto_rows = []
     if hasattr(M, "PROTOCOLS") and hasattr(M, "replay"):
@@ -459,9 +459,10 @@ def build_compact(folder, idx):
         proto_rows = pnames
         with open(os.path.join(folder, "data", "benchmark_protocols.json"), "w") as f:
             json.dump({"protocols": pnames, "X": PX.tolist(),
-                       "description": "named stimulus protocols of the jellyfish model replayed over 144 h; scored as protocol-replay read-out (order of polyp tissue, arrested-cyst classification) against the simulator"},
+                       "rejuvenated_threshold": float(getattr(M, "REJUVENATED_G", 0.35)),
+                       "description": "named stimulus protocols of the jellyfish model replayed to 144 h; scored as protocol-replay read-out (order of polyp tissue, arrested-cyst classification) against the simulator"},
                       f, indent=1)
-        desc["protocol"] = {"kind": "protocol", "description": "13 named closed-loop protocols (ADT-007, BAY-293, LY294002, ipatasertib, SAHA, heat shock, co-treatments, control) replayed to 144 h; scored separately as a protocol-replay read-out on polyp tissue order and the cyst-arrest flag",
+        desc["protocol"] = {"kind": "protocol", "description": f"{len(pnames)} named closed-loop protocols (chemical-genetics panel: ADT-007, BAY-293, LY294002, ipatasertib, SAHA, TSA, CUDC-907, heat shock, MAPK and completion-pathway inhibitors, co-treatments, control, persistent exposure) replayed to 144 h; scored separately as a protocol-replay read-out on polyp tissue order and the cyst-arrest flag",
                             "n": len(pnames), "protocol_names": pnames}
 
     X_all = np.vstack(Xs)

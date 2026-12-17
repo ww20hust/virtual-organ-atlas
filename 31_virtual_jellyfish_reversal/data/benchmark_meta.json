@@ -1,7 +1,7 @@
 {
  "target_label": "log rejuvenated polyp tissue",
- "raw_label": "rejuvenated polyp/stolon tissue (relative to medusa)",
- "decision_threshold_raw_p90": 0.6908370547469076,
+ "raw_label": "juvenile polyp / stolon tissue (relative to medusa cell number)",
+ "decision_threshold_raw_p90": 0.1700228517781819,
  "iid_split": {
   "n_train": 1320,
   "n_dev": 360,
@@ -42,8 +42,8 @@
   },
   "protocol": {
    "kind": "protocol",
-   "description": "13 named closed-loop protocols (ADT-007, BAY-293, LY294002, ipatasertib, SAHA, heat shock, co-treatments, control) replayed to 144 h; scored separately as a protocol-replay read-out on polyp tissue order and the cyst-arrest flag",
-   "n": 13,
+   "description": "28 named closed-loop protocols (chemical-genetics panel: ADT-007, BAY-293, LY294002, ipatasertib, SAHA, TSA, CUDC-907, heat shock, MAPK and completion-pathway inhibitors, co-treatments, control, persistent exposure) replayed to 144 h; scored separately as a protocol-replay read-out on polyp tissue order and the cyst-arrest flag",
+   "n": 28,
    "protocol_names": [
     "control (DMSO / untreated)",
     "ADT-007 (pan-RAS) 18 h, washout",
@@ -53,26 +53,47 @@
     "LY294002 (PI3K) 24 h, washout",
     "ipatasertib (AKT) 24 h, washout",
     "SAHA (HDACi) 24 h, washout",
+    "TSA (HDACi) 24 h, washout",
+    "CUDC-907 (HDAC + PI3K) 24 h, washout",
     "SAHA, no washout (persistent)",
     "heat shock (35 C, 4 min)",
     "heat shock (35 C, 24 h)",
-    "ADT-007 + zileuton (5-LOX block)",
-    "ADT-007 + CAIP (NFI block)"
+    "spontaneous RD (aged medusa)",
+    "PD98059 (MEK) 24 h, washout",
+    "SB203580 (p38) 24 h, washout",
+    "PD98059 + SAHA (completion block)",
+    "DAPT (Notch) + ADT-007",
+    "SU5402 (FGFR) + ADT-007",
+    "Y27632 (ROCK) + ADT-007",
+    "SP600125 (JNK) + ADT-007",
+    "zileuton (5-LOX) + ADT-007",
+    "XAV939 (tankyrase/Wnt) + ADT-007",
+    "CAIP (NFI) + ADT-007",
+    "CAIP alone",
+    "DAPT alone",
+    "Y27632 alone",
+    "XAV939 alone"
    ]
   }
  },
  "aux_names": [
   "C",
-  "G",
+  "I",
+  "K1a",
+  "K3",
+  "K4",
   "M",
-  "P",
+  "N",
   "R",
+  "S",
+  "apoptosis_cleared",
+  "cysts_formed",
   "u"
  ],
  "decision_names": [
   "extreme_top_decile"
  ],
- "feature_dim": 12,
+ "feature_dim": 22,
  "n_total": 1840,
  "protocol_regime": false
 }

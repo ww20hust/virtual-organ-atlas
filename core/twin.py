@@ -56,6 +56,30 @@ class StructuredTwin:
         self.p = len(spec.base_names)
         self.q = len(spec.inter_names)
         self.n_theta = 1 + self.p + self.q
+        # small memo of normalised feature matrices: the verifier refits the same design
+        # (calibration pool, folds, training + synthetic corners) hundreds of times per
+        # generation; a 3-entry cache keyed by array bytes removes the repeated feature build.
+        self._mat = {}
+        self._mat_order = []
+
+    def _cached(self, X, kind):
+        import hashlib
+        X = np.asarray(X, dtype=np.float64)
+        key = (kind, X.shape, hashlib.blake2b(np.ascontiguousarray(X).tobytes(), digest_size=16).digest())
+        hit = self._mat.get(key)
+        if hit is not None:
+            return hit
+        if kind == "b":
+            val = (self.spec.base_fn(X) - self.mu_b) / self.sd_b
+        elif kind == "i":
+            val = (self.spec.inter_fn(X) - self.mu_i) / self.sd_i
+        else:
+            val = self.base(X)
+        self._mat[key] = val
+        self._mat_order.append(key)
+        if len(self._mat_order) > 4:
+            self._mat.pop(self._mat_order.pop(0), None)
+        return val
 
     @staticmethod
     def _stats(M):
@@ -66,9 +90,13 @@ class StructuredTwin:
 
     # ---- feature normalisation -------------------------------------------------
     def base(self, X):
+        if isinstance(X, np.ndarray):
+            return self._cached(X, "b")
         return (self.spec.base_fn(X) - self.mu_b) / self.sd_b
 
     def inter(self, X):
+        if isinstance(X, np.ndarray):
+            return self._cached(X, "i")
         return (self.spec.inter_fn(X) - self.mu_i) / self.sd_i
 
     def design(self, theta, genes, X):

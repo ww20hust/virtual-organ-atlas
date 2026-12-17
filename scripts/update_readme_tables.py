@@ -83,7 +83,8 @@ def extra_readouts(o):
     ms = sum(1 for m in o["milestones"] if m.get("pass", 0) != 0)
     parts.append("%d ★" % ms)
     if idx == 31:
-        parts.append("closed-loop replay (13 stimuli, 7 days)")
+        npro = len(o.get("protocols") or {}) or 36
+        parts.append("closed-loop replay (%d protocols, 7 days)" % npro)
     return " · ".join(parts)
 
 

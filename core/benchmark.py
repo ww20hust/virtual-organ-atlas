@@ -885,7 +885,8 @@ def _protocol_scores(pnames, pred_raw, prots):
     p = np.asarray(pred_raw, float)
     rho = spearman(sim, p)
     top = np.argsort(-sim)[:3]; ptop = np.argsort(-p)[:3]
-    rej = (sim > 0.35).astype(float)
+    thr = float(prots.get("rejuvenated_threshold", 0.35))
+    rej = (sim > thr).astype(float)
     a = auroc(rej, p) if len(np.unique(rej)) == 2 else float("nan")
     # washout protocols only (exposure < 100 h): the literature's reversible arm
     expo = np.asarray([prots["X"][i][-1] for i in range(len(pnames))], float)

@@ -362,23 +362,99 @@ def evolve(twin: StructuredTwin, data: dict, cfg: RSIConfig, out_dir: Optional[s
             return twin.fit_closed_form(genes, _X_cv[tr_i], _y_cv[tr_i], ridge=alpha,
                                         weights=(_sw_cv[tr_i] if _sw_cv is not None else None))
 
+        # Fast path for the regression verifier: for every fitness evaluation the design
+        # matrices of all folds are identical up to which interaction columns are active.
+        # Precompute each fold's weighted normal-equation blocks once (main + all interaction
+        # columns), then every candidate genome only solves a small (1 + p + n_active)^2 system
+        # per fold and ridge.  This is algebraically the same ridge fit that
+        # StructuredTwin.fit_closed_form performs inside _fit_fold (same normalisation, same
+        # weights, same projection/clipping), just without rebuilding the features per fold.
+        fast = None
+        if twin.spec.task == "regression" and cfg.group_cv and _aug_folds and len(_folds) <= 128:
+            try:
+                p_, q_ = twin.p, twin.q
+                Bfi = twin.inter(_fit_X)
+                G_ = twin.spec.weight_bound
+                sgn_ = np.sign(np.asarray(twin.spec.base_sign, float))
+                fold_pre = []
+                for tr_i, va_i in _folds:
+                    if va_i[0] < _n_cal:
+                        # calibration fold: training part = fold's calibration rows + ALL synthetic corners
+                        Xf = np.vstack([_X_cv[tr_i], _X_cv[_aug_idx]])
+                        yf = np.concatenate([_y_cv[tr_i], _y_cv[_aug_idx]])
+                        wf = np.concatenate([_sw_cv[tr_i], _sw_cv[_aug_idx]])
+                    else:
+                        Xf = _X_cv[tr_i]; yf = _y_cv[tr_i]
+                        wf = _sw_cv[tr_i] if _sw_cv is not None else None
+                    Phi = np.hstack([np.ones((len(Xf), 1)), twin.base(Xf), twin.inter(Xf)])
+                    if wf is not None:
+                        sw_ = np.sqrt(np.asarray(wf, float))[:, None]
+                        Phi_w, y_w = Phi * sw_, yf * sw_[:, 0]
+                    else:
+                        Phi_w, y_w = Phi, yf
+                    A_all = Phi_w.T @ Phi_w
+                    b_all = Phi_w.T @ y_w
+                    Xv = _X_cv[va_i]; yv = _y_cv[va_i]
+                    Pv = np.hstack([np.ones((len(Xv), 1)), twin.base(Xv), twin.inter(Xv)])
+                    sst = float(np.sum((yv - np.mean(yv)) ** 2))
+                    fold_pre.append((A_all, b_all, Pv, yv, sst))
+                fast = {"p": p_, "q": q_, "n_beta": 1 + p_, "G": G_, "sgn": sgn_, "folds": fold_pre}
+            except Exception:
+                fast = None
+
+        def _cv_fast(genes):
+            p_, q_, nb, G_, sgn_ = fast["p"], fast["q"], fast["n_beta"], fast["G"], fast["sgn"]
+            act = np.where(np.asarray(genes) > 0.5)[0]
+            idx = np.concatenate([np.arange(nb), nb + act]) if len(act) else np.arange(nb)
+            k = len(idx)
+            reg0 = np.full(k, 1e-6); reg0[1:] = 0.0
+            best_v, best_r, best_ss = -1e9, cfg.ridge, None
+            for alpha in cfg.ridge_grid:
+                reg = reg0 + alpha
+                ss = []
+                for A_all, b_all, Pv, yv, sst in fast["folds"]:
+                    try:
+                        coef = np.linalg.solve(A_all[np.ix_(idx, idx)] + np.diag(reg), b_all[idx])
+                    except np.linalg.LinAlgError:
+                        ss.append(-1.0); continue
+                    # project(): clip bias/main to +-G, enforce main signs, clip interactions
+                    c = coef.copy()
+                    c[0] = np.clip(c[0], -G_, G_)
+                    w = np.clip(c[1:nb], -G_, G_)
+                    w = np.where(sgn_ != 0, sgn_ * np.maximum(0.0, sgn_ * w), w)
+                    c[1:nb] = w
+                    if k > nb:
+                        c[nb:] = np.clip(c[nb:], -G_, G_)
+                    yhat = Pv[:, idx] @ c
+                    if sst < 1e-12:
+                        ss.append(1.0 if float(np.sum((yv - yhat) ** 2)) < 1e-12 else 0.0)
+                    else:
+                        ss.append(1.0 - float(np.sum((yv - yhat) ** 2)) / sst)
+                v = _objective(ss)
+                if v > best_v:
+                    best_v, best_r, best_ss = v, alpha, list(ss)
+            return best_v, best_r, best_ss
+
         def cv_score(genes, return_ridge=False):
             key = tuple(np.where(np.asarray(genes) > 0.5)[0].tolist())
             if key in _cv_cache:
                 return (_cv_cache[key], _ridge_log[key]) if return_ridge else _cv_cache[key]
-            best_v, best_r = -1e9, cfg.ridge
-            best_ss = None
-            for alpha in cfg.ridge_grid:
-                ss = []
-                for tr_i, va_i in _folds:
-                    try:
-                        th_f = _fit_fold(genes, alpha, tr_i, va_i)
-                    except np.linalg.LinAlgError:
-                        ss.append(-1.0); continue
-                    ss.append(twin.score(th_f, genes, _X_cv[va_i], _y_cv[va_i])["score"])
-                v = _objective(ss)
-                if v > best_v:
-                    best_v, best_r, best_ss = v, alpha, list(ss)
+            if fast is not None:
+                best_v, best_r, best_ss = _cv_fast(genes)
+            else:
+                best_v, best_r = -1e9, cfg.ridge
+                best_ss = None
+                for alpha in cfg.ridge_grid:
+                    ss = []
+                    for tr_i, va_i in _folds:
+                        try:
+                            th_f = _fit_fold(genes, alpha, tr_i, va_i)
+                        except np.linalg.LinAlgError:
+                            ss.append(-1.0); continue
+                        ss.append(twin.score(th_f, genes, _X_cv[va_i], _y_cv[va_i])["score"])
+                    v = _objective(ss)
+                    if v > best_v:
+                        best_v, best_r, best_ss = v, alpha, list(ss)
             _cv_cache[key] = best_v; _ridge_log[key] = best_r; _fold_log[key] = best_ss
             return (best_v, best_r) if return_ridge else best_v
 

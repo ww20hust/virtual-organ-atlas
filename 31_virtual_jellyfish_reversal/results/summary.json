@@ -1,28 +1,28 @@
 {
  "baseline": {
-  "score": 0.3959234333290057,
-  "r2": 0.3959234333290057,
-  "rmse": 1.2278125775471656,
-  "mae": 1.077047343365897,
+  "score": 0.42135278020955347,
+  "r2": 0.42135278020955347,
+  "rmse": 0.8869499848282011,
+  "mae": 0.7592249736815252,
   "n_calibration": 1320,
   "n_dev": 360,
   "n_test": 720
  },
  "evolved": {
-  "score": 0.9857374815861318,
-  "r2": 0.9857374815861318,
-  "rmse": 0.188661895073145,
-  "mae": 0.14536534147746832,
+  "score": 0.9862233289664641,
+  "r2": 0.9862233289664641,
+  "rmse": 0.1368561566013589,
+  "mae": 0.10619625681415114,
   "n_genes": 5,
-  "origin": "gen3:prune:hinge_tail_lo[growth_sig]"
+  "origin": "gen2:verifier_sweep:K8 stolon-progenitor cells"
  },
  "gate": {
-  "delta_mean": 1.471930414930424,
-  "delta_median": 1.13685923597285,
-  "ci_low": 1.3730974220705712,
-  "ci_high": 1.579382992012439,
+  "delta_mean": 0.7679506679870504,
+  "delta_median": 0.5628662898269015,
+  "ci_low": 0.7108579397356001,
+  "ci_high": 0.821161856866744,
   "p_one_sided": 0.0,
-  "frac_improved": 0.9375,
+  "frac_improved": 0.9111111111111111,
   "significant": true,
   "n": 720
  },
@@ -30,18 +30,18 @@
  "probes": {
   "permutation_pass_rate": 0.0,
   "permutation_n": 120,
-  "leakage_delta": -0.33029793543895714,
+  "leakage_delta": -0.28220422465665285,
   "leakage_flag": false
  },
  "active_interactions": [
-  "medusa tissue remaining M",
-  "cyst intermediate C",
-  "log(1 + cysts formed)",
-  "growth drive Hill(prolif x growth_sig) x wash x (1 - arrest)",
+  "medusa somatic tissue M (sum of six somatic types)",
+  "K8 stolon-progenitor cells",
+  "transdifferentiated state fraction (K1a+K1b+K0+C)/(N)",
+  "i-cell fraction of all cells I/N",
   "log growth drive"
  ],
- "spearman_all": 0.9870433007116328,
- "spearman_test": 0.9861165348878088,
+ "spearman_all": 0.9888843436299336,
+ "spearman_test": 0.9881675253533752,
  "training": {
   "train": 1320,
   "dev": 360,

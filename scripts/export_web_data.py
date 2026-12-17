@@ -184,31 +184,35 @@ for d in ORGANS:
         "extras": {k: v for k, v in payload.items() if k in ("traces", "top_list", "breakpoints", "niche_top", "screen",
                                                               "decline", "baseline_composition", "niche_grid", "curves")},
     }
-    # ---- closed-loop protocol replay (organ 31): the mechanistic model replayed under
+    # ---- closed-loop protocol replay (organ 31): the mechanistic cell-state model replayed under
     # named stimuli, exported as thinned traces + stage first-passage times so the site can
     # show the life-cycle reversal without shipping a JS copy of every constant.
     Mmod = getattr(mod, "M", None)
     if Mmod is not None and hasattr(Mmod, "PROTOCOLS") and hasattr(Mmod, "replay"):
         protos = {}
-        for pname in Mmod.PROTOCOLS:
+        all_names = list(Mmod.PROTOCOLS) + list(getattr(Mmod, "PRR_PROTOCOLS", {}) or {})
+        for pname in all_names:
             rr = Mmod.replay(pname, dt=0.25)
             tr = rr["trace"]
             sl = slice(None, None, 7)   # ~1.75 h plotted sampling; full trace is 0.25 h
+            def rnd(arr, k=3):
+                return [round(float(x), k) for x in arr[sl]]
             protos[pname] = {
                 "times": rr["times"], "rejuvenated": rr["rejuvenated"], "G_end": rr["G_end"], "C_end": rr["C_end"],
-                "u_max": rr["u_max"], "row": {k: round(float(v), 4) for k, v in rr["row"].items()},
+                "u_max": rr["u_max"], "N_end": rr.get("N_end"), "tissue": rr.get("tissue", "medusa"),
+                "row": {k: round(float(v), 4) for k, v in rr["row"].items()},
                 "t": [round(float(x), 1) for x in rr["t"][sl]],
-                "u": [round(float(x), 3) for x in tr["u"][sl]],
-                "M": [round(float(x), 3) for x in tr["M"][sl]],
-                "P": [round(float(x), 3) for x in tr["P"][sl]],
-                "C": [round(float(x), 3) for x in tr["C"][sl]],
-                "G": [round(float(x), 3) for x in tr["G"][sl]],
-                "R": [round(float(x), 3) for x in tr["R"][sl]],
+                # headline tissue pools for the line chart
+                "u": rnd(tr["u"]), "M": rnd(tr["M"]), "C": rnd(tr["C"]), "S": rnd(tr["S"]), "G": rnd(tr["G"]), "R": rnd(tr["R"]),
+                # cell-type composition for the stacked chart
+                "ct": {k: rnd(tr[k]) for k in ("mus", "epi", "gas", "cni", "neu", "gla", "ic", "k1a", "k1b", "k0", "k3", "k4", "k8", "sto", "poly") if k in tr},
             }
         entry["protocols"] = protos
         entry["model_params"] = dict(getattr(Mmod, "P0", {}))
         entry["model_axes"] = list(getattr(Mmod, "DIM", []))
         entry["model_ctrl"] = dict(getattr(Mmod, "CTRL", {}))
+        entry["model_medusa"] = dict(getattr(Mmod, "MEDUSA", {}))
+        entry["model_prr_init"] = dict(getattr(Mmod, "PRR_INIT", {}))
     # ---- held-out multi-regime benchmark (frozen suite; results/benchmark_result.json) ----
     bm_path = os.path.join(d, "results", "benchmark_summary.json")
     bm_full = os.path.join(d, "results", "benchmark_result.json")
